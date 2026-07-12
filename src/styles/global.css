@@ -444,11 +444,25 @@ hr {
   margin-bottom: 1.25rem;
 }
 .reading-sidebar {
-  position: sticky;
-  top: 88px;
-  align-self: start;
+  position: absolute;
+  top: 0;
+  right: calc(-240px);
+  width: 220px;
   border-left: 1px solid var(--color-border-light);
   padding-left: 1.5rem;
+}
+
+/* Responsive: collapse sidebar inline on small screens */
+@media (max-width: 768px) {
+  .reading-sidebar {
+    position: static;
+    width: auto;
+    border-left: none;
+    border-top: 1px solid var(--color-border-light);
+    padding-left: 0;
+    padding-top: 1.5rem;
+    margin-top: 2rem;
+  }
 }
 .sidebar-group {
   margin-bottom: 1.25rem;
