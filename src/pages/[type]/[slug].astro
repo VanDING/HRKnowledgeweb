@@ -2,7 +2,7 @@
 import { getCollection } from "astro:content";
 import { Marked } from "marked";
 import WikiLayout from "@layouts/WikiLayout.astro";
-import { cardTypeLabel, transformWikilinks, safeStrings } from "@lib/content";
+import { cardTypeLabel, transformWikilinks, safeStrings, safePlainStrings } from "@lib/content";
 import { TYPE_TO_DIR, CARD_TYPE_MAP } from "@lib/domains";
 
 const marked = new Marked({ gfm: true });
@@ -36,7 +36,7 @@ const titleZh = data.aliases
       .find((a: string) => /[\u4e00-\u9fff]/.test(a))
   : undefined;
 const domains = safeStrings(data.domains);
-const sources = safeStrings(data.sources);
+const sources = safePlainStrings(data.sources);
 const created = data.created
   ? (typeof data.created === "string" ? data.created : new Date(data.created).toISOString().split("T")[0])
   : undefined;

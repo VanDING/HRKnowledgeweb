@@ -20,6 +20,19 @@ export function safeStrings(val: any): string[] {
   return arr.filter((item: any) => typeof item === "string");
 }
 
+/**
+ * Filter a YAML array field to only plain text (non-wikilink) strings.
+ * Wikilinks like [[wiki/concepts/xxx.md]] are filtered out — they belong
+ * in related card fields, not in sources/metadata.
+ */
+export function safePlainStrings(val: any): string[] {
+  if (!val) return [];
+  const arr = Array.isArray(val) ? val : [val];
+  return arr.filter(
+    (item: any) => typeof item === "string" && !item.includes("[[")
+  );
+}
+
 // ── Types (kept as string for backward compat) ──
 
 export type CardType = string;
