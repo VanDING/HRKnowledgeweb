@@ -10,6 +10,18 @@ const totalCards = allEntries.length;
 const totalDomains = DOMAINS.length;
 const totalCardTypes = CARD_TYPES.length;
 const totalViews = allViews.length;
+
+// ── Insights: top evidence cards ──
+const allEvidence = allEntries.filter((e) => e.data.type === "evidence");
+const topEvidence = allEvidence
+  .filter((e) => e.data.key_findings && e.data.key_findings.length > 0)
+  .sort((a, b) => (b.data.year || 0) - (a.data.year || 0))
+  .slice(0, 5);
+
+function evidenceSlug(entry: any): string {
+  const slug = (entry as any).slug || (entry as any).id || "";
+  return slug.split("/").pop() || slug;
+}
 ---
 
 <BaseLayout title="Human Resource Knowledge">
@@ -98,6 +110,49 @@ const totalViews = allViews.length;
         { value: totalViews, label: "Works", i18nKey: "stats.works" },
       ]}
     />
+  </section>
+
+  <!-- ════════════ INSIGHTS ════════════ -->
+  <section style="max-width:var(--max-width-content);margin:0 auto 5rem;padding:0 var(--spacing-page-pad);">
+    <header style="margin-bottom:1.5rem;">
+      <p style="font-size:0.75rem;font-weight:600;color:var(--color-ink-light);text-transform:uppercase;letter-spacing:0.06em;margin-bottom:0.5rem;">Insights</p>
+      <h2 style="font-size:1.25rem;font-weight:600;letter-spacing:-0.02em;color:var(--color-ink-deep);">研究洞见</h2>
+    </header>
+
+    <div style="display:flex;flex-direction:column;gap:1px;border-top:1px solid var(--color-ink-faint);border-bottom:1px solid var(--color-ink-faint);">
+      {topEvidence.map((ev) => {
+        const findings = ev.data.key_findings || [];
+        const topFinding = Array.isArray(findings) ? findings[0] : findings;
+        const cred = ev.data.credibility_level || "";
+        const credLabel: Record<string, string> = { A: "高", B: "中", C: "低" };
+        const credColor: Record<string, string> = { A: "var(--color-ink-deep)", B: "var(--color-ink-muted)", C: "var(--color-ink-faint)" };
+        const slug = evidenceSlug(ev);
+        return (
+          <a href={"/evidence/" + slug + "/"} class="insight-row">
+            <div style="display:flex;align-items:baseline;gap:0.75rem;margin-bottom:0.25rem;">
+              <span style="font-size:0.8125rem;font-weight:600;color:var(--color-ink-deep);">{(ev.data as any).source || ""}</span>
+              {ev.data.year && <span style="font-size:0.6875rem;color:var(--color-ink-faint);">{ev.data.year}</span>}
+              {cred && (
+                <span style="font-size:0.625rem;font-weight:600;color:var(--color-ink-light);border:1px solid var(--color-border-light);padding:1px 6px;letter-spacing:0.04em;">
+                  可信度 {credLabel[cred] || cred}
+                </span>
+              )}
+            </div>
+            <p style="margin:0;font-size:0.875rem;color:var(--color-ink-muted);line-height:1.6;max-width:64ch;">
+              {topFinding?.replace?.(/^[""']|[""']$/g, "") || topFinding || ""}
+            </p>
+          </a>
+        );
+      })}
+    </div>
+
+    <div style="margin-top:1rem;text-align:right;">
+      <a href="/evidence/" style="font-size:0.8125rem;color:var(--color-ink-subtle);transition:color 0.15s;"
+        onmouseover="this.style.color='var(--color-ink-deep)'"
+        onmouseout="this.style.color='var(--color-ink-subtle)'">
+        查看全部证据 →
+      </a>
+    </div>
   </section>
 
   <!-- ════════════ ENTRY PATHS ════════════ -->
