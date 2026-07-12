@@ -7,6 +7,19 @@
 
 import { CARD_TYPES, VIEW_TYPES } from "./domains";
 
+// ── Safe Array Filter ──
+
+/**
+ * Filter a YAML array field to only string values.
+ * Non-string values (numbers, booleans, null) are silently dropped.
+ * If the value is not an array, it's wrapped in one.
+ */
+export function safeStrings(val: any): string[] {
+  if (!val) return [];
+  const arr = Array.isArray(val) ? val : [val];
+  return arr.filter((item: any) => typeof item === "string");
+}
+
 // ── Types (kept as string for backward compat) ──
 
 export type CardType = string;

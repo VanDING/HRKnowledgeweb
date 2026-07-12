@@ -1,7 +1,7 @@
 ---
 import BaseLayout from "@layouts/BaseLayout.astro";
 import type { CardType } from "@lib/content";
-import { cardTypeLabel, statusLabel } from "@lib/content";
+import { cardTypeLabel, statusLabel, transformWikilinks } from "@lib/content";
 import { DOMAINS } from "@lib/domains";
 
 export interface Props {
@@ -87,7 +87,7 @@ const statusText = status ? statusLabel(status) : "";
           <h1 style="font-size:clamp(1.5rem,3vw,2.25rem);font-weight:700;line-height:1.15;letter-spacing:-0.02em;">{pageTitle}</h1>
           {titleZh && <div style="margin-top:0.25rem;font-size:1.125rem;font-weight:400;color:var(--color-ink-muted);">{titleZh}</div>}
           <div style="margin-top:0.75rem;display:flex;flex-wrap:wrap;gap:1rem;font-size:var(--text-caption);color:var(--color-ink-subtle);">
-            {sources.length > 0 && <span>{sources.join(" · ")}</span>}
+            {sources.length > 0 && <span set:html={transformWikilinks(sources.join(" · "))} />}
             {created && <span><span data-i18n="meta.created">Created</span> {created}</span>}
             {updated && updated !== created && <span><span data-i18n="meta.updated">Updated</span> {updated}</span>}
           </div>
