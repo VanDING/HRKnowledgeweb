@@ -74,7 +74,7 @@ const symbol = info?.symbol || "◈";
                     {entry.data.report_type && <span style="color:var(--color-ink-light);">{entry.data.report_type}</span>}
                   </div>
                   {findings.length > 0 && (
-                    <p style="margin:0;font-size:0.9375rem;color:var(--color-ink-muted);line-height:1.7;max-width:64ch;">
+                    <p style="margin:0;font-size:0.9375rem;color:var(--color-ink-muted);line-height:1.7;">
                       {findings[0]?.replace?.(/^[""']|[""']$/g, "") || findings[0]}
                     </p>
                   )}
