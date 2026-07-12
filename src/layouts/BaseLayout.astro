@@ -48,46 +48,95 @@ const isActive = (s: string) => s === "/" ? p === "/" : p.startsWith(s);
     <Fragment set:html={_dictHTML} />
     <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js" defer></script>
     <script is:inline>
+      function mermaidConfig(isDark) {
+        var vars = {
+          primaryColor: '#F5F2EE',
+          primaryBorderColor: '#6B6B6B',
+          primaryTextColor: '#333333',
+          lineColor: '#8A8A8A',
+          secondaryColor: '#FAF9F7',
+          tertiaryColor: '#EDE8E2',
+          fontFamily: 'Inter, Helvetica Neue, PingFang SC, sans-serif',
+          fontSize: '13px',
+          edgeLabelBackground: '#FAF9F7',
+          nodeBorder: '#6B6B6B',
+          clusterBkg: '#F5F2EE',
+          clusterBorder: '#8A8A8A',
+          titleColor: '#1A1A1A',
+        };
+        if (isDark) {
+          vars.primaryColor = '#2A2723';
+          vars.primaryBorderColor = '#6B655C';
+          vars.primaryTextColor = '#C4BFB5';
+          vars.lineColor = '#6B655C';
+          vars.secondaryColor = '#1C1A17';
+          vars.tertiaryColor = '#33302C';
+          vars.edgeLabelBackground = '#221F1B';
+          vars.clusterBkg = '#1C1A17';
+          vars.clusterBorder = '#4A4540';
+          vars.titleColor = '#E8E4DD';
+        }
+        return {
+          startOnLoad: true,
+          theme: 'base',
+          themeVariables: vars,
+          // Flowchart: straight lines, clean layout
+          flowchart: {
+            useMaxWidth: true,
+            htmlLabels: true,
+            curve: 'basis',
+            padding: 12,
+            nodeSpacing: 60,
+            rankSpacing: 80,
+          },
+          // Sequence diagram: compact
+          sequence: {
+            showSequenceNumbers: false,
+            actorFontSize: 13,
+            actorFontFamily: 'Inter, sans-serif',
+            noteFontSize: 12,
+            messageFontSize: 12,
+          },
+          // Class diagram
+          class: {
+            hideEmptyMembersBox: true,
+          },
+          // State diagram
+          state: {
+            dividerMargin: 8,
+            sizeUnit: 6,
+            padding: 12,
+          },
+          // Gantt
+          gantt: {
+            titleTopMargin: 16,
+            barHeight: 24,
+            barGap: 6,
+            topPadding: 12,
+            leftPadding: 60,
+            gridLineStartPadding: 30,
+            fontSize: 12,
+            fontFamily: 'Inter, sans-serif',
+            numberSectionStyles: 4,
+            axisFormat: '%Y-%m',
+          },
+        };
+      }
+
       document.addEventListener('DOMContentLoaded', function() {
         if (typeof mermaid !== 'undefined') {
-          var isDark = document.documentElement.classList.contains('dark-theme');
-          mermaid.initialize({
-            startOnLoad: true,
-            theme: isDark ? 'dark' : 'neutral',
-            themeVariables: isDark ? {} : {
-              primaryColor: '#F5F2EE',
-              primaryBorderColor: '#8A8A8A',
-              primaryTextColor: '#333333',
-              lineColor: '#8A8A8A',
-              secondaryColor: '#FAF9F7',
-              tertiaryColor: '#F5F2EE',
-              fontFamily: 'Inter, Helvetica Neue, PingFang SC, sans-serif',
-              fontSize: '13px',
-              edgeLabelBackground: '#FAF9F7',
-              nodeBorder: '#8A8A8A',
-            }
-          });
+          mermaid.initialize(mermaidConfig(document.documentElement.classList.contains('dark-theme')));
+          // Re-run after initial render to fix any layout issues
+          setTimeout(function() {
+            mermaid.run({ querySelector: '.mermaid' });
+          }, 500);
         }
       });
+
       // Re-render on theme toggle
       var observer = new MutationObserver(function() {
-        var isDark = document.documentElement.classList.contains('dark-theme');
         if (typeof mermaid !== 'undefined') {
-          mermaid.initialize({
-            theme: isDark ? 'dark' : 'neutral',
-            themeVariables: isDark ? {} : {
-              primaryColor: '#F5F2EE',
-              primaryBorderColor: '#8A8A8A',
-              primaryTextColor: '#333333',
-              lineColor: '#8A8A8A',
-              secondaryColor: '#FAF9F7',
-              tertiaryColor: '#F5F2EE',
-              fontFamily: 'Inter, Helvetica Neue, PingFang SC, sans-serif',
-              fontSize: '13px',
-              edgeLabelBackground: '#FAF9F7',
-              nodeBorder: '#8A8A8A',
-            }
-          });
+          mermaid.initialize(mermaidConfig(document.documentElement.classList.contains('dark-theme')));
         }
       });
       observer.observe(document.documentElement, { attributes: true, attributeFilter: ['class'] });
