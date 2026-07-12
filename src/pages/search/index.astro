@@ -51,28 +51,36 @@ const cardTypes = [
   <!-- Search data: lazy-loaded from JSON endpoint -->
   <div id="search-data-container" data-url="/search/index.json" style="display:none"></div>
 
-  <!-- Search logic with MiniSearch -->
+  <!-- Search logic (Astro-bundled MiniSearch) -->
   <script>
     import MiniSearch from 'minisearch';
-
-    let data = [];
+    let searchData = [];
     let miniSearch = null;
     let loading = false;
 
     async function loadSearchIndex() {
-      if (data.length > 0 || loading) return;
+      if (searchData.length > 0 || loading) return;
       loading = true;
-      const url = document.getElementById('search-data-container').dataset.url;
       try {
-        const res = await fetch(url);
+        const res = await fetch('/search/index.json');
         const rawData = await res.json();
-        // Pre-process for MiniSearch
-        data = rawData.map(item => ({
-          ...item,
-          domainsText: (item.domains || []).join(' '),
-          sourcesText: (item.sources || []).join(' '),
-        }));
-        // Build MiniSearch index
+        searchData = rawData.map(function(item) {
+          return {
+            id: item.id,
+            title: item.title,
+            description: (item.description || '').slice(0, 300),
+            type: item.type,
+            typeLabel: item.typeLabel,
+            symbol: item.symbol || '◈',
+            dir: item.dir,
+            slug: item.slug,
+            domains: item.domains || [],
+            sources: item.sources || [],
+            status: item.status || '',
+            domainsText: (item.domains || []).join(' '),
+            sourcesText: (item.sources || []).join(' '),
+          };
+        });
         miniSearch = new MiniSearch({
           fields: ['title', 'description', 'domainsText', 'typeLabel', 'sourcesText'],
           storeFields: ['id', 'title', 'description', 'type', 'typeLabel', 'symbol', 'dir', 'slug', 'domains', 'sources', 'status'],
@@ -82,10 +90,10 @@ const cardTypes = [
             boost: { title: 3, typeLabel: 1.5 },
           },
         });
-        miniSearch.addAll(data);
+        miniSearch.addAll(searchData);
         renderResults();
       } catch (err) {
-        console.error('Failed to load search index:', err);
+        console.error('Search error:', err);
         document.getElementById('result-count').textContent = 'Search unavailable';
       } finally {
         loading = false;
@@ -134,26 +142,26 @@ const cardTypes = [
     }
 
     function renderResults() {
-      if (data.length === 0) {
+      if (searchData.length === 0) {
         resultCount.textContent = 'Loading…';
         return;
       }
       const query = input.value.trim();
-      let filtered;
+      var filtered;
 
       if (query) {
-        const searchResults = miniSearch.search(query, { prefix: true, fuzzy: 0.2 });
+        var searchResults = miniSearch.search(query, { prefix: true, fuzzy: 0.2 });
         filtered = searchResults
-          .map(r => data.find(d => d.id === r.id))
+          .map(function(r) { return searchData.find(function(d) { return d.id === r.id; }); })
           .filter(Boolean)
-          .filter(item => matchesFilter(item));
+          .filter(function(item) { return matchesFilter(item); });
       } else {
-        filtered = data.filter(item => matchesFilter(item));
+        filtered = searchData.filter(function(item) { return matchesFilter(item); });
       }
 
       resultCount.textContent = query
-        ? filtered.length === 1 ? '1 result' : filtered.length + ' results'
-        : data.length + ' cards';
+        ? (filtered.length === 1 ? '1 result' : filtered.length + ' results')
+        : searchData.length + ' cards';
 
       if (filtered.length === 0) {
         results.innerHTML = '';
