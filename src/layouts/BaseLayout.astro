@@ -46,6 +46,52 @@ const isActive = (s: string) => s === "/" ? p === "/" : p.startsWith(s);
       })();
     </script>
     <Fragment set:html={_dictHTML} />
+    <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js" defer></script>
+    <script is:inline>
+      document.addEventListener('DOMContentLoaded', function() {
+        if (typeof mermaid !== 'undefined') {
+          var isDark = document.documentElement.classList.contains('dark-theme');
+          mermaid.initialize({
+            startOnLoad: true,
+            theme: isDark ? 'dark' : 'neutral',
+            themeVariables: isDark ? {} : {
+              primaryColor: '#F5F2EE',
+              primaryBorderColor: '#8A8A8A',
+              primaryTextColor: '#333333',
+              lineColor: '#8A8A8A',
+              secondaryColor: '#FAF9F7',
+              tertiaryColor: '#F5F2EE',
+              fontFamily: 'Inter, Helvetica Neue, PingFang SC, sans-serif',
+              fontSize: '13px',
+              edgeLabelBackground: '#FAF9F7',
+              nodeBorder: '#8A8A8A',
+            }
+          });
+        }
+      });
+      // Re-render on theme toggle
+      var observer = new MutationObserver(function() {
+        var isDark = document.documentElement.classList.contains('dark-theme');
+        if (typeof mermaid !== 'undefined') {
+          mermaid.initialize({
+            theme: isDark ? 'dark' : 'neutral',
+            themeVariables: isDark ? {} : {
+              primaryColor: '#F5F2EE',
+              primaryBorderColor: '#8A8A8A',
+              primaryTextColor: '#333333',
+              lineColor: '#8A8A8A',
+              secondaryColor: '#FAF9F7',
+              tertiaryColor: '#F5F2EE',
+              fontFamily: 'Inter, Helvetica Neue, PingFang SC, sans-serif',
+              fontSize: '13px',
+              edgeLabelBackground: '#FAF9F7',
+              nodeBorder: '#8A8A8A',
+            }
+          });
+        }
+      });
+      observer.observe(document.documentElement, { attributes: true, attributeFilter: ['class'] });
+    </script>
   </head>
   <body class="min-h-screen flex flex-col">
     <!-- Skip to content (a11y) -->

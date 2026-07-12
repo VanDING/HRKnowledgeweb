@@ -7,6 +7,18 @@ import { TYPE_TO_DIR, CARD_TYPE_MAP } from "@lib/domains";
 
 const marked = new Marked({ gfm: true });
 
+// Custom renderer for Mermaid diagrams
+marked.use({
+  renderer: {
+    code({ text, lang }: { text: string; lang: string }) {
+      if (lang === "mermaid") {
+        return `<pre class="mermaid">${text}</pre>`;
+      }
+      return false;
+    }
+  }
+});
+
 export async function getStaticPaths() {
   const entries = await getCollection("wiki");
 

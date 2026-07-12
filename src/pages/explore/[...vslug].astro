@@ -7,6 +7,18 @@ import { transformWikilinks } from "@lib/content";
 
 const marked = new Marked({ gfm: true });
 
+// Custom renderer for Mermaid diagrams
+marked.use({
+  renderer: {
+    code({ text, lang }: { text: string; lang: string }) {
+      if (lang === "mermaid") {
+        return `<pre class="mermaid">${text}</pre>`;
+      }
+      return false;
+    }
+  }
+});
+
 export async function getStaticPaths() {
   const views = await getCollection("views");
   return views

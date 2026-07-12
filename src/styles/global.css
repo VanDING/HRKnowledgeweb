@@ -1002,6 +1002,25 @@ hr {
 }
 
 /* Dark mode: Vitruvian Man watermark — invert to white lines */
+/* ── Mermaid Diagrams ── */
+.mermaid {
+  margin: 2rem 0;
+  padding: 1.5rem;
+  background: var(--color-paper-light);
+  border: 1px solid var(--color-border-light);
+  overflow-x: auto;
+  display: flex;
+  justify-content: center;
+}
+.mermaid svg {
+  max-width: 100%;
+  height: auto;
+}
+.dark-theme .mermaid {
+  background: rgba(255, 255, 255, 0.03);
+  border-color: var(--color-border-light);
+}
+
 .dark-theme .vitruvian-bg {
   filter:invert(1)brightness(1.8)blur(0.4px) !important;
   mix-blend-mode:screen !important;
