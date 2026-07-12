@@ -51,12 +51,21 @@ const cardTypes = [
   <!-- Search data: lazy-loaded from JSON endpoint -->
   <div id="search-data-container" data-url="/search/index.json" style="display:none"></div>
 
-  <!-- Search logic (Astro-bundled MiniSearch) -->
-  <script>
-    import MiniSearch from 'minisearch';
-    let searchData = [];
-    let miniSearch = null;
-    let loading = false;
+  <!-- Search: dynamic MiniSearch load + inline logic -->
+  <script is:inline>
+    var searchData = [];
+    var miniSearch = null;
+    var loading = false;
+
+    // Load MiniSearch from CDN, then init
+    function loadMiniSearch(callback) {
+      if (typeof MiniSearch !== 'undefined') { callback(); return; }
+      var s = document.createElement('script');
+      s.src = 'https://cdn.jsdelivr.net/npm/minisearch@7.2.0/dist/umd/index.min.js';
+      s.onload = callback;
+      s.onerror = function() { document.getElementById('result-count').textContent = 'Search unavailable'; };
+      document.head.appendChild(s);
+    }
 
     async function loadSearchIndex() {
       if (searchData.length > 0 || loading) return;
@@ -234,7 +243,7 @@ const cardTypes = [
     }
 
     // Load on first interaction or after a short delay
-    loadSearchIndex();
-    input.addEventListener('focus', loadSearchIndex, { once: true });
+    loadMiniSearch(function() { loadSearchIndex(); });
+    input.addEventListener('focus', function() { loadMiniSearch(function() { loadSearchIndex(); }); }, { once: true });
   </script>
 </BaseLayout>
