@@ -143,11 +143,9 @@ export const DICT: Record<string, { zh: string; en: string }> = {
   "viewtype.action":   { zh: "行动手册", en: "Action Playbook" },
 
   // ── Insights ──
-  "insights.title":    { zh: "研究洞见", en: "Insights" },
-  "insights.credit-a": { zh: "可信度 高", en: "High" },
-  "insights.credit-b": { zh: "可信度 中", en: "Medium" },
-  "insights.credit-c": { zh: "可信度 低", en: "Low" },
-  "insights.view-all": { zh: "查看全部证据 →", en: "View all evidence →" },
+  "insights.label":   { zh: "研究",    en: "Research" },
+  "insights.title":   { zh: "洞见",    en: "Insights" },
+  "insights.view-all":{ zh: "查看全部证据 →", en: "View all evidence →" },
 
   // ── Graph ──
   "graph.title": { zh: "知识图谱",     en: "Knowledge Graph" },
