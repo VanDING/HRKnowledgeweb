@@ -17,11 +17,18 @@ const totalViews = allViews.length;
   <section style="position:relative;min-height:85dvh;display:flex;flex-direction:column;justify-content:center;padding:6rem 0 3rem;overflow:hidden;">
 
     <!-- Vitruvian Man watermark (SVG vector) -->
-    <div aria-hidden="true"
-      style="position:absolute;inset:0;user-select:none;pointer-events:none;
-        background:url(/vitruvian-man.svg) no-repeat;
-        background-size:auto 95%;background-position:calc(100% - 1rem) 50%;
-        opacity:0.12;mix-blend-mode:multiply;">
+    <div style="position:absolute;inset:0;user-select:none;pointer-events:none;">
+      <div aria-hidden="true"
+        style="position:absolute;inset:0;user-select:none;pointer-events:none;
+          background:url(/vitruvian-man.svg) no-repeat;
+          background-size:auto 95%;background-position:calc(100% - 1rem) 50%;
+          opacity:0.12;mix-blend-mode:multiply;">
+      </div>
+      <!-- Edge fade overlay -->
+      <div aria-hidden="true"
+        style="position:absolute;inset:0;user-select:none;pointer-events:none;
+          background:radial-gradient(ellipse 80% 85% at 75% 50%, transparent 40%, var(--color-paper) 85%);">
+      </div>
     </div>
 
     <!-- Subtle background pattern: card type symbols, very faint -->
