@@ -1,5 +1,6 @@
 import { getCollection } from "astro:content";
 import { TYPE_TO_DIR, CARD_TYPE_MAP, CARD_TYPES } from "@lib/domains";
+import { safeStrings } from "@lib/content";
 
 export async function GET() {
   const allEntries = await getCollection("wiki");
@@ -22,10 +23,8 @@ export async function GET() {
         symbol: CARD_TYPE_MAP[e.data.type as string]?.symbol || "◈",
         dir,
         slug: cleanSlug,
-        domains: domains.slice(0, 3),
-        sources: e.data.sources
-          ? (Array.isArray(e.data.sources) ? e.data.sources : [e.data.sources]).filter(Boolean).slice(0, 2)
-          : [],
+        domains: safeStrings(domains).slice(0, 3),
+        sources: safeStrings(e.data.sources).slice(0, 2),
         status: e.data.status || "",
       };
     });

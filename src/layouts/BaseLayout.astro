@@ -46,7 +46,7 @@ const isActive = (s: string) => s === "/" ? p === "/" : p.startsWith(s);
       })();
     </script>
     <Fragment set:html={_dictHTML} />
-    <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js" async></script>
     <script is:inline>
       function mermaidConfig(isDark) {
         var vars = {
