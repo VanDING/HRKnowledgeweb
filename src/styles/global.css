@@ -968,6 +968,12 @@ hr {
   border-color: var(--color-ink-subtle);
 }
 
+/* Dark mode: Vitruvian Man watermark — invert to white lines */
+.dark-theme .vitruvian-bg {
+  filter:invert(1)brightness(1.8) !important;
+  mix-blend-mode:screen !important;
+}
+
 /* ── Language Toggle Support ── */
 /* When English is active, subtly adjust font for readability */
 html[data-lang="en"] {
