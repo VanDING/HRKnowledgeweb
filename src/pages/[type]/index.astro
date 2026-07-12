@@ -43,43 +43,83 @@ const symbol = info?.symbol || "◈";
     </header>
 
     {entries.length > 0 ? (
-      <div class="masonry">
-        {entries.map((entry) => {
-          const entrySlug = (entry as any).slug || (entry as any).id || "";
-          const cleanSlug = entrySlug.split("/").pop() || entrySlug;
-          const title = entry.data.title || cleanSlug;
-          const description = entry.data.description || "";
-          const domains: string[] = entry.data.domains
-            ? (Array.isArray(entry.data.domains) ? entry.data.domains : [entry.data.domains])
-            : [];
-          const sources: string[] = entry.data.sources
-            ? (Array.isArray(entry.data.sources) ? entry.data.sources : [entry.data.sources])
-            : [];
-          const status = entry.data.status || "";
+      type === "evidence" ? (
+        // ── Evidence: rich long-form cards ──
+        <div style="display:flex;flex-direction:column;gap:1px;border-top:1px solid var(--color-ink-faint);border-bottom:1px solid var(--color-ink-faint);">
+          {entries
+            .sort((a, b) => (b.data.year || 0) - (a.data.year || 0))
+            .map((entry) => {
+              const entrySlug = (entry as any).slug || (entry as any).id || "";
+              const cleanSlug = entrySlug.split("/").pop() || entrySlug;
+              const title = entry.data.title || cleanSlug;
+              const findings: string[] = entry.data.key_findings
+                ? (Array.isArray(entry.data.key_findings) ? entry.data.key_findings : [entry.data.key_findings])
+                : [];
+              const cred = entry.data.credibility_level || "";
+              const credLabel: Record<string, string> = { A: "High", B: "Medium", C: "Low" };
 
-          return (
-            <a href={`/${dir}/${cleanSlug}/`} class="masonry-card">
-              <div class="mc-watermark">{symbol}</div>
-              <div class="mc-symbol">{symbol}</div>
-              <div class="mc-en">{title}</div>
-              {description && (
-                <div class="mc-desc">{description}</div>
-              )}
-              <div class="mc-types">
-                {domains.slice(0, 3).map((d: string) => (
-                  <span class="mc-type-tag">{d}</span>
-                ))}
-                {sources.slice(0, 2).map((s: string) => (
-                  <span class="mc-type-tag" style="border-style:dashed;">{s}</span>
-                ))}
-                {status && (
-                  <span class="mc-type-tag" style="color:var(--color-ink-subtle);">{status}</span>
+              return (
+                <a href={`/${dir}/${cleanSlug}/`} style="display:block;padding:1.25rem 0;border-bottom:1px solid var(--color-border-light);text-decoration:none;color:inherit;transition:background 0.15s;"
+                  onmouseover="this.style.background='rgba(0,0,0,0.01)'"
+                  onmouseout="this.style.background='transparent'">
+                  <div style="display:flex;align-items:baseline;gap:0.75rem;margin-bottom:0.25rem;flex-wrap:wrap;">
+                    <span style="font-size:1rem;font-weight:600;color:var(--color-ink-deep);line-height:1.3;">{title}</span>
+                  </div>
+                  <div style="display:flex;align-items:center;gap:0.75rem;font-size:0.75rem;color:var(--color-ink-subtle);margin-bottom:0.5rem;">
+                    <span style="font-weight:500;">{entry.data.source || ""}</span>
+                    {entry.data.year && <span style="color:var(--color-ink-faint);">{entry.data.year}</span>}
+                    {cred && <span style="border:1px solid var(--color-border-light);padding:1px 6px;font-size:0.625rem;font-weight:600;color:var(--color-ink-light);letter-spacing:0.04em;">{credLabel[cred] || cred}</span>}
+                    {entry.data.report_type && <span style="color:var(--color-ink-light);">{entry.data.report_type}</span>}
+                  </div>
+                  {findings.length > 0 && (
+                    <p style="margin:0;font-size:0.8125rem;color:var(--color-ink-muted);line-height:1.6;max-width:64ch;">
+                      {findings[0]?.replace?.(/^[""']|[""']$/g, "") || findings[0]}
+                    </p>
+                  )}
+                </a>
+              );
+            })}
+        </div>
+      ) : (
+        // ── Other types: masonry cards ──
+        <div class="masonry">
+          {entries.map((entry) => {
+            const entrySlug = (entry as any).slug || (entry as any).id || "";
+            const cleanSlug = entrySlug.split("/").pop() || entrySlug;
+            const title = entry.data.title || cleanSlug;
+            const description = entry.data.description || "";
+            const domains: string[] = entry.data.domains
+              ? (Array.isArray(entry.data.domains) ? entry.data.domains : [entry.data.domains])
+              : [];
+            const sources: string[] = entry.data.sources
+              ? (Array.isArray(entry.data.sources) ? entry.data.sources : [entry.data.sources])
+              : [];
+            const status = entry.data.status || "";
+
+            return (
+              <a href={`/${dir}/${cleanSlug}/`} class="masonry-card">
+                <div class="mc-watermark">{symbol}</div>
+                <div class="mc-symbol">{symbol}</div>
+                <div class="mc-en">{title}</div>
+                {description && (
+                  <div class="mc-desc">{description}</div>
                 )}
-              </div>
-            </a>
-          );
-        })}
-      </div>
+                <div class="mc-types">
+                  {domains.slice(0, 3).map((d: string) => (
+                    <span class="mc-type-tag">{d}</span>
+                  ))}
+                  {sources.slice(0, 2).map((s: string) => (
+                    <span class="mc-type-tag" style="border-style:dashed;">{s}</span>
+                  ))}
+                  {status && (
+                    <span class="mc-type-tag" style="color:var(--color-ink-subtle);">{status}</span>
+                  )}
+                </div>
+              </a>
+            );
+          })}
+        </div>
+      )
     ) : (
       <div style="padding:3rem 0;text-align:center;">
         <p style="font-size:1rem;color:var(--color-ink-muted);margin-bottom:0.5rem;">No cards found for this type yet.</p>

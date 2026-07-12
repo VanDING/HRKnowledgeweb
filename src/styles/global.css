@@ -378,6 +378,9 @@ hr {
   -webkit-line-clamp: 2;
   -webkit-box-orient: vertical;
   overflow: hidden;
+  word-break: break-word;
+  overflow-wrap: break-word;
+  hyphens: auto;
 }
 .dark-theme .insight-row:hover { background: rgba(255, 255, 255, 0.02); }
 
