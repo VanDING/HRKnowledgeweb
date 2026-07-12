@@ -9,7 +9,7 @@ viewBox="0 0 28243 28240"
    <![CDATA[
     .fil2541 {fill:#603813;fill-rule:nonzero}
     .fil2542 {fill:#A57C52;fill-rule:nonzero}
-    .fil0 {fill:url(#id0);fill-rule:nonzero}
+    .fil0 {fill:none;fill-rule:nonzero}
     .fil1271 {fill:url(#id1);fill-opacity:0.101961}
     .fil2057 {fill:url(#id2);fill-opacity:0.101961}
     .fil2468 {fill:url(#id3);fill-opacity:0.101961}
