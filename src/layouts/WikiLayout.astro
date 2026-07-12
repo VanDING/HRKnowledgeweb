@@ -1,0 +1,113 @@
+---
+import BaseLayout from "@layouts/BaseLayout.astro";
+import type { CardType } from "@lib/content";
+import { cardTypeLabel, statusLabel } from "@lib/content";
+import { DOMAINS } from "@lib/domains";
+
+export interface Props {
+  title: string;
+  titleZh?: string;
+  type: string;
+  domains?: string[];
+  sources?: string[];
+  status?: string;
+  created?: string;
+  updated?: string;
+  hasSidebar?: boolean;
+}
+
+const {
+  title: pageTitle,
+  titleZh,
+  type: dirName,
+  domains = [],
+  sources = [],
+  status,
+  created,
+  updated,
+  hasSidebar = false,
+} = Astro.props;
+
+// Resolve first domain to a known slug (card label may be a keyword/alias, not the slug)
+function resolveDomainSlug(label: string): string | null {
+  const nl = label.toLowerCase().replace(/[\s_-]+/g, '-').trim();
+  for (const d of DOMAINS) {
+    if (nl === d.slug) return d.slug;
+    if (d.keywords.some(kw => nl === kw.toLowerCase().replace(/[\s_-]+/g, '-').trim())) return d.slug;
+  }
+  return null;
+}
+const firstDomainSlug = domains.length > 0 ? resolveDomainSlug(domains[0]) : null;
+const firstDomainMeta = firstDomainSlug ? DOMAINS.find(d => d.slug === firstDomainSlug) : null;
+
+const typeLabelZh = cardTypeLabel(dirName);
+const cardTypeSymbol: Record<string, string> = {
+  concepts: "◈",
+  frameworks: "◆",
+  playbooks: "▶",
+  metrics: "◇",
+  templates: "□",
+  cases: "○",
+  evidence: "△",
+};
+const symbol = cardTypeSymbol[dirName] || "◈";
+const statusText = status ? statusLabel(status) : "";
+---
+
+<BaseLayout title={pageTitle}>
+  <div style="background:var(--color-paper-light);">
+  <div style="max-width:var(--max-width-content);margin:0 auto;padding:2.5rem var(--spacing-page-pad) 7.5rem;">
+
+    <!-- Breadcrumb -->
+    <nav class="reading-breadcrumb">
+      <a href="/"><span data-i18n="crumb.home">Home</span></a>
+      <span>/</span>
+      {
+        firstDomainMeta && (
+          <>
+            <a href="/domains/"><span data-i18n="crumb.domains">Domains</span></a>
+            <span>/</span>
+            <a href={`/domains/${firstDomainSlug}/`}>{firstDomainMeta.en}</a>
+            <span>/</span>
+          </>
+        )
+      }
+      <span>{pageTitle}</span>
+    </nav>
+
+    <!-- Content + Sidebar -->
+    <div style={`display:grid;grid-template-columns:${hasSidebar ? '1fr 220px' : '1fr'};gap:3rem;`}>
+
+      <!-- Article -->
+      <article style="min-width:0;">
+
+        <!-- Card Header -->
+        <header style="margin-bottom:2rem;padding-bottom:1.5rem;border-bottom:1px solid var(--color-border);">
+          <div class="card-type-badge" style="margin-bottom:0.75rem;">{symbol} {typeLabelZh}</div>
+          <h1 style="font-size:clamp(1.5rem,3vw,2.25rem);font-weight:700;line-height:1.15;letter-spacing:-0.02em;">{pageTitle}</h1>
+          {titleZh && <div style="margin-top:0.25rem;font-size:1.125rem;font-weight:400;color:var(--color-ink-muted);">{titleZh}</div>}
+          <div style="margin-top:0.75rem;display:flex;flex-wrap:wrap;gap:1rem;font-size:var(--text-caption);color:var(--color-ink-subtle);">
+            {sources.length > 0 && <span>{sources.join(" · ")}</span>}
+            {created && <span><span data-i18n="meta.created">Created</span> {created}</span>}
+            {updated && updated !== created && <span><span data-i18n="meta.updated">Updated</span> {updated}</span>}
+          </div>
+        </header>
+
+        <!-- Card Body -->
+        <div class="card-body">
+          <slot />
+        </div>
+
+      </article>
+
+      {hasSidebar && (
+      <aside class="reading-sidebar">
+        <div class="sidebar-label" data-i18n="sidebar.related-cards">关联卡片</div>
+        <slot name="sidebar" />
+      </aside>
+      )}
+
+    </div>
+  </div>
+  </div>
+</BaseLayout>

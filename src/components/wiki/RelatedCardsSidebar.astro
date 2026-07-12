@@ -1,0 +1,31 @@
+---
+export interface SidebarGroup {
+  label: string;
+  symbol: string;
+  dir: string;
+  items: { name: string; url: string }[];
+}
+
+export interface Props {
+  groups: SidebarGroup[];
+}
+
+const { groups } = Astro.props;
+---
+
+{groups.length > 0 ? groups.map((group) => (
+  <div class="sidebar-group">
+    <div class="sidebar-group-title">{group.label}</div>
+    {group.items.map((item) => (
+      <a href={item.url} class="sidebar-link">
+        <span class="sym">{group.symbol}</span>
+        {item.name}
+      </a>
+    ))}
+  </div>
+)) : (
+  <div class="sidebar-group">
+    <div class="sidebar-group-title">—</div>
+    <span style="font-size:0.8125rem;color:var(--color-ink-faint);">No related cards</span>
+  </div>
+)}

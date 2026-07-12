@@ -1,0 +1,42 @@
+---
+import type { DomainMeta } from "@lib/domains";
+
+export interface TypeBar {
+  symbol: string;
+  labelZh: string;
+  count: number;
+}
+
+export interface Props {
+  domain: DomainMeta;
+  typeBreakdown: TypeBar[];
+  maxTypeCount: number;
+}
+
+const { domain, typeBreakdown, maxTypeCount } = Astro.props;
+---
+
+<a href={`/domains/${domain.slug}/`} class="masonry-card masonry-card--hero">
+  <div class="mc-watermark">◈</div>
+  <div class="mc-hero-left">
+    <div class="mc-symbol">◈</div>
+    <div class="mc-en">{domain.en}</div>
+    <div class="mc-zh">{domain.zh}</div>
+    <div class="mc-desc">{domain.desc}。从经典教材中提取的最丰富知识集群。</div>
+    <div class="mc-count">{typeBreakdown.reduce((s, t) => s + t.count, 0)}</div>
+    <div class="mc-count-label">Knowledge Cards</div>
+  </div>
+  <div>
+    <div class="mc-bars">
+      {typeBreakdown.map((tb) => (
+        <div class="mc-bar-row">
+          <span class="mc-bar-label">{tb.symbol} {tb.labelZh}</span>
+          <div class="mc-bar-track">
+            <div class="mc-bar-fill" style={`width:${Math.max((tb.count / maxTypeCount) * 100, 3)}%`}></div>
+          </div>
+          <span class="mc-bar-count">{tb.count}</span>
+        </div>
+      ))}
+    </div>
+  </div>
+</a>

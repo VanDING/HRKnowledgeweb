@@ -1,0 +1,59 @@
+---
+import { getCollection } from "astro:content";
+import BaseLayout from "@layouts/BaseLayout.astro";
+
+const allViews = await getCollection("views");
+const topics = allViews
+  .filter(v => v.data.view_type === "topic")
+  .sort((a, b) => (a.data.title || "").localeCompare(b.data.title || ""));
+---
+
+<BaseLayout title="Topics">
+  <div style="max-width:var(--max-width-content);margin:0 auto;padding:5rem var(--spacing-page-pad) 7.5rem;">
+
+    <header style="margin-bottom:3rem;border-bottom:1px solid var(--color-ink-faint);padding-bottom:2rem;">
+      <div style="display:flex;align-items:center;gap:0.75rem;margin-bottom:0.5rem;">
+        <span style="font-size:1.25rem;color:var(--color-ink-faint);">◈</span>
+        <h1 style="font-size:clamp(2rem,4vw,3rem);font-weight:700;line-height:1.1;letter-spacing:-0.02em;color:var(--color-ink-deep);margin:0;" data-i18n="topics.title">Topics</h1>
+      </div>
+      <p style="margin-top:0.75rem;font-size:1rem;color:var(--color-ink-muted);max-width:60ch;" data-i18n="topics.desc">
+        跨领域的全景式专题分析。每个专题连接多个领域的深层议题，提供系统性视角。
+      </p>
+      <p style="margin-top:0.5rem;font-size:0.9375rem;color:var(--color-ink-light);"><strong style="color:var(--color-ink-muted);">{topics.length}</strong> topics</p>
+    </header>
+
+    {/* Full-width editorial cards */}
+    {topics.map((item, i) => {
+      const title = item.data.title || "";
+      const desc = item.data.description || "";
+      const tags: string[] = item.data.tags
+        ? (Array.isArray(item.data.tags) ? item.data.tags : [item.data.tags])
+        : [];
+      const wikiCount = item.data.wiki_related
+        ? (Array.isArray(item.data.wiki_related) ? item.data.wiki_related.length : 0)
+        : 0;
+      const vSlug = ((item as any).slug || (item as any).id || "") as string;
+      const isAlt = i % 2 === 1;
+
+      return (
+        <a href={`/explore/${vSlug}/`}
+           style={`display:grid;grid-template-columns:1fr;padding:2.5rem;margin-bottom:1px;background:var(--color-paper);border:1px solid var(--color-ink-faint);text-decoration:none;color:inherit;transition:background 0.2s;`}
+           onmouseover="this.style.background='var(--color-paper-light)'"
+           onmouseout="this.style.background='var(--color-paper)'">
+          <div style="display:flex;align-items:baseline;gap:0.75rem;margin-bottom:0.5rem;">
+            <span style="font-size:1.5rem;color:var(--color-ink-faint);">◈</span>
+            <h2 style="font-size:1.5rem;font-weight:700;letter-spacing:-0.02em;color:var(--color-ink-deep);line-height:1.2;margin:0;">{title}</h2>
+          </div>
+          <p style="font-size:1.0625rem;color:var(--color-ink-muted);line-height:1.7;max-width:64ch;margin-bottom:1.25rem;">{desc}</p>
+          <div style="display:flex;flex-wrap:wrap;gap:0.5rem;font-size:0.75rem;">
+            {wikiCount > 0 && <span style="padding:3px 10px;border:1px solid var(--color-border-light);color:var(--color-ink-muted);">{wikiCount} cards</span>}
+            {tags.slice(0, 5).map((t: string) => (
+              <span style="padding:3px 10px;border:1px solid var(--color-border-light);color:var(--color-ink-subtle);">{t}</span>
+            ))}
+          </div>
+        </a>
+      );
+    })}
+
+  </div>
+</BaseLayout>

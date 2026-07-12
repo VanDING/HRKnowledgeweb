@@ -1,0 +1,91 @@
+---
+import { getCollection } from "astro:content";
+import BaseLayout from "@layouts/BaseLayout.astro";
+import { DIR_TO_TYPE, CARD_TYPE_DIR_MAP } from "@lib/domains";
+
+export async function getStaticPaths() {
+  return Object.entries(DIR_TO_TYPE).map(([dir, type]) => ({
+    params: { type: dir },
+    props: { dir, type },
+  }));
+}
+
+const { dir, type }: { dir: string; type: string } = Astro.props;
+
+const allEntries = await getCollection("wiki");
+const entries = allEntries
+  .filter((e) => {
+    const slug = (e as any).slug || (e as any).id || "";
+    return e.data.type === type && slug.trim();
+  })
+  .sort((a, b) => {
+    const slugA = (a as any).slug || (a as any).id || "";
+    const slugB = (b as any).slug || (b as any).id || "";
+    return (a.data.title || slugA).localeCompare(b.data.title || slugB);
+  });
+
+const info = CARD_TYPE_DIR_MAP[dir];
+const label = info?.label || dir;
+const labelZh = info?.labelZh || "";
+const symbol = info?.symbol || "◈";
+---
+
+<BaseLayout title={`${label}s — ${entries.length} cards`}>
+  <div style="max-width:var(--max-width-content);margin:0 auto;padding:5rem var(--spacing-page-pad) 7.5rem;">
+
+    <header style="margin-bottom:3rem;border-bottom:1px solid var(--color-ink-faint);padding-bottom:2rem;">
+      <div style="display:flex;align-items:center;gap:0.75rem;margin-bottom:0.5rem;">
+        <span style="font-size:1.25rem;color:var(--color-ink-faint);">{symbol}</span>
+        <h1 style="font-size:clamp(2rem,4vw,3rem);font-weight:700;line-height:1.1;letter-spacing:-0.02em;color:var(--color-ink-deep);margin:0;">{label}s</h1>
+      </div>
+      {labelZh && <p style="margin-top:0.25rem;font-size:1.125rem;color:var(--color-ink-muted);">{labelZh}</p>}
+      <p style="margin-top:0.5rem;font-size:0.9375rem;color:var(--color-ink-light);"><strong style="color:var(--color-ink-muted);">{entries.length}</strong> <span data-i18n="stats.cards">cards</span></p>
+    </header>
+
+    {entries.length > 0 ? (
+      <div class="masonry">
+        {entries.map((entry) => {
+          const entrySlug = (entry as any).slug || (entry as any).id || "";
+          const cleanSlug = entrySlug.split("/").pop() || entrySlug;
+          const title = entry.data.title || cleanSlug;
+          const description = entry.data.description || "";
+          const domains: string[] = entry.data.domains
+            ? (Array.isArray(entry.data.domains) ? entry.data.domains : [entry.data.domains])
+            : [];
+          const sources: string[] = entry.data.sources
+            ? (Array.isArray(entry.data.sources) ? entry.data.sources : [entry.data.sources])
+            : [];
+          const status = entry.data.status || "";
+
+          return (
+            <a href={`/${dir}/${cleanSlug}/`} class="masonry-card">
+              <div class="mc-watermark">{symbol}</div>
+              <div class="mc-symbol">{symbol}</div>
+              <div class="mc-en">{title}</div>
+              {description && (
+                <div class="mc-desc">{description}</div>
+              )}
+              <div class="mc-types">
+                {domains.slice(0, 3).map((d: string) => (
+                  <span class="mc-type-tag">{d}</span>
+                ))}
+                {sources.slice(0, 2).map((s: string) => (
+                  <span class="mc-type-tag" style="border-style:dashed;">{s}</span>
+                ))}
+                {status && (
+                  <span class="mc-type-tag" style="color:var(--color-ink-subtle);">{status}</span>
+                )}
+              </div>
+            </a>
+          );
+        })}
+      </div>
+    ) : (
+      <div style="padding:3rem 0;text-align:center;">
+        <p style="font-size:1rem;color:var(--color-ink-muted);margin-bottom:0.5rem;">No cards found for this type yet.</p>
+        <p style="font-size:0.875rem;color:var(--color-ink-subtle);">Cards are being extracted from source materials. <a href="/domains/" style="color:var(--color-seal);">Browse by domain →</a></p>
+      </div>
+    )}
+
+  </div>
+</BaseLayout>

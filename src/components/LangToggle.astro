@@ -1,0 +1,108 @@
+---
+/**
+ * Language Toggle — CN/EN switch for the navigation bar.
+ *
+ * Behaviour:
+ * - Toggles the `data-lang` attribute on <html> between "zh" and "en"
+ * - Persists preference in localStorage
+ * - On first load: reads `data-lang` from <html> and swaps all [data-i18n] text
+ * - On click: toggles language, swaps text via window.__i18n dictionary
+ */
+---
+
+<button id="lang-toggle" class="lang-toggle" aria-label="Switch language" title="Switch between Chinese and English">
+  <span id="lang-toggle-label" data-i18n="nav.lang">EN</span>
+</button>
+
+<script>
+(function() {
+  /** Get current language from <html> data-lang attribute */
+  function getLang() {
+    return document.documentElement.getAttribute('data-lang') || 'zh';
+  }
+
+  /** Get the dictionary */
+  function getDict() {
+    return window.__i18n || {};
+  }
+
+  /** Swap text of all [data-i18n] elements to match the given language */
+  function swapI18n(lang) {
+    var dict = getDict();
+    // Swap simple text keys
+    document.querySelectorAll('[data-i18n]').forEach(function(el) {
+      var key = el.getAttribute('data-i18n');
+      if (key && dict[key] && dict[key][lang]) {
+        el.textContent = dict[key][lang];
+      }
+    });
+    // Swap placeholder attributes
+    document.querySelectorAll('[data-i18n-placeholder]').forEach(function(el) {
+      var key = el.getAttribute('data-i18n-placeholder');
+      if (key && dict[key] && dict[key][lang]) {
+        el.setAttribute('placeholder', dict[key][lang]);
+      }
+    });
+  }
+
+  /** Set language: update attr, store pref, swap all i18n text */
+  function setLang(lang) {
+    document.documentElement.setAttribute('data-lang', lang);
+    localStorage.setItem('lang', lang);
+    swapI18n(lang);
+  }
+
+  // ── Initialization on DOMContentLoaded ──
+  // The <head> inline script sets data-lang before paint.
+  // Once the body is parsed, we swap all [data-i18n] text to match.
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', function init() {
+      swapI18n(getLang());
+    });
+  } else {
+    // DOM already ready (unlikely but handle it)
+    swapI18n(getLang());
+  }
+
+  // ── Click handler ──
+  var btn = document.getElementById('lang-toggle');
+  if (btn) {
+    btn.addEventListener('click', function() {
+      var current = getLang();
+      var next = current === 'zh' ? 'en' : 'zh';
+      setLang(next);
+    });
+  }
+})();
+</script>
+
+<style>
+  .lang-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    padding: 0;
+    margin-left: 4px;
+    background: none;
+    border: 1px solid var(--color-border-light);
+    color: var(--color-ink-muted);
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 0.6875rem;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    transition: color 0.15s, border-color 0.15s;
+  }
+  .lang-toggle:hover {
+    color: var(--color-ink);
+    border-color: var(--color-ink-faint);
+  }
+  .dark-theme .lang-toggle {
+    border-color: var(--color-border);
+  }
+  .dark-theme .lang-toggle:hover {
+    border-color: var(--color-ink-subtle);
+  }
+</style>

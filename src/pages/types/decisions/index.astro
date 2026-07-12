@@ -1,0 +1,47 @@
+---
+import { getCollection } from "astro:content";
+import BaseLayout from "@layouts/BaseLayout.astro";
+
+const allViews = await getCollection("views");
+const items = allViews
+  .filter(v => v.data.view_type === "decision")
+  .sort((a, b) => (a.data.title || "").localeCompare(b.data.title || ""));
+---
+
+<BaseLayout title="Decision Guides">
+  <div style="max-width:var(--max-width-content);margin:0 auto;padding:5rem var(--spacing-page-pad) 7.5rem;">
+
+    <header style="margin-bottom:3rem;border-bottom:1px solid var(--color-ink-faint);padding-bottom:2rem;">
+      <div style="display:flex;align-items:center;gap:0.75rem;margin-bottom:0.5rem;">
+        <span style="font-size:1.25rem;color:var(--color-ink-faint);">◇</span>
+        <h1 style="font-size:clamp(2rem,4vw,3rem);font-weight:700;line-height:1.1;letter-spacing:-0.02em;color:var(--color-ink-deep);margin:0;" data-i18n="types.decision-guides">Decision Guides</h1>
+      </div>
+      <p style="margin-top:0.5rem;font-size:1rem;color:var(--color-ink-muted);max-width:60ch;" data-i18n="explore.desc-decision">
+        面对 HR 关键抉择时的框架化分析。每个决策指南提供场景描述、可选方案、选择逻辑与建议。
+      </p>
+      <p style="margin-top:0.5rem;font-size:0.9375rem;color:var(--color-ink-light);"><strong style="color:var(--color-ink-muted);">{items.length}</strong> <span data-i18n="stats.works">guides</span></p>
+    </header>
+
+    <div class="masonry">
+      {items.map((item) => {
+        const title = item.data.title || "";
+        const desc = item.data.description || "";
+        const snippet = desc.split(/[。\n]/)[0];
+        const target = item.data.decision_target || "";
+        const vSlug = ((item as any).slug || (item as any).id || "") as string;
+        return (
+          <a href={`/explore/${vSlug}/`} class="masonry-card">
+            <div class="mc-watermark">◇</div>
+            <div class="mc-symbol">◇</div>
+            <div class="mc-en">{title}</div>
+            {snippet && <div class="mc-desc">{snippet}</div>}
+            <div class="mc-types">
+              {target && <span class="mc-type-tag">{target}</span>}
+            </div>
+          </a>
+        );
+      })}
+    </div>
+
+  </div>
+</BaseLayout>

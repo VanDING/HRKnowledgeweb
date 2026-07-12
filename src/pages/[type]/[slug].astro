@@ -1,0 +1,154 @@
+---
+import { getCollection } from "astro:content";
+import { Marked } from "marked";
+import WikiLayout from "@layouts/WikiLayout.astro";
+import { cardTypeLabel, transformWikilinks } from "@lib/content";
+import { TYPE_TO_DIR, CARD_TYPE_MAP } from "@lib/domains";
+
+const marked = new Marked({ gfm: true });
+
+export async function getStaticPaths() {
+  const entries = await getCollection("wiki");
+
+  return entries
+    .filter((e) => {
+      const slug = ((e as any).slug || (e as any).id || "") as string;
+      return slug.trim() && e.data.type && TYPE_TO_DIR[e.data.type as string];
+    })
+    .map((entry) => {
+      const fullSlug = ((entry as any).slug || (entry as any).id || "") as string;
+      const dir = TYPE_TO_DIR[entry.data.type as string];
+      const cleanSlug = fullSlug.split("/").pop() || fullSlug;
+      return { params: { type: dir, slug: cleanSlug }, props: { entry } };
+    });
+}
+
+export interface Props { entry: any; }
+
+const { entry } = Astro.props;
+const { data, body } = entry;
+const fullSlug = ((entry as any).slug || (entry as any).id || "") as string;
+const dirFromSlug = fullSlug.split("/")[0] || "concepts";
+
+const title = data.title || fullSlug.split("/").pop() || "Untitled";
+const titleZh = data.aliases
+  ? (Array.isArray(data.aliases) ? data.aliases : [data.aliases])
+      .find((a: string) => /[\u4e00-\u9fff]/.test(a))
+  : undefined;
+const domains = data.domains
+  ? (Array.isArray(data.domains) ? data.domains : [data.domains].filter(Boolean))
+  : [];
+const sources = data.sources
+  ? (Array.isArray(data.sources) ? data.sources : [data.sources].filter(Boolean))
+  : [];
+const created = data.created
+  ? (typeof data.created === "string" ? data.created : new Date(data.created).toISOString().split("T")[0])
+  : undefined;
+const updated = data.updated
+  ? (typeof data.updated === "string" ? data.updated : new Date(data.updated).toISOString().split("T")[0])
+  : undefined;
+
+// Resolve related cards grouped by type
+const fieldToLabel: Record<string, { label: string; symbol: string; dir: string }> = {
+  related_concepts:   { label: "◈ 概念",   symbol: CARD_TYPE_MAP.concept.symbol, dir: CARD_TYPE_MAP.concept.dir },
+  related_frameworks: { label: "◆ 框架",   symbol: CARD_TYPE_MAP.framework.symbol, dir: CARD_TYPE_MAP.framework.dir },
+  related_playbooks:  { label: "▶ 操作手册", symbol: CARD_TYPE_MAP.playbook.symbol, dir: CARD_TYPE_MAP.playbook.dir },
+  related_metrics:    { label: "◇ 指标",   symbol: CARD_TYPE_MAP.metric.symbol, dir: CARD_TYPE_MAP.metric.dir },
+  related_templates:  { label: "□ 模板",   symbol: CARD_TYPE_MAP.template.symbol, dir: CARD_TYPE_MAP.template.dir },
+  related_cases:       { label: "○ 案例",   symbol: CARD_TYPE_MAP.case.symbol, dir: CARD_TYPE_MAP.case.dir },
+  related_evidence:    { label: "△ 证据",   symbol: CARD_TYPE_MAP.evidence.symbol, dir: CARD_TYPE_MAP.evidence.dir },
+};
+
+interface SidebarGroup { label: string; symbol: string; dir: string; items: { name: string; url: string }[]; }
+const sidebarGroups: SidebarGroup[] = [];
+
+for (const [field, info] of Object.entries(fieldToLabel)) {
+  const val = (data as any)[field];
+  if (!val) continue;
+  const rawItems = Array.isArray(val) ? val : [val];
+  const items = rawItems
+    .filter((s: any) => typeof s === "string" && s.trim())
+    .map((s: string) => {
+      // Strip [[wiki/...|Label]] or plain wiki/... format
+      let clean = s.replace(/^\[\[|\]\]$/g, ""); // Strip outer brackets
+      // Extract label if |Label suffix exists
+      let label = "";
+      const pipeIdx = clean.lastIndexOf("|");
+      if (pipeIdx > -1) {
+        label = clean.slice(pipeIdx + 1).trim();
+        clean = clean.slice(0, pipeIdx);
+      }
+      // Remove .md extension and wiki/ prefix
+      clean = clean.replace(/\.md$/, "");
+      const parts = clean.replace(/^wiki\//, "").split("/");
+      const slug = parts.pop() || "";
+      // Generate name: use label if present, otherwise slug → title case
+      const name = label || slug.replace(/-/g, " ").replace(/\b\w/g, (c: string) => c.toUpperCase());
+      // URL: /{dir}/{slug}/ (e.g. /concepts/performance-management/)
+      return { name, url: `/${info.dir}/${slug}/` };
+    });
+  if (items.length) sidebarGroups.push({ ...info, items });
+}
+
+// Convert markdown to HTML, then transform wikilinks
+let bodyHtml = body
+  ? transformWikilinks(marked.parse(body, { async: false }) as string)
+  : "";
+// Strip the first <h1> from rendered content (duplicates the page title)
+bodyHtml = bodyHtml.replace(/<h1>.*?<\/h1>\s*/i, "");
+---
+
+<WikiLayout
+  title={title}
+  titleZh={titleZh}
+  type={dirFromSlug}
+  domains={domains}
+  sources={sources}
+  status={data.status || undefined}
+  created={created}
+  updated={updated}
+  hasSidebar={sidebarGroups.length > 0}
+>
+  {bodyHtml ? (
+    <div set:html={bodyHtml} />
+  ) : (
+    <div style="padding:3rem 0;text-align:center;">
+      <p style="font-size:1.0625rem;color:var(--color-ink-muted);margin-bottom:0.5rem;" data-i18n="empty.wip">This card is a work in progress.</p>
+      <p style="font-size:0.875rem;color:var(--color-ink-subtle);max-width:48ch;margin:0 auto;"><span data-i18n="empty.extracting">Content is being extracted from source materials.</span> <a href="/explore/" style="color:var(--color-seal);">Explore related learning paths →</a></p>
+    </div>
+  )}
+
+  <fragment slot="sidebar">
+    {sidebarGroups.length > 0 ? sidebarGroups.map((group) => {
+      // Derive i18n key from field name (e.g. related_concepts → cardtype.concept)
+      const fieldI18nMap: Record<string, string> = {
+        related_concepts: 'cardtype.concept',
+        related_frameworks: 'cardtype.framework',
+        related_playbooks: 'cardtype.playbook',
+        related_metrics: 'cardtype.metric',
+        related_templates: 'cardtype.template',
+        related_cases: 'cardtype.case',
+        related_evidence: 'cardtype.evidence',
+      };
+      // Find the field key from the label text (match by dir)
+      const fieldEntry = Object.entries(fieldToLabel).find(([,v]) => v.dir === group.dir);
+      const i18nKey = fieldEntry ? (fieldI18nMap[fieldEntry[0]] || 'cardtype.concept') : 'cardtype.concept';
+      return (
+        <div class="sidebar-group">
+          <div class="sidebar-group-title"><span class="sym">{group.symbol}</span> <span data-i18n={i18nKey}>概念</span></div>
+          {group.items.map((item) => (
+            <a href={item.url} class="sidebar-link">
+              <span class="sym">{group.symbol}</span>
+              {item.name}
+            </a>
+          ))}
+        </div>
+      );
+    }) : (
+      <div class="sidebar-group">
+        <div class="sidebar-group-title">—</div>
+        <span style="font-size:0.8125rem;color:var(--color-ink-faint);" data-i18n="sidebar.no-related">No related cards</span>
+      </div>
+    )}
+  </fragment>
+</WikiLayout>

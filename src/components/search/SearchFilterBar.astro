@@ -1,0 +1,23 @@
+---
+export interface FilterOption {
+  type: string;
+  label: string;
+  i18nKey?: string;
+}
+
+export interface Props {
+  options: FilterOption[];
+}
+
+const { options } = Astro.props;
+---
+
+<div id="filter-bar" class="filter-bar">
+  {options.map((opt) => (
+    <button data-type={opt.type}
+      class:list={["filter-btn", "type-filter", opt.type === "" && "is-active"]}
+      {...(opt.i18nKey ? { "data-i18n": opt.i18nKey } : {})}>
+      {opt.label}
+    </button>
+  ))}
+</div>

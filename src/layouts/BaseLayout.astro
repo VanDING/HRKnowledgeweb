@@ -1,0 +1,123 @@
+---
+import "@styles/global.css";
+import LangToggle from "@components/LangToggle.astro";
+import { DICT } from "@lib/i18n";
+
+// Build a raw script tag with the dictionary as valid JS
+const _dictHTML = '<script is:inline>window.__i18n=' + JSON.stringify(DICT) + '<\/script>';
+
+export interface Props {
+  title: string;
+  description?: string;
+}
+
+const { title, description } = Astro.props;
+const fullTitle = `${title} - Human Resource Knowledge`;
+const p = Astro.url.pathname;
+const isActive = (s: string) => s === "/" ? p === "/" : p.startsWith(s);
+---
+
+<!doctype html>
+<html lang="zh-CN" data-lang="zh">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content={description || "Human Resource Knowledge Operating System - 从42部经典著作中提炼的专业知识库"} />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description || ""} />
+    <meta property="og:type" content="website" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
+    <noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" /></noscript>
+    <title>{fullTitle}</title>
+    <script is:inline>
+      (function() {
+        // 1. Dark mode (existing)
+        const stored = localStorage.getItem('theme');
+        const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+        if (stored === 'dark' || (stored !== 'light' && prefersDark)) {
+          document.documentElement.classList.add('dark-theme');
+        }
+
+        // 2. Language preference (run before paint — no FOUC)
+        const lang = localStorage.getItem('lang') || 'zh';
+        document.documentElement.setAttribute('data-lang', lang);
+      })();
+    </script>
+    <Fragment set:html={_dictHTML} />
+  </head>
+  <body class="min-h-screen flex flex-col">
+    <!-- Skip to content (a11y) -->
+    <a href="#main-content" class="skip-link">Skip to content</a>
+
+    <!-- Navigation -->
+    <nav aria-label="Main navigation" class="sticky top-0 z-[var(--z-nav)] nav-bar">
+      <a href="/" class="nav-logo" aria-label="Home">
+        <span class="nav-logo-dot"></span>
+        <span class="nav-logo-text">Human Resource Knowledge</span>
+      </a>
+      <div class="nav-links">
+        <a href="/domains/" class:list={["nav-link", { active: isActive("/domains/") }]}><span data-i18n="nav.domain">Domain</span></a>
+        <a href="/paths/" class:list={["nav-link", { active: isActive("/paths/") }]}><span data-i18n="nav.learning">Learning</span></a>
+        <a href="/topics/" class:list={["nav-link", { active: isActive("/topics/") }]}><span data-i18n="nav.topics">Topics</span></a>
+        <a href="/types/" class:list={["nav-link", { active: isActive("/types/") }]}><span data-i18n="nav.types">Types</span></a>
+        <a href="/graph/" class:list={["nav-link", { active: isActive("/graph/") }]}><span data-i18n="nav.graph">Graph</span></a>
+        <a href="/search/" class:list={["nav-link", { active: isActive("/search/") }]}><span data-i18n="nav.search">Search</span></a>
+        <!-- Language toggle -->
+        <LangToggle />
+        <!-- Dark mode toggle (inside nav-links so it stays on the right) -->
+        <button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark mode">
+          <svg class="theme-icon-sun" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+            <circle cx="8" cy="8" r="3"/>
+            <line x1="8" y1="1" x2="8" y2="2.5"/>
+            <line x1="8" y1="13.5" x2="8" y2="15"/>
+            <line x1="1" y1="8" x2="2.5" y2="8"/>
+            <line x1="13.5" y1="8" x2="15" y2="8"/>
+            <line x1="2.9" y1="2.9" x2="4" y2="4"/>
+            <line x1="12" y1="12" x2="13.1" y2="13.1"/>
+            <line x1="2.9" y1="13.1" x2="4" y2="12"/>
+            <line x1="12" y1="4" x2="13.1" y2="2.9"/>
+          </svg>
+          <svg class="theme-icon-moon" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" style="display:none">
+            <path d="M13 10.5A6 6 0 0 1 5.5 3a6 6 0 1 0 7.5 7.5z"/>
+          </svg>
+        </button>
+      </div>
+    </nav>
+
+    <main id="main-content" class="flex-1">
+      <slot />
+    </main>
+
+    <script is:inline>
+      document.getElementById('theme-toggle')?.addEventListener('click', function() {
+        const html = document.documentElement;
+        const isDark = html.classList.contains('dark-theme');
+        const sun = this.querySelector('.theme-icon-sun');
+        const moon = this.querySelector('.theme-icon-moon');
+        if (isDark) {
+          html.classList.remove('dark-theme');
+          localStorage.setItem('theme', 'light');
+          sun.style.display = '';
+          moon.style.display = 'none';
+        } else {
+          html.classList.add('dark-theme');
+          localStorage.setItem('theme', 'dark');
+          sun.style.display = 'none';
+          moon.style.display = '';
+        }
+      });
+      // Sync icon on load
+      (function() {
+        const html = document.documentElement;
+        const sun = document.querySelector('.theme-icon-sun');
+        const moon = document.querySelector('.theme-icon-moon');
+        if (html.classList.contains('dark-theme')) {
+          sun.style.display = 'none';
+          moon.style.display = '';
+        }
+      })();
+    </script>
+  </body>
+</html>

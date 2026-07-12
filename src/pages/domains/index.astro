@@ -1,0 +1,115 @@
+---
+import { getCollection } from "astro:content";
+import BaseLayout from "@layouts/BaseLayout.astro";
+import StatsStrip from "@components/layout/StatsStrip.astro";
+import { DOMAINS, countCardsForDomain, matchesDomain, CARD_TYPE_MAP } from "@lib/domains";
+
+const allEntries = await getCollection("wiki");
+const totalCards = allEntries.length;
+const domainCount = DOMAINS.length;
+
+const enrichedDomains = DOMAINS.map((d) => {
+  const matches = allEntries.filter((e) => matchesDomain(e, d));
+  const count = matches.length;
+  const typeBreakdown: { type: string; symbol: string; labelZh: string; count: number }[] = [];
+  for (const [typeKey, info] of Object.entries(CARD_TYPE_MAP)) {
+    const typeCount = matches.filter((e) => e.data.type === typeKey).length;
+    if (typeCount > 0) typeBreakdown.push({ type: typeKey, symbol: info.symbol, labelZh: info.labelZh, count: typeCount });
+  }
+  typeBreakdown.sort((a, b) => b.count - a.count);
+  return { ...d, count, typeBreakdown };
+});
+
+const sorted = enrichedDomains.filter((d) => d.count > 0).sort((a, b) => b.count - a.count);
+const maxTypeCount = Math.max(...sorted.flatMap(d => d.typeBreakdown.map(tb => tb.count)), 1);
+---
+
+<BaseLayout title="Domains">
+  <div style="max-width:var(--max-width-content);margin:0 auto;padding:5rem var(--spacing-page-pad) 5rem;">
+
+    <header style="margin-bottom:3rem;border-bottom:1px solid var(--color-ink-faint);padding-bottom:2rem;">
+      <h1 style="font-size:clamp(2rem,4vw,3rem);font-weight:700;line-height:1.1;letter-spacing:-0.02em;" data-i18n="domain.page-title">Domains of Knowledge</h1>
+      <p style="margin-top:0.75rem;font-size:1rem;color:var(--color-ink-muted);max-width:60ch;">
+        按人力资源职能组织的{domainCount}<span data-i18n="stats.domains">个领域</span>，{totalCards}<span data-i18n="domain.cards-total">张卡片以不同类型分布其中。</span>
+      </p>
+    </header>
+
+    <StatsStrip
+      size="md"
+      items={[
+        { value: totalCards, label: "Cards", i18nKey: "stats.cards" },
+        { value: domainCount, label: "Domains", i18nKey: "stats.domains" },
+        { value: 7, label: "Card Types", i18nKey: "stats.card-types" },
+      ]}
+    />
+    <div style="margin-bottom:3rem;"></div>
+
+    <div class="masonry">
+
+      {sorted.map((d, i) => {
+        // ═══ HERO: full-width bar chart ═══
+        if (i === 0) {
+          return (
+            <a href={`/domains/${d.slug}/`} class="masonry-card masonry-card--hero">
+              <div class="mc-watermark">◈</div>
+              <div class="mc-hero-left">
+                <div class="mc-symbol">◈</div>
+                <div class="mc-en">{d.en}</div>
+                <div class="mc-zh">{d.zh}</div>
+                <div class="mc-desc">{d.desc}。从经典教材中提取的最丰富知识集群。</div>
+                <div class="mc-count">{d.count}</div>
+                <div class="mc-count-label">Knowledge Cards</div>
+              </div>
+              <div>
+                <div class="mc-bars">
+                  {d.typeBreakdown.map((tb) => (
+                    <div class="mc-bar-row">
+                      <span class="mc-bar-label">{tb.symbol} {tb.labelZh}</span>
+                      <div class="mc-bar-track">
+                        <div class="mc-bar-fill" style={`width:${Math.max((tb.count / maxTypeCount) * 100, 3)}%`}></div>
+                      </div>
+                      <span class="mc-bar-count">{tb.count}</span>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            </a>
+          );
+        }
+
+        // ═══ VARIANTS: tall / short / accent / standard ═══
+        const isAccent = i % 5 === 0;
+        const isTall   = i % 3 === 1 || i % 7 === 2;
+        const isShort  = i % 4 === 3;
+
+        const cardClass = [
+          'masonry-card',
+          isAccent ? 'masonry-card--accent' : '',
+          isTall ? 'masonry-card--tall' : '',
+          isShort ? 'masonry-card--short' : '',
+        ].filter(Boolean).join(' ');
+
+        return (
+          <a href={`/domains/${d.slug}/`} class={cardClass}>
+            <div class="mc-watermark">◈</div>
+            <div class="mc-symbol">◈</div>
+            <div class="mc-en">{d.en}</div>
+            <div class="mc-zh">{d.zh}</div>
+            {!isShort && <div class="mc-desc">{d.desc}</div>}
+            <div class="mc-types">
+              {d.typeBreakdown.map((tb) => (
+                <span class="mc-type-tag">{tb.symbol} {tb.labelZh} {tb.count}</span>
+              ))}
+            </div>
+            {isTall && (
+              <div class="mc-extra">
+                {d.count} cards · {d.typeBreakdown.length} types · {d.typeBreakdown.map(tb => tb.labelZh).slice(0, 3).join(' / ')}
+              </div>
+            )}
+          </a>
+        );
+      })}
+
+    </div>
+  </div>
+</BaseLayout>

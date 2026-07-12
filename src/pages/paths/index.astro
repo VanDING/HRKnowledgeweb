@@ -1,0 +1,62 @@
+---
+import { getCollection } from "astro:content";
+import BaseLayout from "@layouts/BaseLayout.astro";
+
+const allViews = await getCollection("views");
+const paths = allViews
+  .filter(v => v.data.view_type === "path")
+  .sort((a, b) => {
+    const levelOrder: Record<string, number> = { beginner: 0, intermediate: 1, advanced: 2 };
+    const la = levelOrder[a.data.path_level] ?? 99;
+    const lb = levelOrder[b.data.path_level] ?? 99;
+    if (la !== lb) return la - lb;
+    return (a.data.title || "").localeCompare(b.data.title || "");
+  });
+---
+
+<BaseLayout title="Learning Paths">
+  <div style="max-width:var(--max-width-content);margin:0 auto;padding:5rem var(--spacing-page-pad) 7.5rem;">
+
+    <header style="margin-bottom:3rem;border-bottom:1px solid var(--color-ink-faint);padding-bottom:2rem;">
+      <div style="display:flex;align-items:center;gap:0.75rem;margin-bottom:0.5rem;">
+        <span style="font-size:1.25rem;color:var(--color-ink-faint);">▶</span>
+        <h1 style="font-size:clamp(2rem,4vw,3rem);font-weight:700;line-height:1.1;letter-spacing:-0.02em;color:var(--color-ink-deep);margin:0;" data-i18n="paths.title">Learning Paths</h1>
+      </div>
+      <p style="margin-top:0.75rem;font-size:1rem;color:var(--color-ink-muted);max-width:60ch;" data-i18n="paths.desc">
+        为不同角色设计的系统性学习路线。每条路径包含多个阶段，从入门到进阶，混合概念、框架、操作手册与案例。
+      </p>
+      <p style="margin-top:0.5rem;font-size:0.9375rem;color:var(--color-ink-light);"><strong style="color:var(--color-ink-muted);">{paths.length}</strong> paths</p>
+    </header>
+
+    {/* Path cards — each is a full-width row with timeline feel */}
+    <div class="masonry">
+      {paths.map((item, i) => {
+        const title = item.data.title || "";
+        const desc = item.data.description || "";
+        const level = item.data.path_level || "";
+        const time = item.data.path_estimated_time || "";
+        const role = item.data.path_target_role || "";
+        const wikiCount = item.data.wiki_related
+          ? (Array.isArray(item.data.wiki_related) ? item.data.wiki_related.length : 0)
+          : 0;
+        const vSlug = ((item as any).slug || (item as any).id || "") as string;
+
+        return (
+          <a href={`/explore/${vSlug}/`} class="masonry-card">
+            <div class="mc-watermark">▶</div>
+            <div class="mc-symbol">▶</div>
+            <div class="mc-en">{title}</div>
+            <div class="mc-desc">{desc}</div>
+            <div class="mc-types">
+              {role && <span class="mc-type-tag">{role}</span>}
+              {level && <span class="mc-type-tag" style="text-transform:capitalize;">{level}</span>}
+              {time && <span class="mc-type-tag">{time}</span>}
+              {wikiCount > 0 && <span class="mc-type-tag">{wikiCount} cards</span>}
+            </div>
+          </a>
+        );
+      })}
+    </div>
+
+  </div>
+</BaseLayout>

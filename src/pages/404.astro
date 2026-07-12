@@ -1,0 +1,32 @@
+---
+import BaseLayout from "@layouts/BaseLayout.astro";
+---
+
+<BaseLayout title="Page Not Found">
+  <div style="max-width:var(--max-width-content);margin:0 auto;padding:8rem var(--spacing-page-pad);text-align:center;">
+
+    <div style="font-size:5rem;font-weight:800;line-height:1;letter-spacing:-0.03em;color:var(--color-ink-faint);margin-bottom:1rem;">404</div>
+
+    <h1 style="font-size:clamp(1.5rem,3vw,2rem);font-weight:700;letter-spacing:-0.02em;color:var(--color-ink-deep);margin-bottom:0.75rem;" data-i18n="404.title">
+      未找到页面
+    </h1>
+
+    <p style="font-size:1.0625rem;color:var(--color-ink-muted);max-width:40ch;margin:0 auto 2rem;line-height:1.6;" data-i18n="404.desc">
+      这个页面不存在，或对应卡片尚未从源材料中提取。
+    </p>
+
+    <div style="display:flex;justify-content:center;gap:1rem;flex-wrap:wrap;">
+      <a href="/" style="display:inline-flex;align-items:center;gap:0.5rem;padding:0.625rem 1.25rem;border:1px solid var(--color-ink-deep);color:var(--color-ink-deep);font-size:0.9375rem;font-weight:500;text-decoration:none;transition:background 0.15s;"
+         onmouseover="this.style.background='var(--color-ink-deep)';this.style.color='var(--color-paper)'"
+         onmouseout="this.style.background='transparent';this.style.color='var(--color-ink-deep)'">
+        ← <span data-i18n="crumb.home">Home</span>
+      </a>
+      <a href="/domains/" style="display:inline-flex;align-items:center;gap:0.5rem;padding:0.625rem 1.25rem;border:1px solid var(--color-border-light);color:var(--color-ink-muted);font-size:0.9375rem;font-weight:500;text-decoration:none;transition:border-color 0.15s;"
+         onmouseover="this.style.borderColor='var(--color-ink-deep)'"
+         onmouseout="this.style.borderColor='var(--color-border-light)'">
+        <span data-i18n="crumb.domains">Domains</span> →
+      </a>
+    </div>
+
+  </div>
+</BaseLayout>

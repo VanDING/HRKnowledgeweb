@@ -1,0 +1,88 @@
+---
+import { getCollection } from "astro:content";
+import BaseLayout from "@layouts/BaseLayout.astro";
+import { CARD_TYPES } from "@lib/domains";
+
+const allWiki = await getCollection("wiki");
+const allViews = await getCollection("views");
+
+const typeCounts: Record<string, number> = {};
+for (const ct of CARD_TYPES) {
+  typeCounts[ct.type] = allWiki.filter(e => e.data.type === ct.type).length;
+}
+
+const decisionCount = allViews.filter(v => v.data.view_type === "decision").length;
+const actionCount = allViews.filter(v => v.data.view_type === "action").length;
+
+const totalCards = allWiki.length;
+
+const typeDescriptions: Record<string, string> = {
+  concept: "核心术语和理论概念的定义与辨析。回答「这是什么」——知识体系的原子单位。",
+  framework: "分析框架和思维模型。回答「怎么理解」——将复杂现象结构化的认知工具。",
+  playbook: "操作流程和方法论。回答「怎么做」——从理论到实践的桥梁。",
+  metric: "量化指标和测量方法。回答「怎么衡量」——将判断转化为数据。",
+  template: "可直接使用的模板和工具。回答「用什么」——即拿即用的实践工具。",
+  case: "真实企业案例。回答「谁做过」——理论与实践的结合验证。",
+  evidence: "学术研究和实证发现。回答「有什么依据」——知识体系的科学基础。",
+};
+---
+
+<BaseLayout title="Knowledge Types">
+  <div style="max-width:var(--max-width-content);margin:0 auto;padding:5rem var(--spacing-page-pad) 7.5rem;">
+
+    <header style="margin-bottom:3rem;border-bottom:1px solid var(--color-ink-faint);padding-bottom:2rem;">
+      <h1 style="font-size:clamp(2rem,4vw,3rem);font-weight:700;line-height:1.1;letter-spacing:-0.02em;" data-i18n="types.title">Knowledge Types</h1>
+      <p style="margin-top:0.75rem;font-size:1rem;color:var(--color-ink-muted);max-width:60ch;">
+        {totalCards} <span data-i18n="stats.cards">Cards</span> · 7 <span data-i18n="stats.card-types">Card Types</span>
+      </p>
+    </header>
+
+    <section style="margin-bottom:4rem;">
+      <h2 style="font-size:0.75rem;font-weight:600;color:var(--color-ink-light);text-transform:uppercase;letter-spacing:0.06em;margin-bottom:1.5rem;" data-i18n="types.wiki-cards">Wiki Cards</h2>
+      <div class="masonry">
+        {CARD_TYPES.map((ct) => (
+          <a href={`/${ct.dir}/`} class="masonry-card">
+            <div class="mc-watermark">{ct.symbol}</div>
+            <div class="mc-symbol">{ct.symbol}</div>
+            <div class="mc-en">{ct.label}s</div>
+            <div class="mc-zh">{ct.labelZh}</div>
+            <div class="mc-desc">{typeDescriptions[ct.type] || ""}</div>
+            <div class="mc-types">
+              <span class="mc-type-tag">{typeCounts[ct.type] || 0} cards</span>
+            </div>
+          </a>
+        ))}
+      </div>
+    </section>
+
+    <section>
+      <h2 style="font-size:0.75rem;font-weight:600;color:var(--color-ink-light);text-transform:uppercase;letter-spacing:0.06em;margin-bottom:1.5rem;" data-i18n="types.structured-guides">Structured Guides</h2>
+      <div style="display:grid;grid-template-columns:1fr 1fr;">
+
+        <a href="/types/decisions/" class="masonry-card">
+          <div class="mc-watermark">◇</div>
+          <div class="mc-symbol">◇</div>
+          <div class="mc-en"><span data-i18n="types.decision-guides">Decision Guides</span></div>
+          <div class="mc-zh"><span data-i18n="types.decision-guides">决策指南</span></div>
+          <div class="mc-desc">面对 HR 关键抉择时的框架化分析 — 该选哪个？凭什么？每个决策场景提供多方案比较与选择逻辑。</div>
+          <div class="mc-types">
+            <span class="mc-type-tag">{decisionCount} guides</span>
+          </div>
+        </a>
+
+        <a href="/types/actions/" class="masonry-card">
+          <div class="mc-watermark">⚡</div>
+          <div class="mc-symbol">⚡</div>
+          <div class="mc-en"><span data-i18n="types.action-playbooks">Action Playbooks</span></div>
+          <div class="mc-zh"><span data-i18n="types.action-playbooks">行动手册</span></div>
+          <div class="mc-desc">可执行的步骤式操作指南 — 遇到问题，按此执行。每本手册包含具体步骤、负责人、产出物和时间周期。</div>
+          <div class="mc-types">
+            <span class="mc-type-tag">{actionCount} playbooks</span>
+          </div>
+        </a>
+
+      </div>
+    </section>
+
+  </div>
+</BaseLayout>

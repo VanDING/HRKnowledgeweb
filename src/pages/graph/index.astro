@@ -1,0 +1,108 @@
+---
+import { getCollection } from "astro:content";
+import BaseLayout from "@layouts/BaseLayout.astro";
+import { DOMAINS, matchesDomain } from "@lib/domains";
+
+const allEntries = await getCollection("wiki");
+
+const domainCounts: Record<string, number> = {};
+for (const d of DOMAINS) {
+  domainCounts[d.slug] = allEntries.filter((e) => matchesDomain(e, d)).length;
+}
+
+const linkMap: Record<string, number> = {};
+for (const entry of allEntries) {
+  for (let i = 0; i < DOMAINS.length; i++) {
+    for (let j = i + 1; j < DOMAINS.length; j++) {
+      const a = DOMAINS[i]; const b = DOMAINS[j];
+      if (matchesDomain(entry, a) && matchesDomain(entry, b)) {
+        const key = [a.slug, b.slug].sort().join("--");
+        linkMap[key] = (linkMap[key] || 0) + 1;
+      }
+    }
+  }
+}
+
+const nodes = DOMAINS.filter((d) => (domainCounts[d.slug] || 0) > 0).map((d) => ({ id: d.slug, name: d.en, zh: d.zh, count: domainCounts[d.slug] || 0 }));
+const maxCardCount = Math.max(...nodes.map((n) => n.count), 1);
+const links = Object.entries(linkMap).filter(([, weight]) => weight >= 3).map(([key, weight]) => { const [source, target] = key.split("--"); return { source, target, weight }; }).filter((l) => nodes.some((n) => n.id === l.source) && nodes.some((n) => n.id === l.target));
+const maxWeight = Math.max(...links.map((l) => l.weight), 1);
+
+const graphDataJson = JSON.stringify({
+  nodes: nodes.map((n) => ({ id: n.id, name: n.name, zh: n.zh, count: n.count, radius: 6 + (n.count / maxCardCount) * 20 })),
+  links: links.map((l) => ({ source: l.source, target: l.target, strength: Math.round((l.weight / maxWeight) * 100) / 100 })),
+});
+---
+
+<BaseLayout title="Knowledge Graph">
+  <div style="max-width:1200px;margin:0 auto;padding:5rem var(--spacing-page-pad) 5rem;">
+
+    <header style="margin-bottom:2rem;border-bottom:1px solid var(--color-ink-faint);padding-bottom:2rem;">
+      <h1 style="font-size:clamp(2rem,4vw,3rem);font-weight:700;line-height:1.1;letter-spacing:-0.02em;color:var(--color-ink-deep);" data-i18n="graph.title">Knowledge Graph</h1>
+      <p style="margin-top:0.5rem;font-size:0.9375rem;color:var(--color-ink-muted);max-width:60ch;">
+        {nodes.length} <span data-i18n="stats.domains">domains</span> · {links.length} connections
+      </p>
+    </header>
+
+    <div id="graph-container" style="position:relative;border:1px solid var(--color-border-light);background:var(--color-paper);height:600px;overflow:hidden;cursor:grab;">
+      <svg id="graph-svg" width="100%" height="100%"></svg>
+      <div id="graph-tooltip" style="display:none;position:absolute;background:var(--color-paper-light);border:1px solid var(--color-border);padding:0.75rem 1rem;pointer-events:none;z-index:10;min-width:140px;">
+        <div id="tooltip-name" style="font-size:0.9375rem;font-weight:600;color:var(--color-ink-deep);"></div>
+        <div id="tooltip-count" style="font-size:0.75rem;color:var(--color-ink-muted);margin-top:2px;"></div>
+      </div>
+      <div style="position:absolute;bottom:1rem;left:1rem;font-size:0.6875rem;color:var(--color-ink-light);display:flex;flex-direction:column;gap:0.25rem;background:rgba(255,255,255,0.85);padding:0.5rem 0.75rem;border:1px solid var(--color-border-light);">
+        <span>● <span data-i18n="graph.node-size">Node size = card count</span></span><span>— <span data-i18n="graph.line-weight">Line weight = shared cards</span></span>
+      </div>
+      <div style="position:absolute;top:1rem;right:1rem;font-size:0.75rem;color:var(--color-ink-light);text-align:right;background:rgba(255,255,255,0.85);padding:0.5rem 0.75rem;border:1px solid var(--color-border-light);">
+        <div style="font-weight:600;color:var(--color-ink-muted);">{nodes.length} <span data-i18n="graph.domains">domains</span></div><div>{links.length} <span data-i18n="graph.connections">connections</span></div>
+      </div>
+    </div>
+
+  </div>
+
+  <div id="graph-data-container" data-graph={graphDataJson} style="display:none"></div>
+<script>
+import * as d3 from "d3";
+
+const data = JSON.parse(document.getElementById('graph-data-container').dataset.graph);
+const container = document.getElementById('graph-container');
+const svg = document.getElementById('graph-svg');
+const tooltip = document.getElementById('graph-tooltip');
+const tooltipName = document.getElementById('tooltip-name');
+const tooltipCount = document.getElementById('tooltip-count');
+const width = container.clientWidth;
+const height = container.clientHeight;
+const g = d3.select(svg).append('g');
+const zoom = d3.zoom().scaleExtent([0.3, 3]).on('zoom', (event) => { g.attr('transform', event.transform); });
+d3.select(svg).call(zoom);
+const simulation = d3.forceSimulation(data.nodes)
+  .force('link', d3.forceLink(data.links).id(d => d.id).distance(120))
+  .force('charge', d3.forceManyBody().strength(-200))
+  .force('center', d3.forceCenter(width / 2, height / 2))
+  .force('collision', d3.forceCollide().radius(d => d.radius + 10));
+const link = g.append('g').selectAll('line').data(data.links).join('line')
+  .attr('stroke', '#CCCCCC').attr('stroke-width', d => Math.max(0.5, d.strength * 3)).attr('stroke-opacity', 0.5);
+const node = g.append('g').selectAll('circle').data(data.nodes).join('circle')
+  .attr('r', d => d.radius).attr('fill', '#333333').attr('stroke', '#FFFFFF').attr('stroke-width', 1.5).attr('cursor', 'pointer')
+  .attr('role', 'button').attr('tabindex', '0')
+  .attr('aria-label', d => `${d.name}: ${d.count} cards, ${d.zh}`)
+  .on('mouseover', (event, d) => {
+    tooltip.style.display = 'block'; tooltipName.textContent = d.name; tooltipCount.textContent = d.count + ' cards · ' + d.zh;
+    const connectedIds = new Set(); data.links.forEach(l => { if (l.source.id === d.id) connectedIds.add(l.target.id); if (l.target.id === d.id) connectedIds.add(l.source.id); });
+    node.attr('opacity', n => (n.id === d.id || connectedIds.has(n.id)) ? 1 : 0.15);
+    link.attr('opacity', l => (l.source.id === d.id || l.target.id === d.id) ? 0.8 : 0.05);
+  })
+  .on('mousemove', (event) => { const rect = container.getBoundingClientRect(); tooltip.style.left = (event.clientX - rect.left + 12) + 'px'; tooltip.style.top = (event.clientY - rect.top - 10) + 'px'; })
+  .on('mouseout', () => { tooltip.style.display = 'none'; node.attr('opacity', 1); link.attr('opacity', l => l.weight ? 0.5 : 0.5); })
+  .on('click', (event, d) => { window.location.href = '/domains/' + d.id + '/'; })
+  .on('keydown', (event, d) => { if (event.key === 'Enter' || event.key === ' ') window.location.href = '/domains/' + d.id + '/'; })
+  .call(d3.drag().on('start', (event, d) => { if (!event.active) simulation.alphaTarget(0.3).restart(); d.fx = d.x; d.fy = d.y; }).on('drag', (event, d) => { d.fx = event.x; d.fy = event.y; }).on('end', (event, d) => { if (!event.active) simulation.alphaTarget(0); d.fx = null; d.fy = null; }));
+const label = g.append('g').selectAll('text').data(data.nodes).join('text')
+  .text(d => d.name).attr('font-size', d => Math.max(9, Math.min(12, d.radius * 0.7))).attr('font-family', 'Inter, sans-serif').attr('fill', '#666666').attr('font-weight', 500).attr('text-anchor', 'middle').attr('dy', d => d.radius + 14).attr('pointer-events', 'none');
+simulation.on('tick', () => {
+  link.attr('x1', d => d.source.x).attr('y1', d => d.source.y).attr('x2', d => d.target.x).attr('y2', d => d.target.y);
+  node.attr('cx', d => d.x).attr('cy', d => d.y); label.attr('x', d => d.x).attr('y', d => d.y);
+});
+window.addEventListener('resize', () => { const w = container.clientWidth; const h = container.clientHeight; simulation.force('center', d3.forceCenter(w / 2, h / 2)); simulation.alpha(0.3).restart(); });
+</script>
+</BaseLayout>

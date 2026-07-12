@@ -1,0 +1,96 @@
+---
+import { getCollection } from "astro:content";
+import BaseLayout from "@layouts/BaseLayout.astro";
+import { DOMAINS, CARD_TYPE_MAP, TYPE_TO_DIR, matchesDomain } from "@lib/domains";
+
+export async function getStaticPaths() {
+  return DOMAINS.map((d) => ({ params: { slug: d.slug } }));
+}
+
+const metaBySlug = Object.fromEntries(DOMAINS.map((d) => [d.slug, d]));
+
+const { slug } = Astro.params;
+const meta = metaBySlug[slug as string];
+if (!meta) {
+  return Astro.redirect("/domains/");
+}
+
+const allEntries = await getCollection("wiki");
+const relatedEntries = allEntries.filter((e) => matchesDomain(e, meta));
+
+// Group by card type (use consistent ordering from shared module)
+const typeOrder = ["concept", "framework", "playbook", "metric", "template", "case", "evidence"];
+
+const grouped = typeOrder
+  .map((t) => ({
+    type: t,
+    info: CARD_TYPE_MAP[t],
+    entries: relatedEntries
+      .filter((e) => e.data.type === t)
+      .sort((a, b) => (a.data.title || "").localeCompare(b.data.title || "")),
+  }))
+  .filter((g) => g.entries.length > 0);
+
+const totalCards = relatedEntries.length;
+
+function getCleanSlug(entry: any): string {
+  const slug = (entry as any).slug || (entry as any).id || "";
+  return slug.split("/").pop() || slug;
+}
+---
+
+<BaseLayout title={meta.en}>
+  <div style="background:var(--color-paper-light);">
+  <div class="page-wrap page-wrap--tight">
+
+    <!-- Breadcrumb -->
+    <nav class="reading-breadcrumb">
+      <a href="/"><span data-i18n="crumb.home">Home</span></a>
+      <span>/</span>
+      <a href="/domains/"><span data-i18n="crumb.domains">Domains</span></a>
+      <span>/</span>
+      <span>{meta.en}</span>
+    </nav>
+
+    <!-- Header -->
+    <header class="page-header">
+      <h1 class="page-h1 page-h1--sm">{meta.en}</h1>
+      <div style="margin-top:0.25rem;font-size:1.125rem;font-weight:400;color:var(--color-ink-muted);">{meta.zh}</div>
+      <p class="page-subtitle" style="max-width:60ch;line-height:1.6;">{meta.desc}</p>
+      <p style="margin-top:0.75rem;font-size:0.8125rem;color:var(--color-ink-subtle);">{totalCards} <span data-i18n="stats.cards-across">cards across</span> {grouped.length} <span data-i18n="stats.types">types</span></p>
+    </header>
+
+    <!-- Cards by Type -->
+    {grouped.map((group) => (
+      <section style="margin-bottom:3rem;">
+        <div class="group-header">
+          <span class="group-header__symbol">{group.info.symbol}</span>
+          <h2 class="group-header__title">{group.info.label}s</h2>
+          <span class="group-header__count">({group.entries.length})</span>
+        </div>
+        <div style="border-top:1px solid var(--color-border);">
+          {group.entries.slice(0, 10).map((entry) => {
+            const cleanSlug = getCleanSlug(entry);
+            const title = entry.data.title || cleanSlug;
+            return (
+              <a href={`/${group.info.dir}/${cleanSlug}/`} class="showcase-row" style="padding:0.75rem 0;">
+                <span class="num" style="align-self:start;margin-top:2px;">{group.info.symbol}</span>
+                <div>
+                  <h3 style="font-size:0.9375rem;font-weight:500;letter-spacing:-0.01em;color:var(--color-ink-deep);line-height:1.4;">{title}</h3>
+                </div>
+                <span class="arrow" style="align-self:start;margin-top:2px;">→</span>
+              </a>
+            );
+          })}
+          {group.entries.length > 10 && (
+            <a href={`/${group.info.dir}/`} class="view-all-link">
+              View all {group.entries.length} {group.info.label.toLowerCase()}s →
+            </a>
+          )}
+        </div>
+      </section>
+    ))}
+
+  </div>
+  </div>
+</BaseLayout>

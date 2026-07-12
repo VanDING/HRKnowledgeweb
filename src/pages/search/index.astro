@@ -1,0 +1,232 @@
+---
+import { getCollection } from "astro:content";
+import BaseLayout from "@layouts/BaseLayout.astro";
+import SearchFilterBar from "@components/search/SearchFilterBar.astro";
+import { CARD_TYPES } from "@lib/domains";
+
+const allEntries = await getCollection("wiki");
+
+const cardTypes = [
+  { type: "", label: "All Types", i18nKey: "search.filter-all" },
+  ...CARD_TYPES.map((ct) => ({ type: ct.type, label: ct.label + "s", i18nKey: "cardtype." + ct.type })),
+];
+
+// Search index loaded via async JSON endpoint at /search/index.json
+---
+
+<BaseLayout title="Search">
+  <div class="page-wrap">
+
+    <!-- Search Header -->
+    <header class="page-header">
+      <h1 class="page-h1" data-i18n="nav.search">Search</h1>
+      <p class="page-subtitle">{allEntries.length} <span data-i18n="stats.cards">cards</span> across 7 <span data-i18n="stats.card-types">types</span></p>
+    </header>
+
+    <!-- Search Bar -->
+    <div style="margin-bottom:1.5rem;">
+      <label for="search-input" class="sr-only">Search cards</label>
+      <div class="search-bar-wrap">
+        <input type="search" id="search-input" class="search-input" data-i18n-placeholder="search.placeholder" placeholder="Search by title, description, domain..." autofocus />
+        <span id="result-count" class="search-result-count">Loading…</span>
+      </div>
+    </div>
+
+    <!-- Type Filters -->
+    <SearchFilterBar options={cardTypes} />
+
+    <!-- Results -->
+    <div id="results" style="border-top:1px solid var(--color-border);">
+      <!-- Results rendered by JavaScript -->
+    </div>
+
+    <!-- Empty state -->
+    <div id="empty-state" style="display:none;padding:3rem 0;text-align:center;">
+      <p style="font-size:1rem;color:var(--color-ink-muted);margin-bottom:0.5rem;" data-i18n="search.no-results">No cards match your search.</p>
+      <p style="font-size:0.875rem;color:var(--color-ink-subtle);"><span data-i18n="empty.extracting">Try a different term</span>, or <a href="/domains/" style="color:var(--color-seal);">browse by domain →</a></p>
+    </div>
+
+  </div>
+
+  <!-- Search data: lazy-loaded from JSON endpoint -->
+  <div id="search-data-container" data-url="/search/index.json" style="display:none"></div>
+
+  <!-- Search logic with MiniSearch -->
+  <script>
+    import MiniSearch from 'minisearch';
+
+    let data = [];
+    let miniSearch = null;
+    let loading = false;
+
+    async function loadSearchIndex() {
+      if (data.length > 0 || loading) return;
+      loading = true;
+      const url = document.getElementById('search-data-container').dataset.url;
+      try {
+        const res = await fetch(url);
+        const rawData = await res.json();
+        // Pre-process for MiniSearch
+        data = rawData.map(item => ({
+          ...item,
+          domainsText: (item.domains || []).join(' '),
+          sourcesText: (item.sources || []).join(' '),
+        }));
+        // Build MiniSearch index
+        miniSearch = new MiniSearch({
+          fields: ['title', 'description', 'domainsText', 'typeLabel', 'sourcesText'],
+          storeFields: ['id', 'title', 'description', 'type', 'typeLabel', 'symbol', 'dir', 'slug', 'domains', 'sources', 'status'],
+          searchOptions: {
+            prefix: true,
+            fuzzy: 0.2,
+            boost: { title: 3, typeLabel: 1.5 },
+          },
+        });
+        miniSearch.addAll(data);
+        renderResults();
+      } catch (err) {
+        console.error('Failed to load search index:', err);
+        document.getElementById('result-count').textContent = 'Search unavailable';
+      } finally {
+        loading = false;
+      }
+    }
+
+    const input = document.getElementById('search-input');
+    const results = document.getElementById('results');
+    const emptyState = document.getElementById('empty-state');
+    const resultCount = document.getElementById('result-count');
+    const filters = document.querySelectorAll('.type-filter');
+    let activeFilter = '';
+
+    // Filter click handlers
+    filters.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filters.forEach(b => b.classList.remove('is-active'));
+        btn.classList.add('is-active');
+        activeFilter = btn.getAttribute('data-type') || '';
+        renderResults();
+        syncURL();
+      });
+    });
+
+    function escapeHtml(text) {
+      if (!text) return '';
+      const div = document.createElement('div');
+      div.textContent = String(text);
+      return div.innerHTML;
+    }
+
+    function highlight(text, query) {
+      if (!query || !text) return escapeHtml(text);
+      const words = query.toLowerCase().split(/\s+/).filter(Boolean);
+      let result = escapeHtml(text);
+      words.forEach(word => {
+        const escaped = word.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+        result = result.replace(new RegExp('(' + escaped + ')', 'gi'), '<strong style="background:rgba(205,49,49,0.12);font-weight:600;">$1</strong>');
+      });
+      return result;
+    }
+
+    function matchesFilter(item) {
+      if (!activeFilter) return true;
+      return item.type === activeFilter;
+    }
+
+    function renderResults() {
+      if (data.length === 0) {
+        resultCount.textContent = 'Loading…';
+        return;
+      }
+      const query = input.value.trim();
+      let filtered;
+
+      if (query) {
+        const searchResults = miniSearch.search(query, { prefix: true, fuzzy: 0.2 });
+        filtered = searchResults
+          .map(r => data.find(d => d.id === r.id))
+          .filter(Boolean)
+          .filter(item => matchesFilter(item));
+      } else {
+        filtered = data.filter(item => matchesFilter(item));
+      }
+
+      resultCount.textContent = query
+        ? filtered.length === 1 ? '1 result' : filtered.length + ' results'
+        : data.length + ' cards';
+
+      if (filtered.length === 0) {
+        results.innerHTML = '';
+        emptyState.style.display = 'block';
+        return;
+      }
+      emptyState.style.display = 'none';
+
+      results.innerHTML = filtered.slice(0, 50).map((item, i) => {
+        const domains = item.domains || [];
+        const sources = item.sources || [];
+        return `
+          <a href="/${item.dir}/${item.slug}/" class="showcase-row" style="padding:1rem 0;">
+            <span class="num" style="align-self:start;margin-top:1px;">${(i + 1).toString().padStart(2, '0')}</span>
+            <div>
+              <div class="search-result-title-line">
+                <span class="search-result-sym">${item.symbol}</span>
+                <h3 class="search-result-title">${highlight(item.title, query)}</h3>
+              </div>
+              ${item.description ? `<p class="search-result-desc">${highlight(item.description, query)}</p>` : ''}
+              <div class="search-result-meta">
+                ${domains.slice(0, 2).map(d => `<span class="meta-tag">${escapeHtml(d)}</span>`).join('')}
+                ${sources.length ? `<span class="meta-tag">${escapeHtml(sources[0])}</span>` : ''}
+                ${item.status ? `<span class="meta-tag meta-tag--status">${item.status}</span>` : ''}
+              </div>
+            </div>
+            <span class="arrow" style="align-self:start;margin-top:1px;">→</span>
+          </a>
+        `;
+      }).join('');
+    }
+
+    // Debounced input handler
+    let debounceTimer;
+    input.addEventListener('input', () => {
+      clearTimeout(debounceTimer);
+      debounceTimer = setTimeout(() => { renderResults(); syncURL(); }, 150);
+    });
+
+    // Keyboard: Escape to clear
+    input.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        input.value = '';
+        renderResults();
+        input.blur();
+      }
+    });
+
+    // URL state sync: read initial values from query params
+    const params = new URLSearchParams(window.location.search);
+    const urlQuery = params.get('q') || '';
+    const urlType = params.get('type') || '';
+    if (urlQuery) input.value = urlQuery;
+    if (urlType) {
+      activeFilter = urlType;
+      const activeBtn = document.querySelector(`[data-type="${urlType}"]`);
+      if (activeBtn) {
+        filters.forEach(b => b.classList.remove('is-active'));
+        activeBtn.classList.add('is-active');
+      }
+    }
+
+    function syncURL() {
+      const q = input.value.trim();
+      const params = new URLSearchParams();
+      if (q) params.set('q', q);
+      if (activeFilter) params.set('type', activeFilter);
+      const newURL = params.toString() ? '?' + params.toString() : window.location.pathname;
+      window.history.replaceState(null, '', newURL);
+    }
+
+    // Load on first interaction or after a short delay
+    loadSearchIndex();
+    input.addEventListener('focus', loadSearchIndex, { once: true });
+  </script>
+</BaseLayout>

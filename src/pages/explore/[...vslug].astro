@@ -1,0 +1,136 @@
+---
+import { getCollection } from "astro:content";
+import { Marked } from "marked";
+import BaseLayout from "@layouts/BaseLayout.astro";
+import { VIEW_TYPE_MAP } from "@lib/domains";
+import { transformWikilinks } from "@lib/content";
+
+const marked = new Marked({ gfm: true });
+
+export async function getStaticPaths() {
+  const views = await getCollection("views");
+  return views
+    .filter((v) => {
+      const slug = ((v as any).slug || (v as any).id || "") as string;
+      return slug && slug.trim() && v.data.view_type;
+    })
+    .map((v) => {
+      const slug = ((v as any).slug || (v as any).id || "") as string;
+      return { params: { vslug: slug }, props: { entry: v } };
+    });
+}
+
+export interface Props { entry: any; }
+
+const { entry } = Astro.props;
+const { data, body } = entry;
+const title = data.title || "Untitled";
+const description = data.description || "";
+const viewType = data.view_type || "";
+
+const t = VIEW_TYPE_MAP[viewType] || { label: viewType, labelZh: viewType, symbol: "◈" };
+
+// Render markdown body, transform wikilinks, strip duplicate h1
+let bodyHtml = body
+  ? transformWikilinks(marked.parse(body, { async: false }) as string)
+  : "";
+bodyHtml = bodyHtml.replace(/<h1>.*?<\/h1>\s*/i, "");
+
+// Parse wiki-related links
+const wikiRelated = data.wiki_related
+  ? (Array.isArray(data.wiki_related) ? data.wiki_related : [data.wiki_related])
+  : [];
+const wikiLinks = wikiRelated
+  .filter((s: any) => typeof s === "string")
+  .map((s: string) => {
+    // Strip [[...]] and extract label if present
+    let clean = s.replace(/^\[\[|\]\]$/g, "");
+    let label = "";
+    const pipeIdx = clean.lastIndexOf("|");
+    if (pipeIdx > -1) { label = clean.slice(pipeIdx + 1).trim(); clean = clean.slice(0, pipeIdx); }
+    // Parse path: wiki/{type}/{slug}.md
+    clean = clean.replace(/\.md$/, "").replace(/^wiki\//, "");
+    const parts = clean.split("/");
+    const type = parts[0] || "concepts";
+    const slug = parts.slice(1).join("/") || parts[0];
+    const dirMap: Record<string, string> = {
+      concepts: "concepts", frameworks: "frameworks", playbooks: "playbooks",
+      metrics: "metrics", templates: "templates", cases: "cases", evidence: "evidence",
+    };
+    const dir = dirMap[type] || "concepts";
+    const name = label || slug.replace(/-/g, " ").replace(/\b\w/g, (c: string) => c.toUpperCase());
+    return { name, url: `/${dir}/${slug}/` };
+  })
+
+const viewsRelated = data.views_related
+  ? (typeof data.views_related === "object"
+    ? Object.entries(data.views_related).map(([k, v]) => ({
+        name: k.split("/").pop()?.replace(/\.md$/, "").replace(/-/g, " ").replace(/\b\w/g, (c: string) => c.toUpperCase()) || k,
+        desc: v as string,
+      }))
+    : [])
+  : [];
+---
+
+<BaseLayout title={title}>
+  <div style="background:var(--color-paper-light);">
+  <div style="max-width:var(--max-width-content);margin:0 auto;padding:2.5rem var(--spacing-page-pad) 5rem;">
+
+    <nav class="reading-breadcrumb">
+      <a href="/"><span data-i18n="crumb.home">Home</span></a>
+      <span>/</span>
+      <a href="/explore/"><span data-i18n="crumb.explore">Explore</span></a>
+      <span>/</span>
+      <span>{title}</span>
+    </nav>
+
+    <div style={`display:grid;grid-template-columns:${wikiLinks.length > 0 ? '1fr 220px' : '1fr'};gap:3rem;`}>
+      <article style="min-width:0;">
+
+        <header style="margin-bottom:2rem;padding-bottom:1.5rem;border-bottom:1px solid var(--color-border);">
+          <div class="card-type-badge" style="margin-bottom:0.75rem;">{t.symbol} {t.labelZh}</div>
+          <h1 style="font-size:clamp(1.5rem,3vw,2.25rem);font-weight:700;line-height:1.15;letter-spacing:-0.02em;">{title}</h1>
+          {description && <p style="margin-top:0.75rem;font-size:0.9375rem;color:var(--color-ink-muted);max-width:60ch;line-height:1.6;">{description}</p>}
+        </header>
+
+        {/* Metadata bar */}
+        {(data.path_target_role || data.path_estimated_time || data.path_level || data.action_owner || data.action_duration || data.action_output || data.decision_target) && (
+          <div style="display:flex;flex-wrap:wrap;gap:0.75rem;margin-bottom:2rem;padding-bottom:1.5rem;border-bottom:1px solid var(--color-border-light);font-size:0.8125rem;color:var(--color-ink-muted);">
+            {data.path_target_role && <span style="padding:1px 6px;border:1px solid var(--color-border-light);font-size:0.6875rem;">{data.path_target_role}</span>}
+            {data.path_level && <span style="text-transform:capitalize;color:var(--color-ink-subtle);">{data.path_level}</span>}
+            {data.path_estimated_time && <span style="color:var(--color-ink-subtle);">{data.path_estimated_time}</span>}
+            {data.action_owner && <span style="padding:1px 6px;border:1px solid var(--color-border-light);font-size:0.6875rem;">{data.action_owner}</span>}
+            {data.action_duration && <span style="color:var(--color-ink-subtle);">{data.action_duration}</span>}
+            {data.action_output && <span style="color:var(--color-ink-subtle);">{data.action_output}</span>}
+            {data.decision_target && <span style="padding:1px 6px;border:1px solid var(--color-border-light);font-size:0.6875rem;">{data.decision_target}</span>}
+          </div>
+        )}
+
+        <div class="card-body">
+          {bodyHtml ? (
+            <div set:html={bodyHtml} />
+          ) : (
+            <div style="padding:2rem 0;">
+              <p style="font-size:0.9375rem;color:var(--color-ink-muted);margin-bottom:0.5rem;">Details coming soon.</p>
+              <p style="font-size:0.8125rem;color:var(--color-ink-subtle);">This {t.label} is being structured. <a href="/explore/" style="color:var(--color-seal);">Browse all paths →</a></p>
+            </div>
+          )}
+        </div>
+
+      </article>
+
+      {wikiLinks.length > 0 && (
+      <aside class="reading-sidebar">
+        <div class="sidebar-label" data-i18n="sidebar.related-wiki">相关卡片</div>
+        {wikiLinks.map((link: any) => (
+          <div class="sidebar-group" style="margin-bottom:0.5rem;">
+            <a href={link.url} class="sidebar-link"><span class="sym">◈</span>{link.name}</a>
+          </div>
+        ))}
+      </aside>
+      )}
+    </div>
+
+  </div>
+  </div>
+</BaseLayout>

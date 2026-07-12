@@ -1,0 +1,24 @@
+---
+export interface Props {
+  title: string;
+  titleZh?: string;
+  typeLabelZh: string;
+  symbol: string;
+  sources?: string[];
+  created?: string;
+  updated?: string;
+}
+
+const { title, titleZh, typeLabelZh, symbol, sources = [], created, updated } = Astro.props;
+---
+
+<header style="margin-bottom:2rem;padding-bottom:1.5rem;border-bottom:1px solid var(--color-border);">
+  <div class="card-type-badge" style="margin-bottom:0.75rem;">{symbol} {typeLabelZh}</div>
+  <h1 style="font-size:clamp(1.5rem,3vw,2.25rem);font-weight:700;line-height:1.15;letter-spacing:-0.02em;">{title}</h1>
+  {titleZh && <div style="margin-top:0.25rem;font-size:1.125rem;font-weight:400;color:var(--color-ink-muted);">{titleZh}</div>}
+  <div style="margin-top:0.75rem;display:flex;flex-wrap:wrap;gap:1rem;font-size:var(--text-caption);color:var(--color-ink-subtle);">
+    {sources.length > 0 && <span>{sources.join(" · ")}</span>}
+    {created && <span>Created {created}</span>}
+    {updated && updated !== created && <span>Updated {updated}</span>}
+  </div>
+</header>

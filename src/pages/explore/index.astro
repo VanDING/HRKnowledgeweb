@@ -1,0 +1,72 @@
+---
+import { getCollection } from "astro:content";
+import BaseLayout from "@layouts/BaseLayout.astro";
+import { VIEW_TYPES } from "@lib/domains";
+
+const allViews = await getCollection("views");
+
+const descriptions: Record<string, string> = {
+  path: "按路径系统学习一个领域——从基础到专精的进阶路线。",
+  decision: "面对 HR 关键抉择时的框架化分析——该选哪个？凭什么？",
+  topic: "跨领域的全景式主题分析——连接多个领域的深层议题。",
+  action: "可执行的步骤式操作指南——遇到问题，按此执行。",
+};
+
+const sections = VIEW_TYPES.map((v) => ({
+  ...v,
+  description: descriptions[v.type] || "",
+  items: allViews.filter((view) => view.data.view_type === v.type).sort((a, b) => (a.data.title || "").localeCompare(b.data.title || "")),
+})).filter(s => s.items.length > 0);
+---
+
+<BaseLayout title="Explore">
+  <div style="max-width:var(--max-width-content);margin:0 auto;padding:5rem var(--spacing-page-pad) 5rem;">
+
+    <header style="margin-bottom:3rem;border-bottom:1px solid var(--color-ink-faint);padding-bottom:2rem;">
+      <h1 style="font-size:clamp(2rem,4vw,3rem);font-weight:700;line-height:1.1;letter-spacing:-0.02em;color:var(--color-ink-deep);" data-i18n="explore.title">Paths &amp; Guides</h1>
+      <p style="margin-top:0.5rem;font-size:0.9375rem;color:var(--color-ink-muted);max-width:60ch;" data-i18n="explore.desc">学习路径、决策指南、专题分析与行动手册 — 四种方式进入知识系统。</p>
+    </header>
+
+    {sections.map((section) => (
+      <section style="margin-bottom:5rem;">
+        <div style="display:flex;align-items:baseline;gap:0.5rem;margin-bottom:1.25rem;">
+          <span style="font-size:1.25rem;color:var(--color-ink-faint);">{section.symbol}</span>
+          <h2 style="font-size:1.125rem;font-weight:600;letter-spacing:-0.01em;color:var(--color-ink-deep);margin:0;">{section.label}s</h2>
+          <span style="font-size:0.75rem;color:var(--color-ink-light);">({section.items.length})</span>
+        </div>
+        <p style="font-size:0.8125rem;color:var(--color-ink-muted);margin-bottom:1.5rem;max-width:60ch;" data-i18n={{"explore.desc-path": "explore.desc-path", "explore.desc-decision": "explore.desc-decision", "explore.desc-topic": "explore.desc-topic", "explore.desc-action": "explore.desc-action"}[section.type] || "explore.desc-path"}>{section.description}</p>
+
+        <div class="masonry">
+          {section.items.map((item) => {
+            const title = item.data.title || "";
+            const desc = item.data.description || "";
+            const snippet = desc.split(/[。\n]/)[0];
+            const meta: string[] = [];
+            if (item.data.path_level) meta.push(item.data.path_level);
+            if (item.data.path_estimated_time) meta.push(item.data.path_estimated_time);
+            if (item.data.decision_target) meta.push(item.data.decision_target);
+            if (item.data.action_duration) meta.push(item.data.action_duration);
+
+            const vSlug = ((item as any).slug || (item as any).id || "") as string;
+            return (
+              <a href={`/explore/${vSlug}/`} class="masonry-card">
+                <div class="mc-watermark">{section.symbol}</div>
+                <div class="mc-symbol">{section.symbol}</div>
+                <div class="mc-en">{title}</div>
+                {snippet && <div class="mc-desc">{snippet}</div>}
+                {meta.length > 0 && (
+                  <div class="mc-types">
+                    {meta.map((m) => (
+                      <span class="mc-type-tag">{m}</span>
+                    ))}
+                  </div>
+                )}
+              </a>
+            );
+          })}
+        </div>
+      </section>
+    ))}
+
+  </div>
+</BaseLayout>

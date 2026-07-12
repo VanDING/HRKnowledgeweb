@@ -1,0 +1,45 @@
+---
+import type { DomainMeta } from "@lib/domains";
+
+export interface TypeBadge {
+  symbol: string;
+  labelZh: string;
+  count: number;
+}
+
+export interface Props {
+  domain: DomainMeta;
+  typeBreakdown: TypeBadge[];
+  variant?: "standard" | "accent" | "tall" | "short";
+}
+
+const { domain, typeBreakdown, variant = "standard" } = Astro.props;
+const isAccent = variant === "accent";
+const isTall   = variant === "tall";
+const isShort  = variant === "short";
+
+const cardClass = [
+  "masonry-card",
+  isAccent && "masonry-card--accent",
+  isTall && "masonry-card--tall",
+  isShort && "masonry-card--short",
+].filter(Boolean).join(" ");
+---
+
+<a href={`/domains/${domain.slug}/`} class={cardClass}>
+  <div class="mc-watermark">◈</div>
+  <div class="mc-symbol">◈</div>
+  <div class="mc-en">{domain.en}</div>
+  <div class="mc-zh">{domain.zh}</div>
+  {!isShort && <div class="mc-desc">{domain.desc}</div>}
+  <div class="mc-types">
+    {typeBreakdown.map((tb) => (
+      <span class="mc-type-tag">{tb.symbol} {tb.labelZh} {tb.count}</span>
+    ))}
+  </div>
+  {isTall && (
+    <div class="mc-extra">
+      {typeBreakdown.reduce((s, t) => s + t.count, 0)} cards · {typeBreakdown.length} types · {typeBreakdown.map(tb => tb.labelZh).slice(0, 3).join(' / ')}
+    </div>
+  )}
+</a>

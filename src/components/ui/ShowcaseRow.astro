@@ -1,0 +1,56 @@
+---
+export interface Props {
+  href: string;
+  label: string;
+  subtitle?: string;
+  symbol?: string;
+  number?: number | string;
+  meta?: string[];
+  compact?: boolean;
+}
+
+const { href, label, subtitle, symbol = "◈", number, meta, compact = false } = Astro.props;
+---
+
+<a href={href} class:list={["showcase-row", compact && "showcase-row--compact"]}>
+  <span class="num">{symbol}</span>
+  <div>
+    <h3 class="row-label">{label}</h3>
+    {subtitle && <p class="row-subtitle">{subtitle}</p>}
+    {meta && meta.length > 0 && (
+      <div class="row-meta">
+        {meta.map((m) => <span>{m}</span>)}
+      </div>
+    )}
+  </div>
+  <span class="arrow">→</span>
+</a>
+
+<style>
+  .row-label {
+    font-size: 0.9375rem;
+    font-weight: 500;
+    letter-spacing: -0.01em;
+    color: var(--color-ink-deep);
+    line-height: 1.4;
+    margin: 0;
+  }
+  .row-subtitle {
+    font-size: 0.8125rem;
+    color: var(--color-ink-muted);
+    margin-top: 2px;
+    line-height: 1.5;
+    margin: 0.125rem 0 0 0;
+  }
+  .row-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-top: 4px;
+    font-size: 0.6875rem;
+    color: var(--color-ink-light);
+  }
+  .showcase-row--compact {
+    padding: 0.75rem 0;
+  }
+</style>

@@ -1,0 +1,145 @@
+---
+import { getCollection } from "astro:content";
+import BaseLayout from "@layouts/BaseLayout.astro";
+import StatsStrip from "@components/layout/StatsStrip.astro";
+import { DOMAINS, CARD_TYPES } from "@lib/domains";
+
+const allEntries = await getCollection("wiki");
+const allViews = await getCollection("views");
+const totalCards = allEntries.length;
+const totalDomains = DOMAINS.length;
+const totalCardTypes = CARD_TYPES.length;
+const totalViews = allViews.length;
+---
+
+<BaseLayout title="Human Resource Knowledge">
+  <!-- ════════════ HERO ════════════ -->
+  <section style="position:relative;min-height:85dvh;display:flex;flex-direction:column;justify-content:center;padding:6rem 0 3rem;overflow:hidden;">
+
+    <!-- Subtle background pattern: card type symbols, very faint -->
+    <div style="position:absolute;inset:0;user-select:none;pointer-events:none;display:flex;flex-direction:column;justify-content:center;gap:clamp(0.5rem,1.5vw,1.25rem);padding:2rem 0;opacity:0.035;">
+      <div style="display:flex;white-space:nowrap;gap:clamp(1rem,3vw,3rem);font-size:clamp(1.5rem,3vw,3rem);font-weight:800;color:var(--color-ink-deep);letter-spacing:0.04em;transform:translateX(-5%);">
+        <span>◈</span><span>◆</span><span>▶</span><span>◇</span><span>□</span><span>○</span><span>△</span>
+        <span>◈</span><span>◆</span><span>▶</span><span>◇</span><span>□</span><span>○</span><span>△</span>
+      </div>
+      <div style="display:flex;white-space:nowrap;gap:clamp(1rem,3vw,3rem);font-size:clamp(1.5rem,3vw,3rem);font-weight:800;color:var(--color-ink-deep);letter-spacing:0.04em;transform:translateX(-20%);">
+        <span>◆</span><span>▶</span><span>◇</span><span>□</span><span>○</span><span>△</span><span>◈</span>
+        <span>◆</span><span>▶</span><span>◇</span><span>□</span><span>○</span><span>△</span><span>◈</span>
+      </div>
+      <div style="display:flex;white-space:nowrap;gap:clamp(1rem,3vw,3rem);font-size:clamp(1.5rem,3vw,3rem);font-weight:800;color:var(--color-ink-deep);letter-spacing:0.04em;transform:translateX(-10%);">
+        <span>▶</span><span>◇</span><span>□</span><span>○</span><span>△</span><span>◈</span><span>◆</span>
+        <span>▶</span><span>◇</span><span>□</span><span>○</span><span>△</span><span>◈</span><span>◆</span>
+      </div>
+      <div style="display:flex;white-space:nowrap;gap:clamp(1rem,3vw,3rem);font-size:clamp(1.5rem,3vw,3rem);font-weight:800;color:var(--color-ink-deep);letter-spacing:0.04em;transform:translateX(-30%);">
+        <span>◇</span><span>□</span><span>○</span><span>△</span><span>◈</span><span>◆</span><span>▶</span>
+        <span>◇</span><span>□</span><span>○</span><span>△</span><span>◈</span><span>◆</span><span>▶</span>
+      </div>
+      <div style="display:flex;white-space:nowrap;gap:clamp(1rem,3vw,3rem);font-size:clamp(1.5rem,3vw,3rem);font-weight:800;color:var(--color-ink-deep);letter-spacing:0.04em;">
+        <span>□</span><span>○</span><span>△</span><span>◈</span><span>◆</span><span>▶</span><span>◇</span>
+        <span>□</span><span>○</span><span>△</span><span>◈</span><span>◆</span><span>▶</span><span>◇</span>
+      </div>
+      <div style="display:flex;white-space:nowrap;gap:clamp(1rem,3vw,3rem);font-size:clamp(1.5rem,3vw,3rem);font-weight:800;color:var(--color-ink-deep);letter-spacing:0.04em;transform:translateX(-15%);">
+        <span>△</span><span>◈</span><span>◆</span><span>▶</span><span>◇</span><span>□</span><span>○</span>
+        <span>△</span><span>◈</span><span>◆</span><span>▶</span><span>◇</span><span>□</span><span>○</span>
+      </div>
+    </div>
+
+    <!-- Main content -->
+    <div style="position:relative;z-index:10;max-width:var(--max-width-content);margin:0 auto;width:100%;padding:0 var(--spacing-page-pad);">
+
+      <!-- Title -->
+      <h1 style="font-size:clamp(2.5rem,10vw,5.5rem);font-weight:800;line-height:0.92;letter-spacing:-0.03em;color:var(--color-ink-deep);">HUMAN RESOURCE</h1>
+      <h1 style="font-size:clamp(3rem,6vw,4rem);font-weight:800;line-height:0.92;letter-spacing:-0.02em;color:var(--color-ink-deep);">KNOWLEDGE</h1>
+
+      <!-- Byline -->
+      <p style="margin-top:1.5rem;font-size:0.875rem;font-weight:400;color:var(--color-ink-subtle);letter-spacing:0.06em;text-transform:uppercase;">by VanDING</p>
+
+      <!-- Intro -->
+      <p style="margin-top:2rem;font-size:1.0625rem;line-height:1.7;color:var(--color-ink-muted);max-width:56ch;" data-i18n="home.hero-desc">
+        从管理原典与教材出发，提炼两千余张知识卡片，生长出的专业知识库。
+      </p>
+
+      <!-- Divider -->
+      <div style="width:2rem;height:1px;background:var(--color-ink-faint);margin:2.5rem 0;"></div>
+
+      <!-- Anchor Quote — the signature element -->
+      <blockquote style="margin:0;padding:0 0 0 1.5rem;border-left:2px solid var(--color-seal);background:none;max-width:56ch;font-style:normal;">
+        <p style="font-size:1.125rem;line-height:1.7;color:var(--color-ink-muted);margin-bottom:0;">
+          The ultimate question for HR is not &ldquo;Are we doing things right?&rdquo; but &ldquo;Are the things we do contributing to business goals?&rdquo;
+        </p>
+        <cite style="display:block;margin-top:0.75rem;font-size:0.875rem;font-style:normal;color:var(--color-ink-subtle);">Drucker, <em>The Practice of Management</em> (1954)</cite>
+      </blockquote>
+
+    </div>
+  </section>
+
+  <!-- ════════════ STATS STRIP ════════════ -->
+  <section style="max-width:var(--max-width-content);margin:0 auto 5rem;padding:0 var(--spacing-page-pad);">
+    <StatsStrip
+      items={[
+        { value: totalCards.toLocaleString(), label: "Cards", i18nKey: "stats.cards" },
+        { value: totalDomains, label: "Domains", i18nKey: "stats.domains" },
+        { value: totalCardTypes, label: "Card Types", i18nKey: "stats.card-types" },
+        { value: totalViews, label: "Works", i18nKey: "stats.works" },
+      ]}
+    />
+  </section>
+
+  <!-- ════════════ ENTRY PATHS ════════════ -->
+  <section style="max-width:var(--max-width-content);margin:0 auto 5rem;padding:0 var(--spacing-page-pad);">
+    <header style="margin-bottom:2rem;">
+      <p style="font-size:0.75rem;font-weight:600;color:var(--color-ink-light);text-transform:uppercase;letter-spacing:0.06em;margin-bottom:0.5rem;" data-i18n="home.ways-to-enter">Ways to Enter</p>
+      <h2 style="font-size:1.25rem;font-weight:600;letter-spacing:-0.02em;color:var(--color-ink-deep);" data-i18n="home.browse-knowledge">Browse the Knowledge</h2>
+    </header>
+
+    <div class="masonry">
+      <a href="/domains/" class="masonry-card">
+        <div class="mc-watermark">◈</div>
+        <div class="mc-symbol">◈</div>
+        <div class="mc-en">Domain</div>
+        <div class="mc-zh">按领域浏览</div>
+        <div class="mc-desc">22 个 HR 职能领域，每个领域涵盖多种卡片类型。从战略 HRM 到 CSR & ESG，系统化知识集群。</div>
+      </a>
+
+      <a href="/paths/" class="masonry-card">
+        <div class="mc-watermark">▶</div>
+        <div class="mc-symbol">▶</div>
+        <div class="mc-en">Learning Paths</div>
+        <div class="mc-zh">学习路径</div>
+        <div class="mc-desc">为不同角色设计的系统性学习路线。每条路径包含多个阶段，从入门到进阶，混合概念、框架、案例与操作手册。</div>
+      </a>
+
+      <a href="/topics/" class="masonry-card">
+        <div class="mc-watermark">◈</div>
+        <div class="mc-symbol">◈</div>
+        <div class="mc-en">Topics</div>
+        <div class="mc-zh">专题分析</div>
+        <div class="mc-desc">跨领域的全景式专题分析。每个专题连接多个领域的深层议题，提供系统性视角。</div>
+      </a>
+
+      <a href="/types/" class="masonry-card">
+        <div class="mc-watermark">◆</div>
+        <div class="mc-symbol">◆</div>
+        <div class="mc-en">Knowledge Types</div>
+        <div class="mc-zh">知识类型</div>
+        <div class="mc-desc">7 种卡片类型 + 决策指南 + 行动手册。概念、框架、操作手册、指标、模板、案例、证据 — 每种回答知识的不同面向。</div>
+      </a>
+
+      <a href="/graph/" class="masonry-card">
+        <div class="mc-watermark">◆</div>
+        <div class="mc-symbol">◆</div>
+        <div class="mc-en">Knowledge Graph</div>
+        <div class="mc-zh">知识图谱</div>
+        <div class="mc-desc">可视化探索 22 个领域之间的引用关系网络。节点大小为卡片数量，连线粗细为共享卡片数量。</div>
+      </a>
+    </div>
+  </section>
+
+  <!-- ════════════ FOOTER ════════════ -->
+  <footer style="max-width:var(--max-width-content);margin:0 auto;padding:2rem var(--spacing-page-pad) 3rem;border-top:1px solid var(--color-ink-faint);">
+    <div style="display:flex;justify-content:space-between;font-size:0.875rem;color:var(--color-ink-subtle);">
+      <span>Human Resource Knowledge Operating System</span>
+      <span>LLM Wiki + OKF</span>
+    </div>
+  </footer>
+</BaseLayout>
