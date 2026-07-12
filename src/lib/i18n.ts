@@ -117,6 +117,7 @@ export const DICT: Record<string, { zh: string; en: string }> = {
   // ── 404 ──
   "404.title": { zh: "未找到页面", en: "Page Not Found" },
   "404.desc":  { zh: "这个页面不存在，或对应卡片尚未从源材料中提取。", en: "This page does not exist, or the card hasn't been extracted yet." },
+  "404.back":  { zh: "返回", en: "Go Back" },
 
   // ── Search ──
   "search.placeholder": { zh: "搜索知识库...", en: "Search knowledge..." },

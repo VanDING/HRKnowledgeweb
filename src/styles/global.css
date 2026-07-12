@@ -138,7 +138,6 @@ blockquote {
   border-left: 2px solid var(--color-seal);
   font-style: italic;
   color: var(--color-ink-muted);
-  max-width: var(--measure-body);
   background: rgba(0, 0, 0, 0.015);
 }
 blockquote p { margin-bottom: 0.25rem; font-size: var(--text-body-sm); }
@@ -224,7 +223,6 @@ ol, ul {
   margin: 0.5rem 0 1rem;
   padding-left: 1.5rem;
   color: var(--color-ink-muted);
-  max-width: var(--measure-body);
 }
 li { margin-bottom: 0.25rem; }
 
