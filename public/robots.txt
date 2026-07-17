@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+# Crawl delay for polite crawling
+Crawl-Delay: 2
+
+# Sitemaps
+Sitemap: https://hrknowledge.dev/sitemap-index.xml

@@ -104,7 +104,27 @@ let bodyHtml = body
   : "";
 // Strip the first <h1> from rendered content (duplicates the page title)
 bodyHtml = bodyHtml.replace(/<h1>.*?<\/h1>\s*/i, "");
+
+// Schema.org JSON-LD
+const typeLabel = cardTypeLabel(data.type as string);
+const schemaJson = JSON.stringify({
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": title,
+  "description": data.description || "",
+  ...(created ? { "dateCreated": created } : {}),
+  ...(updated ? { "dateModified": updated } : {}),
+  ...(domains.length > 0 ? { "about": { "@type": "Thing", "name": domains[0] } } : {}),
+  "inLanguage": data.aliases && Array.isArray(data.aliases) && data.aliases.some((a: string) => /[\u4e00-\u9fff]/.test(a)) ? "zh" : "en",
+  "keywords": [...domains, ...(data.tags ? (Array.isArray(data.tags) ? data.tags : [data.tags]) : [])].join(","),
+  "isPartOf": {
+    "@type": "CollectionPage",
+    "name": "Human Resource Knowledge"
+  }
+});
 ---
+
+<script is:inline type="application/ld+json" set:html={schemaJson} />
 
 <WikiLayout
   title={title}
