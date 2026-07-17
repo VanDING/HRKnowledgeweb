@@ -31,10 +31,14 @@ const typeDescriptions: Record<string, string> = {
   <div style="max-width:var(--max-width-content);margin:0 auto;padding:5rem var(--spacing-page-pad) 7.5rem;">
 
     <header style="margin-bottom:3rem;border-bottom:1px solid var(--color-ink-faint);padding-bottom:2rem;">
-      <h1 style="font-size:clamp(2rem,4vw,3rem);font-weight:700;line-height:1.1;letter-spacing:-0.02em;" data-i18n="types.title">Knowledge Types</h1>
+      <div style="display:flex;align-items:center;gap:0.75rem;margin-bottom:0.5rem;">
+        <span style="font-size:1.25rem;color:var(--color-ink-faint);">◆</span>
+        <h1 style="font-size:clamp(2rem,4vw,3rem);font-weight:700;line-height:1.1;letter-spacing:-0.02em;color:var(--color-ink-deep);margin:0;" data-i18n="types.title">Knowledge Types</h1>
+      </div>
       <p style="margin-top:0.75rem;font-size:1rem;color:var(--color-ink-muted);max-width:60ch;">
         {totalCards} <span data-i18n="stats.cards">Cards</span> · 7 <span data-i18n="stats.card-types">Card Types</span>
       </p>
+      <p style="margin-top:0.5rem;font-size:0.9375rem;color:var(--color-ink-light);"><strong style="color:var(--color-ink-muted);">{totalCards}</strong> <span data-i18n="stats.cards">Cards</span> · <strong style="color:var(--color-ink-muted);">7</strong> <span data-i18n="stats.card-types">Card Types</span></p>
     </header>
 
     <section style="margin-bottom:4rem;">

@@ -23,8 +23,8 @@ export const DICT: Record<string, { zh: string; en: string }> = {
   "nav.learning":  { zh: "学习路径", en: "Learning" },
   "nav.topics":    { zh: "专题",     en: "Topics" },
   "nav.types":     { zh: "类型",     en: "Types" },
-  "nav.graph":     { zh: "图谱",     en: "Graph" },
   "nav.search":    { zh: "搜索",     en: "Search" },
+  "nav.blog":      { zh: "博客",     en: "Blog" },
   "nav.lang":      { zh: "EN",       en: "中" },   // toggle label (switches to opposite)
 
   // ── Breadcrumbs ──
@@ -53,7 +53,10 @@ export const DICT: Record<string, { zh: string; en: string }> = {
 
   // ── Domain Page ──
   "domain.page-title":  { zh: "知识领域",     en: "Domains of Knowledge" },
-  "domain.cards-total": { zh: "张卡片以不同类型分布其中。", en: "cards distributed across card types." },
+  "domain.desc": {
+    zh: "按人力资源职能组织的知识领域，知识卡片以不同类型分布其中。",
+    en: "Domains of knowledge organized by HR function, with cards distributed across card types.",
+  },
 
   // ── Explore Page ──
   "explore.title": { zh: "路径与指南", en: "Paths & Guides" },
@@ -91,6 +94,13 @@ export const DICT: Record<string, { zh: string; en: string }> = {
     zh: "为不同角色设计的系统性学习路线。每条路径包含多个阶段，从入门到进阶，混合概念、框架、操作手册与案例。",
     en: "Systematic learning routes designed for different roles. Each path progresses from beginner to advanced.",
   },
+
+  // ── Blog Page ──
+  "blog.title": { zh: "博客", en: "Blog" },
+  "blog.desc":  { zh: "个人文章与见解 — VanDING 的博客", en: "Personal articles & insights — VanDING's Blog" },
+  "stats.posts": { zh: "篇", en: "posts" },
+  "blog.back":     { zh: "← 返回博客", en: "← Back to Blog" },
+  "blog.empty":    { zh: "内容为空",  en: "No content" },
 
   // ── Types Page ──
   "types.title":           { zh: "知识类型",     en: "Knowledge Types" },
@@ -148,16 +158,6 @@ export const DICT: Record<string, { zh: string; en: string }> = {
   "insights.title":   { zh: "洞见",    en: "Insights" },
   "insights.view-all":{ zh: "查看全部证据 →", en: "View all evidence →" },
 
-  // ── Graph ──
-  "graph.title": { zh: "知识图谱",     en: "Knowledge Graph" },
-  "graph.desc":  {
-    zh: "可视化探索 22 个领域之间的引用关系网络。",
-    en: "Explore the citation network across 22 domains visualized.",
-  },
-  "graph.node-size": { zh: "节点大小 = 卡片数量", en: "Node size = card count" },
-  "graph.line-weight": { zh: "线条粗细 = 共享卡片数", en: "Line weight = shared cards" },
-  "graph.domains": { zh: "个领域", en: "domains" },
-  "graph.connections": { zh: "条连接", en: "connections" },
 };
 
 // ── Lookup ──

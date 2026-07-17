@@ -61,4 +61,17 @@ const views = defineCollection({
   schema: viewEntrySchema,
 });
 
-export const collections = { wiki, views };
+const blogEntrySchema = z.object({
+  title: z.string(),
+  date: z.date(),
+  description: z.string().optional(),
+  tags: z.array(z.string()).optional(),
+  draft: z.boolean().optional(),
+});
+
+const blog = defineCollection({
+  loader: glob({ pattern: "**/[^_]*.md", base: "./src/content/blog" }),
+  schema: blogEntrySchema,
+});
+
+export const collections = { wiki, views, blog };

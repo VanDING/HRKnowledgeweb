@@ -1,0 +1,66 @@
+---
+import { getCollection } from "astro:content";
+import BaseLayout from "@layouts/BaseLayout.astro";
+
+const allPosts = await getCollection("blog");
+const posts = allPosts
+  .filter((p) => !p.data.draft)
+  .sort((a, b) => new Date(b.data.date).getTime() - new Date(a.data.date).getTime());
+---
+
+<BaseLayout title="Blog">
+  <div style="max-width:var(--max-width-content);margin:0 auto;padding:5rem var(--spacing-page-pad) 7.5rem;">
+
+    <header style="margin-bottom:3rem;border-bottom:1px solid var(--color-ink-faint);padding-bottom:2rem;">
+      <h1 style="font-size:clamp(2rem,4vw,3rem);font-weight:700;line-height:1.1;letter-spacing:-0.02em;color:var(--color-ink-deep);margin:0;" data-i18n="blog.title">Blog</h1>
+      <p style="margin-top:0.5rem;font-size:0.9375rem;color:var(--color-ink-muted);max-width:60ch;" data-i18n="blog.desc">
+        Personal articles &amp; insights — VanDING's Blog
+      </p>
+      <p style="margin-top:0.5rem;font-size:0.9375rem;color:var(--color-ink-light);">
+        <strong style="color:var(--color-ink-muted);">{posts.length}</strong> <span data-i18n="stats.posts">posts</span>
+      </p>
+    </header>
+
+    {posts.length > 0 ? (
+      <div>
+        {posts.map((post) => {
+          const slug = ((post as any).slug || (post as any).id || "") as string;
+          const title = post.data.title || "";
+          const desc = post.data.description || "";
+          const date = new Date(post.data.date);
+          const dateStr = `${date.getFullYear()}/${String(date.getMonth() + 1).padStart(2, "0")}/${String(date.getDate()).padStart(2, "0")}`;
+          const tags: string[] = post.data.tags || [];
+
+          return (
+            <a href={`/blog/${slug}/`}
+               style="display:block;padding:1.75rem 0;border-bottom:1px solid var(--color-border-light);text-decoration:none;color:inherit;transition:background 0.15s;"
+               onmouseover="this.style.background='rgba(0,0,0,0.01)'"
+               onmouseout="this.style.background='transparent'">
+              <div style="display:flex;align-items:baseline;gap:1rem;margin-bottom:0.375rem;">
+                <h2 style="font-size:1.125rem;font-weight:600;letter-spacing:-0.01em;color:var(--color-ink-deep);margin:0;line-height:1.3;">{title}</h2>
+                <span style="font-size:0.75rem;color:var(--color-ink-faint);white-space:nowrap;">{dateStr}</span>
+              </div>
+              {desc && (
+                <p style="margin:0.25rem 0 0;font-size:0.875rem;color:var(--color-ink-muted);line-height:1.6;max-width:60ch;">
+                  {desc}
+                </p>
+              )}
+              {tags.length > 0 && (
+                <div style="display:flex;flex-wrap:wrap;gap:0.375rem;margin-top:0.625rem;">
+                  {tags.map((tag) => (
+                    <span style="font-size:0.6875rem;padding:2px 8px;border:1px solid var(--color-border-light);color:var(--color-ink-subtle);">{tag}</span>
+                  ))}
+                </div>
+              )}
+            </a>
+          );
+        })}
+      </div>
+    ) : (
+      <div style="padding:3rem 0;text-align:center;">
+        <p style="font-size:1rem;color:var(--color-ink-muted);">暂无文章</p>
+      </div>
+    )}
+
+  </div>
+</BaseLayout>

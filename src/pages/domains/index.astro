@@ -28,10 +28,14 @@ const maxTypeCount = Math.max(...sorted.flatMap(d => d.typeBreakdown.map(tb => t
   <div style="max-width:var(--max-width-content);margin:0 auto;padding:5rem var(--spacing-page-pad) 5rem;">
 
     <header style="margin-bottom:3rem;border-bottom:1px solid var(--color-ink-faint);padding-bottom:2rem;">
-      <h1 style="font-size:clamp(2rem,4vw,3rem);font-weight:700;line-height:1.1;letter-spacing:-0.02em;" data-i18n="domain.page-title">Domains of Knowledge</h1>
-      <p style="margin-top:0.75rem;font-size:1rem;color:var(--color-ink-muted);max-width:60ch;">
-        按人力资源职能组织的{domainCount}<span data-i18n="stats.domains">个领域</span>，{totalCards}<span data-i18n="domain.cards-total">张卡片以不同类型分布其中。</span>
+      <div style="display:flex;align-items:center;gap:0.75rem;margin-bottom:0.5rem;">
+        <span style="font-size:1.25rem;color:var(--color-ink-faint);">◉</span>
+        <h1 style="font-size:clamp(2rem,4vw,3rem);font-weight:700;line-height:1.1;letter-spacing:-0.02em;color:var(--color-ink-deep);margin:0;" data-i18n="domain.page-title">Domains of Knowledge</h1>
+      </div>
+      <p style="margin-top:0.75rem;font-size:1rem;color:var(--color-ink-muted);max-width:60ch;" data-i18n="domain.desc">
+        Domains of knowledge organized by HR function, with cards distributed across card types.
       </p>
+      <p style="margin-top:0.5rem;font-size:0.9375rem;color:var(--color-ink-light);"><strong style="color:var(--color-ink-muted);">{totalCards}</strong> <span data-i18n="stats.cards">Cards</span> · <strong style="color:var(--color-ink-muted);">{domainCount}</strong> <span data-i18n="stats.domains">Domains</span></p>
     </header>
 
     <StatsStrip

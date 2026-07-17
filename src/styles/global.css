@@ -342,6 +342,52 @@ hr {
   display: block;
 }
 
+/* ── GitHub Link Button ── */
+.github-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  margin-left: 8px;
+  background: none;
+  border: 1px solid var(--color-border-light);
+  color: var(--color-ink-muted);
+  text-decoration: none;
+  transition: color 0.15s, border-color 0.15s;
+}
+.github-link:hover {
+  color: var(--color-ink);
+  border-color: var(--color-ink-faint);
+}
+.github-link svg {
+  display: block;
+}
+
+/* ── Search Link Button ── */
+.search-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  margin-left: 8px;
+  background: none;
+  border: 1px solid var(--color-border-light);
+  color: var(--color-ink-muted);
+  text-decoration: none;
+  transition: color 0.15s, border-color 0.15s;
+}
+.search-link:hover {
+  color: var(--color-ink);
+  border-color: var(--color-ink-faint);
+}
+.search-link svg {
+  display: block;
+}
+
 @media (max-width: 768px) {
   .nav-bar {
     height: 56px;
@@ -354,6 +400,16 @@ hr {
     font-size: 0.875rem;
   }
   .theme-toggle {
+    width: 28px;
+    height: 28px;
+    margin-left: 4px;
+  }
+  .github-link {
+    width: 28px;
+    height: 28px;
+    margin-left: 4px;
+  }
+  .search-link {
     width: 28px;
     height: 28px;
     margin-left: 4px;
@@ -998,6 +1054,18 @@ hr {
   border-color: var(--color-border);
 }
 .dark-theme .theme-toggle:hover {
+  border-color: var(--color-ink-subtle);
+}
+.dark-theme .github-link {
+  border-color: var(--color-border);
+}
+.dark-theme .github-link:hover {
+  border-color: var(--color-ink-subtle);
+}
+.dark-theme .search-link {
+  border-color: var(--color-border);
+}
+.dark-theme .search-link:hover {
   border-color: var(--color-ink-subtle);
 }
 
