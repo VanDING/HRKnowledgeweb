@@ -57,6 +57,7 @@ const wikiLinks = wikiRelated
   .map((s: string) => {
     // Strip [[...]] and extract label if present
     let clean = s.replace(/^\[\[|\]\]$/g, "");
+    clean = clean.replace(/\\\|/g, "|"); // Normalize escaped pipe as alias separator
     let label = "";
     const pipeIdx = clean.lastIndexOf("|");
     if (pipeIdx > -1) { label = clean.slice(pipeIdx + 1).trim(); clean = clean.slice(0, pipeIdx); }
@@ -67,7 +68,7 @@ const wikiLinks = wikiRelated
     const slug = parts.slice(1).join("/") || parts[0];
     const dirMap: Record<string, string> = {
       concepts: "concepts", frameworks: "frameworks", playbooks: "playbooks",
-      metrics: "metrics", templates: "templates", cases: "cases", evidence: "evidence",
+      metrics: "metrics", templates: "templates", cases: "cases", evidence: "evidence", references: "references",
     };
     const dir = dirMap[type] || "concepts";
     const name = label || slug.replace(/-/g, " ").replace(/\b\w/g, (c: string) => c.toUpperCase());

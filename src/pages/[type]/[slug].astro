@@ -65,6 +65,7 @@ const fieldToLabel: Record<string, { label: string; symbol: string; dir: string 
   related_templates:  { label: "□ 模板",   symbol: CARD_TYPE_MAP.template.symbol, dir: CARD_TYPE_MAP.template.dir },
   related_cases:       { label: "○ 案例",   symbol: CARD_TYPE_MAP.case.symbol, dir: CARD_TYPE_MAP.case.dir },
   related_evidence:    { label: "△ 证据",   symbol: CARD_TYPE_MAP.evidence.symbol, dir: CARD_TYPE_MAP.evidence.dir },
+  related_references:  { label: "✺ 参考实现", symbol: CARD_TYPE_MAP.reference.symbol, dir: CARD_TYPE_MAP.reference.dir },
 };
 
 interface SidebarGroup { label: string; symbol: string; dir: string; items: { name: string; url: string }[]; }
@@ -79,6 +80,7 @@ for (const [field, info] of Object.entries(fieldToLabel)) {
     .map((s: string) => {
       // Strip [[wiki/...|Label]] or plain wiki/... format
       let clean = s.replace(/^\[\[|\]\]$/g, ""); // Strip outer brackets
+      clean = clean.replace(/\\\|/g, "|"); // Normalize escaped pipe used as alias separator
       // Extract label if |Label suffix exists
       let label = "";
       const pipeIdx = clean.lastIndexOf("|");
@@ -157,6 +159,7 @@ const schemaJson = JSON.stringify({
         related_templates: 'cardtype.template',
         related_cases: 'cardtype.case',
         related_evidence: 'cardtype.evidence',
+        related_references: 'cardtype.reference',
       };
       // Find the field key from the label text (match by dir)
       const fieldEntry = Object.entries(fieldToLabel).find(([,v]) => v.dir === group.dir);

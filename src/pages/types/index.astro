@@ -24,6 +24,7 @@ const typeDescriptions: Record<string, string> = {
   template: "可直接使用的模板和工具。回答「用什么」——即拿即用的实践工具。",
   case: "真实企业案例。回答「谁做过」——理论与实践的结合验证。",
   evidence: "学术研究和实证发现。回答「有什么依据」——知识体系的科学基础。",
+  reference: "参考实现与架构规范。回答「如何构建」——从理论到可运行系统的工程实现。",
 };
 ---
 
@@ -36,9 +37,9 @@ const typeDescriptions: Record<string, string> = {
         <h1 style="font-size:clamp(2rem,4vw,3rem);font-weight:700;line-height:1.1;letter-spacing:-0.02em;color:var(--color-ink-deep);margin:0;" data-i18n="types.title">Knowledge Types</h1>
       </div>
       <p style="margin-top:0.75rem;font-size:1rem;color:var(--color-ink-muted);max-width:60ch;">
-        {totalCards} <span data-i18n="stats.cards">Cards</span> · 7 <span data-i18n="stats.card-types">Card Types</span>
+        {totalCards} <span data-i18n="stats.cards">Cards</span> · {CARD_TYPES.length} <span data-i18n="stats.card-types">Card Types</span>
       </p>
-      <p style="margin-top:0.5rem;font-size:0.9375rem;color:var(--color-ink-light);"><strong style="color:var(--color-ink-muted);">{totalCards}</strong> <span data-i18n="stats.cards">Cards</span> · <strong style="color:var(--color-ink-muted);">7</strong> <span data-i18n="stats.card-types">Card Types</span></p>
+      <p style="margin-top:0.5rem;font-size:0.9375rem;color:var(--color-ink-light);"><strong style="color:var(--color-ink-muted);">{totalCards}</strong> <span data-i18n="stats.cards">Cards</span> · <strong style="color:var(--color-ink-muted);">{CARD_TYPES.length}</strong> <span data-i18n="stats.card-types">Card Types</span></p>
     </header>
 
     <section style="margin-bottom:4rem;">

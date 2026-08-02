@@ -108,7 +108,9 @@ export interface ResolvedWikilink {
  * Returns structured data with resolved URLs.
  */
 export function parseWikilink(raw: string): ResolvedWikilink | null {
-  const match = raw.match(/^\[\[(.+?)(?:\|(.+?))?\]\]$/);
+  // Normalize escaped pipe (\|) used as alias separator in some Obsidian exports
+  const normalized = raw.replace(/\\\|/g, "|");
+  const match = normalized.match(/^\[\[(.+?)(?:\|(.+?))?\]\]$/);
   if (!match) return null;
 
   const [, path, label] = match;
@@ -131,6 +133,7 @@ export function parseWikilink(raw: string): ResolvedWikilink | null {
         "templates",
         "cases",
         "evidence",
+        "references",
       ].includes(cardType)
     ) {
       type = cardType.replace(/s$/, "") as CardType; // "concepts" → "concept"
@@ -143,7 +146,7 @@ export function parseWikilink(raw: string): ResolvedWikilink | null {
   if (parts[0] === "views") {
     type = "view";
     slug = parts.slice(1).join("/");
-    url = `/${slug}`;
+    url = `/explore/${slug}`;
   }
 
   // raw/ files (external references)
@@ -171,14 +174,22 @@ export function parseWikilink(raw: string): ResolvedWikilink | null {
  */
 export function transformWikilinks(markdown: string): string {
   return markdown.replace(
-    /\[\[([^\]]+?)(?:\|([^\]]+?))?\]\]/g,
+    /\[\[([^\]]+?)(?:\\\|([^\]]+?))?\]\]/g,
     (_, path: string, label: string | undefined) => {
+      // Handle escaped pipe (\|) as alias separator
+      const normalizedPath = path.replace(/\\\|/g, "|");
+      let finalLabel = label;
+      const pipeIdx = normalizedPath.lastIndexOf("|");
+      if (pipeIdx > -1) {
+        finalLabel = normalizedPath.slice(pipeIdx + 1);
+        path = normalizedPath.slice(0, pipeIdx);
+      }
       // Strip .md and any #anchor suffix
       const cleanPath = path.replace(/\.md(#.*)?$/, "$1").replace(/#.*$/, "");
       const anchor = path.match(/#(.+)$/)?.[1] || "";
       const parts = cleanPath.split("/");
       let url = "#";
-      const displayLabel = label || parts[parts.length - 1];
+      const displayLabel = finalLabel || parts[parts.length - 1];
 
       if (parts[0] === "wiki" && parts.length >= 3) {
         const cardType = parts[1];
@@ -187,7 +198,7 @@ export function transformWikilinks(markdown: string): string {
         const cleanSlug = slug.replace(/\.md$/, "");
         url = `/${cardType}/${cleanSlug}/${anchor ? `#${anchor}` : ""}`;
       } else if (parts[0] === "views") {
-        url = `/${parts.slice(1).join("/").replace(/\.md$/, "")}${anchor ? `#${anchor}` : ""}`;
+        url = `/explore/${parts.slice(1).join("/").replace(/\.md$/, "")}${anchor ? `#${anchor}` : ""}`;
       }
 
       return `<a href="${url}" class="wikilink">${displayLabel}</a>`;
@@ -218,6 +229,7 @@ export function cardTypeLabel(dirName: string): string {
     templates: "模板",
     cases: "案例",
     evidence: "证据",
+    references: "参考实现",
   };
   return map[dirName] || dirName;
 }

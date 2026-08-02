@@ -71,6 +71,7 @@ export const TYPE_TO_DIR: Record<string, string> = {
   template: "templates",
   case: "cases",
   evidence: "evidence",
+  reference: "references",
 };
 
 export const DIR_TO_TYPE: Record<string, string> = {
@@ -81,6 +82,7 @@ export const DIR_TO_TYPE: Record<string, string> = {
   templates: "template",
   cases: "case",
   evidence: "evidence",
+  references: "reference",
 };
 
 export const CARD_TYPES: CardTypeInfo[] = [
@@ -91,6 +93,7 @@ export const CARD_TYPES: CardTypeInfo[] = [
   { type: "template",  dir: "templates",  label: "Template",  labelZh: "模板",     symbol: "□" },
   { type: "case",      dir: "cases",      label: "Case",      labelZh: "案例",     symbol: "○" },
   { type: "evidence",  dir: "evidence",   label: "Evidence",  labelZh: "证据",     symbol: "△" },
+  { type: "reference", dir: "references", label: "Reference", labelZh: "参考实现", symbol: "✺" },
 ];
 
 export const CARD_TYPE_MAP: Record<string, CardTypeInfo> = Object.fromEntries(
