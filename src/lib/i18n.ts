@@ -25,6 +25,7 @@ export const DICT: Record<string, { zh: string; en: string }> = {
   "nav.types":     { zh: "类型",     en: "Types" },
   "nav.search":    { zh: "搜索",     en: "Search" },
   "nav.blog":      { zh: "博客",     en: "Blog" },
+  "nav.sources":   { zh: "资料库",   en: "Sources" },
   "nav.lang":      { zh: "EN",       en: "中" },   // toggle label (switches to opposite)
 
   // ── Breadcrumbs ──
@@ -157,6 +158,106 @@ export const DICT: Record<string, { zh: string; en: string }> = {
   "insights.label":   { zh: "研究",    en: "Research" },
   "insights.title":   { zh: "洞见",    en: "Insights" },
   "insights.view-all":{ zh: "查看全部证据 →", en: "View all evidence →" },
+
+  // ── Sources Page ──
+  "sources.hero-desc": {
+    zh: "支撑整个知识库的原始资料总清单——书籍、法规、报告、研究与工具。",
+    en: "The complete inventory of source materials behind this knowledge base — books, legal texts, reports, studies, and tools.",
+  },
+  "sources.stat-books":   { zh: "部书籍",           en: "Books" },
+  "sources.stat-legal":   { zh: "部法规",           en: "Legal" },
+  "sources.stat-reports": { zh: "份报告",           en: "Reports" },
+  "sources.stat-tools":   { zh: "工具与理论",       en: "Tools & Theories" },
+  "sources.ack-title":    { zh: "Acknowledgments — 致谢", en: "Acknowledgments" },
+  "sources.ack-desc": {
+    zh: "这个知识库建立在前人的研究与创作之上，向以下机构与个人致以诚挚的感谢：",
+    en: "This knowledge base stands on the research and work of many others. We thank the following institutions and individuals:",
+  },
+  "sources.ack-copyright": {
+    zh: "所有原始资料仅用于学习与研究，版权归原作者与机构所有。",
+    en: "All source materials are used for learning and research only; copyrights belong to the original authors and institutions.",
+  },
+  "sources.ack.0": {
+    zh: "剑桥大学制造研究院（Cambridge Institute for Manufacturing, IfM）—— 66 个管理工具方法论",
+    en: "Cambridge Institute for Manufacturing (IfM) — 66 management tool methodologies",
+  },
+  "sources.ack.1": {
+    zh: "learning-theories.com —— 113 个学习理论条目",
+    en: "learning-theories.com — 113 learning theory entries",
+  },
+  "sources.ack.2": {
+    zh: "世界经济论坛 WEF、麦肯锡、德勤、高德纳、盖洛普等研究机构 —— 公开行业研究报告",
+    en: "WEF, McKinsey, Deloitte, Gartner, Gallup and other research institutions — public industry reports",
+  },
+  "sources.ack.3": {
+    zh: "全国人大、国务院、人力资源和社会保障部、最高人民法院 —— 法律法规与指导案例（官方发布）",
+    en: "NPC, State Council, MOHRSS and SPC — statutes, regulations and guiding cases (official releases)",
+  },
+  "sources.ack.4": {
+    zh: "各学术期刊与作者 —— 元分析与实证研究（JAP、Personnel Psychology、AMJ、Psychological Bulletin 等）",
+    en: "Academic journals and authors — meta-analyses and empirical studies (JAP, Personnel Psychology, AMJ, Psychological Bulletin, etc.)",
+  },
+  "sources.books-title": { zh: "Books — 书籍", en: "Books" },
+  "sources.books-desc": {
+    zh: "经典教材、学术专著与组织实践——含 1911 年至今的管理原典，按出版年份排序。",
+    en: "Textbooks, scholarly monographs, and organizational practice — including management classics from 1911 to today, sorted by year.",
+  },
+  "sources.col-title":    { zh: "书名",   en: "Title" },
+  "sources.col-author":   { zh: "作者",   en: "Author(s)" },
+  "sources.col-year":     { zh: "年份",   en: "Year" },
+  "sources.col-publisher":{ zh: "出版社", en: "Publisher" },
+  "sources.legal-title":  { zh: "Legal — 法律法规", en: "Legal" },
+  "sources.legal-desc": {
+    zh: "法律法规均来自中国官方发布（全国人大/国务院/人社部/最高法的官方网页与数据库），非商业出版物。",
+    en: "All legal texts come from official Chinese government releases (NPC, State Council, MOHRSS, SPC websites and databases), not commercial publications.",
+  },
+  "sources.legal-statutes":   { zh: "法律 (Statutes)",   en: "Statutes" },
+  "sources.legal-regulations":{ zh: "行政法规 (Regulations)", en: "Regulations" },
+  "sources.legal-rules":      { zh: "部门规章 (Rules)", en: "Rules" },
+  "sources.legal-judicial":   { zh: "司法解释 (Judicial)", en: "Judicial Interpretations" },
+  "sources.legal-cases-label": { zh: "案例库：", en: "Case library: " },
+  "sources.legal-cases-unit":  { zh: "例",     en: "cases" },
+  "sources.legal-cases-detail": {
+    zh: "——最高人民法院指导性案例及典型劳动争议案例，来源：中国裁判文书网/国家案例库",
+    en: "— SPC guiding cases and typical labor dispute cases, sourced from China Judgments Online / national case databases.",
+  },
+  "sources.reports-title": { zh: "Reports — 研究报告", en: "Reports" },
+  "sources.reports-desc": {
+    zh: "国际知名咨询与研究机构的公开行业报告。",
+    en: "Public industry reports from leading consulting and research institutions.",
+  },
+  "sources.col-org":    { zh: "机构", en: "Institution" },
+  "sources.col-report": { zh: "报告", en: "Report(s)" },
+  "sources.studies-title": { zh: "Studies — 实证研究", en: "Studies" },
+  "sources.studies-desc": {
+    zh: "发表于主流学术期刊的元分析与实证研究（JAP / AMJ / Psychological Bulletin 等）。",
+    en: "Meta-analyses and empirical studies published in leading academic journals (JAP / AMJ / Psychological Bulletin, etc.).",
+  },
+  "sources.col-theme":  { zh: "主题", en: "Theme" },
+  "sources.col-studies":{ zh: "研究", en: "Studies" },
+  "sources.study.0":  { zh: "选拔与配置", en: "Selection & Staffing" },
+  "sources.study.1":  { zh: "绩效与激励", en: "Performance & Motivation" },
+  "sources.study.2":  { zh: "培训与发展", en: "Training & Development" },
+  "sources.study.3":  { zh: "敬业与态度", en: "Engagement & Attitudes" },
+  "sources.study.4":  { zh: "领导力",   en: "Leadership" },
+  "sources.study.5":  { zh: "团队",     en: "Teams" },
+  "sources.study.6":  { zh: "文化与变革", en: "Culture & Change" },
+  "sources.study.7":  { zh: "公正与信任", en: "Justice & Trust" },
+  "sources.study.8":  { zh: "多样性",   en: "Diversity" },
+  "sources.study.9":  { zh: "离职与健康", en: "Turnover & Wellbeing" },
+  "sources.tools-title":{ zh: "Tools & Theories — 工具与理论", en: "Tools & Theories" },
+  "sources.tools-desc": { zh: "方法论工具箱与学习科学资源。", en: "A methodology toolbox and learning-science resources." },
+  "sources.tools-source":{ zh: "来源：", en: "Source: " },
+  "sources.tools-unit": { zh: "个管理工具", en: "management tools" },
+  "sources.tools-items": {
+    zh: "Balanced Scorecard、Benchmarking、Brainstorming、AHP、Affinity Charting、2x2 Matrix 等",
+    en: "Balanced Scorecard, Benchmarking, Brainstorming, AHP, Affinity Charting, 2x2 Matrix, and more",
+  },
+  "sources.learning-unit": { zh: "个学习理论", en: "learning theories" },
+  "sources.learning-items": {
+    zh: "ADDIE、ARCS、Andragogy、Achievement Goal Theory、360-Degree Feedback 等",
+    en: "ADDIE, ARCS, Andragogy, Achievement Goal Theory, 360-Degree Feedback, and more",
+  },
 
 };
 

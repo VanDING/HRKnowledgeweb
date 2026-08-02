@@ -1,0 +1,157 @@
+---
+import BaseLayout from "@layouts/BaseLayout.astro";
+import sources from "@/data/sources.json";
+import { t } from "@lib/i18n";
+
+const totalBooks = sources.books.length;
+const totalLaw = sources.law.statutes.length + sources.law.regulations.length + sources.law.rules.length + sources.law.judicial.length;
+const totalReports = sources.reports.length;
+const totalTools = sources.tools.count + sources.learning.count;
+---
+
+<BaseLayout title="Sources">
+  <div style="max-width:var(--max-width-content);margin:0 auto;padding:5rem var(--spacing-page-pad) 7.5rem;">
+
+    <header style="margin-bottom:3rem;border-bottom:1px solid var(--color-ink-faint);padding-bottom:2rem;">
+      <h1 style="font-size:clamp(2rem,4vw,3rem);font-weight:700;line-height:1.1;letter-spacing:-0.02em;color:var(--color-ink-deep);margin:0;">Sources</h1>
+      <p style="margin-top:0.75rem;font-size:1rem;color:var(--color-ink-muted);max-width:62ch;" data-i18n="sources.hero-desc">
+        {t("sources.hero-desc", "en")}
+      </p>
+      <p style="margin-top:0.5rem;font-size:0.9375rem;color:var(--color-ink-light);">
+        <strong style="color:var(--color-ink-muted);">{totalBooks}</strong> <span data-i18n="sources.stat-books">{t("sources.stat-books", "en")}</span>
+        · <strong style="color:var(--color-ink-muted);">{totalLaw}</strong> <span data-i18n="sources.stat-legal">{t("sources.stat-legal", "en")}</span>
+        · <strong style="color:var(--color-ink-muted);">{totalReports}</strong> <span data-i18n="sources.stat-reports">{t("sources.stat-reports", "en")}</span>
+        · <strong style="color:var(--color-ink-muted);">{totalTools}</strong> <span data-i18n="sources.stat-tools">{t("sources.stat-tools", "en")}</span>
+      </p>
+    </header>
+
+    <!-- 致谢（置顶） -->
+    <section style="margin-bottom:4rem;border:1px solid var(--color-ink-faint);border-radius:1rem;padding:1.75rem 2rem;background:linear-gradient(135deg,rgba(120,150,255,0.04),transparent);">
+      <h2 style="font-size:1rem;font-weight:700;letter-spacing:-0.01em;color:var(--color-ink-deep);margin-bottom:0.875rem;" data-i18n="sources.ack-title">{t("sources.ack-title", "en")}</h2>
+      <p style="font-size:0.875rem;color:var(--color-ink-muted);margin-bottom:1rem;" data-i18n="sources.ack-desc">{t("sources.ack-desc", "en")}</p>
+      <ul style="margin:0;padding:0;list-style:none;font-size:0.875rem;color:var(--color-ink-muted);line-height:2;">
+        {[0,1,2,3,4].map((i) => (
+          <li style="padding-left:1.25rem;position:relative;"><span style="position:absolute;left:0;">→</span><span data-i18n={`sources.ack.${i}`}>{t(`sources.ack.${i}`, "en")}</span></li>
+        ))}
+        <li style="padding-left:1.25rem;position:relative;color:var(--color-ink-light);"><span style="position:absolute;left:0;">→</span><span data-i18n="sources.ack-copyright">{t("sources.ack-copyright", "en")}</span></li>
+      </ul>
+    </section>
+
+    <!-- 书籍（含原典，统一清单） -->
+    <section id="books" style="margin-bottom:5rem;">
+      <h2 style="font-size:1.5rem;font-weight:700;letter-spacing:-0.01em;color:var(--color-ink-deep);margin-bottom:0.25rem;" data-i18n="sources.books-title">{t("sources.books-title", "en")}</h2>
+      <p style="font-size:0.875rem;color:var(--color-ink-muted);margin-bottom:1.5rem;" data-i18n="sources.books-desc">{t("sources.books-desc", "en")}</p>
+      <div style="overflow-x:auto;border:1px solid var(--color-ink-faint);border-radius:0.75rem;">
+        <table style="width:100%;border-collapse:collapse;font-size:0.875rem;">
+          <thead>
+            <tr style="text-align:left;border-bottom:1px solid var(--color-ink-faint);background:var(--color-bg-elevated,transparent);">
+              <th style="padding:0.75rem 1rem;font-weight:600;color:var(--color-ink-light);" data-i18n="sources.col-title">{t("sources.col-title", "en")}</th>
+              <th style="padding:0.75rem 1rem;font-weight:600;color:var(--color-ink-light);" data-i18n="sources.col-author">{t("sources.col-author", "en")}</th>
+              <th style="padding:0.75rem 1rem;font-weight:600;color:var(--color-ink-light);" data-i18n="sources.col-year">{t("sources.col-year", "en")}</th>
+              <th style="padding:0.75rem 1rem;font-weight:600;color:var(--color-ink-light);" data-i18n="sources.col-publisher">{t("sources.col-publisher", "en")}</th>
+            </tr>
+          </thead>
+          <tbody>
+            {sources.books.map((b) => (
+              <tr style="border-bottom:1px solid var(--color-ink-faint);">
+                <td style="padding:0.625rem 1rem;color:var(--color-ink-deep);font-weight:500;">{b.title}</td>
+                <td style="padding:0.625rem 1rem;color:var(--color-ink-muted);">{b.authors}</td>
+                <td style="padding:0.625rem 1rem;color:var(--color-ink-light);">{b.year}</td>
+                <td style="padding:0.625rem 1rem;color:var(--color-ink-light);">{b.publisher}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 法律法规 -->
+    <section id="law" style="margin-bottom:5rem;">
+      <h2 style="font-size:1.5rem;font-weight:700;letter-spacing:-0.01em;color:var(--color-ink-deep);margin-bottom:0.25rem;" data-i18n="sources.legal-title">{t("sources.legal-title", "en")}</h2>
+      <p style="font-size:0.875rem;color:var(--color-ink-muted);margin-bottom:1.5rem;" data-i18n="sources.legal-desc">{t("sources.legal-desc", "en")}</p>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem;margin-bottom:1.25rem;">
+        {[
+          { label: "sources.legal-statutes", items: sources.law.statutes, bg: "linear-gradient(135deg,rgba(220,80,80,0.05),transparent)" },
+          { label: "sources.legal-regulations", items: sources.law.regulations, bg: "linear-gradient(135deg,rgba(220,150,60,0.05),transparent)" },
+          { label: "sources.legal-rules", items: sources.law.rules, bg: "linear-gradient(135deg,rgba(60,150,220,0.05),transparent)" },
+          { label: "sources.legal-judicial", items: sources.law.judicial, bg: "linear-gradient(135deg,rgba(120,100,220,0.05),transparent)" },
+        ].map((col) => (
+          <div style={{ background: col.bg, border: "1px solid var(--color-ink-faint)", borderRadius: "0.75rem", padding: "1.25rem" }}>
+            <div style="font-size:0.75rem;font-weight:600;text-transform:uppercase;letter-spacing:0.06em;color:var(--color-ink-light);margin-bottom:0.875rem;" data-i18n={col.label}>{t(col.label, "en")}</div>
+            <ul style="margin:0;padding:0;list-style:none;font-size:0.8125rem;color:var(--color-ink-muted);line-height:1.9;">
+              {col.items.map((item) => (<li>· {item}</li>))}
+            </ul>
+          </div>
+        ))}
+      </div>
+      <p style="font-size:0.8125rem;color:var(--color-ink-light);"><span data-i18n="sources.legal-cases-label">{t("sources.legal-cases-label", "en")}</span>{sources.law.cases} <span data-i18n="sources.legal-cases-unit">{t("sources.legal-cases-unit", "en")}</span><span data-i18n="sources.legal-cases-detail">{t("sources.legal-cases-detail", "en")}</span></p>
+    </section>
+
+    <!-- 研究报告 -->
+    <section id="reports" style="margin-bottom:5rem;">
+      <h2 style="font-size:1.5rem;font-weight:700;letter-spacing:-0.01em;color:var(--color-ink-deep);margin-bottom:0.25rem;" data-i18n="sources.reports-title">{t("sources.reports-title", "en")}</h2>
+      <p style="font-size:0.875rem;color:var(--color-ink-muted);margin-bottom:1.5rem;" data-i18n="sources.reports-desc">{t("sources.reports-desc", "en")}</p>
+      <div style="overflow-x:auto;border:1px solid var(--color-ink-faint);border-radius:0.75rem;">
+        <table style="width:100%;border-collapse:collapse;font-size:0.875rem;">
+          <thead>
+            <tr style="text-align:left;border-bottom:1px solid var(--color-ink-faint);background:var(--color-bg-elevated,transparent);">
+              <th style="padding:0.75rem 1rem;font-weight:600;color:var(--color-ink-light);" data-i18n="sources.col-org">{t("sources.col-org", "en")}</th>
+              <th style="padding:0.75rem 1rem;font-weight:600;color:var(--color-ink-light);" data-i18n="sources.col-report">{t("sources.col-report", "en")}</th>
+            </tr>
+          </thead>
+          <tbody>
+            {sources.reports.map((r) => (
+              <tr style="border-bottom:1px solid var(--color-ink-faint);">
+                <td style="padding:0.625rem 1rem;color:var(--color-ink-deep);font-weight:500;white-space:nowrap;">{r.org}</td>
+                <td style="padding:0.625rem 1rem;color:var(--color-ink-muted);">{r.title}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 实证研究 -->
+    <section id="studies" style="margin-bottom:5rem;">
+      <h2 style="font-size:1.5rem;font-weight:700;letter-spacing:-0.01em;color:var(--color-ink-deep);margin-bottom:0.25rem;" data-i18n="sources.studies-title">{t("sources.studies-title", "en")}</h2>
+      <p style="font-size:0.875rem;color:var(--color-ink-muted);margin-bottom:1.5rem;" data-i18n="sources.studies-desc">{t("sources.studies-desc", "en")}</p>
+      <div style="overflow-x:auto;border:1px solid var(--color-ink-faint);border-radius:0.75rem;">
+        <table style="width:100%;border-collapse:collapse;font-size:0.875rem;">
+          <thead>
+            <tr style="text-align:left;border-bottom:1px solid var(--color-ink-faint);background:var(--color-bg-elevated,transparent);">
+              <th style="padding:0.75rem 1rem;font-weight:600;color:var(--color-ink-light);" data-i18n="sources.col-theme">{t("sources.col-theme", "en")}</th>
+              <th style="padding:0.75rem 1rem;font-weight:600;color:var(--color-ink-light);" data-i18n="sources.col-studies">{t("sources.col-studies", "en")}</th>
+            </tr>
+          </thead>
+          <tbody>
+            {sources.studies.map(([idx, list]) => (
+              <tr style="border-bottom:1px solid var(--color-ink-faint);">
+                <td style="padding:0.625rem 1rem;color:var(--color-ink-deep);font-weight:500;white-space:nowrap;vertical-align:top;" data-i18n={`sources.study.${idx}`}>{t(`sources.study.${idx}`, "en")}</td>
+                <td style="padding:0.625rem 1rem;color:var(--color-ink-muted);line-height:1.7;">{list}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 工具与学习理论 -->
+    <section id="tools" style="margin-bottom:2rem;">
+      <h2 style="font-size:1.5rem;font-weight:700;letter-spacing:-0.01em;color:var(--color-ink-deep);margin-bottom:0.25rem;" data-i18n="sources.tools-title">{t("sources.tools-title", "en")}</h2>
+      <p style="font-size:0.875rem;color:var(--color-ink-muted);margin-bottom:1.5rem;" data-i18n="sources.tools-desc">{t("sources.tools-desc", "en")}</p>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1rem;">
+        <div style="border:1px solid var(--color-ink-faint);border-radius:0.75rem;padding:1.25rem;">
+          <div style="font-size:1rem;font-weight:600;color:var(--color-ink-deep);margin-bottom:0.25rem;">{sources.tools.count} <span data-i18n="sources.tools-unit">{t("sources.tools-unit", "en")}</span></div>
+          <div style="font-size:0.8125rem;color:var(--color-ink-light);margin-bottom:0.625rem;"><span data-i18n="sources.tools-source">{t("sources.tools-source", "en")}</span>{sources.tools.source}</div>
+          <div style="font-size:0.8125rem;color:var(--color-ink-muted);line-height:1.8;" data-i18n="sources.tools-items">{t("sources.tools-items", "en")}</div>
+        </div>
+        <div style="border:1px solid var(--color-ink-faint);border-radius:0.75rem;padding:1.25rem;">
+          <div style="font-size:1rem;font-weight:600;color:var(--color-ink-deep);margin-bottom:0.25rem;">{sources.learning.count} <span data-i18n="sources.learning-unit">{t("sources.learning-unit", "en")}</span></div>
+          <div style="font-size:0.8125rem;color:var(--color-ink-light);margin-bottom:0.625rem;"><span data-i18n="sources.tools-source">{t("sources.tools-source", "en")}</span>{sources.learning.source}</div>
+          <div style="font-size:0.8125rem;color:var(--color-ink-muted);line-height:1.8;" data-i18n="sources.learning-items">{t("sources.learning-items", "en")}</div>
+        </div>
+      </div>
+    </section>
+
+  </div>
+</BaseLayout>

@@ -1,0 +1,570 @@
+{
+  "books": [
+    {
+      "title": "The Principles of Scientific Management",
+      "authors": "Frederick Winslow Taylor",
+      "year": "1911",
+      "publisher": "Harper & Brothers"
+    },
+    {
+      "title": "The Human Problems of an Industrial Civilization",
+      "authors": "Elton Mayo",
+      "year": "1933",
+      "publisher": "The Macmillan Company, New York"
+    },
+    {
+      "title": "Principles of Gestalt Psychology",
+      "authors": "K. Koffka",
+      "year": "1935",
+      "publisher": "Routledge (International Library of Psychology)"
+    },
+    {
+      "title": "Administrative Behavior",
+      "authors": "Herbert A. Simon",
+      "year": "1947",
+      "publisher": "Free Press"
+    },
+    {
+      "title": "Field Theory in Social Science",
+      "authors": "Kurt Lewin",
+      "year": "1951",
+      "publisher": "Harper & Brothers"
+    },
+    {
+      "title": "Science and Human Behavior",
+      "authors": "B. F. Skinner",
+      "year": "1953",
+      "publisher": "The Free Press (Macmillan)"
+    },
+    {
+      "title": "Personality and Organization",
+      "authors": "Chris Argyris",
+      "year": "1957",
+      "publisher": "Harper & Brothers"
+    },
+    {
+      "title": "The Motivation to Work",
+      "authors": "Frederick Herzberg, Bernard Mausner, Barbara Bloch Snyderman",
+      "year": "1959",
+      "publisher": "John Wiley & Sons (1959), Routledge (2017)"
+    },
+    {
+      "title": "The Human Side of Enterprise",
+      "authors": "Douglas McGregor",
+      "year": "1960",
+      "publisher": "McGraw-Hill"
+    },
+    {
+      "title": "Managerial Attitudes and Performance",
+      "authors": "Lyman W. Porter, Edward E. Lawler",
+      "year": "1968",
+      "publisher": "Irwin-Dorsey"
+    },
+    {
+      "title": "Motivation and Personality",
+      "authors": "Abraham H. Maslow",
+      "year": "1970",
+      "publisher": "Harper & Row"
+    },
+    {
+      "title": "Competitive Strategy",
+      "authors": "Michael E. Porter",
+      "year": "1980",
+      "publisher": "Free Press"
+    },
+    {
+      "title": "Work Redesign",
+      "authors": "J. Richard Hackman",
+      "year": "1980",
+      "publisher": "Addison-Wesley"
+    },
+    {
+      "title": "Social Foundations of Thought and Action",
+      "authors": "Albert Bandura",
+      "year": "1986",
+      "publisher": "Prentice-Hall"
+    },
+    {
+      "title": "Becoming a Leader",
+      "authors": "Warren Bennis",
+      "year": "1989",
+      "publisher": "Addison-Wesley (revised edition 2003, twentieth-anniversary edition 2009)"
+    },
+    {
+      "title": "A Theory of Goal Setting and Task Performance",
+      "authors": "Edwin A. Locke, Gary P. Latham",
+      "year": "1990",
+      "publisher": "Prentice-Hall"
+    },
+    {
+      "title": "The Fifth Discipline",
+      "authors": "Peter M. Senge",
+      "year": "1990",
+      "publisher": "Doubleday (1990) / Crown Business (2006)"
+    },
+    {
+      "title": "The Knowledge-Creating Company",
+      "authors": "Ikujiro Nonaka, Hirotaka Takeuchi",
+      "year": "1995",
+      "publisher": "Oxford University Press"
+    },
+    {
+      "title": "Leading Change",
+      "authors": "John P. Kotter",
+      "year": "1996",
+      "publisher": "Harvard Business Review Press"
+    },
+    {
+      "title": "Human Resource Champions: The Next Agenda for Adding Value and Delivering Results",
+      "authors": "Dave Ulrich",
+      "year": "1997",
+      "publisher": "Harvard Business School Press"
+    },
+    {
+      "title": "The HR Scorecard: Linking People, Strategy, and Performance",
+      "authors": "Brian E. Becker, Mark A. Huselid, Dave Ulrich",
+      "year": "2001",
+      "publisher": "Harvard Business School Press"
+    },
+    {
+      "title": "Strategy Maps: Converting Intangible Assets into Tangible Outcomes",
+      "authors": "Robert S. Kaplan, David P. Norton",
+      "year": "2004",
+      "publisher": "Harvard Business School Press"
+    },
+    {
+      "title": "A Primer in Positive Psychology",
+      "authors": "Christopher Peterson",
+      "year": "2006",
+      "publisher": "Oxford University Press"
+    },
+    {
+      "title": "Quiet Leadership: Six Steps to Transforming Performance at Work",
+      "authors": "David Rock",
+      "year": "2006",
+      "publisher": "HarperCollins"
+    },
+    {
+      "title": "Personality",
+      "authors": "Jerry M. Burger",
+      "year": "2008",
+      "publisher": "Wadsworth / Thomson Learning"
+    },
+    {
+      "title": "Organization Development & Change",
+      "authors": "Thomas G. Cummings, Christopher G. Worley",
+      "year": "2009",
+      "publisher": "South-Western Cengage Learning"
+    },
+    {
+      "title": "Your Brain at Work: Strategies for Overcoming Distraction, Regaining Focus, and Working Smarter All Day Long",
+      "authors": "David Rock",
+      "year": "2009",
+      "publisher": "HarperBusiness"
+    },
+    {
+      "title": "Organizational Traps",
+      "authors": "Chris Argyris",
+      "year": "2010",
+      "publisher": "Oxford University Press"
+    },
+    {
+      "title": "Investing in People: Financial Impact of Human Resource Initiatives",
+      "authors": "Wayne F. Cascio, John W. Boudreau",
+      "year": "2011",
+      "publisher": "FT Press"
+    },
+    {
+      "title": "HR from the Outside In: Six Competencies for the Future of Human Resources",
+      "authors": "Dave Ulrich, Jon Younger, Wayne Brockbank, Mike Ulrich",
+      "year": "2012",
+      "publisher": "McGraw-Hill"
+    },
+    {
+      "title": "Judgment and Decision Making",
+      "authors": "Baruch Fischhoff",
+      "year": "2012",
+      "publisher": "?"
+    },
+    {
+      "title": "Social Psychology (13th Edition)",
+      "authors": "Robert A. Baron, Nyla R. Branscombe",
+      "year": "2012",
+      "publisher": "Pearson"
+    },
+    {
+      "title": "Strategic Management and Competitive Advantage: Concepts (4th ed.)",
+      "authors": "Barney, Jay B., Hesterly, William S.",
+      "year": "2012",
+      "publisher": "Pearson Education"
+    },
+    {
+      "title": "New Developments in Goal Setting and Task Performance",
+      "authors": "Edwin A. Locke, Gary P. Latham",
+      "year": "2013",
+      "publisher": "Routledge"
+    },
+    {
+      "title": "Performance Management",
+      "authors": "Herman Aguinis",
+      "year": "2013",
+      "publisher": "Pearson"
+    },
+    {
+      "title": "The Change Champion's Field Guide: Strategies and Tools for Leading Change in Your Organization",
+      "authors": "Louis Carter, Roland L. Sullivan, Marshall Goldsmith, David Ulrich, Norm Smallwood, W. Warner Burke",
+      "year": "2013",
+      "publisher": "Center for Creative Leadership"
+    },
+    {
+      "title": "Compensation",
+      "authors": "George T. Milkovich, Jerry M. Newman, Barry Gerhart",
+      "year": "2014",
+      "publisher": "McGraw-Hill"
+    },
+    {
+      "title": "Development Through the Lifespan",
+      "authors": "Laura E. Berk",
+      "year": "2014",
+      "publisher": "Pearson"
+    },
+    {
+      "title": "An Invitation to Social Construction",
+      "authors": "Kenneth J. Gergen",
+      "year": "2015",
+      "publisher": "SAGE Publications"
+    },
+    {
+      "title": "Misbehaving: The Making of Behavioral Economics",
+      "authors": "Richard H. Thaler",
+      "year": "2015",
+      "publisher": "W. W. Norton & Company"
+    },
+    {
+      "title": "Evolutionary Psychology: The Science of Human Behavior (Vol. 2)",
+      "authors": "David M. Buss",
+      "year": "2016",
+      "publisher": "John Wiley & Sons"
+    },
+    {
+      "title": "Handbook of Evolutionary Psychology: Foundations (2nd ed.)",
+      "authors": "David M. Buss (Ed.)",
+      "year": "2016",
+      "publisher": "John Wiley & Sons"
+    },
+    {
+      "title": "Sternberg & Sternberg Cognitive Psychology 7e",
+      "authors": "Robert J. Sternberg & Karin Sternberg",
+      "year": "2016",
+      "publisher": "Cengage Learning"
+    },
+    {
+      "title": "Strategic Human Resource Management: Gaining a Competitive Advantage",
+      "authors": "Raymond A. Noe, John R. Hollenbeck, Barry Gerhart, Patrick M. Wright",
+      "year": "2016",
+      "publisher": "McGraw-Hill Ryerson"
+    },
+    {
+      "title": "Industrial and Organizational Psychology: Research and Practice, 7th Edition",
+      "authors": "Paul E. Spector",
+      "year": "2017",
+      "publisher": "John Wiley & Sons, Inc."
+    },
+    {
+      "title": "Organizational Culture and Leadership (5e)",
+      "authors": "Edgar H. Schein",
+      "year": "2017",
+      "publisher": "John Wiley & Sons"
+    },
+    {
+      "title": "Victory Through Organization: Why the War for Talent Is Failing Your Company and What You Can Do About It",
+      "authors": "Dave Ulrich, Wayne Brockbank, Mike Ulrich",
+      "year": "2017",
+      "publisher": "McGraw-Hill"
+    },
+    {
+      "title": "Labor Relations: Striking a Balance",
+      "authors": "John W. Budd",
+      "year": "2018",
+      "publisher": "McGraw-Hill Education"
+    },
+    {
+      "title": "Measure What Matters: How Google, Bono, and the Gates Foundation Rock the World with OKRs",
+      "authors": "John Doerr",
+      "year": "2018",
+      "publisher": "Penguin Publishing Group"
+    },
+    {
+      "title": "The Fearless Organization: Creating Psychological Safety in the Workplace for Learning, Innovation, and Growth",
+      "authors": "Amy C. Edmondson",
+      "year": "2018",
+      "publisher": "Wiley"
+    },
+    {
+      "title": "Evolutionary Psychology (6th ed.)",
+      "authors": "David M. Buss",
+      "year": "2019",
+      "publisher": "Routledge"
+    },
+    {
+      "title": "Leadership: Theory and Practice",
+      "authors": "Peter G. Northouse",
+      "year": "2019",
+      "publisher": "SAGE Publications"
+    },
+    {
+      "title": "Motivation",
+      "authors": "Falko Rheinberg, Regina Vollmeyer",
+      "year": "2019",
+      "publisher": "Verlag W. Kohlhammer"
+    },
+    {
+      "title": "Organizational Behavior",
+      "authors": "Stephen P. Robbins, Timothy A. Judge",
+      "year": "2019",
+      "publisher": "Pearson"
+    },
+    {
+      "title": "Cultural Psychology (4th ed.)",
+      "authors": "Heine, Steven J.",
+      "year": "2020",
+      "publisher": "W. W. Norton & Company"
+    },
+    {
+      "title": "Human Resource Management",
+      "authors": "Gary Dessler",
+      "year": "2020",
+      "publisher": "Pearson"
+    },
+    {
+      "title": "Armstrong's Handbook of Strategic Human Resource Management",
+      "authors": "Michael Armstrong",
+      "year": "2021",
+      "publisher": "Kogan Page"
+    },
+    {
+      "title": "An Invitation to Social Construction: Co-Creating the Future",
+      "authors": "Kenneth J. Gergen",
+      "year": "2023",
+      "publisher": "SAGE Publications"
+    },
+    {
+      "title": "Employee Training and Development",
+      "authors": "Raymond A. Noe",
+      "year": "2023",
+      "publisher": "McGraw Hill"
+    },
+    {
+      "title": "Neuroleadership: Creative Leadership with a Focus on the Brain",
+      "authors": "James Teboul, Philippe Damier",
+      "year": "2023",
+      "publisher": "Springer Nature Singapore"
+    },
+    {
+      "title": "Predictive HR Analytics: Mastering the HR Metric",
+      "authors": "Martin Edwards, Kirsten Edwards, Daisung Jang",
+      "year": "2024",
+      "publisher": "Kogan Page"
+    },
+    {
+      "title": "A Relational Theory of Project (Project Theory Initiative)",
+      "authors": "Van (specification author)",
+      "year": "2026",
+      "publisher": "Internal spec"
+    },
+    {
+      "title": "The Age of HR: The Next Generation of Human Resource Management",
+      "authors": "Anthony J. Nyberg, David Ulrich",
+      "year": "2026",
+      "publisher": "Wiley"
+    }
+  ],
+  "law": {
+    "note": "法律法规均来自中国官方发布（全国人大/国务院/人社部/最高法的官方网页与数据库），非商业出版物。",
+    "statutes": [
+      "中华人民共和国劳动法",
+      "中华人民共和国劳动合同法",
+      "中华人民共和国劳动合同法实施条例",
+      "中华人民共和国公司法",
+      "中华人民共和国民法典（节选）",
+      "中华人民共和国工会法",
+      "中华人民共和国社会保险法",
+      "中华人民共和国劳动争议调解仲裁法",
+      "中华人民共和国就业促进法",
+      "中华人民共和国个人信息保护法",
+      "中华人民共和国职业病防治法",
+      "中华人民共和国安全生产法",
+      "中华人民共和国妇女权益保障法",
+      "中华人民共和国合伙企业法"
+    ],
+    "regulations": [
+      "职工带薪年休假条例",
+      "职工带薪年休假实施办法",
+      "工伤保险条例",
+      "失业保险条例",
+      "住房公积金管理条例",
+      "社会保险费征缴暂行条例",
+      "社会保险经办条例",
+      "劳动保障监察条例",
+      "禁止使用童工规定",
+      "残疾人就业条例",
+      "保障农民工工资支付条例",
+      "全国年节及纪念日放假办法"
+    ],
+    "rules": [
+      "劳务派遣暂行规定",
+      "集体合同规定",
+      "工资支付暂行规定",
+      "最低工资规定",
+      "企业劳动争议协商调解规定",
+      "企业民主管理规定",
+      "工伤认定办法",
+      "劳动能力鉴定管理办法",
+      "企业职工患病或非因工负伤医疗期规定",
+      "女职工劳动保护特别规定",
+      "防暑降温措施管理办法",
+      "企业实施竞业限制合规指引",
+      "电子劳动合同订立指引",
+      "外国人在中国就业管理规定",
+      "关于维护新就业形态劳动者劳动保障权益的指导意见",
+      "关于企业实行不定时工作制和综合计算工时工作制的审批办法"
+    ],
+    "judicial": [
+      "最高人民法院关于审理劳动争议案件适用法律问题的解释（一）（2020）",
+      "最高人民法院关于审理劳动争议案件适用法律问题的解释（二）（2025）",
+      "最高人民法院关于审理拒不支付劳动报酬刑事案件适用法律若干问题的解释"
+    ],
+    "cases": 19,
+    "case_note": "最高人民法院指导性案例（18/28/96/179-185/190/191/201/237-240号）及典型劳动争议案例，来源：中国裁判文书网/国家案例库"
+  },
+  "reports": [
+    {
+      "org": "Aon",
+      "title": "2026 Human Capital Trends"
+    },
+    {
+      "org": "Deloitte",
+      "title": "2025 / 2026 Human Capital Trends"
+    },
+    {
+      "org": "Gallup",
+      "title": "2025 / 2026 Global Workplace"
+    },
+    {
+      "org": "Gartner",
+      "title": "2025 HR Priorities"
+    },
+    {
+      "org": "McKinsey",
+      "title": "2024 People & Performance / 2026 HR Monitor / 2026 State of Organizations"
+    },
+    {
+      "org": "Mercer",
+      "title": "2025 Skills Survey / 2025 Talent Trends"
+    },
+    {
+      "org": "SHRM",
+      "title": "2024 Engagement & Retention / 2025 State of Workplace"
+    },
+    {
+      "org": "CIPD",
+      "title": "2024 Good Work Index"
+    },
+    {
+      "org": "HRCI",
+      "title": "2026 State of HR"
+    },
+    {
+      "org": "WEF",
+      "title": "2025 Future of Jobs"
+    },
+    {
+      "org": "LinkedIn",
+      "title": "2025 Learning Report"
+    },
+    {
+      "org": "PwC",
+      "title": "2025 CEO Talent"
+    },
+    {
+      "org": "Harvard",
+      "title": "2025 Leadership Development / 2026 Global Leadership / 2026 No Stable Ground"
+    },
+    {
+      "org": "PageGroup",
+      "title": "2026 Talent Trends"
+    },
+    {
+      "org": "Manpower",
+      "title": "2025 Employment Compliance / 2026 Human Edge"
+    },
+    {
+      "org": "xTeam",
+      "title": "2026 AI Talent Readiness"
+    },
+    {
+      "org": "Global HR Census",
+      "title": "2026 Global HR Census"
+    },
+    {
+      "org": "Talent Strategy",
+      "title": "2026 Talent Strategy (PM)"
+    },
+    {
+      "org": "Work Institute",
+      "title": "2026 Retention Report"
+    }
+  ],
+  "studies": [
+    [
+      0,
+      "Schmidt & Hunter (1998) — 选拔效度元分析；McDaniel (2007) — 情景判断测验；Salgado (2015) — 迫选人格测验"
+    ],
+    [
+      1,
+      "Stajkovic & Luthans (1998) — 自我效能与绩效；Wood, Mento & Locke (1987) — 目标设定；Jenkins (1998) — 财务激励；Cerasoli (2014) — 内在动机；Deci (1999) — 外在奖励元分析"
+    ],
+    [
+      2,
+      "Arthur (2003) — 培训有效性；Colquitt (2000) — 培训动机；Collins (2004) — 领导力发展；Salas (2008) — 团队训练"
+    ],
+    [
+      3,
+      "Harter (2002) — 敬业度元分析；Harrison (2006) — 工作态度；Judge (2001) — 满意度-绩效；Riketta (2002) — 承诺-绩效；Zimmerman (2008) — 离职"
+    ],
+    [
+      4,
+      "Hoch (2018) — 伦理/服务型领导；Lee (2019) — 诚实谦逊与绩效；Eagly & Johannesen-Schmidt (2003) — 性别与领导"
+    ],
+    [
+      5,
+      "DeChurch (2010) — 团队认知；Stewart (2006) — 团队结构；Mesmer-Magnus (2009) — 信息共享；De Dreu & Weingart (2003) — 冲突"
+    ],
+    [
+      6,
+      "Hartnell (2011) — 文化与绩效；Denison (2012) — 文化与绩效；Kalev (2006) — 多样性干预；Oreg (2011) — 变革态度；Judge & Thoresen (1999) — 变革应对"
+    ],
+    [
+      7,
+      "Colquitt (2001/2007) — 组织公正/信任元分析；Dirks & Ferrin (2002) — 信任与领导"
+    ],
+    [
+      8,
+      "Bezrukova (2016) — 多样性培训；Triana (2015) — 感知歧视"
+    ],
+    [
+      9,
+      "Griffeth & Hom (2000) — 离职元分析；Hershcovis (2007) — 职场攻击；Lee & Ashforth (1996) — 情绪耗竭"
+    ]
+  ],
+  "tools": {
+    "count": 66,
+    "source": "Cambridge IfM",
+    "note": "Balanced Scorecard、Benchmarking、Brainstorming、AHP、Affinity Charting、2x2 Matrix 等 66 个管理工具"
+  },
+  "learning": {
+    "count": 113,
+    "source": "learning-theories.com",
+    "note": "ADDIE、ARCS、Andragogy、Achievement Goal Theory、360-Degree Feedback 等 113 个学习理论"
+  }
+}
