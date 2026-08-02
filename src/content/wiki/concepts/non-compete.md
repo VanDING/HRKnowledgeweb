@@ -10,8 +10,7 @@ domains:
   - hr-compliance
   - legal
 tags:
-  - 劳动合同
-  - 知识产权
+  - employment-contract
 sources:
   - "人力资源和社会保障部:企业实施竞业限制合规指引(2025)"
 source_lines: [15, 57]

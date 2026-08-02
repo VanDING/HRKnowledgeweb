@@ -14,11 +14,7 @@ domains:
   - talent
   - legal
 tags:
-  - 裁员
-  - 解雇
-  - WARN
-  - 年资
-  - 员工关系
+  - employee-relations
 sources:
   - "Budd, Labor Relations: Striking a Balance 5e, Ch9"
   - "Dessler, Human Resource Management 16e, Ch5"

@@ -7,15 +7,9 @@ aliases:
   - "Cognitive Theory of Depression"
 description: "Beck 的认知三联:对自我, 世界和未来的消极看法——消极图式, 选择性注意, 自动消极思维导致和维持抑郁。"
 domains:
-  - "psychology"
-  - "clinical"
-  - "wellbeing"
-tags:
-  - "Beck"
-  - "depression"
-  - "cognitive-triad"
-  - "attributional-style"
-  - "cognitive-therapy"
+  - psychology
+  - clinical
+  - wellbeing
 sources:
   - "Burger (2008): Chapter 16"
 source_lines: [96, 125]

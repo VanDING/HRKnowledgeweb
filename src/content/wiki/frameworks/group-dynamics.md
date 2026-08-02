@@ -11,10 +11,6 @@ domains:
   - leadership-teams
 tags:
   - field-theory
-  - Lewin
-  - group
-  - interdependence
-  - social-psychology
 sources:
   - "Lewin, K. (1951). Field Theory in Social Science. Harper & Brothers, Ch6, Ch9."
   - "Lewin, K. (1947). Frontiers in Group Dynamics. Human Relations, 1, 2-38."

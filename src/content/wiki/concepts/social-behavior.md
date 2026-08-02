@@ -11,10 +11,8 @@ domains:
   - culture-change
   - leadership
 tags:
-  - 行为主义
-  - 社会行为
-  - 群体
-  - 人际控制
+  - behaviorism
+  - group
 sources:
   - "Skinner, Science and Human Behavior (1953): Ch19-Ch21"
 source_lines: [1819, 2010]

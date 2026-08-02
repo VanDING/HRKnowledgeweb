@@ -7,7 +7,7 @@ aliases:
   - 面试
 description: Employment interviews are the most widely used selection method. Structured interviews—using standardized questions and systematic scoring—significantly outperform unstructured interviews in predicting job performance and reducing bias.
 domains: ["HR", "OB"]
-tags: ["selection", "interviewing", "assessment"]
+tags: ["selection"]
 sources:
   - "Robbins & Judge (2019): Chapter 16"
 source_lines: [34451, 34750]

@@ -2,38 +2,33 @@
 type: concept
 title: VIA 性格优势分类 (VIA Classification of Character Strengths)
 aliases:
-- VIA Classification
-- VIA 分类
-- Values in Action
-- Peterson & Seligman
-- 24 Character Strengths
+  - VIA Classification
+  - VIA 分类
+  - Values in Action
+  - Peterson & Seligman
+  - 24 Character Strengths
 description: Peterson 和 Seligman 开发的 24 项性格优势分类体系,分属六大核心美德
 domains:
-- psychology
-- wellbeing
-- culture
+  - psychology
+  - wellbeing
+  - culture
 tags:
-- positive-psychology
-- VIA
-- character-strengths
-- virtues
-- Peterson
-- Seligman
+  - positive-psychology
 sources:
 - 'Peterson (2006): Chapter 6'
 source_lines:
-- 5718
-- 6911
-- "[[wiki/concepts/signature-strengths.md]]"
-- "[[wiki/concepts/eudaimonia.md]]"
-- "[[wiki/concepts/positive-psychology.md]]"
+  - 5718
+  - 6911
+  - "[[wiki/concepts/signature-strengths.md]]"
+  - "[[wiki/concepts/eudaimonia.md]]"
+  - "[[wiki/concepts/positive-psychology.md]]"
 status: draft
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:
-- "[[wiki/concepts/three-pillars-of-positive-psychology.md]]"
-- "[[wiki/concepts/signature-strengths.md]]"
-- "[[wiki/concepts/positive-psychology.md]]"
+  - "[[wiki/concepts/three-pillars-of-positive-psychology.md]]"
+  - "[[wiki/concepts/signature-strengths.md]]"
+  - "[[wiki/concepts/positive-psychology.md]]"
 ---
 # VIA 性格优势分类 (VIA Classification of Character Strengths)
 

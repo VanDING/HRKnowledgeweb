@@ -9,10 +9,8 @@ description: 人类女性隐藏排卵期是进化谜题——可能促进了父�
 domains:
   - culture
 tags:
-  - 进化
-  - 女性
-  - 择偶
-  - 繁殖
+  - evolution
+  - mate-choice
 sources:
   - "Buss (Ed.), The Handbook of EP, 2e"
   - "Buss, Evolutionary Psychology 6e, Ch5"

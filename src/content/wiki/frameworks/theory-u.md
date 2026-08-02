@@ -8,12 +8,11 @@ aliases:
 description: Otto Scharmer 在 MIT 开发的变革管理与组织学习框架，通过五阶段 U 型旅程（共同启动→共同感知→自然流现→共同创造→共同进化）实现从过去模式突破到未来涌现的深层变革
 domains:
   - leadership
-  - organizational-development
+  - organization-development
 tags:
-  - 变革管理
-  - 组织学习
-  - 领导力发展
-  - 系统变革
+  - change-management
+  - organizational-learning
+  - leadership-development
 sources:
   - "Wikipedia, Theory U"
 related_frameworks:

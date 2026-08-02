@@ -13,10 +13,9 @@ domains:
   - hr-analytics
   - strategy
 tags:
-  - 胜任力
-  - 测量
-  - 战略执行
-  - HR角色
+  - competency
+  - measurement
+  - strategy-implementation
 sources:
   - Becker, Huselid & Ulrich, The HR Scorecard, Ch7
 source_lines:

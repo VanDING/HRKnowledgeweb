@@ -11,11 +11,8 @@ domains:
   - employee-relations
   - organization-development
 tags:
-  - 治理
-  - 工作场所
-  - 雇佣关系
-  - 规则制定
-  - 劳动关系
+  - governance
+  - labor-relations
 sources:
   - "Budd, Labor Relations: Striking a Balance 5e, Ch2"
 source_lines: [3075, 3160]

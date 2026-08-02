@@ -10,9 +10,6 @@ domains:
   - marketing
 tags:
   - strategy
-  - product-differentiation
-  - competitive-advantage
-  - Barney
 sources:
   - "Barney, J.B. & Hesterly, W.S. (2012). Strategic Management and Competitive Advantage (4e). Pearson. Ch5."
 source_lines: [7657, 9394]

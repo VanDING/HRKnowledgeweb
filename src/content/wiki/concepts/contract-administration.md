@@ -15,12 +15,7 @@ description: Budd 对工会合同管理和申诉仲裁的系统分析——合�
 domains:
   - employee-relations
 tags:
-  - 合同
-  - 申诉
-  - 仲裁
-  - 年资
-  - 惩戒
-  - 正当理由
+  - arbitration
 sources:
   - 'Budd, Labor Relations: Striking a Balance 5e, Ch9'
 source_lines:

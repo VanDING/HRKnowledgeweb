@@ -12,10 +12,7 @@ domains:
   - hr-analytics
   - organization-development
 tags:
-  - 问题解决
-  - 有效性
-  - 方案评估
-  - 实施
+  - problem-solving
 sources:
   - "Robbins & Judge, OB 18e, Ch5"
   - "Edwards & Edwards, Predictive HR Analytics 3e, Ch7"

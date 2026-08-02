@@ -12,10 +12,10 @@ domains:
   - leadership
   - strategy
 tags:
-  - 愿景
-  - 变革
-  - OD
-  - 领导力
+  - vision
+  - change
+  - organization-development
+  - leadership
 sources:
   - "Cummings & Worley, Organization Development & Change 9e, Ch10"
 source_lines: [9611, 9710]

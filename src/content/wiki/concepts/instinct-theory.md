@@ -8,12 +8,12 @@ aliases:
   - "McDougall Instincts"
 description: "行为由遗传决定的先天模式驱动,不需学习和预见。"
 domains:
-  - "psychology"
-  - "ethology"
-  - "motivation"
+  - psychology
+  - ethology
+  - motivation
 tags:
-  - "动机理论"
-  - "进化心理学"
+  - motivation-theory
+  - evolutionary-psychology
 sources:
   - "Rheinberg & Vollmeyer, Motivation 9e, Ch2"
 source_lines: [900, 945]

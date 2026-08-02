@@ -10,10 +10,6 @@ domains:
   - organizational-culture
   - organization-development
   - hr-analytics
-tags:
-  - organizational-culture
-  - culture-strength
-  - culture-assessment
 sources:
   - "Robbins & Judge, Organizational Behavior 18e, Ch16"
   - "Schein, Organizational Culture and Leadership, 2017"

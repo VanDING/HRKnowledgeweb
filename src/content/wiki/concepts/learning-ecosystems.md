@@ -14,12 +14,7 @@ domains:
   - learning
   - strategy
 tags:
-  - 学习
-  - 技能发展
-  - 生态系统
-  - 终身学习
-  - 内部流动性
-  - 证书
+  - learning
 sources:
   - "Nyberg, Ulrich et al., The Age of HR, 2026, Ch19"
 source_lines: [2866, 3002]

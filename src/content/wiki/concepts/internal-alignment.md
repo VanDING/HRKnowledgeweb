@@ -8,7 +8,7 @@ aliases:
   - Pay Structure
 description: "组织内部不同岗位或技能水平之间的薪酬关系——形成支持战略, 工作流程和员工行为的薪酬结构"
 domains: ["compensation", "hrm-foundation"]
-tags: ["薪酬", "内部对齐", "薪酬结构", "工作评估"]
+tags: ["compensation"]
 sources:
   - "Milkovich, Newman & Gerhart (2014): Chapter 3"
 source_lines: [2738, 2768]

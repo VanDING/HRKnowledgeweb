@@ -2,39 +2,36 @@
 type: framework
 title: ESIA 伦理与安全影响评估框架
 aliases:
-- ESIA Framework
-- 伦理与安全影响评估
-- Ethics & Safety Impact Assessment
-- AI伦理评估流程
+  - ESIA Framework
+  - 伦理与安全影响评估
+  - Ethics & Safety Impact Assessment
+  - AI伦理评估流程
 description: AI项目伦理与安全影响评估的四阶段框架——项目定义与风险识别、风险评估与缓解设计、委员会审查与批准、持续监控与定期复审
 domains:
-- hr-compliance
-- ai
-- governance
-- strategic-hrm
-- hr-analytics
-- technology-management
+  - hr-compliance
+  - ai
+  - governance
+  - strategic-hrm
+  - hr-analytics
+  - technology-management
 tags:
-- AI伦理
-- 风险评估
-- 治理
-- 合规
-- 安全
-- ESIA
+  - governance
+  - compliance
+  - safety
 sources:
 - 原创写作, AI人力资源转型模块 模块8：AI安全与伦理委员会
 created: 2026-07-07
 updated: 2026-07-07
 related_concepts:
-- "[[wiki/concepts/ai-and-hr.md]]"
-- "[[wiki/concepts/ai-five-ethics-principles.md]]"
-- "[[wiki/concepts/ai-ethics.md]]"
-- "[[wiki/concepts/ml-in-hr.md]]"
+  - "[[wiki/concepts/ai-and-hr.md]]"
+  - "[[wiki/concepts/ai-five-ethics-principles.md]]"
+  - "[[wiki/concepts/ai-ethics.md]]"
+  - "[[wiki/concepts/ml-in-hr.md]]"
 related_frameworks:
-- "[[wiki/frameworks/ai-tripartite-governance.md]]"
-- "[[wiki/frameworks/acai-model.md]]"
-- "[[wiki/frameworks/ethics-decision-making-framework.md]]"
-- "[[wiki/frameworks/corporate-governance-model.md]]"
+  - "[[wiki/frameworks/ai-tripartite-governance.md]]"
+  - "[[wiki/frameworks/acai-model.md]]"
+  - "[[wiki/frameworks/ethics-decision-making-framework.md]]"
+  - "[[wiki/frameworks/corporate-governance-model.md]]"
 ---
 # ESIA 伦理与安全影响评估框架
 

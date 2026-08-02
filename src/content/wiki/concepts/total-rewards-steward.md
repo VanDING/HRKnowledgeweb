@@ -11,11 +11,10 @@ domains:
   - compensation
   - employee-wellbeing
 tags:
-  - 胜任力
-  - 薪酬
-  - 福利
-  - 幸福感
-  - 战略赋能者
+  - competency
+  - compensation
+  - benefits
+  - wellbeing
 reference_books:
   - Ulrich, Victory Through Organization 1e, 2017
 sources:

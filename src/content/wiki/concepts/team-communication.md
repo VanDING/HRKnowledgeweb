@@ -12,11 +12,9 @@ domains:
   - strategic-hrm
   - hrm-foundation
 tags:
-  - 沟通
-  - 团队
-  - 信息同步
-  - 协作
-  - 组织韧性
+  - communication
+  - teams
+  - collaboration
 sources:
   - "learning-theories.com, Information Sync Five Elements"
 status: draft

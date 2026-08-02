@@ -11,9 +11,9 @@ domains:
   - leadership
   - strategy
 tags:
-  - 变革管理
-  - 团队
-  - 领导力
+  - change-management
+  - teams
+  - leadership
 sources:
   - Kotter, Leading Change (2012), Ch4
 source_lines:

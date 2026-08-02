@@ -9,9 +9,7 @@ description: 翻转课堂是一种教学方法，将传统的课堂讲授内容�
 domains:
   - training-development
 tags:
-  - 培训开发
-  - 教学设计
-  - 混合学习
+  - instructional-design
 sources:
   - "learning-theories.com, Blended Learning"
   - "Bergmann, J. & Sams, A. (2012). Flip Your Classroom. ISTE."

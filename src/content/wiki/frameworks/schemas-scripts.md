@@ -4,7 +4,6 @@ title: 图式与脚本 (Schemas and Scripts)
 aliases: ["schema theory", "script model", "event schemas", "图式理论", "脚本"]
 description: "图式是有组织的知识模式,脚本是事件序列的图式,指导理解, 推断和社会交互"
 domains: ["training-development", "leadership-teams"]
-tags: ["图式", "脚本", "知识组织", "社会认知"]
 sources:
   - "Sternberg & Sternberg (2016): Ch8"
 source_lines: [16501, 16580]

@@ -10,10 +10,7 @@ domains:
   - leadership
   - diversity-inclusion
 tags:
-  - 性别
-  - 玻璃天花板
-  - 迷宫
-  - 领导力发展
+  - leadership-development
 sources:
   - Northouse, Leadership 8e, Ch15
   - Eagly & Carli, Through the Labyrinth, 2007

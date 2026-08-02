@@ -9,10 +9,6 @@ domains:
   - psychology-foundation
   - employee-relations
   - compensation
-tags:
-  - social comparison
-  - justice
-  - equity
 sources:
   - "Heine, Cultural Psychology 2020, Ch13"
 related_concepts:

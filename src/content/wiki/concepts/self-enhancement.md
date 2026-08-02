@@ -9,9 +9,8 @@ description: "西方文化中追求和维护积极自我形象的动机,通过�
 domains:
   - culture-change
 tags:
-  - 动机
-  - 自我
-  - 自尊
+  - motivation
+  - self-concept
 sources:
   - "Heine (2020): Ch6, Ch8"
   - "Heine & Hamamura (2007)"

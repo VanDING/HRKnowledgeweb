@@ -1,6 +1,6 @@
 ---
 type: evidence
-title: Eagly, Johannesen-Schmidt & van Engen (2003) — 变革型、交易型与放任型领导风格的性别差异元分析
+title: Eagly & Johannesen-Schmidt (2003) — 领导风格中的性别差异元分析
 source: Psychological Bulletin
 report_type: 学术论文
 year: 2003
@@ -17,3 +17,20 @@ applicability:
   scale: 所有规模
 supported_concepts:
   - "[[wiki/concepts/leadership.md]]"
+---
+
+## 引用信息
+
+Eagly, A. H., & Johannesen-Schmidt, M. C. (2003). Gender and leadership style: A meta-analysis. *Psychological Bulletin*, *129*(4), 569–591. https://doi.org/10.1037/0033-2909.129.4.569
+
+## 效应量概览
+
+- **女性优势**：女性比男性更多地采用变革型领导和权变奖励（高效风格），效应量 d = -0.10～-0.30（负值表示女性更高）
+- **男性倾向**：男性更倾向于使用例外管理（主动与被动）和放任型领导（低效风格）
+- **幅度**：所有效应量属较小范围，但跨研究一致且显著
+
+## 理论基础与实践启示
+
+**理论基础**：该结果契合社会角色理论（social role theory）——传统上领导力被赋予"男性化"特质（权威、任务取向），而变革型领导中的人际关怀、激励更符合女性性别角色，解释了为何性别差异呈现上述模式。
+
+**实践启示**：挑战"领导力男性化"传统观念。组织应摒弃性别偏见，在选拔与晋升中平等看待男女领导潜力，并可针对不同性别领导者的自然倾向进行差异化培训。

@@ -4,7 +4,7 @@ title: 工作场所民主（Workplace Democracy）
 description: 将民主原则（投票、共识决策、辩论、正当程序）应用于组织治理的框架，包含工人自管、产业民主和共决制等多种模式
 domains:
   - employee-relations
-  - organization-dev
+  - organization-development
 sources:
   - "Wikipedia, Workplace democracy"
 related_frameworks:

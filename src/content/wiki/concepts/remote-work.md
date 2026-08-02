@@ -12,10 +12,6 @@ domains:
   - employee-relations
   - talent-management
   - organization-development
-tags:
-  - 灵活工作
-  - 工作模式
-  - 数字化转型
 sources:
   - '外部研究: Allen, T. D., Golden, T. D., & Shockley, K. M. (2015). How Effective Is Telecommuting? Assessing the Status of Our Scientific Findings. Psychological Science in the Public Interest, 16(2), 40-68.'
   - '外部研究: Gajendran, R. S., & Harrison, D. A. (2007). The Good, the Bad, and the Unknown About Telecommuting: Meta-Analysis of Psychological Mediators and Individual Consequences. Journal of Applied Psychology, 92(6), 1524-1541.'

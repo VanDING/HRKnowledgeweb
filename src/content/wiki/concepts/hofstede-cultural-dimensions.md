@@ -8,7 +8,7 @@ aliases:
 domains:
   - cross-cultural
   - leadership
-  - ob
+  - organizational-behavior
 sources:
   - "Northouse, Leadership: Theory and Practice 8e, Ch14"
   - "Hofstede (1980, 2001), Culture's Consequences"

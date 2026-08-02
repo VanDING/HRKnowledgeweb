@@ -11,9 +11,7 @@ domains:
   - performance
   - hr-analytics
 tags:
-  - 方法论
-  - 行为分析
-  - 因果关系
+  - methodology
 sources:
   - 'Skinner, Science and Human Behavior (1953): Ch3'
 source_lines:

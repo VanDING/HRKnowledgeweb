@@ -10,12 +10,9 @@ description: Aguinis 对结果法和行为法两种绩效测量方法的系统�
 domains:
   - performance
 tags:
-  - 测量
-  - 结果
-  - 行为
-  - SMART
-  - BARS
-  - 胜任力
+  - measurement
+  - behavior
+  - competency
 sources:
   - "Aguinis, Performance Management 3e, Ch5"
   - "Spector, I-O Psychology 7e, Ch4"
@@ -33,7 +30,18 @@ related_playbooks:
   - "[[wiki/playbooks/performance-review-process.md]]"
 related_metrics:
   - "[[wiki/metrics/performance-rating-distribution.md]]"
+source_lines: 
+- [4426, 5160]
 ---
+
+## 书中定义(原文)
+
+> "Performance measurement methods are the specific instruments and procedures used to systematically evaluate an employee's performance. Common methods include trait scales, behaviorally anchored rating scales, management by objectives, and 360-degree feedback."
+>
+> — Aguinis, H. (2013). Performance Management, 3e, Ch5
+
+Card 的Aguinis (2013)定义
+
 # 绩效测量方法（结果法与行为法）
 
 ## 共识定义

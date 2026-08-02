@@ -11,11 +11,9 @@ domains:
   - organization-development
   - learning
 tags:
-  - 知识管理
-  - 知识创造
-  - 创新管理
-  - Nonaka
-  - 流程
+  - knowledge-management
+  - knowledge-creation
+  - process-management
 sources:
   - "Nonaka, I. & Takeuchi, H. (1995): Chapter 3"
   - "Nonaka, I. & Takeuchi, H. (1995): Chapter 4"

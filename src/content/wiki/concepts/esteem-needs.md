@@ -8,16 +8,12 @@ aliases:
   - "认可需求"
 description: "对稳定, 坚实的自我评价, 自尊和他人尊重的需求——需求层次第四层级"
 domains:
-  - "OB"
-  - "HR"
-  - "leadership-teams"
-  - "performance-compensation"
+  - organizational-behavior
+  - hr
+  - leadership-teams
+  - performance-compensation
 tags:
   - "needs"
-  - "esteem"
-  - "recognition"
-  - "Maslow"
-  - "status"
 sources:
   - "Maslow (1970). Motivation and Personality, 2nd ed, Ch4"
 source_lines: [2851, 2950]

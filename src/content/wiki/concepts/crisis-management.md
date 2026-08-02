@@ -14,11 +14,8 @@ domains:
   - strategic-hrm
   - hrm-foundation
 tags:
-  - 危机
-  - 应急
-  - 沟通
-  - 组织韧性
-  - 风险管理
+  - communication
+  - risk-management
 sources:
   - "learning-theories.com, Information Sync Five Elements"
   - "外部研究: Coombs, W. T. (2015). Ongoing Crisis Communication: Planning, Managing, and Responding (4th ed.). Sage."

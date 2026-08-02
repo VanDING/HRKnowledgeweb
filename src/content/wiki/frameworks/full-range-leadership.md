@@ -2,36 +2,31 @@
 type: framework
 title: 全谱领导力模型 (Full Range Leadership Model)
 aliases:
-- Full Range Leadership
-- FRLM
-- 全范围领导力
-- Bass Full Range Leadership
-- 变革型-交易型连续谱
+  - Full Range Leadership
+  - FRLM
+  - 全范围领导力
+  - Bass Full Range Leadership
+  - 变革型-交易型连续谱
 description: Northouse 对 Bass Full Range Leadership 模型的系统阐述——将领导行为从变革型到放任型排列为一个连续谱,包含七因子结构(4变革型+2交易型+1放任型),通过 MLQ 测量
 domains:
 - leadership
 tags:
-- 变革型领导
-- 交易型领导
-- 放任型领导
-- MLQ
-- 领导评估
-- Northouse
+  - transformational-leadership
 sources:
 - 'Northouse, P.G. (2019). Leadership: Theory and Practice (8e). Sage, Ch8'
 source_lines:
-- 6384
-- 6402
+  - 6384
+  - 6402
 status: draft
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:
-- "[[wiki/concepts/transactional-leadership.md]]"
-- "[[wiki/concepts/transformational-leadership-northouse.md]]"
-- "[[wiki/concepts/leadership-theories.md]]"
+  - "[[wiki/concepts/transactional-leadership.md]]"
+  - "[[wiki/concepts/transformational-leadership-northouse.md]]"
+  - "[[wiki/concepts/leadership-theories.md]]"
 related_templates:
-- "[[wiki/templates/multifactor-leadership-questionnaire.md]]"
-- "[[wiki/templates/lmx-7-questionnaire.md]]"
+  - "[[wiki/templates/multifactor-leadership-questionnaire.md]]"
+  - "[[wiki/templates/lmx-7-questionnaire.md]]"
 related_frameworks:
 - "[[wiki/frameworks/transformational-leadership.md]]"
 ---

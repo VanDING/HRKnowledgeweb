@@ -10,10 +10,8 @@ domains:
   - culture-change
   - employee-relations
 tags:
-  - 建构主义
-  - 语言
-  - 哲学
-  - 话语
+  - constructivism
+  - language
 sources:
   - Gergen, An Invitation to Social Construction 4e, Ch1-Ch2
 source_lines:

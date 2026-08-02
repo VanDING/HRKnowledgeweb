@@ -10,13 +10,6 @@ description: "Northouse 对领导力涌现的阐述——个体通过与群体�
 domains:
   - leadership
   - organizational-behavior
-tags:
-  - 领导力涌现
-  - 人格特质
-  - 社会认同
-  - 性别偏见
-  - 沟通行为
-  - Northouse
 sources:
   - "Northouse, P.G. (2019). Leadership: Theory and Practice (8e). Sage, Ch2"
 source_lines: [1048, 1075]

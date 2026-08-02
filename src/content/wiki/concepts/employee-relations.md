@@ -7,13 +7,10 @@ aliases:
   - Employee Engagement
 description: The activities and processes ensuring fair treatment, ethical conduct, and effective discipline to build a positive workplace climate and employee engagement.
 domains:
-  - HR
+  - hr
   - employee-relations
 tags:
-  - core-concept
-  - discipline
   - ethics
-  - fair-treatment
 sources:
   - Dessler, HRM 16e, Ch14
   - McGregor, The Human Side of Enterprise
@@ -40,7 +37,9 @@ related_templates:
 
 has_evidence: true
 related_evidence:
-  - "[[wiki/evidence/shrm-2025-state-of-workplace.md]]"---
+  - "[[wiki/evidence/shrm-2025-state-of-workplace.md]]"
+  - "[[wiki/evidence/manpower-2025-employment-compliance.md]]"
+---
 
 # Employee Relations
 

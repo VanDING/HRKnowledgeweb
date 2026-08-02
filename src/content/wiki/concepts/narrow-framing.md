@@ -17,7 +17,6 @@ tags:
   - decision-making
   - framing
   - risk
-  - finance
 sources:
   - 'Thaler, R. H. (2015). Misbehaving: The Making of Behavioral Economics. W. W. Norton, Ch20'
 source_lines:

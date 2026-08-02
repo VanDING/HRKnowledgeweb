@@ -3,16 +3,11 @@ type: framework
 title: 竞争价值框架 (Competing Values Framework, CVF)
 description: Cameron & Quinn 提出的组织文化诊断框架——基于内部-外部焦点与灵活-稳定控制两组竞争价值维度,划分出四种文化类型
 domains:
-- organizational-culture
-- strategy
-- change-management
+  - organizational-culture
+  - strategy
+  - change-management
 tags:
-- 组织文化
-- 竞争价值
-- 诊断
-- Cameron
-- Quinn
-- OCAI
+  - organizational-culture
 sources:
 - Cummings, T.G. & Worley, C.G. (2009). Organization Development & Change (9e). South-Western
   Cengage Learning. Ch20.
@@ -24,11 +19,11 @@ status: draft
 created: 2026-07-06
 updated: 2026-07-09
 related_concepts:
-- [[wiki/concepts/change-management.md]]
-- [[wiki/concepts/organization-development.md]]
-- [[wiki/concepts/organizational-culture.md]]
-- [[wiki/concepts/organizational-effectiveness.md]]
-- [[wiki/concepts/competing-values-framework.md]]
+  - [[wiki/concepts/change-management.md]]
+  - [[wiki/concepts/organization-development.md]]
+  - [[wiki/concepts/organizational-culture.md]]
+  - [[wiki/concepts/organizational-effectiveness.md]]
+  - [[wiki/concepts/competing-values-framework.md]]
 related_frameworks:
 - [[wiki/frameworks/schein-culture-model.md]]
 ---

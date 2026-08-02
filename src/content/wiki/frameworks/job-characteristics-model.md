@@ -2,38 +2,36 @@
 type: framework
 title: Job Characteristics Model (JCM)
 aliases:
-- JCM
-- job design model
-- 工作特征模型
+  - JCM
+  - job design model
+  - 工作特征模型
 description: The Job Characteristics Model describes jobs in terms of five core dimensions—skill variety, task identity, task
   significance, autonomy, and feedback—that create three critical psychological states leading to improved motivation, performance,
   and satisfaction.
 domains:
-- OB
-- HR
-- management
+  - organizational-behavior
+  - hr
+  - management
 tags:
-- job-design
-- motivation
-- work-design
+  - motivation
 sources:
 - 'Robbins & Judge (2019): Chapter 8'
 source_lines:
-- 16276
-- 16450
+  - 16276
+  - 16450
 status: draft
 created: 2026-07-05
 updated: 2026-07-08
 related_concepts:
-- "[[wiki/frameworks/employee-engagement.md]]"
-- "[[wiki/concepts/job-attitudes.md]]"
-- "[[wiki/concepts/motivation-applications.md]]"
-- "[[wiki/concepts/motivation-theories.md]]"
-- "[[wiki/playbooks/job-crafting.md]]"
-- "[[wiki/concepts/contextual-performance.md]]"
-- "[[wiki/concepts/job-enrichment.md]]"
-- "[[wiki/concepts/job-design.md]]"
-- "[[wiki/concepts/job-crafting.md]]"
+  - "[[wiki/frameworks/employee-engagement.md]]"
+  - "[[wiki/concepts/job-attitudes.md]]"
+  - "[[wiki/concepts/motivation-applications.md]]"
+  - "[[wiki/concepts/motivation-theories.md]]"
+  - "[[wiki/playbooks/job-crafting.md]]"
+  - "[[wiki/concepts/contextual-performance.md]]"
+  - "[[wiki/concepts/job-enrichment.md]]"
+  - "[[wiki/concepts/job-design.md]]"
+  - "[[wiki/concepts/job-crafting.md]]"
 related_frameworks:
 - "[[wiki/frameworks/employee-engagement.md]]"
 related_cases: []

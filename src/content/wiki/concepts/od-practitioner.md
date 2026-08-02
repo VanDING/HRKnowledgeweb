@@ -11,10 +11,8 @@ domains:
   - organization-development
   - leadership
 tags:
-  - OD
-  - 变革推动者
-  - 咨询
-  - 能力
+  - organization-development
+  - competency
 sources:
   - Cummings & Worley, Organization Development & Change 9e, Ch3
 source_lines:

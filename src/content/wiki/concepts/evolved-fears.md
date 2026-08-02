@@ -11,10 +11,8 @@ domains:
   - talent
   - culture
 tags:
-  - 恐惧
-  - 情绪
-  - 生存
-  - 适应
+  - emotion
+  - adaptation
 sources:
   - "Buss (Ed.), The Handbook of EP, 2e"
   - "Buss, Evolutionary Psychology 6e, Ch3"

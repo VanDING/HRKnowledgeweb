@@ -2,20 +2,20 @@
 type: concept
 title: 可得性启发 (Availability Heuristic)
 aliases:
-- availability heuristic
-- 可得性启发
-- 可得性偏差
+  - availability heuristic
+  - 可得性启发
+  - 可得性偏差
 description: 人们通过「例子浮现的轻松程度「来判断事件频率或概率——容易联想到的就认为更常见,而非基于实际统计
 related_concepts:
-- "[[wiki/concepts/affect-heuristic.md]]"
-- "[[wiki/concepts/dual-process-theory.md]]"
-- "[[wiki/concepts/recency-bias.md]]"
-- "[[wiki/concepts/dual-process-theory.md]]"
-- "[[wiki/concepts/affect-heuristic.md]]"
-- "[[wiki/concepts/anchoring-bias.md]]"
-- "[[wiki/concepts/confirmation-bias.md]]"
-- "[[wiki/frameworks/cognitive-bias-codex.md]]"
-- "[[wiki/concepts/heuristics.md]]"
+  - "[[wiki/concepts/affect-heuristic.md]]"
+  - "[[wiki/concepts/dual-process-theory.md]]"
+  - "[[wiki/concepts/recency-bias.md]]"
+  - "[[wiki/concepts/dual-process-theory.md]]"
+  - "[[wiki/concepts/affect-heuristic.md]]"
+  - "[[wiki/concepts/anchoring-bias.md]]"
+  - "[[wiki/concepts/confirmation-bias.md]]"
+  - "[[wiki/frameworks/cognitive-bias-codex.md]]"
+  - "[[wiki/concepts/heuristics.md]]"
 provenance: mined
 source_kb: Abilityai/cornelius — Brain/Books
 confidence: confirmed

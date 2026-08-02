@@ -10,10 +10,8 @@ description: 组织通过系统化的质量规划、控制和改进活动确保�
 domains:
   - hrm-foundation
 tags:
-  - 质量管理
-  - TQM
-  - 持续改进
-  - 质量标准
+  - quality-management
+  - continuous-improvement
 sources:
   - "Cambridge IfM, Quality Awards and Organisations"
 related_concepts:

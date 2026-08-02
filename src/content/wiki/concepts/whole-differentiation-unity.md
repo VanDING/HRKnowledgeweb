@@ -9,8 +9,6 @@ domains:
   - culture-change
 tags:
   - field-theory
-  - Lewin
-  - differentiation
   - Gestalt
 sources:
   - Lewin, K. (1951). Field Theory in Social Science. Harper & Brothers, Appendix.

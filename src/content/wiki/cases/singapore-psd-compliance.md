@@ -8,10 +8,6 @@ domains:
   - governance
 tags:
   - case-study
-  - compliance
-  - public-service
-  - singapore
-  - governance
 sources:
   - Ulrich, D. et al. Victory Through Organization, Ch10
 status: draft

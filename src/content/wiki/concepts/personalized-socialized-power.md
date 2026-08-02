@@ -11,11 +11,10 @@ domains:
   - leadership
   - ethics-values
 tags:
-  - 权力
-  - 动机
-  - 伦理
-  - 黑暗面
-  - 变革型领导
+  - power
+  - motivation
+  - ethics
+  - transformational-leadership
 sources:
   - Northouse, Leadership 8e, Ch1
   - Northouse, Leadership 8e, Ch8

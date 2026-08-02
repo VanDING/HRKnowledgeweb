@@ -5,9 +5,7 @@ description: 用于收集岗位信息以编写职位描述和确定岗位要求�
 domains:
   - recruitment
 tags:
-  - 工作分析
-  - 岗位
-  - 职责
+  - job-analysis
 sources:
   - "Dessler, HRM 16e, Ch4"
 source_lines: [6456, 6485]

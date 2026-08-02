@@ -4,7 +4,7 @@ title: "Employee Engagement Score"
 aliases: ["engagement index", "敬业度评分"]
 description: "Employee engagement score measures the degree to which employees are involved in, enthusiastic about, and committed to their work and organization, typically assessed through standardized survey instruments."
 domains: ["HR", "OB"]
-tags: ["metric", "engagement", "survey", "attitudes"]
+tags: ["metric"]
 sources:
   - "Robbins & Judge (2019): Chapter 3"
   - "Robbins & Judge (2019): Chapter 7"

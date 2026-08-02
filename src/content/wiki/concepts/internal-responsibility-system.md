@@ -10,11 +10,6 @@ domains:
   - hrm
   - safety
   - legal
-tags:
-  - 职业安全
-  - 加拿大法律
-  - IRS
-  - Noe
 sources:
   - 'Noe et al. (2016): Chapter 12'
 source_lines:

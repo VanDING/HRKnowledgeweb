@@ -3,41 +3,35 @@ type: framework
 id: acai-model
 title: ACAI 劳动力分析运营模型
 aliases:
-- ACAI Model
-- Ask Collect Analyze Influence
-- Workforce Analytics Capability
-- 劳动力分析能力框架
-- ACAI 框架
+  - ACAI Model
+  - Ask Collect Analyze Influence
+  - Workforce Analytics Capability
+  - 劳动力分析能力框架
+  - ACAI 框架
 description: Huselid 提出的劳动力分析运营模型——Ask(问), Collect(采集), Analyze(分析), Influence(影响),将劳动力分析从工具转化为战略能力
 domains:
-- hr-analytics
-- strategy
-- global
-tags:
-- 劳动力分析
-- 分析能力
-- ACAI
-- HR 度量
-- 决策架构
+  - hr-analytics
+  - strategy
+  - global
 sources:
 - Nyberg, Ulrich et al., The Age of HR, 2026, Ch22
 source_lines:
-- 3340
-- 3369
+  - 3340
+  - 3369
 status: draft
 created: 2026-07-03
 updated: 2026-07-08
 has_failure_modes: true
 related_concepts:
-- "[[wiki/concepts/people-analytics.md]]"
-- "[[wiki/concepts/ai-and-hr.md]]"
-- "[[wiki/concepts/evidence-based-hrm.md]]"
-- "[[wiki/concepts/evidence-based-hr.md]]"
+  - "[[wiki/concepts/people-analytics.md]]"
+  - "[[wiki/concepts/ai-and-hr.md]]"
+  - "[[wiki/concepts/evidence-based-hrm.md]]"
+  - "[[wiki/concepts/evidence-based-hr.md]]"
 related_frameworks:
-- "[[wiki/frameworks/hr-scorecard.md]]"
-- "[[wiki/frameworks/hrm-value-chain.md]]"
-- "[[wiki/frameworks/esia-framework.md]]"
-- "[[wiki/frameworks/ai-tripartite-governance.md]]"
+  - "[[wiki/frameworks/hr-scorecard.md]]"
+  - "[[wiki/frameworks/hrm-value-chain.md]]"
+  - "[[wiki/frameworks/esia-framework.md]]"
+  - "[[wiki/frameworks/ai-tripartite-governance.md]]"
 ---
 # ACAI 劳动力分析运营模型
 

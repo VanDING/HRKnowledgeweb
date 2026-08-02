@@ -10,9 +10,7 @@ description: 受文化因素显著影响的心理症状群,在其他文化中极
 domains:
   - culture-change
 tags:
-  - 心理障碍
-  - 跨文化
-  - 精神健康
+  - cross-cultural
 sources:
   - 'Heine (2020): Ch14'
 source_lines:

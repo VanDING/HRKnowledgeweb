@@ -11,10 +11,8 @@ domains:
   - culture
   - talent
 tags:
-  - 厌恶
-  - 免疫
-  - 进化
-  - 情绪
+  - evolution
+  - emotion
 sources:
   - "Buss, Evolutionary Psychology 6e, Ch3"
   - "Rozin & Todd, The Handbook of EP, 2e, Ch6"

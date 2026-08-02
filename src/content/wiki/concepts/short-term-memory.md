@@ -10,10 +10,10 @@ domains:
   - training-development
   - hr-analytics
 tags:
-  - 记忆
-  - 认知
-  - 学习
-  - 信息加工
+  - memory
+  - cognition
+  - learning
+  - information-processing
 sources:
   - "Sternberg & Sternberg, Cognitive Psychology 7e, Ch5"
 related_concepts:

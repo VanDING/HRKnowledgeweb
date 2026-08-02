@@ -6,10 +6,6 @@ description: 心理学的"第三势力",强调人的自由意志, 自我实现�
 domains:
   - leadership-teams
   - training-development
-tags:
-  - 人本主义
-  - 自我实现
-  - 需求层次
 sources:
   - "Maslow (1970). Motivation and Personality, 2nd ed, Ch4, Ch11"
   - "Burger (2008): Chapter 11"

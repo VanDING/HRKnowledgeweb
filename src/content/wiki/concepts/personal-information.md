@@ -9,9 +9,7 @@ description: 规范个人信息处理活动, 保护个人信息权益的综合�
 domains:
   - legal
 tags:
-  - 跨领域
-  - 数据隐私
-  - 个人信息保护
+  - data-privacy
 sources:
   - 全国人大常委会:中华人民共和国个人信息保护法(2021)
   - "[[wiki/concepts/ai-and-hr.md]]"

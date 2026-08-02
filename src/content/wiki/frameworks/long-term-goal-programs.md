@@ -11,12 +11,6 @@ domains:
   - motivation
   - performance-management
   - organizational-change
-tags:
-  - 长期目标
-  - ProMES
-  - 组织转型
-  - HPC
-  - IBM
 sources:
   - "Locke & Latham (2013): Chapter 15"
   - "Locke & Latham (2013): Chapter 17"

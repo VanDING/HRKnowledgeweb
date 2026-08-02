@@ -10,9 +10,6 @@ domains:
 tags:
   - case-study
   - history
-  - Pullman
-  - Debs
-  - railroad
   - strike
 updated: 2026-07-07
 related_concepts:

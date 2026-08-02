@@ -11,10 +11,8 @@ domains:
   - talent
   - culture
 tags:
-  - 择偶
-  - 吸引力
-  - 进化
-  - 美貌
+  - mate-choice
+  - evolution
 sources:
   - "Buss (Ed.), The Handbook of EP, 2e"
   - "Buss, Evolutionary Psychology 6e, Ch5"

@@ -14,13 +14,7 @@ domains:
   - motivation
   - cognitive-psychology
 tags:
-  - 潜意识
-  - 启动效应
-  - 实施意向
-  - 心理对照
-  - MCII
-  - 目标传染
-  - 自动动机
+  - unconscious
 sources:
   - 'Locke & Latham (2013): Chapter 32'
   - 'Locke & Latham (2013): Chapter 33'

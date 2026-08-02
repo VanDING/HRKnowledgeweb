@@ -10,12 +10,6 @@ aliases:
 description: "Northouse 对情境领导概念的阐述——有效的领导力取决于领导者风格与特定情境需求的匹配,领导者必须评估情境变量并相应调整自己的行为,没有一种领导风格在所有情境中都有效"
 domains:
   - leadership
-tags:
-  - 情境领导
-  - 匹配
-  - 权变
-  - 追随者准备度
-  - Northouse
 sources:
   - "Northouse, P.G. (2019). Leadership: Theory and Practice (8e). Sage, Ch5"
 source_lines: [196, 225]

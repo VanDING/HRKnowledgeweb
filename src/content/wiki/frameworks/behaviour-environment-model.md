@@ -8,13 +8,11 @@ aliases:
   - "Fig. 2 Schema"
 description: "地理环境, 行为环境, 真实行为, 现象行为, 真实有机体之间的系统关系"
 domains:
-  - "hr-analytics"
-  - "culture-change"
+  - hr-analytics
+  - culture-change
 tags:
-  - "Koffka"
-  - "Gestalt"
-  - "模型"
-  - "方法论"
+  - Gestalt
+  - methodology
 sources:
   - "Koffka (1935): Ch2"
 source_lines: [407, 412]

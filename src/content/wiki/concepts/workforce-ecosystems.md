@@ -12,13 +12,6 @@ domains:
   - strategy
   - hr-analytics
   - legal
-tags:
-  - 劳动力生态系统
-  - 劳动力治理
-  - AI治理
-  - 混合劳动力
-  - 人机协作
-  - 劳动者构成
 sources:
   - Nyberg, Ulrich et al., The Age of HR, 2026, Ch48
 source_lines:

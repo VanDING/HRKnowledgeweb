@@ -11,9 +11,8 @@ domains:
   - organization-development
   - health
 tags:
-  - 进化
-  - 适应
-  - 环境
+  - evolution
+  - adaptation
 sources:
   - "外部研究: Li, N. P., van Vugt, M., & Colarelli, S. M. (2018). The Evolutionary Mismatch Hypothesis: Implications for Psychological Science. Current Directions in Psychological Science, 27(1), 38-44."
   - "外部研究: Tooby, J., & Cosmides, L. (1990). The Past Explains the Present: Emotional Adaptations and the Structure of Ancestral Environments. Ethology and Sociobiology, 11(4-5), 375-424."

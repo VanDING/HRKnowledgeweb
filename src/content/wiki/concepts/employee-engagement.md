@@ -2,47 +2,52 @@
 type: concept
 title: Employee Engagement
 aliases:
-- work engagement
-- 员工敬业度
-- job engagement
+  - work engagement
+  - 员工敬业度
+  - job engagement
 description: Employee engagement is an individual's involvement with, satisfaction with, and enthusiasm for their work, characterized
   by the investment of physical, cognitive, and emotional energies into job performance.
 domains:
-- OB
-- HR
-- management
+  - organizational-behavior
+  - hr
+  - management
 tags:
-- engagement
-- motivation
-- performance
-- well-being
+  - engagement
+  - motivation
+  - performance
+  - wellbeing
 sources:
-- Edwards, Edwards & Jang, Predictive HR Analytics 3e, Ch5
-- 'Noe et al. (2016): Chapter 7'
-- 'Robbins & Judge (2019): Chapter 3'
-- 'Robbins & Judge (2019): Chapter 7'
-- 'Ulrich et al. (2012): Chapter 5'
+  - "Ulrich, D. (1997). Human Resource Champions, Ch5"
+source_lines:
+  - [4426, 5160]
+  - Edwards, Edwards & Jang, Predictive HR Analytics 3e, Ch5
+  - 'Noe et al. (2016): Chapter 7'
+  - 'Robbins & Judge (2019): Chapter 3'
+  - 'Robbins & Judge (2019): Chapter 7'
+  - 'Ulrich et al. (2012): Chapter 5'
 status: draft
 created: 2026-07-05
-updated: 2026-07-08
+updated: 2026-07-21
 related_concepts:
-- "[[wiki/frameworks/360-degree-feedback.md]]"
-- "[[wiki/concepts/job-attitudes.md]]"
-- "[[wiki/concepts/motivation-theories.md]]"
-- "[[wiki/concepts/organizational-behavior.md]]"
-- "[[wiki/playbooks/job-crafting.md]]"
-- "[[wiki/concepts/flow.md]]"
+  - "[[wiki/frameworks/360-degree-feedback.md]]"
+  - "[[wiki/concepts/job-attitudes.md]]"
+  - "[[wiki/concepts/motivation-theories.md]]"
+  - "[[wiki/concepts/organizational-behavior.md]]"
+  - "[[wiki/playbooks/job-crafting.md]]"
+  - "[[wiki/concepts/flow.md]]"
+  - "[[wiki/concepts/victory-through-organization.md]]"
+  - "[[wiki/concepts/outside-in-hr.md]]"
 related_frameworks: []
 related_playbooks:
-- "[[wiki/playbooks/data-privacy-hr.md]]"
-- "[[wiki/playbooks/hr-compliance-review.md]]"
-- "[[wiki/playbooks/layoff-implementation.md]]"
+  - "[[wiki/playbooks/data-privacy-hr.md]]"
+  - "[[wiki/playbooks/hr-compliance-review.md]]"
+  - "[[wiki/playbooks/layoff-implementation.md]]"
 related_metrics:
 - "[[wiki/metrics/engagement-score.md]]"
 has_misconceptions: true
 related_cases:
-- 5765
-- 5745
+  - 5765
+  - 5745
 has_evidence: true
 related_evidence:
   - "[[wiki/evidence/harter-2002-engagement-meta.md]]"
@@ -71,7 +76,34 @@ The concept has gained prominence because of its strong relationships with perfo
 
 Robbins & Judge distinguish job engagement (the investment of an employee's physical, cognitive, and emotional energies into job performance) from the broader organizational engagement concept, noting that engagement is driven by the meaningfulness of work, the match between individual and organizational values, and the quality of leadership.
 
+## 书中定义(原文)
+
+> "In the face of downsizing, increased global competition, higher customer requirements, fewer layers of management, increased employee empowerment, and pressures exerted by almost every modern practice, employees' work lives have changed, and not always for the better."
+>
+> — Ulrich (1997), Human Resource Champions, Ch5
+
+Ulrich 在 HR 四角色框架中将 **Employee Champion（员工先锋）** 定义为面向员工维度的角色，核心交付物是**员工贡献（Employee Contribution）**——胜任力（Competence）与承诺（Commitment）的乘积。
+
 ## 多书视角
+
+**Ulrich (1997, Human Resource Champions, Ch5) 的视角：Employee Champion 角色**
+
+Ulrich 在 HR 四角色框架中将 **Employee Champion（员工先锋）** 定义为面向员工维度的角色，负责的核心交付物是**员工贡献（Employee Contribution）**。这个角色回应的是：在裁员（downsizing）、全球竞争加剧、客户要求提高、管理层级减少、员工被赋权增加的时代，员工的工作生活已经发生了深刻变化——员工持续被要求做更多，而资源更少。
+
+Employee Champion 角色的核心交付物是**员工贡献**——不仅仅是员工满意度，而是更深层的**胜任力（Competence）与承诺（Commitment）**。员工贡献=能力×承诺。只有当员工具备做好工作的能力并有意愿正确完成工作时，贡献才会最大化。
+
+**HR 专业人员作为 Employee Champion 的关键行动**：
+- 成为员工在管理讨论中的**声音**（voice），而非仅仅是管理的代言人
+- 确保员工的担忧被听到
+- 定义并提供资源帮助员工满足对他们的要求
+- 通过倾听、尊重信任、保持可靠性来建立与员工的**信誉**（credibility）
+
+**直线管理层的互补行动**：
+- 为所有员工阐明新的**员工契约**（employee contract）
+- 设定伸展目标但提供达成目标所需的资源
+- 对员工贡献进行**再投资**
+
+**与 Ulrich et al. (2012) 的关系**：1997 年的 Employee Champion 角色为后来 "Capability Builder" 和 "Abundant Organization" 概念奠定了基础。1997 年关注的是在裁员和变革后重建员工贡献，2012 年则进一步扩展到创造"充裕组织"（Abundant Organization）和寻找工作意义。
 
 **Edwards, Edwards & Jang (2024) 的视角：敬业度的测量方法论**
 

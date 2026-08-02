@@ -12,11 +12,10 @@ domains:
   - talent-management
   - leadership
 tags:
-  - 胜任力
-  - 人才管理
-  - 人力资本
-  - 战略赋能者
-  - 领导力
+  - competency
+  - talent-management
+  - human-capital
+  - leadership
 reference_books:
   - "Ulrich, Victory Through Organization 1e, 2017"
 sources:

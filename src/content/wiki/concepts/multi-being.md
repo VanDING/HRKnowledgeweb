@@ -11,10 +11,10 @@ domains:
   - employee-relations
   - organization-development
 tags:
-  - 自我
-  - 关系
-  - 身份
-  - 建构主义
+  - self-concept
+  - relationships
+  - identity
+  - constructivism
 sources:
   - "Gergen, An Invitation to Social Construction 4e, Ch4"
 source_lines: [4578, 4670]

@@ -10,10 +10,8 @@ domains:
   - organizational-behavior
   - culture
 tags:
-  - Senge
-  - 愿景
-  - 学习型组织
-  - 生成性学习
+  - vision
+  - learning-organization
 sources:
   - 'Senge, P.M. (1990): Chapter 10'
 source_lines:

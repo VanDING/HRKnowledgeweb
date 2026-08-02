@@ -13,10 +13,9 @@ domains:
   - culture-change
   - compensation
 tags:
-  - 行为主义
-  - 强化
-  - 操作条件反射
-  - 激励
+  - behaviorism
+  - operant-conditioning
+  - motivation
 sources:
   - 'Skinner, Science and Human Behavior (1953): Ch5-Ch6'
 source_lines:

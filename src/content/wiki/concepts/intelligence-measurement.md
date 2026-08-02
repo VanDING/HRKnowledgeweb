@@ -9,7 +9,7 @@ aliases:
   - 智商
 description: "通过标准化量表评估智力的方法与理论——斯坦福-比奈, 韦氏量表和弗林效应"
 domains: ["talent-lifecycle", "hr-analytics"]
-tags: ["智力", "测量", "IQ", "心理测量"]
+tags: ["intelligence"]
 sources:
   - "Sternberg & Sternberg (2016): Ch13"
 source_lines: [24925, 25500]

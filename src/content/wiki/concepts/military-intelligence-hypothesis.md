@@ -11,11 +11,9 @@ domains:
   - culture
   - leadership
 tags:
-  - 领导力
-  - 战争
-  - 智力
-  - 进化
-  - Johnson
+  - leadership
+  - intelligence
+  - evolution
 sources:
   - "Johnson (2016): Ch29"
 source_lines: [10605, 10620]

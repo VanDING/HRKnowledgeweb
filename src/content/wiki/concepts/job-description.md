@@ -13,9 +13,7 @@ domains:
   - hrm-foundation
   - talent
 tags:
-  - 核心概念
-  - 基础
-  - 工作分析
+  - job-analysis
 sources:
   - Dessler, HRM 16e, Ch4
 source_lines: [653, 682]

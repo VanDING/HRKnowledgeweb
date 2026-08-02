@@ -9,12 +9,6 @@ description: 工作场所中群体对个体的系统性情感攻击——通过�
 domains:
   - wellbeing
   - employee-relations
-tags:
-  - workplace-bullying
-  - group-aggression
-  - psychosocial-hazard
-  - organizational-culture
-  - toxic-workplace
 sources:
   - "Wikipedia, Mobbing"
 related_concepts:

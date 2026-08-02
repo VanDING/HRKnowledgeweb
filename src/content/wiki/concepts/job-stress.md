@@ -10,14 +10,12 @@ aliases:
   - "工作压力反应"
 description: "工作中的压力源引发心理, 生理和行为负面反应的过程,压力效果受工作控制和个体认知评价的调节"
 domains:
-  - "psychology"
-  - "occupational-health"
-  - "employee-experience"
+  - psychology
+  - occupational-health
+  - employee-experience
 tags:
   - "stress"
-  - "occupational health"
   - "wellbeing"
-  - "demand-control"
 sources:
   - "Spector, I-O Psychology 7e, Ch11"
   - "Wikipedia, Occupational Stress"

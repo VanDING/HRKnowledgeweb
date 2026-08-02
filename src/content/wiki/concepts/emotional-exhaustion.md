@@ -14,11 +14,7 @@ domains:
   - emotions
   - occupational-health
 tags:
-  - 情感耗竭
-  - 工作倦怠
-  - 情感劳动
-  - 压力
-  - 身心健康
+  - stress
 sources:
   - Robbins, S.P. & Judge, T.A. (2019). Organizational Behavior (18e). Pearson, Chapter 6
 source_lines:

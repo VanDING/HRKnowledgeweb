@@ -10,11 +10,8 @@ description: 知觉场区分为有结构的图形和作为框架的背景,轮廓
 domains:
   - culture-change
 tags:
-  - Koffka
   - Gestalt
-  - Rubin
-  - 知觉
-  - 图形-背景
+  - perception
 sources:
   - 'Koffka (1935): Ch5'
 source_lines:

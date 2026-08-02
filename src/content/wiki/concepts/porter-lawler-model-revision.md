@@ -11,11 +11,8 @@ domains:
   - compensation
   - organizational-behavior
 tags:
-  - intrinsic-motivation
   - rewards
   - motivation
-  - expectancy-theory
-  - model-revision
 sources:
   - 'Porter & Lawler (1968): Chapter 8'
 source_lines:

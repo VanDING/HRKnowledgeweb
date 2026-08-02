@@ -2,42 +2,41 @@
 type: concept
 title: 自我实现 (Self-Actualization)
 aliases:
-- self-fulfillment
-- 自我实现需求
-- self-realization
-- becoming
+  - self-fulfillment
+  - 自我实现需求
+  - self-realization
+  - becoming
 description: 成为自己能成为的一切——实现个人潜能的终极动机
 domains:
-- OB
-- HR
-- leadership-teams
-- training-development
+  - organizational-behavior
+  - hr
+  - leadership-teams
+  - training-development
 tags:
-- motivation
-- self-actualization
-- Maslow
-- needs
+  - motivation
+  - self-actualization
+  - needs
 sources:
 - Maslow (1970). Motivation and Personality, 2nd ed, Ch4, Ch11
 source_lines:
-- 2568
-- 8160
+  - 2568
+  - 8160
 status: draft
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:
-- "[[wiki/concepts/b-cognition.md]]"
-- "[[wiki/concepts/b-values.md]]"
-- "[[wiki/frameworks/employee-engagement.md]]"
-- "[[wiki/concepts/esteem-needs.md]]"
-- "[[wiki/concepts/humanism.md]]"
-- "[[wiki/concepts/metamotivation.md]]"
-- "[[wiki/concepts/peak-experience.md]]"
-- "[[wiki/concepts/self-actualizing-person-characteristics.md]]"
-- "[[wiki/concepts/eudaimonia.md]]"
+  - "[[wiki/concepts/b-cognition.md]]"
+  - "[[wiki/concepts/b-values.md]]"
+  - "[[wiki/frameworks/employee-engagement.md]]"
+  - "[[wiki/concepts/esteem-needs.md]]"
+  - "[[wiki/concepts/humanism.md]]"
+  - "[[wiki/concepts/metamotivation.md]]"
+  - "[[wiki/concepts/peak-experience.md]]"
+  - "[[wiki/concepts/self-actualizing-person-characteristics.md]]"
+  - "[[wiki/concepts/eudaimonia.md]]"
 related_frameworks:
-- "[[wiki/frameworks/hierarchy-of-needs.md]]"
-- "[[wiki/frameworks/humanistic-psychology.md]]"
+  - "[[wiki/frameworks/hierarchy-of-needs.md]]"
+  - "[[wiki/frameworks/humanistic-psychology.md]]"
 ---
 # 自我实现 (Self-Actualization)
 

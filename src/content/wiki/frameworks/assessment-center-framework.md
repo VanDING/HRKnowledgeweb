@@ -3,13 +3,11 @@ type: framework
 title: "评价中心框架 (Assessment Center Framework)"
 description: "通过多种标准化工作模拟练习综合评估候选人管理和领导潜力的多方法, 多评估者框架"
 domains:
-  - "talent-management"
-  - "selection"
+  - talent-management
+  - selection
 tags:
   - "assessment"
   - "selection"
-  - "simulation"
-  - "management-development"
 sources:
   - "Spector, I-O Psychology 7e, Ch5"
 source_lines: [90, 119]

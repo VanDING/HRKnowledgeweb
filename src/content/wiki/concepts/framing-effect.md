@@ -7,7 +7,7 @@ aliases:
   - 锚定框架
 description: 同一信息因呈现方式(框架)不同而导致人们做出不同决策——'90%存活率' vs '10%死亡率'
 domains:
-  - OB
+  - organizational-behavior
   - communication
   - decision-making
   - change-management
@@ -15,7 +15,6 @@ tags:
   - cognitive-bias
   - communication
   - decision-making
-  - persuasion
 sources:
   - 'Thaler, R. H. (2015). Misbehaving: The Making of Behavioral Economics. W. W. Norton, Ch7, Ch20'
   - Tversky, A., & Kahneman, D. (1981). The framing of decisions and the psychology of choice. Science, 211(4481), 453-458.

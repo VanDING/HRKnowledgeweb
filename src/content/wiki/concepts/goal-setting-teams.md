@@ -11,12 +11,6 @@ description: 在相互依赖的团队中设定具体困难目标——团队目�
 domains:
   - motivation
   - team-management
-tags:
-  - 团队目标
-  - 任务互依性
-  - 合作目标
-  - 集体效能
-  - 团队绩效
 sources:
   - 'Locke & Latham (2013): Chapter 19'
 source_lines:

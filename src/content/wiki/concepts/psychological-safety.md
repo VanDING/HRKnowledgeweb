@@ -2,54 +2,57 @@
 type: concept
 title: 心理安全 (Psychological Safety)
 aliases:
-- Psychological Safety
-- 心理安全
-- 团队心理安全
-- Team Psychological Safety
-- Edmondson心理安全
+  - Psychological Safety
+  - 心理安全
+  - 团队心理安全
+  - Team Psychological Safety
+  - Edmondson心理安全
 description: 团队成员相信工作环境对于人际冒险是安全的信念——不会被拒绝, 羞辱或惩罚
 domains:
-- organization
-- team
-- leadership
+  - organization
+  - team
+  - leadership
 tags:
-- 心理安全
-- 团队
-- 学习
-- 创新
-- 文化
-- 心理安全感
+  - psychological-safety
+  - teams
+  - learning
+  - innovation
+  - culture
 sources:
-- Edmondson, The Fearless Organization, 2018, Ch1
-- Edmondson, The Fearless Organization, 2018, Ch2
-- Edmondson, The Fearless Organization, 2018, Appendix
-- Schein, E.H. with Schein, P. (2017). Organizational Culture and Leadership, 5th ed. Wiley, Ch16.
+  - Edmondson, The Fearless Organization, 2018, Ch1
+  - Edmondson, The Fearless Organization, 2018, Ch2
+  - Edmondson, The Fearless Organization, 2018, Appendix
+  - Schein, E.H. with Schein, P. (2017). Organizational Culture and Leadership, 5th ed. Wiley, Ch16.
 has_misconceptions: true
 status: draft
 created: 2026-07-03
 updated: 2026-07-08
 related_concepts:
-- "[[wiki/frameworks/employee-engagement.md]]"
-- "[[wiki/concepts/fearless-organization.md]]"
-- "[[wiki/concepts/hrm-and-performance.md]]"
-- "[[wiki/concepts/leadership-theories.md]]"
-- "[[wiki/concepts/motivation-theories.md]]"
-- "[[wiki/concepts/organizational-culture-ob.md]]"
-- "[[wiki/frameworks/team-effectiveness.md]]"
-- "[[wiki/concepts/team-learning.md]]"
-- "[[wiki/concepts/voice-silence-asymmetry.md]]"
-- "[[wiki/concepts/employee-assistance-program.md]]"
+  - "[[wiki/frameworks/employee-engagement.md]]"
+  - "[[wiki/concepts/fearless-organization.md]]"
+  - "[[wiki/concepts/hrm-and-performance.md]]"
+  - "[[wiki/concepts/leadership-theories.md]]"
+  - "[[wiki/concepts/motivation-theories.md]]"
+  - "[[wiki/concepts/organizational-culture-ob.md]]"
+  - "[[wiki/frameworks/team-effectiveness.md]]"
+  - "[[wiki/concepts/team-learning.md]]"
+  - "[[wiki/concepts/voice-silence-asymmetry.md]]"
+  - "[[wiki/concepts/employee-assistance-program.md]]"
 related_frameworks:
-- "[[wiki/frameworks/hawthorne-experiments.md]]"
-- "[[wiki/frameworks/psychological-safety-four-quadrant.md]]"
-- "[[wiki/frameworks/team-effectiveness-models.md]]"
+  - "[[wiki/frameworks/hawthorne-experiments.md]]"
+  - "[[wiki/frameworks/psychological-safety-four-quadrant.md]]"
+  - "[[wiki/frameworks/team-effectiveness-models.md]]"
 related_playbooks:
-- "[[wiki/playbooks/psychological-safety-building.md]]"
-- "[[wiki/playbooks/psychological-safety-toolkit.md]]"
-- "[[wiki/playbooks/return-to-work.md]]"
-- "[[wiki/playbooks/safety-incident-response.md]]"
+  - "[[wiki/playbooks/psychological-safety-building.md]]"
+  - "[[wiki/playbooks/psychological-safety-toolkit.md]]"
+  - "[[wiki/playbooks/return-to-work.md]]"
+  - "[[wiki/playbooks/safety-incident-response.md]]"
 related_templates:
 - "[[wiki/templates/psychological-safety-survey.md]]"
+has_evidence: true
+related_evidence:
+  - "[[wiki/evidence/chamberlin-2017-voice-meta.md]]"
+  - "[[wiki/evidence/hao-2022-employee-silence.md]]"
 ---
 # 心理安全 (Psychological Safety)
 

@@ -8,14 +8,9 @@ aliases:
   - 威胁理论
 description: 心理病理的核心是基本需求和自我实现受到威胁——冲突和挫折本身不致病
 domains:
-  - OB
-  - HR
+  - organizational-behavior
+  - hr
   - psychology
-tags:
-  - psychopathology
-  - threat
-  - Maslow
-  - psychological-safety
 sources:
   - Maslow (1970). Motivation and Personality, 2nd ed, Ch8
 source_lines:

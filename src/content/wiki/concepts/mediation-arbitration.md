@@ -9,8 +9,8 @@ description: 规定劳动争议调解和仲裁程序的法律,确立仲裁前置
 domains:
   - legal
 tags:
-  - 争议解决
-  - 法律合规
+  - dispute-resolution
+  - compliance
 sources:
   - 全国人大常委会:中华人民共和国劳动争议调解仲裁法(2007)
   - "[[wiki/concepts/labor-law.md]]"

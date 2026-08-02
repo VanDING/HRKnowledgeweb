@@ -9,9 +9,6 @@ domains:
 tags:
   - case-study
   - hiring
-  - anti-union
-  - discrimination
-  - honda
 sources:
   - "Budd, J. Labor Relations: Striking a Balance, 5e, Ch1"
   - "Dessler, G. Human Resource Management, 16e, Ch6"

@@ -8,10 +8,8 @@ description: 基于个人承诺, 共享愿景和赋能员工的领导风格
 domains:
   - leadership-teams
 tags:
-  - 领导风格
-  - 赋能
-  - 激励
-  - 承诺
+  - motivation
+  - commitment
 sources:
   - 'Teboul & Damier (2023): Ch8'
 source_lines:

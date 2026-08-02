@@ -8,7 +8,6 @@ aliases:
   - Chaleff Courageous Followership
 description: "Northouse 对追随力理论的系统阐述——追随者不是领导的被动接受者,而是领导力过程中的主动参与者,Kelley 和 Chaleff 提供了两种核心分类框架"
 domains: ["leadership", "organization-development"]
-tags: ["追随力", "追随者", "Kelley", "Chaleff", "领导力过程", "Northouse"]
 sources:
   - "Northouse (2019): Chapter 12"
 source_lines: [10780, 12152]

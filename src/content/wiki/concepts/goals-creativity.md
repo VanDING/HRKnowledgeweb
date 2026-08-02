@@ -10,11 +10,8 @@ domains:
   - motivation
   - innovation
 tags:
-  - 创造力
-  - 创新
-  - 创造力目标
-  - 生产率
-  - 多目标
+  - creativity
+  - innovation
 sources:
   - 'Locke & Latham (2013): Chapter 22'
 source_lines:

@@ -13,12 +13,9 @@ domains:
   - psychology
   - learning
   - talent
-  - OD
+  - organization-development
 tags:
-  - brain
-  - plasticity
   - development
-  - sensitive period
   - learning
 sources:
   - "Berk, Development Through the Lifespan 6e, Ch4"

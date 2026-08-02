@@ -7,9 +7,8 @@ domains:
   - culture-change
   - international-hrm
 tags:
-  - 自我
-  - 跨文化
-  - 社会认知
+  - self-concept
+  - cross-cultural
 sources:
   - "Heine (2020): Ch6"
   - "Markus & Kitayama (1991)"

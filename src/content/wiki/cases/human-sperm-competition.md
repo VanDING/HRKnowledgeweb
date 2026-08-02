@@ -7,12 +7,10 @@ aliases:
   - sperm allocation
 description: "Baker & Bellis 等研究展示男性精子数量和质量的调整策略,支持精子竞争作为性选择机制"
 domains:
-  - "psychology"
-  - "evolutionary-biology"
+  - psychology
+  - evolutionary-biology
 tags:
-  - "进化心理学"
-  - "精子竞争"
-  - "性选择"
+  - evolutionary-psychology
 sources:
   - "Shackelford et al., The Handbook of EP, 2e, Ch15"
 source_lines: [15936, 15965]

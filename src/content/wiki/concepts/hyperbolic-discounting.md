@@ -7,7 +7,7 @@ aliases:
   - 时间不一致偏好
 description: 人们对近期回报的折现率远高于对远期回报的折现率,导致跨期决策中的时间不一致偏好——今天的我更愿意选择'现在的小收益'而非'未来的大收益'
 domains:
-  - OB
+  - organizational-behavior
   - compensation
   - benefits
   - behavioral-economics

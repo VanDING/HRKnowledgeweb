@@ -12,11 +12,10 @@ domains:
   - performance
   - hrm
 tags:
-  - 选拔
-  - 测试
-  - 招聘
-  - 心理测量
-  - 胜任力
+  - selection
+  - recruitment
+  - psychometrics
+  - competency
 sources:
   - "Dessler, HRM 16e, Ch6"
 status: draft

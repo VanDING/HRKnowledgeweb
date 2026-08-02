@@ -12,10 +12,7 @@ domains:
   - strategy
   - hrm-foundation
 tags:
-  - 战略
-  - HR哲学
-  - 从外到内
-  - 浪潮
+  - strategy
 sources:
   - Ulrich et al., HR from the Outside In 1e, Introduction
   - Ulrich et al., Victory Through Organization, Ch1
@@ -34,6 +31,14 @@ related_concepts:
   - "[[wiki/concepts/leadership-theories.md]]"
   - "[[wiki/concepts/strategic-hrm.md]]"
   - "[[wiki/concepts/strategic-positioner.md]]"
+  - "[[wiki/concepts/organization-capability.md]]"
+  - "[[wiki/concepts/hr-deliverables.md]]"
+  - "[[wiki/concepts/hr-for-hr.md]]"
+  - "[[wiki/frameworks/organizational-diagnosis.md]]"
+  - "[[wiki/frameworks/ulrich-hr-roles.md]]"
+  - "[[wiki/concepts/hr-change-champion.md]]"
+  - "[[wiki/concepts/employee-engagement.md]]"
+  - "[[wiki/concepts/organizational-change-stress.md]]"
 related_frameworks:
   - "[[wiki/frameworks/hrcs-competency-model.md]]"
   - 1075

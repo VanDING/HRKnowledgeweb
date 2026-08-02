@@ -10,11 +10,8 @@ domains:
   - motivation
   - performance-management
 tags:
-  - 高绩效循环
-  - HPC
-  - 目标设定
-  - 绩效管理
-  - Locke & Latham
+  - goal-setting
+  - performance-management
 sources:
   - "Locke, E. A. & Latham, G. P. (1990): Chapter 11"
 prerequisites:

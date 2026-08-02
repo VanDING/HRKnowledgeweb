@@ -12,11 +12,7 @@ domains:
   - motivation
   - organization-development
 tags:
-  - 消失效应
-  - 工作丰富化
-  - 组织变革
-  - 持续性
-  - Hackman & Oldham
+  - organizational-change
 sources:
   - "Hackman, J. R. & Oldham, G. R. (1980). Work Redesign. Addison-Wesley, Ch6, Ch7."
 source_lines: [5841, 5855]

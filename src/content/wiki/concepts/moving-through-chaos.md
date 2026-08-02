@@ -11,12 +11,9 @@ domains:
   - strategy
   - culture
 tags:
-  - 领导力
-  - Bennis
-  - 变革
-  - 混沌
-  - 逆境
-  - 学习
+  - leadership
+  - change
+  - learning
 sources:
   - 'Bennis (2009): Chapter 7'
 source_lines:

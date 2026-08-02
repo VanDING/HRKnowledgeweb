@@ -10,10 +10,10 @@ domains:
   - strategy
   - organization-development
 tags:
-  - 治理
-  - 关系
-  - 对话
-  - 协作
+  - governance
+  - relationships
+  - dialogue
+  - collaboration
 sources:
   - Gergen, An Invitation to Social Construction 4e, Ch8
 source_lines:

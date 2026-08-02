@@ -10,9 +10,8 @@ description: 基于霍桑实验开创的管理思想学派——强调社会需�
 domains:
   - hrm-foundation
 tags:
-  - 核心概念
-  - 管理思想史
-  - 组织行为
+  - history
+  - organizational-behavior
 sources:
   - Mayo, E. (1933). The Human Problems of an Industrial Civilization.
   - raw/canonical/classics/mayo-human-problems-1933/mayo-human-problems.md

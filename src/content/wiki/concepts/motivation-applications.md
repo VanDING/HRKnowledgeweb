@@ -9,14 +9,12 @@ aliases:
   - 动机应用
 description: Applied motivation involves translating theory into workplace practices through job design (JCM, rotation, enrichment), flexible work arrangements (flextime, job sharing, telecommuting), employee involvement, variable pay, and recognition programs.
 domains:
-  - OB
-  - HR
+  - organizational-behavior
+  - hr
   - management
 tags:
   - motivation
-  - job-design
   - rewards
-  - flexible-work
 sources:
   - 'Robbins & Judge (2019): Chapter 8'
   - Doerr, Measure What Matters 1e, Ch1

@@ -9,11 +9,6 @@ aliases:
 description: 男性倾向于将女性的友好行为过度解读为性兴趣的进化心理学偏差
 domains:
   - psychology-foundation
-tags:
-  - evolutionary psychology
-  - mating
-  - cognitive bias
-  - sex differences
 sources:
   - "Buss, Evolutionary Psychology 6e, Ch2"
 related_concepts:

@@ -12,7 +12,6 @@ domains:
   - decision-making
 tags:
   - case-study
-  - china
 sources:
   - "Fischhoff (2012), Chapter 3"
 updated: 2026-07-05

@@ -11,11 +11,7 @@ domains:
   - strategy
   - talent
 tags:
-  - 领导力
-  - Bennis
-  - 行动
-  - 勇气
-  - 表达
+  - leadership
 sources:
   - "Bennis (2009): Chapter 6"
 source_lines: [5603, 6750]

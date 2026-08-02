@@ -7,11 +7,8 @@ domains:
   - leadership
   - organization-development
 tags:
-  - 会议
-  - 效率
-  - 议程
-  - 协作
-  - 时间管理
+  - efficiency
+  - collaboration
 sources:
   - "Robbins & Judge, OB 18e, Ch11"
   - "Dessler, HRM 16e, Ch14"

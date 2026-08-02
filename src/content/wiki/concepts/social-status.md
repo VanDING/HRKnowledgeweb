@@ -15,11 +15,9 @@ domains:
   - health
   - employee-wellbeing
 tags:
-  - 地位
-  - 等级
-  - 社会比较
-  - 权力
-  - 健康
+  - status
+  - power
+  - health
 sources:
   - "外部研究: American Psychiatric Association. (2022). Diagnostic and Statistical Manual of Mental Disorders (5th ed., text rev., DSM-5-TR). American Psychiatric Publishing."
   - "外部研究: Leary, M. R. (1983). Social Anxiousness: The Construct and Its Measurement. Journal of Personality Assessment, 47(1), 66-75."

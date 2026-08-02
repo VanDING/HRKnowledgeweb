@@ -8,10 +8,6 @@ aliases:
 description: 一种协作学习技术，参与者像在画廊中漫步一样浏览展示内容，通过观察、讨论和反馈促进深层学习
 domains:
   - training-development
-tags:
-  - 协作学习
-  - 参与式教学
-  - 互动
 sources:
   - "Vygotsky, L. (1978). Mind in Society. Harvard UP, Ch4（最近发展区与协作学习理论基础）"
   - "Slavin, R.E. (1995). Cooperative Learning: Theory and Research. Allyn & Bacon, Ch1（合作学习的理论基础与实证）"

@@ -11,10 +11,8 @@ domains:
   - selection
   - talent
 tags:
-  - 面试
-  - 胜任力
-  - 甄选
-  - 招聘
+  - competency
+  - recruitment
 sources:
   - Dessler, G. (2020). Human Resource Management (16e). Pearson, Chapter 4 & Chapter
 source_lines:

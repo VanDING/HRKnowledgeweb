@@ -12,9 +12,6 @@ domains:
   - sustainability
 tags:
   - CSR
-  - 社会责任
-  - 波特
-  - 竞争战略
 sources:
   - "Porter, 1980/1998. Competitive Strategy. Free Press."
   - "Porter & Kramer, 2006. Strategy and Society: The Link Between Competitive Advantage and Corporate Social Responsibility. Harvard Business Review."

@@ -13,11 +13,9 @@ domains:
   - leadership
   - culture
 tags:
-  - Senge
-  - 对话
-  - 团队
-  - 学习型组织
-  - Bohm
+  - dialogue
+  - teams
+  - learning-organization
 sources:
   - 'Senge, P.M. (1990): Chapter 11'
 source_lines:

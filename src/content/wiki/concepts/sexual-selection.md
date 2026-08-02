@@ -10,10 +10,9 @@ domains:
   - culture
   - leadership
 tags:
-  - 进化
-  - 择偶
-  - 性别差异
-  - 达尔文
+  - evolution
+  - mate-choice
+  - gender-differences
 sources:
   - Buss (Ed.), The Handbook of EP, 2e
   - Buss, Evolutionary Psychology 6e, Ch1
@@ -27,6 +26,8 @@ related_concepts:
   - "[[wiki/concepts/sexual-strategies-theory.md]]"
 related_frameworks:
 
+  - "[[wiki/frameworks/intrasexual-intersexual-selection.md]]"
+  - "[[wiki/frameworks/intrasexual-intersexual-selection.md]]"
 related_playbooks:
   - "[[wiki/playbooks/conduct-effective-interview.md]]"
   - "[[wiki/playbooks/selection-process.md]]"

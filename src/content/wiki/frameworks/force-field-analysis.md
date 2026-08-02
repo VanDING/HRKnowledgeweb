@@ -3,8 +3,8 @@ type: framework
 title: 力场分析（Force Field Analysis）
 description: 通过分析驱动力和制约力来理解和管理变革的管理工具
 domains:
-- strategic-hrm
-- change-management
+  - strategic-hrm
+  - change-management
 sources:
 - Cambridge IfM, Force Field Analysis
 has_failure_modes: true
@@ -12,15 +12,15 @@ status: draft
 created: 2026-07-07
 updated: 2026-07-08
 related_frameworks:
-- "[[wiki/frameworks/gap-analysis.md]]"
-- "[[wiki/frameworks/conflict-analysis.md]]"
-- "[[wiki/frameworks/kotter-8-step-change-model.md]]"
-- "[[wiki/frameworks/schein-change-management-model.md]]"
+  - "[[wiki/frameworks/gap-analysis.md]]"
+  - "[[wiki/frameworks/conflict-analysis.md]]"
+  - "[[wiki/frameworks/kotter-8-step-change-model.md]]"
+  - "[[wiki/frameworks/schein-change-management-model.md]]"
 related_concepts:
-- "[[wiki/concepts/change-management.md]]"
-- "[[wiki/concepts/resistance-to-change.md]]"
-- "[[wiki/concepts/organizational-change.md]]"
-- "[[wiki/concepts/organization-development.md]]"
+  - "[[wiki/concepts/change-management.md]]"
+  - "[[wiki/concepts/resistance-to-change.md]]"
+  - "[[wiki/concepts/organizational-change.md]]"
+  - "[[wiki/concepts/organization-development.md]]"
 related_playbooks:
 - "[[wiki/playbooks/change-management-process.md]]"
 ---

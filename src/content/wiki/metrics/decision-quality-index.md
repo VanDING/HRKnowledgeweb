@@ -11,10 +11,8 @@ domains:
   - hr-analytics
   - leadership
 tags:
-  - 决策
-  - 质量
-  - 评估
-  - 有效性
+  - decision-making
+  - assessment
 sources:
   - "Edwards & Edwards, Predictive HR Analytics 3e, Ch7"
   - "Robbins & Judge, OB 18e, Ch5"

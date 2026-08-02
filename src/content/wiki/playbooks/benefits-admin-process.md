@@ -5,9 +5,9 @@ description: 员工福利方案的设计, 实施与持续管理操作流程
 domains:
   - performance-compensation
 tags:
-  - 福利
-  - 流程
-  - 总报酬
+  - benefits
+  - process-management
+  - total-rewards
 sources:
   - Dessler, HRM 16e, Ch13
   - Armstrong, SHRM Handbook 8e, Ch29

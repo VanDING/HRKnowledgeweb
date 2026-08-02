@@ -9,10 +9,7 @@ domains:
   - performance
   - strategy
 tags:
-  - 战略规划
-  - 对齐
-  - 目标分解
-  - Aguinis
+  - alignment
 sources:
   - "Aguinis, Performance Management 3e, Ch3"
 source_lines: [2763, 3971]

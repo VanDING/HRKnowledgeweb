@@ -10,9 +10,8 @@ domains:
   - cross-cultural-psychology
   - hr-analytics
 tags:
-  - 研究方法
-  - 跨文化
-  - 比较研究
+  - research-methods
+  - cross-cultural
 sources:
   - "Van de Vijver, F. J. R. & Leung, K. (1997). Methods and Data Analysis for Cross-Cultural Research. SAGE."
   - "Chen, F. F. (2008). What Happens If We Compare Chopsticks With Forks? Journal of Personality and Social Psychology, 95(5), 1005-1018."

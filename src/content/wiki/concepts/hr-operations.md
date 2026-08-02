@@ -8,10 +8,6 @@ description: The day-to-day administrative activities and service delivery funct
 domains:
   - hr-analytics
   - talent
-tags:
-  - 人力资源运营
-  - 行政
-  - 服务交付
 sources:
   - "Dessler, G. (2020). Human Resource Management (16e). Pearson, Chapter 1"
 source_lines: [1111, 1140]

@@ -12,7 +12,6 @@ domains:
   - leadership
 tags:
   - case-study
-  - china
 sources:
   - "Schein, E.H. with Schein, P. (2017). Organizational Culture and Leadership, 5th ed. Wiley, Ch5, Ch15."
 updated: 2026-07-05

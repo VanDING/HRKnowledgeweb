@@ -9,11 +9,6 @@ description: 从1937年一页合同到现代数百页合同的美国汽车工业
 domains:
   - employee-relations
   - legal-ethics
-tags:
-  - collective bargaining
-  - labor relations
-  - union contract
-  - UAW
 sources:
   - "Budd, Labor Relations 4e, Ch1; Ch3"
 related_concepts:

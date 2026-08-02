@@ -21,12 +21,6 @@ related_concepts:
 related_metrics: []
 related_playbooks: []
 description: 大规模职业映射数据库，包含 5.2M 标准化职位名称、专业度指数(SI)和 93K 晋升路径数据
-tags:
-  - 职业映射
-  - 职位分析
-  - 劳动力市场
-  - 数据驱动HR
-  - HR分析学
 status: draft
 created: 2026-07-10
 updated: 2026-07-10

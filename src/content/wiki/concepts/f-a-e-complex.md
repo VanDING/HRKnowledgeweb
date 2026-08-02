@@ -11,11 +11,8 @@ domains:
   - research-methodology
   - motivation
 tags:
-  - Herzberg
-  - 方法论
-  - 研究设计
-  - F-A-E
-  - 关键事件法
+  - methodology
+  - research-design
 sources:
   - "Herzberg, F., Mausner, B., & Snyderman, B.B. (1959). The Motivation to Work. Wiley, Ch1, Ch4-5, Appendix II."
 source_lines: [1100, 1300]

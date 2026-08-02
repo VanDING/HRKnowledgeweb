@@ -6,7 +6,6 @@ aliases:
   - "前运算思维"
 description: "前运算阶段(2-7岁)是Piaget认知发展理论的第二阶段,以表征活动(符号思维)的爆发性增长为标志,但思维仍存在自我中心, 无法进行逻辑运算等局限。"
 domains: ["psychology", "developmental-psychology"]
-tags: ["Piaget", "preoperational", "cognitive-development", "developmental-psychology"]
 sources:
   - "Berk, Development Through the Lifespan 6e, Ch7"
 source_lines: [16423, 16630]

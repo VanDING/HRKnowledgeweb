@@ -2,36 +2,31 @@
 type: concept
 title: 组织沟通 (Communication in Organizations)
 aliases:
-- 组织沟通
-- 管理沟通
-- 组织信息交流
+  - 组织沟通
+  - 管理沟通
+  - 组织信息交流
 description: The transfer and understanding of meaning within organizations, including functions, directions, channels, and
   barriers
 domains:
-- ob
-- communication
-- leadership
-- teams
-tags:
-- 组织沟通
-- 沟通渠道
-- 信息传递
-- 沟通障碍
+  - organizational-behavior
+  - communication
+  - leadership
+  - teams
 sources:
 - Robbins, S.P. & Judge, T.A. (2019). Organizational Behavior (18e). Pearson, Chapter 12
 source_lines:
-- 5041
-- 5071
+  - 5041
+  - 5071
 status: draft
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:
-- "[[wiki/concepts/change-communication.md]]"
-- "[[wiki/concepts/emotional-intelligence.md]]"
-- "[[wiki/concepts/conflict-resolution.md]]"
-- "[[wiki/frameworks/leader-member-exchange.md]]"
-- "[[wiki/concepts/interpersonal-communication.md]]"
-- "[[wiki/concepts/negotiation.md]]"
+  - "[[wiki/concepts/change-communication.md]]"
+  - "[[wiki/concepts/emotional-intelligence.md]]"
+  - "[[wiki/concepts/conflict-resolution.md]]"
+  - "[[wiki/frameworks/leader-member-exchange.md]]"
+  - "[[wiki/concepts/interpersonal-communication.md]]"
+  - "[[wiki/concepts/negotiation.md]]"
 ---
 # 组织沟通 (Communication in Organizations)
 ## 书中定义(原文)

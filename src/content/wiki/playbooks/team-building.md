@@ -6,7 +6,7 @@ aliases:
 description: 通过目标设定、角色澄清、问题解决和人际关系四种干预方式来提升团队有效性的系统方法
 domains:
   - team-management
-  - organizational-development
+  - organization-development
 sources:
   - "Wikipedia, Team building"
 related_concepts:

@@ -10,9 +10,7 @@ domains:
   - culture-change
   - international-hrm
 tags:
-  - 关系
-  - 中国文化
-  - 商业
+  - relationships
 sources:
   - 'Heine (2020): Ch15'
 source_lines:

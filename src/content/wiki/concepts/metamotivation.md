@@ -9,15 +9,13 @@ aliases:
   - 成长动机
 description: 自我实现者的超越性动机——不是弥补匮乏,而是追求价值实现和潜能表达
 domains:
-  - OB
-  - HR
+  - organizational-behavior
+  - hr
   - psychology
   - leadership-teams
 tags:
   - motivation
   - self-actualization
-  - Maslow
-  - transcendence
   - values
 sources:
   - Maslow (1970). Motivation and Personality, 2nd ed, Ch16

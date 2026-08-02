@@ -11,9 +11,7 @@ domains:
   - training-development
   - psychology-foundation
 tags:
-  - 培训开发
-  - 学习效果
-  - 教学设计
+  - instructional-design
 sources:
   - 'learning-theories.com, High-Fidelity Simulation'
   - 'learning-theories.com, Interleaved Practice'

@@ -10,12 +10,7 @@ description: "Northouse 对 House 路径-目标领导理论的系统阐述——
 domains:
   - leadership
 tags:
-  - 权变领导
-  - 激励
-  - 追随者
-  - 期望理论
-  - 任务特征
-  - Northouse
+  - motivation
 sources:
   - "Northouse, P.G. (2019). Leadership: Theory and Practice (8e). Sage, Ch6"
 source_lines: [5254, 5283]

@@ -12,11 +12,7 @@ domains:
   - leadership
   - strategy
 tags:
-  - CHRO
-  - 权力
-  - 政治
-  - 影响力
-  - 战略定位
+  - power
 sources:
   - "Nyberg, Ulrich et al., The Age of HR, 2026, Ch59"
 source_lines: [9770, 9910]

@@ -7,12 +7,6 @@ aliases:
 description: 旨在控制心理压力（尤其慢性压力）以改善日常功能的系统化技术与心理治疗集合——覆盖从初级预防到三级康复的完整干预链
 domains:
   - wellbeing
-tags:
-  - stress-intervention
-  - coping-strategies
-  - workplace-wellness
-  - resilience
-  - employee-health
 sources:
   - "Wikipedia, Stress management"
 related_concepts:

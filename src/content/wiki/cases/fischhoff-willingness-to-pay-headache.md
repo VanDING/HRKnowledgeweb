@@ -12,10 +12,6 @@ domains:
   - public-policy
 tags:
   - case-study
-  - contingent-valuation
-  - value-elicitation
-  - willingness-to-pay
-  - regulatory-analysis
 sources:
   - Fischhoff (2012), Chapter 12
 created: 2026-07-07

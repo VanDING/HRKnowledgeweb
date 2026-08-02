@@ -9,13 +9,10 @@ aliases:
 description: 个体向他人透露个人信息的行为,被视为个人成长, 心理健康和亲密关系发展的核心机制。
 domains:
   - psychology
-  - HR
+  - hr
   - leadership
   - team-dynamics
 tags:
-  - Rogers
-  - humanistic
-  - disclosure
   - relationships
   - trust
 sources:

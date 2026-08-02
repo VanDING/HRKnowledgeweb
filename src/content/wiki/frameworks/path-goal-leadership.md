@@ -4,7 +4,6 @@ title: "路径-目标领导力理论"
 aliases: ["Path-Goal Theory", "Path-Goal Leadership", "House Path-Goal Theory", "路径-目标模型"]
 description: "Northouse 对 House 路径-目标理论的系统阐述——领导者的角色是帮助追随者定义目标, 明确路径, 消除障碍并提供支持,通过四种领导风格匹配追随者特征和任务特征以增强动机"
 domains: ["leadership", "motivation"]
-tags: ["路径-目标", "House", "期望理论", "动机", "Northouse"]
 sources:
   - "Northouse (2019): Chapter 7"
 source_lines: [4585, 5374]

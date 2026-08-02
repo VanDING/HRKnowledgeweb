@@ -9,8 +9,8 @@ description: 规范企业实行特殊工时制度的审批条件和程序的部�
 domains:
   - legal
 tags:
-  - 工资工时
-  - 劳动保护
+  - work-hours
+  - labor-protection
 sources:
   - "劳动部:关于企业实行不定时工作制和综合计算工时工作制的审批办法(1994)"
 source_lines: [15, 43]

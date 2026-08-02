@@ -14,10 +14,6 @@ domains:
 tags:
   - CSR
   - ESG
-  - 企业社会责任
-  - 可持续发展
-  - 项目实施
-  - 利益相关者管理
 sources:
   - "Dessler, HRM 16e, Ch3"
   - "Armstrong, Armstrong's Handbook of SHRM 8e, Ch40"

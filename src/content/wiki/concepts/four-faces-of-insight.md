@@ -6,13 +6,12 @@ aliases:
   - "Aha 时刻的解剖学"
 description: "洞察过程中困惑, 反思, 豁亮, 动机四种认知状态对应的人脸表情变化"
 domains:
-  - "leadership"
-  - "coaching"
-  - "neuroscience"
+  - leadership
+  - coaching
+  - neuroscience
 tags:
-  - "洞察"
-  - "认知"
-  - "神经科学"
+  - cognition
+  - neuroscience
 sources:
   - "Rock, Quiet Leadership (2006), Step 4"
 source_lines: [4612, 4973]

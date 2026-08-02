@@ -11,9 +11,7 @@ domains:
   - culture
   - strategy
 tags:
-  - 变革管理
-  - 紧迫感
-  - 自满
+  - change-management
 sources:
   - Kotter, Leading Change (2012), Ch3
 source_lines:

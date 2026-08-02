@@ -13,9 +13,6 @@ domains:
   - hr-analytics
 tags:
   - AI
-  - 采纳
-  - 技术融合
-  - 数字化转型
 sources:
   - "Dessler, HRM 16e, Ch3"
   - "Armstrong, SHRM Handbook 8e, Ch28"

@@ -3,15 +3,11 @@ type: case
 title: 圣地亚哥县区域机场管理局的变革过渡
 description: 2001-2003年圣地亚哥国际机场从港务局向区域机场管理局的过渡，展示了计划变革在公共部门的系统化应用
 domains:
-  - organizational-development
+  - organization-development
   - change-management
   - public-sector
 tags:
   - case-study
-  - planned-change
-  - transition
-  - airport
-  - od-intervention
 sources:
   - Cummings, T.G. & Worley, C.G. Organization Development & Change, 9e, Ch2
 status: draft

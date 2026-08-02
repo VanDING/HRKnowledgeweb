@@ -4,7 +4,7 @@ title: 演绎推理 (Deductive Reasoning)
 aliases: ["conditional reasoning", "syllogistic reasoning", "演绎推理", "三段论"]
 description: "从一般前提推导出逻辑确定结论的推理过程"
 domains: ["hr-analytics", "strategy"]
-tags: ["推理", "逻辑", "演绎", "认知"]
+tags: ["reasoning"]
 sources:
   - "Sternberg & Sternberg (2016): Ch12"
 source_lines: [23381, 23880]

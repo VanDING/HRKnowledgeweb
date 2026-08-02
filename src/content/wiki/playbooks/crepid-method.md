@@ -10,11 +10,6 @@ domains:
   - hr-analytics
   - measurement
   - performance-management
-tags:
-  - CREPID
-  - SDy
-  - 绩效价值
-  - 效用分析
 sources:
   - "Cascio & Boudreau (2011): Chapter 9"
 source_lines: [289, 318]

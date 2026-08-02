@@ -12,10 +12,7 @@ domains:
   - reward
   - governance
 tags:
-  - 薪酬
-  - 股权激励
-  - 长期激励
-  - 高管薪酬
+  - compensation
 sources:
   - "Milkovich, G.T., Newman, J.M. & Gerhart, B. (2014). Compensation (11e). McGraw-Hill, Chapter 10, 14"
   - "[[wiki/concepts/bonus-plans.md]]"

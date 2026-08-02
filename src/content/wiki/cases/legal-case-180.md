@@ -18,9 +18,6 @@ keywords: "民事 劳动合同 解除劳动合同 合法性判断"
 legal_provisions:
   - "《中华人民共和国劳动合同法》第39条"
 source_pdf: "[[raw/canonical/law/cases/指导案例180号：孙贤锋诉淮安西区人力资源开发有限公司劳动合同纠纷案.pdf]]"
-tags:
-  - 法律案例
-  - 指导性案例
 status: draft
 created: 2026-07-09
 updated: 2026-07-09

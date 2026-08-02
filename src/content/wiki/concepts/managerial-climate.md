@@ -11,12 +11,6 @@ domains:
   - culture-change
   - leadership
   - organization-development
-tags:
-  - 组织氛围
-  - Theory X
-  - Theory Y
-  - 管理行为
-  - 心理环境
 sources:
   - "McGregor, The Human Side of Enterprise (1960), Ch10"
   - "Schein, Organizational Culture and Leadership (2017)"

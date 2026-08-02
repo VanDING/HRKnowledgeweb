@@ -14,7 +14,6 @@ tags:
   - motivation
   - performance
   - rewards
-  - satisfaction
 sources:
   - 'Porter & Lawler (1968): Chapter 2'
   - 'Porter & Lawler (1968): Chapter 6'

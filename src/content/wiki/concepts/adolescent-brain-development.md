@@ -7,7 +7,6 @@ aliases:
   - "青春期大脑"
 description: "青春期大脑发育中,情绪/社会网络(边缘系统)的发展快于认知控制网络(前额叶皮层),导致青少年在情绪激发时更倾向于冒险和冲动行为,尽管认知能力已显著提升。"
 domains: ["psychology", "developmental-psychology", "HR"]
-tags: ["adolescence", "brain-development", "prefrontal-cortex", "dual-systems", "risk-taking"]
 sources:
   - "Berk, Development Through the Lifespan 6e, Ch11"
 source_lines: [26258, 26330]

@@ -10,10 +10,8 @@ domains:
   - performance
   - hrm-foundation
 tags:
-  - 绩效管理
-  - 绩效评估
-  - 系统设计
-  - 战略对齐
+  - performance-management
+  - performance-appraisal
 sources:
   - "Aguinis, Performance Management 3e, Ch1"
 source_lines: [100, 400]

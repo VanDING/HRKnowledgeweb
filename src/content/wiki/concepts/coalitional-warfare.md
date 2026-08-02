@@ -12,10 +12,8 @@ domains:
   - strategy
   - organization-development
 tags:
-  - 战争
-  - 群体间冲突
-  - 合作
-  - 进化
+  - cooperation
+  - evolution
 sources:
   - "Buss (Ed.), The Handbook of EP, 2e"
   - "Buss, Evolutionary Psychology 6e, Ch10"

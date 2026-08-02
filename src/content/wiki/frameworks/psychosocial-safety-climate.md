@@ -7,12 +7,7 @@ aliases:
 description: 员工对高级管理层保护和促进其心理健康与安全的共享信念——被视为"原因的原因"，预测未来工作设计、需求与资源
 domains:
   - wellbeing
-  - organization-dev
-tags:
-  - psychosocial-safety
-  - work-stress-prevention
-  - management-commitment
-  - psychological-health
+  - organization-development
 sources:
   - "Wikipedia, Psychosocial safety climate"
 related_concepts:

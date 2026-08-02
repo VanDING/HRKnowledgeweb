@@ -13,10 +13,7 @@ domains:
   - personality
   - psychology
 tags:
-  - 行动
-  - 控制
-  - 自我调节
-  - 意志
+  - self-regulation
 sources:
   - "外部研究: Kuhl, J. (1984). Volitional Aspects of Achievement Motivation and Learned Helplessness: Toward a Comprehensive Theory of Action Control. In B. A. Maher (Ed.), Progress in Experimental Personality Research (Vol. 13, pp. 99-171). Academic Press."
   - "外部研究: Kuhl, J. (1994). A Theory of Action and State Orientations. In J. Kuhl & J. Beckmann (Eds.), Volition and Personality (pp. 9-46). Hogrefe."

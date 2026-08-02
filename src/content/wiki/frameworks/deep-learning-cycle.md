@@ -12,9 +12,8 @@ domains:
   - leadership
   - strategy
 tags:
-  - Senge
-  - 学习型组织
-  - 组织变革
+  - learning-organization
+  - organizational-change
 sources:
   - "Senge, P.M. (1990): Chapter 14"
 source_lines: [2915, 3198]

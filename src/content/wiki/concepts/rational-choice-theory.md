@@ -10,11 +10,6 @@ domains:
   - behavioral-economics
   - decision-making
   - management-history
-tags:
-  - 理性选择
-  - 经济人
-  - 塞勒
-  - 最大化
 sources:
   - "Thaler, 2015. Misbehaving: The Making of Behavioral Economics. W.W. Norton."
   - "Simon, 1947/2013. Administrative Behavior (4th ed.). Free Press."

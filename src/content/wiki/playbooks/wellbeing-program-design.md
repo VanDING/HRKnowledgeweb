@@ -5,12 +5,6 @@ description: 基于 Armstrong 员工福祉战略框架的六步系统化设计�
 domains:
   - wellbeing
   - strategic-hrm
-tags:
-  - 福祉设计
-  - 健康促进
-  - 战略HR
-  - 脉搏调查
-  - 员工健康
 sources:
   - "Armstrong, Armstrong's Handbook of HRM 8e, Ch27"
 related_concepts:

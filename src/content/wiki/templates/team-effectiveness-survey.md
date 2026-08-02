@@ -4,7 +4,6 @@ title: "Team Effectiveness Diagnostic Survey"
 aliases: ["team assessment survey", "团队效能诊断问卷"]
 description: "A diagnostic survey template based on the Team Effectiveness Model for assessing team functioning across context, composition, and process dimensions."
 domains: ["OB", "HR", "management"]
-tags: ["template", "survey", "teams", "assessment"]
 sources:
   - "Robbins & Judge (2019): Chapter 10"
 source_lines: [11480, 11510]

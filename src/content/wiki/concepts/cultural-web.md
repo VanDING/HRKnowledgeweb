@@ -2,34 +2,31 @@
 type: concept
 title: 文化层次模型 Cultural Levels / Cultural Web
 aliases:
-- 文化的三个层次
-- Schein文化模型
-- 文化层次
+  - 文化的三个层次
+  - Schein文化模型
+  - 文化层次
 description: 沙因提出的组织文化三层结构模型——人工饰物, 信奉价值观, 基本深层假设——层层递进, 内在关联
 domains:
-- organizational-culture
-- leadership
-- organization-development
+  - organizational-culture
+  - leadership
+  - organization-development
 tags:
-- 组织文化
-- 沙因
-- 文化层次
-- 基本假设
+  - organizational-culture
 sources:
 - Schein, 2017. Organizational Culture and Leadership (5th ed.). Wiley, Ch2.
 source_lines:
-- 71
-- 100
+  - 71
+  - 100
 status: draft
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:
-- "[[wiki/concepts/cross-cultural-management.md]]"
-- "[[wiki/concepts/whole-systems-transformation.md]]"
+  - "[[wiki/concepts/cross-cultural-management.md]]"
+  - "[[wiki/concepts/whole-systems-transformation.md]]"
 related_frameworks:
-- "[[wiki/frameworks/schein-culture-model.md]]"
-- "[[wiki/frameworks/competing-values-framework.md]]"
-- "[[wiki/frameworks/denison-culture-model.md]]"
+  - "[[wiki/frameworks/schein-culture-model.md]]"
+  - "[[wiki/frameworks/competing-values-framework.md]]"
+  - "[[wiki/frameworks/denison-culture-model.md]]"
 ---
 # 文化层次模型 Cultural Levels / Cultural Web
 

@@ -7,7 +7,6 @@ aliases:
   - "认知衰退"
 description: "认知老化是成年晚期认知能力的变化过程——流体智力(加工速度, 工作记忆)逐渐下降,但晶体智力(词汇, 知识, 专长)可维持较长时间；个体差异极大,受教育和生活方式影响显著。"
 domains: ["psychology", "developmental-psychology", "HR"]
-tags: ["cognitive-aging", "fluid-intelligence", "crystallized-intelligence", "aging-workforce"]
 sources:
   - "Berk, Development Through the Lifespan 6e, Ch17"
 source_lines: [41568, 41900]

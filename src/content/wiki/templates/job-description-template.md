@@ -6,9 +6,7 @@ description: 用于编写完整职位描述(JD)的标准化模板——含职位
 domains:
   - recruitment
 tags:
-  - JD
-  - 职位描述
-  - 招聘
+  - recruitment
 sources:
   - "Dessler, HRM 16e, Ch4"
 source_lines: [6082, 7892]

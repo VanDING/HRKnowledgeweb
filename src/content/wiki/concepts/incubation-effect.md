@@ -7,7 +7,7 @@ aliases:
   - 潜意识加工
 description: "将问题暂时搁置后再返回,往往产生更好问题解决效果的认知现象"
 domains: ["training-development", "leadership-teams", "strategy"]
-tags: ["问题解决", "酝酿", "创造力", "潜意识"]
+tags: ["problem-solving"]
 sources:
   - "Sternberg & Sternberg (2016): Ch11"
 source_lines: [23695, 23700]

@@ -9,7 +9,6 @@ domains:
   - leadership
 tags:
   - case-study
-  - turnaround
 sources:
   - "Northouse (2019), Chapter 2, Case 2.2"
 source_lines: [660, 689]

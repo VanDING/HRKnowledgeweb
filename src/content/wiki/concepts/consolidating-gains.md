@@ -11,9 +11,7 @@ domains:
   - strategy
   - culture
 tags:
-  - 变革管理
-  - 巩固
-  - 扩大
+  - change-management
 sources:
   - Kotter, Leading Change (2012), Ch9
 source_lines:

@@ -13,13 +13,8 @@ domains:
   - organizational-diagnosis
   - change-management
 tags:
-  - Schein
-  - 文化模型
-  - 文化层次
-  - 组织文化
-  - 基本假设
-  - 价值观
-  - 人工品
+  - organizational-culture
+  - values
 sources:
   - "Robbins, S.P. & Judge, T.A. (2019). Organizational Behavior (18e). Pearson, Chapter 15"
 source_lines: [33717, 33746]

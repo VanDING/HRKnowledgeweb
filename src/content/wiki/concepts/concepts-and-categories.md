@@ -9,7 +9,6 @@ aliases:
   - 范畴化
 description: "知识的基本组织单位——经典观点, 原型理论和范例理论"
 domains: ["training-development", "hr-analytics"]
-tags: ["概念", "范畴", "知识组织", "分类"]
 sources:
   - "Sternberg & Sternberg (2016): Ch8"
 source_lines: [16050, 16400]

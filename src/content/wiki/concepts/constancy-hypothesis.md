@@ -9,10 +9,9 @@ description: 假设立次刺激与感官体验之间存在一一对应关系,是
 domains:
   - hr-analytics
 tags:
-  - Koffka
   - Gestalt
-  - 知觉
-  - 方法论
+  - perception
+  - methodology
 sources:
   - 'Koffka (1935): Ch3'
 source_lines:

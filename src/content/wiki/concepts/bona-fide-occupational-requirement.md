@@ -13,10 +13,8 @@ domains:
   - canada
   - selection
 tags:
-  - 加拿大人权
-  - 雇佣法
-  - 反歧视
-  - BFOR
+  - employment-law
+  - anti-discrimination
 sources:
   - Noe et al., Strategic HRM 2ce, Ch3
 source_lines:

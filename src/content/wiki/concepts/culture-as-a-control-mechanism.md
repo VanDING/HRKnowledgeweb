@@ -7,15 +7,10 @@ aliases:
   - 规范控制
 description: The perspective that organizational culture functions as an informal control system, shaping employee behavior through shared norms and values
 domains:
-  - ob
+  - organizational-behavior
   - culture
   - control
   - behavior
-tags:
-  - 文化控制
-  - 组织控制
-  - 共享规范
-  - 行为塑造
 sources:
   - "Robbins, S.P. & Judge, T.A. (2019). Organizational Behavior (18e). Pearson, Chapter 15"
 source_lines: [106, 135]

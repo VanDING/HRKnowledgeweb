@@ -13,12 +13,9 @@ domains:
   - strategy
   - deib
 tags:
-  - 劳动关系
-  - 效率
-  - 公平
-  - 发言权
-  - 平衡
-  - 核心框架
+  - labor-relations
+  - efficiency
+  - fairness
 sources:
   - 'Budd, Labor Relations: Striking a Balance 5e, Ch1'
 source_lines: [872, 902]

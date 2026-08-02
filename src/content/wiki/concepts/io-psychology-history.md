@@ -8,10 +8,6 @@ description: I-O 心理学从19世纪末实验心理学应用到21世纪全球�
 domains:
   - psychology
   - culture
-tags:
-  - I-O心理学
-  - 学科史
-  - 奠基人物
 sources:
   - "Spector, I-O Psychology 7e, Ch1"
 source_lines: [1040, 1206]

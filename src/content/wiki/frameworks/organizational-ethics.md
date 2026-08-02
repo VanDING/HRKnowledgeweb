@@ -3,16 +3,16 @@ type: framework
 title: Organizational Ethics Implementation Framework（组织伦理实施框架）
 description: 组织伦理系统化实施的四大要素框架（书面伦理准则、伦理培训、伦理咨询渠道、保密举报系统）及正式/非正式双轨实施路径
 domains:
-- hr-compliance
-- compliance
-- organizational-culture
+  - hr-compliance
+  - compliance
+  - organizational-culture
 sources:
 - Wikipedia, Organizational ethics
 related_concepts:
-- "[[wiki/concepts/business-ethics.md]]"
-- "[[wiki/concepts/code-of-conduct.md]]"
-- "[[wiki/concepts/ethics-and-corporate-culture.md]]"
-- "[[wiki/concepts/compliance.md]]"
+  - "[[wiki/concepts/business-ethics.md]]"
+  - "[[wiki/concepts/code-of-conduct.md]]"
+  - "[[wiki/concepts/ethics-and-corporate-culture.md]]"
+  - "[[wiki/concepts/compliance.md]]"
 status: draft
 created: 2026-07-08
 updated: 2026-07-08

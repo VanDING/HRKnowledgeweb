@@ -13,10 +13,7 @@ domains:
   - culture
   - organization-development
 tags:
-  - 人格
-  - 生活史
-  - 因子分析
-  - Figueredo
+  - personality
 sources:
   - "Figueredo, Woodley of Menie & Jacobs (2016): Ch40"
 source_lines: [29740, 31000]

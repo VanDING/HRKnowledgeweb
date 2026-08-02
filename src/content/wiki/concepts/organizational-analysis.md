@@ -11,11 +11,7 @@ domains:
   - strategy
   - change-management
 tags:
-  - 组织分析
-  - 组织诊断
-  - McKinsey 7S
-  - 组织效能
-  - 软硬要素
+  - organizational-diagnosis
 sources:
   - "Wikipedia, McKinsey 7S Framework"
 related_concepts:

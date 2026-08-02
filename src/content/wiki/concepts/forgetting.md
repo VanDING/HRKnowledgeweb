@@ -11,11 +11,9 @@ domains:
   - training-development
   - learning
 tags:
-  - 记忆
-  - 遗忘
-  - 学习
-  - 培训
-  - 维持
+  - memory
+  - learning
+  - training-development
 sources:
   - "Sternberg & Sternberg, Cognitive Psychology, 7e, Ch6"
   - "Ebbinghaus (1885), Über das Gedächtnis"

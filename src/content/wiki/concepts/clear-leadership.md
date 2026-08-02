@@ -12,10 +12,9 @@ domains:
   - leadership
   - culture
 tags:
-  - 领导力
-  - 协作
-  - 伙伴关系
-  - OD
+  - leadership
+  - collaboration
+  - organization-development
 sources:
   - Carter et al., The Change Champion's Field Guide 1e, Ch28
 source_lines:

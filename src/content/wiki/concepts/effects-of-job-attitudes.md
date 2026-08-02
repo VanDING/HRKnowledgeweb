@@ -12,11 +12,9 @@ domains:
   - performance
   - well-being
 tags:
-  - Herzberg
-  - 工作态度
-  - 绩效
-  - 离职
-  - 心理健康
+  - performance
+  - turnover
+  - mental-health
 sources:
   - "Herzberg, F., Mausner, B., & Snyderman, B.B. (1959). The Motivation to Work. Wiley, Ch7, Ch9, Appendix II."
 source_lines: [1550, 1724]

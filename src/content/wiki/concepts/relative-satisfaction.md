@@ -9,15 +9,11 @@ aliases:
   - 相对满足感
 description: "马斯洛提出的概念，指人类欲望的满足总是相对的、逐级递进的——一个欲望的满足依赖其他更优先欲望的已满足状态"
 domains:
-  - OB
-  - HR
+  - organizational-behavior
+  - hr
   - psychology
 tags:
-  - 马斯洛
-  - 动机
-  - 需求层次
-  - 满足
-  - 优势需求
+  - motivation
 sources:
   - "Maslow, Motivation and Personality 2e, Ch3"
 source_lines: [1767, 1790]

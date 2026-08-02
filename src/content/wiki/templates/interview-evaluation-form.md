@@ -5,9 +5,8 @@ description: 结构化面试中使用的标准化候选人评估表,含多维度
 domains:
   - recruitment
 tags:
-  - 面试
-  - 招聘
-  - 评估
+  - recruitment
+  - assessment
 sources:
   - "Dessler, HRM 16e, Ch6"
 source_lines: [9985, 12081]

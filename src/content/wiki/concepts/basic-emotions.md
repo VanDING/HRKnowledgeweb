@@ -9,9 +9,8 @@ description: Ekman 提出六种跨文化普遍的基本情绪:快乐, 惊讶, �
 domains:
   - culture-change
 tags:
-  - 情绪
-  - 普遍性
-  - 跨文化
+  - emotion
+  - cross-cultural
 sources:
   - 'Heine (2020): Ch10'
   - Ekman & Friesen (1971)

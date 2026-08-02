@@ -9,7 +9,6 @@ aliases:
   - "新生儿反射"
 description: "新生儿反射是婴儿出生时最明显的有组织的行为模式,部分具有生存价值(如觅食反射, 吸吮反射),部分为复杂运动技能奠定基础(如踏步反射)。"
 domains: ["psychology", "developmental-psychology"]
-tags: ["newborn", "reflexes", "infant-development", "developmental-psychology"]
 sources:
   - "Berk, Development Through the Lifespan 6e, Ch3"
 source_lines: [8426, 8500]

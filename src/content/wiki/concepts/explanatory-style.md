@@ -8,14 +8,10 @@ aliases:
   - Seligman's Explanatory Style
 description: "个体解释坏事件原因的特征性方式——从永久性, 普遍性和人格化三维度评估"
 domains:
-  - "psychology"
-  - "wellbeing"
+  - psychology
+  - wellbeing
 tags:
   - "positive-psychology"
-  - "optimism"
-  - "explanatory-style"
-  - "Seligman"
-  - "learned-helplessness"
 sources:
   - "Peterson (2006): Chapter 5"
 source_lines: [4969, 4980]

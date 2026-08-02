@@ -3,31 +3,27 @@ type: framework
 title: 拓展-建构理论 (Broaden-and-Build Theory)
 description: Fredrickson 提出的积极情绪功能理论——积极情绪拓展个体的即时思维-行动库,并建构持久的心理资源
 domains:
-- psychology
-- positive-psychology
-- leadership-teams
-- employee-experience
+  - psychology
+  - positive-psychology
+  - leadership-teams
+  - employee-experience
 tags:
-- 积极情绪
-- 心理资源
-- 幸福感
-- 情绪
-- Fredrickson
+  - wellbeing
+  - emotion
 sources:
-- Peterson, C. (2006). A Primer in Positive Psychology. Oxford University Press. Ch3.
-- 'Fredrickson, B.L. (2001). The role of positive emotions in positive psychology: The broaden-and-build theory of positive
-  emotions. American Psychologist, 56(3), 218–226.'
-- Fredrickson, B.L. (2004). The broaden-and-build theory of positive emotions. Philosophical Transactions of the Royal Society
-  B, 359(1449), 1367–1377.
+  - Peterson, C. (2006). A Primer in Positive Psychology. Oxford University Press. Ch3.
+  - Fredrickson, B.L. (2001). The role of positive emotions in positive psychology: The broaden-and-build theory of positiveemotions. American Psychologist, 56(3), 218–226.'
+  - Fredrickson, B.L. (2004). The broaden-and-build theory of positive emotions. Philosophical Transactions of the Royal Society
+    B, 359(1449), 1367–1377.
 status: draft
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:
-- [[wiki/concepts/emotions-moods.md]]
-- [[wiki/concepts/positive-psychology.md]]
-- [[wiki/frameworks/employee-engagement.md]]
-- [[wiki/concepts/psychological-capital.md]]
-- [[wiki/concepts/flow-theory.md]]
+  - [[wiki/concepts/emotions-moods.md]]
+  - [[wiki/concepts/positive-psychology.md]]
+  - [[wiki/frameworks/employee-engagement.md]]
+  - [[wiki/concepts/psychological-capital.md]]
+  - [[wiki/concepts/flow-theory.md]]
 ---
 
 # 拓展-建构理论 (Broaden-and-Build Theory)

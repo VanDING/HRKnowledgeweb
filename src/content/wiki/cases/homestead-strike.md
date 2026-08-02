@@ -10,10 +10,7 @@ domains:
 tags:
   - case-study
   - history
-  - Carnegie
-  - Pinkerton
   - strike
-  - Homestead
 updated: 2026-07-07
 related_concepts:
   - "[[wiki/concepts/labor-problem.md]]"

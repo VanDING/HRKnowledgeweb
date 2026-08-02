@@ -10,11 +10,7 @@ domains:
   - organizational-behavior
   - leadership
 tags:
-  - Argyris
-  - 人格与组织
-  - 不匹配
-  - 正式组织
-  - 组织设计
+  - organizational-design
 sources:
   - Argyris, Personality and Organization (1957), Ch III
   - McGregor, The Human Side of Enterprise (1960)

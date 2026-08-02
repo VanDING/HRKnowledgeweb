@@ -6,13 +6,11 @@ aliases:
   - "APA Ethical Principles"
 description: "I-O 心理学家遵循的伦理准则体系,核心原则是不伤害他人并运用专业技能造福社会"
 domains:
-  - "psychology"
-  - "culture"
-  - "legal"
+  - psychology
+  - culture
+  - legal
 tags:
-  - "伦理"
-  - "职业准则"
-  - "社会责任"
+  - ethics
 sources:
   - "Spector, I-O Psychology 7e, Ch1"
 source_lines: [1560, 1630]

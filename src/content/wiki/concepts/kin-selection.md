@@ -10,10 +10,8 @@ domains:
   - organization-development
   - culture
 tags:
-  - 进化
-  - 利他
-  - Hamilton
-  - 亲属
+  - evolution
+  - altruism
 sources:
   - "Buss (Ed.), The Handbook of EP, 2e"
   - "Buss, Evolutionary Psychology 6e, Ch8"

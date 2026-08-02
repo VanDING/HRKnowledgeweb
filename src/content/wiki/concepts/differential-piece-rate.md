@@ -11,10 +11,8 @@ domains:
   - compensation
   - hrm-foundation
 tags:
-  - 薪酬
-  - 激励
-  - 核心概念
-  - 绩效薪酬
+  - compensation
+  - motivation
 sources:
   - "Taylor, F.W. (1911), Scientific Management, Ch1, Ch2"
   - "Milkovich, Newman & Gerhart, Compensation 11e"

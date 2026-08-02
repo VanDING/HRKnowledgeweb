@@ -7,13 +7,11 @@ aliases:
   - 近因偏差
 description: 人们倾向于在判断时过度依赖最近获得的信息,而忽视较早但可能更重要的信息
 domains:
-  - OB
+  - organizational-behavior
   - performance-management
   - decision-making
 tags:
   - cognitive-bias
-  - performance-appraisal
-  - memory
   - decision-making
 sources:
   - Murphy, K. R., & Cleveland, J. N. (1995). Understanding Performance Appraisal.

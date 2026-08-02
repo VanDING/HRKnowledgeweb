@@ -11,8 +11,6 @@ domains:
   - risk-communication
 tags:
   - case-study
-  - public-policy
-  - environmental-health
 sources:
   - Fischhoff (2012), Chapter 17
 created: 2026-07-07

@@ -9,10 +9,9 @@ description: 政治是群体协调"谁有权获得什么, 何时获得, 如何�
 domains:
   - culture
 tags:
-  - 政治
-  - 群体
-  - 协调
-  - 权威
+  - group
+  - coordination
+  - authority
 sources:
   - "Petersen (2016): Ch47"
 source_lines: [42580, 43200]

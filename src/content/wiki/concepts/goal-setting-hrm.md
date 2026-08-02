@@ -10,13 +10,11 @@ domains:
   - hrm
   - performance-management
 tags:
-  - 人力资源管理
-  - 目标设定
-  - 工作分析
-  - 绩效评估
-  - 培训
-  - 领导力
-  - Locke & Latham
+  - goal-setting
+  - job-analysis
+  - performance-appraisal
+  - training-development
+  - leadership
 sources:
   - "Locke, E. A. & Latham, G. P. (1990): Chapter 12"
 source_lines: [13179, 14296]

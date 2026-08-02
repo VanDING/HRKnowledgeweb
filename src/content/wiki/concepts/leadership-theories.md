@@ -2,46 +2,45 @@
 type: concept
 title: Leadership Theories
 aliases:
-- leadership
-- leadership models
-- 领导力理论
+  - leadership
+  - leadership models
+  - 领导力理论
 description: Leadership is the ability to influence a group toward achieving a vision or goals. Major theories span trait,
   behavioral, contingency, charismatic, transformational, authentic, and servant approaches, with trust as a foundational
   element.
 domains:
-- OB
-- management
-- HR
+  - organizational-behavior
+  - management
+  - hr
 tags:
-- leadership
-- influence
-- vision
-- trust
+  - leadership
+  - influence
+  - trust
 sources:
-- 'Robbins & Judge (2019): Chapter 13'
-- 'Ulrich et al. (2012): Chapter 7'
-- Spector, I-O Psychology 7e, Ch13
+  - 'Robbins & Judge (2019): Chapter 13'
+  - 'Ulrich et al. (2012): Chapter 7'
+  - Spector, I-O Psychology 7e, Ch13
 status: draft
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:
-- "[[wiki/concepts/emotional-intelligence.md]]"
-- "[[wiki/concepts/motivation-theories.md]]"
-- "[[wiki/concepts/organizational-behavior.md]]"
-- "[[wiki/concepts/personality-and-values.md]]"
-- "[[wiki/concepts/power-and-politics.md]]"
+  - "[[wiki/concepts/emotional-intelligence.md]]"
+  - "[[wiki/concepts/motivation-theories.md]]"
+  - "[[wiki/concepts/organizational-behavior.md]]"
+  - "[[wiki/concepts/personality-and-values.md]]"
+  - "[[wiki/concepts/power-and-politics.md]]"
 related_frameworks:
-- "[[wiki/frameworks/transformational-leadership.md]]"
-- "[[wiki/frameworks/leader-member-exchange.md]]"
-- "[[wiki/frameworks/full-range-leadership.md]]"
+  - "[[wiki/frameworks/transformational-leadership.md]]"
+  - "[[wiki/frameworks/leader-member-exchange.md]]"
+  - "[[wiki/frameworks/full-range-leadership.md]]"
 related_playbooks:
-- "[[wiki/playbooks/psychological-safety-toolkit.md]]"
-- "[[wiki/playbooks/succession-process.md]]"
+  - "[[wiki/playbooks/psychological-safety-toolkit.md]]"
+  - "[[wiki/playbooks/succession-process.md]]"
 related_templates:
 - "[[wiki/templates/multifactor-leadership-questionnaire.md]]"
 related_cases:
-- 29585
-- 27062
+  - 29585
+  - 27062
 ---
 # Leadership Theories
 ## 共识定义

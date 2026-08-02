@@ -12,10 +12,7 @@ domains:
   - talent
   - organization-development
 tags:
-  - 工作诊断
-  - JRF
-  - 工作设计
-  - Hackman & Oldham
+  - work-design
 sources:
   - "Hackman, J. R. & Oldham, G. R. (1980). Work Redesign. Addison-Wesley, Appendix B."
 source_lines: [5132, 5161]

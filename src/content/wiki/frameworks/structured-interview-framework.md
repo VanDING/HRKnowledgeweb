@@ -9,10 +9,6 @@ description: A systematic interviewing method using standardized job-related que
 domains:
   - talent
   - performance
-tags:
-  - 面试方法
-  - 人员选拔
-  - 信效度
 sources:
   - "Dessler, G. (2020). Human Resource Management (16e). Pearson, Chapter 7"
 source_lines: [2338, 2367]

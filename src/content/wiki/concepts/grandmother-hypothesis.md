@@ -10,10 +10,7 @@ domains:
   - talent
   - culture
 tags:
-  - 进化
-  - 亲属
-  - 寿命
-  - 祖母
+  - evolution
 sources:
   - Buss (Ed.), The Handbook of EP, 2e
   - Buss, Evolutionary Psychology 6e, Ch8

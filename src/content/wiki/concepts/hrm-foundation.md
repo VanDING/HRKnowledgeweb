@@ -7,13 +7,8 @@ aliases:
   - Human Resource Management Basics
 description: 人力资源管理的定义, 核心职能, 管理过程中的角色以及直线经理与HR部门的职责分工
 domains:
-  - HR
+  - hr
   - management
-tags:
-  - 人力资源管理
-  - 基础
-  - 管理过程
-  - 职能
 has_misconceptions: true
 sources:
   - Dessler, G. (2020). Human Resource Management (16e). Pearson, Chapter 1

@@ -13,12 +13,9 @@ domains:
   - leadership
   - hr-analytics
 tags:
-  - 决策
-  - 理性
-  - 组织行为
-  - 人性假设
-  - 1087
-  - 1411
+  - decision-making
+  - rationality
+  - organizational-behavior
 sources:
   - Simon, Administrative Behavior
   - McGregor, The Human Side of Enterprise

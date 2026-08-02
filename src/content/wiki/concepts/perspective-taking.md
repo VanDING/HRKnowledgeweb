@@ -9,7 +9,7 @@ description: 理解他人心理状态（想法、感受、意图）的能力—�
 domains:
   - psychology
   - developmental-psychology
-  - HR
+  - hr
 sources:
   - "Berk, L.E., Development Through the Lifespan 6e, Ch7"
 related_concepts:

@@ -7,14 +7,9 @@ aliases:
   - "Behavior Therapy"
 description: "应用操作条件作用和经典条件作用原理改变具体行为——代币经济, 行为契约, 自我管理程序。"
 domains:
-  - "psychology"
-  - "OB"
-  - "training"
-tags:
-  - "behavior-modification"
-  - "operant-conditioning"
-  - "token-economy"
-  - "reinforcement"
+  - psychology
+  - organizational-behavior
+  - training
 sources:
   - "Burger (2008): Chapter 13"
   - "Skinner, Science and Human Behavior (1953): Ch5-Ch6"

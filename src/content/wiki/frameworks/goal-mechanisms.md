@@ -9,13 +9,6 @@ description: "目标通过四个机制影响绩效——努力强度, 坚持时�
 domains:
   - motivation
   - performance-management
-tags:
-  - 机制
-  - 努力
-  - 坚持
-  - 注意力方向
-  - 任务策略
-  - Locke & Latham
 sources:
   - "Locke, E. A. & Latham, G. P. (1990): Chapter 4"
 prerequisites:

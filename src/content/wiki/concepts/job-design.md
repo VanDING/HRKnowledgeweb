@@ -11,9 +11,8 @@ domains:
   - hrm-foundation
   - organization-development
 tags:
-  - 核心概念
-  - 组织设计
-  - 动机
+  - organizational-design
+  - motivation
 sources:
   - "Dessler, HRM 16e, Ch4"
   - "Hackman & Oldham, Work Redesign, 1980, Ch1, Ch3, Ch4"

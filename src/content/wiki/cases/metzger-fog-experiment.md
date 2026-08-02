@@ -8,13 +8,11 @@ aliases:
 description: "完全均匀的视觉刺激产生三维雾气空间而非二维平面,证明知觉是主动组织"
 book_source: "Koffka (1935), Ch4"
 domains:
-  - "hranalytics"
+  - hr-analytics
 tags:
-  - "Koffka"
-  - "Gestalt"
-  - "Metzger"
-  - "知觉"
-  - "实验"
+  - Gestalt
+  - perception
+  - experiment
 source_lines: [5969, 5999]
 status: draft
 created: 2026-07-06

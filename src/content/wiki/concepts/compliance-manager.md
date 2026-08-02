@@ -12,10 +12,8 @@ domains:
   - legal
   - hrm-foundation
 tags:
-  - 胜任力
-  - 合规
-  - 法规
-  - 基础赋能者
+  - competency
+  - compliance
 reference_books:
   - Ulrich, Victory Through Organization 1e, 2017
 sources:

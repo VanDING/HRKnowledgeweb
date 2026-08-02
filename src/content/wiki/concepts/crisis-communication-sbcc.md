@@ -12,11 +12,7 @@ domains:
   - leadership
   - change-management
 tags:
-  - 危机管理
-  - 沟通策略
-  - 利益相关者
-  - 风险沟通
-  - 声誉管理
+  - stakeholders
 sources:
   - "Armstrong, Handbook of HRM Practice, 8e"
 status: draft

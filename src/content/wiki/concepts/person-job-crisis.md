@@ -13,11 +13,7 @@ domains:
   - organization-development
   - hrm-foundation
 tags:
-  - 人职匹配
-  - 工作设计
-  - 利用不足
-  - 工作动机
-  - Hackman & Oldham
+  - work-design
 sources:
   - Hackman, J. R. & Oldham, G. R. (1980). Work Redesign. Addison-Wesley, Ch1.
 source_lines:

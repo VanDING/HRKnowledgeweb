@@ -14,9 +14,6 @@ domains:
 tags:
   - behavioral-economics
   - nudge
-  - choice-architecture
-  - policy
-  - paternalism
 sources:
   - 'Thaler, R. H. (2015). Misbehaving: The Making of Behavioral Economics. W. W. Norton, Ch27, Ch31-Ch33'
 source_lines:

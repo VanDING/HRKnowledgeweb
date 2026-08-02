@@ -7,7 +7,7 @@ aliases:
   - 黑板清单
 description: Thaler 在办公室黑板上记录的一系列违反理性选择的行为清单——行为经济学研究的起点
 domains: ["decision-making", "behavioral-economics"]
-tags: ["behavioral-economics", "the-list", "anomalies", "research-agenda"]
+tags: ["behavioral-economics"]
 sources:
   - "Thaler, R. H. (2015). Misbehaving: The Making of Behavioral Economics. W. W. Norton, Ch3"
 source_lines: [818, 998]

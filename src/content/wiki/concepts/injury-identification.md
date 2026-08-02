@@ -9,8 +9,8 @@ description: 规范工伤认定的申请程序, 材料要求和时限的部门�
 domains:
   - legal
 tags:
-  - 安全健康
-  - 社会保险
+  - occupational-health-safety
+  - social-insurance
 sources:
   - "人力资源和社会保障部:工伤认定办法(2010)"
 source_lines: [15, 109]

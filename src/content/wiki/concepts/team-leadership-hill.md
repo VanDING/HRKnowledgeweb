@@ -10,11 +10,7 @@ domains:
   - leadership
   - team-management
 tags:
-  - 团队
-  - 共享领导力
-  - Hill
-  - 团队有效性
-  - Northouse
+  - teams
 sources:
   - 'Northouse (2019): Chapter 14'
 source_lines:

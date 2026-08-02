@@ -10,7 +10,6 @@ aliases:
   - 序列位置效应
 description: "导致记忆丧失的认知过程——干扰, 衰减和提取失败"
 domains: ["training-development"]
-tags: ["遗忘", "记忆", "干扰", "序列位置"]
 sources:
   - "Sternberg & Sternberg (2016): Ch6"
 source_lines: [12140, 12410]

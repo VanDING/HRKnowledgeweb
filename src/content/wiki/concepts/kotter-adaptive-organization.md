@@ -10,10 +10,9 @@ domains:
   - strategy
   - culture
 tags:
-  - 组织设计
-  - 变革管理
-  - 适应性
-  - 未来组织
+  - organizational-design
+  - change-management
+  - adaptability
 sources:
   - Kotter, Leading Change (2012), Ch11
 source_lines:

@@ -8,7 +8,6 @@ aliases:
   - "心理理论"
 description: "Theory of mind 是个体关于心理活动的一套连贯观念,包括理解自己和他人的信念, 欲望, 意图等心理状态如何驱动行为——是「对思维的思维「(metacognition)。"
 domains: ["psychology", "developmental-psychology", "HR"]
-tags: ["theory-of-mind", "metacognition", "perspective-taking", "social-cognition"]
 sources:
   - "Berk, Development Through the Lifespan 6e, Ch7"
 source_lines: [17337, 17410]

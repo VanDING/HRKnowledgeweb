@@ -10,10 +10,8 @@ domains:
   - culture-change
   - leadership
 tags:
-  - 变革管理
-  - OD
-  - 行动研究
-  - 计划变革
+  - change-management
+  - organization-development
 sources:
   - "Cummings & Worley, Organization Development & Change 9e, Ch2"
   - "Kotter, Leading Change, 2012, Ch2"

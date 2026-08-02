@@ -7,12 +7,10 @@ aliases:
   - 组织结构
 description: 'Organizational structure defines how job tasks are formally divided, grouped, and coordinated through six key elements: specialization, departmentalization, chain of command, span of control, centralization, and formalization.'
 domains:
-  - OB
+  - organizational-behavior
   - management
-  - HR
+  - hr
 tags:
-  - structure
-  - organizational-design
   - strategy
 sources:
   - 'Robbins & Judge (2019): Chapter 14'

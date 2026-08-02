@@ -10,11 +10,8 @@ domains:
   - culture
   - organization-development
 tags:
-  - 合作
-  - 交换
-  - 进化
-  - Cosmides
-  - Tooby
+  - cooperation
+  - evolution
 sources:
   - "Cosmides & Tooby (2016): Ch25"
 source_lines: [531, 1000]

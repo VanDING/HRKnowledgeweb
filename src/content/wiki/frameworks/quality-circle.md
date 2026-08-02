@@ -11,10 +11,10 @@ domains:
   - quality
   - employee-relations
 tags:
-  - 质量管理
-  - 员工参与
-  - 问题解决
-  - 持续改进
+  - quality-management
+  - employee-engagement
+  - problem-solving
+  - continuous-improvement
 sources:
   - "Wikipedia, Quality circle"
 related_frameworks:

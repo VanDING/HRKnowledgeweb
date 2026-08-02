@@ -8,7 +8,6 @@ aliases:
   - 合作原则
 description: "语境(韵律, 手势和社会设置)如何塑造语言意义——Grice的合作原则和会话准则"
 domains: ["leadership-teams", "training-development"]
-tags: ["语用学", "韵律", "沟通", "会话"]
 sources:
   - "Sternberg & Sternberg (2016): Ch10"
 source_lines: [20100, 20350]

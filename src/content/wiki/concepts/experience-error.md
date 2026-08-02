@@ -9,11 +9,9 @@ description: 将知觉组织的结果误认为知觉组织的原因的认知错�
 domains:
   - hr-analytics
 tags:
-  - Koffka
   - Gestalt
-  - Köhler
-  - 方法论
-  - 认识论
+  - methodology
+  - epistemology
 sources:
   - 'Koffka (1935): Ch3'
 source_lines:

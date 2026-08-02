@@ -11,10 +11,8 @@ domains:
   - organization-development
   - employee-relations
 tags:
-  - 员工参与
-  - OD
-  - 赋能
-  - 质量
+  - employee-engagement
+  - organization-development
 sources:
   - Cummings & Worley, Organization Development & Change 9e, Ch15
 source_lines:

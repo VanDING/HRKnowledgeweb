@@ -7,7 +7,7 @@ aliases:
   - 绩效面谈
 domains:
   - performance-management
-  - ob
+  - organizational-behavior
 sources:
   - "Aguinis, Performance Management 3e, Ch8"
   - "Robbins, Organizational Behavior 18e, Ch7"

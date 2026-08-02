@@ -4,7 +4,6 @@ title: 心智模型 (Mental Models)
 aliases: ["Johnson-Laird mental models", "心智模型", "心理模型"]
 description: "人们构建现实世界情境的结构类比来理解和推理"
 domains: ["training-development", "leadership-teams", "hr-analytics"]
-tags: ["心智模型", "推理", "理解", "知识表征"]
 sources:
   - "Sternberg & Sternberg (2016): Ch7"
 source_lines: [15200, 15350]

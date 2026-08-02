@@ -11,12 +11,9 @@ domains:
   - learning
   - strategy
 tags:
-  - Senge
-  - 学习型组织
-  - 五项修炼
-  - 组织学习
-  - 系统思考
-  - metanoia
+  - learning-organization
+  - organizational-learning
+  - systems-thinking
 sources:
   - Senge, P.M. (1990). The Fifth Discipline, Ch1
 source_lines:

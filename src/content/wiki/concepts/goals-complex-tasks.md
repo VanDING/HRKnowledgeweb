@@ -8,12 +8,6 @@ aliases:
 description: 在复杂任务上,目标的绩效效应减弱——策略发展取代直接动机成为绩效的主导驱动因素
 domains:
   - motivation
-tags:
-  - 复杂任务
-  - 策略发展
-  - 计划形成
-  - 任务复杂性
-  - Locke & Latham
 sources:
   - 'Locke, E. A. & Latham, G. P. (1990): Chapter 13'
 source_lines:

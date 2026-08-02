@@ -14,11 +14,9 @@ domains:
   - employee-relations
   - ethics
 tags:
-  - 举报
-  - 合规
-  - 伦理
-  - 员工关系
-  - 法律保护
+  - compliance
+  - ethics
+  - employee-relations
 sources:
   - "Wikipedia, Whistleblowing"
 related_concepts:

@@ -9,8 +9,6 @@ domains:
   - leadership
 tags:
   - case-study
-  - culture-change
-  - adaptation
 sources:
   - "Northouse (2019), Chapter 11, Case 11.2"
 source_lines: [324, 353]

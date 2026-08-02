@@ -11,12 +11,6 @@ domains:
   - neuroscience
   - collaboration
   - leadership
-tags:
-  - mirror neurons
-  - empathy
-  - David Rock
-  - Rizzolatti
-  - social neuroscience
 sources:
   - Rock, Your Brain at Work, 2009, Scene 10
 source_lines:

@@ -2,37 +2,33 @@
 type: concept
 title: 人力资源中的机器学习 (Machine Learning in HR)
 aliases:
-- HR Analytics ML
-- AI in HR
-- HR中的人工智能
+  - HR Analytics ML
+  - AI in HR
+  - HR中的人工智能
 description: Applications of machine learning and artificial intelligence in HR, including resume screening, candidate matching,
   turnover prediction, and performance forecasting.
 domains:
-- hr-tech
-- hr-analytics
-- technology-management
-tags:
-- 机器学习
-- HR技术
-- 预测分析
+  - hr-tech
+  - hr-analytics
+  - technology-management
 sources:
 - Dessler, G. (2020). Human Resource Management (16e). Pearson, Chapters 6, 8
 source_lines:
-- 971
-- 1000
+  - 971
+  - 1000
 status: draft
 created: 2026-07-06
 updated: 2026-07-08
 has_misconceptions: true
 related_concepts:
-- "[[wiki/concepts/hris.md]]"
-- "[[wiki/concepts/statistical-methods-for-hr.md]]"
-- "[[wiki/concepts/hr-analytics-ethics.md]]"
-- "[[wiki/concepts/people-analytics.md]]"
-- "[[wiki/concepts/predictive-modeling.md]]"
+  - "[[wiki/concepts/hris.md]]"
+  - "[[wiki/concepts/statistical-methods-for-hr.md]]"
+  - "[[wiki/concepts/hr-analytics-ethics.md]]"
+  - "[[wiki/concepts/people-analytics.md]]"
+  - "[[wiki/concepts/predictive-modeling.md]]"
 related_frameworks:
-- "[[wiki/frameworks/ai-tripartite-governance.md]]"
-- "[[wiki/frameworks/esia-framework.md]]"
+  - "[[wiki/frameworks/ai-tripartite-governance.md]]"
+  - "[[wiki/frameworks/esia-framework.md]]"
 ---
 # 人力资源中的机器学习 (Machine Learning in HR)
 

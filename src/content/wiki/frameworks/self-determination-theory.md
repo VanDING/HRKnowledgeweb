@@ -4,30 +4,30 @@ id: self-determination-theory
 title: 自我决定理论 (Self-Determination Theory, SDT)
 description: 由 Deci & Ryan 提出的宏观动机理论,围绕自主性, 胜任感, 归属感三种基本心理需求构建六项子理论
 domains:
-- leadership-teams
-- training-development
+  - leadership-teams
+  - training-development
 tags:
-- 动机
-- 自主性
-- 内在动机
+  - motivation
+  - autonomy
+  - intrinsic-motivation
 sources:
-- Ryan & Deci (2017). Self-Determination Theory. Guilford Press.
-- Ryan (Ed., 2023). Oxford Handbook of SDT.
+  - Ryan & Deci (2017). Self-Determination Theory. Guilford Press.
+  - Ryan (Ed., 2023). Oxford Handbook of SDT.
 status: draft
 created: 2026-07-03
 updated: 2026-07-03
 related_concepts:
-- "[[wiki/frameworks/employee-engagement.md]]"
-- "[[wiki/concepts/flexible-work-arrangements.md]]"
-- "[[wiki/concepts/job-design.md]]"
-- "[[wiki/concepts/motivation-applications.md]]"
-- "[[wiki/concepts/motivation-theories.md]]"
-- "[[wiki/concepts/psychological-capital.md]]"
-- "[[wiki/concepts/training-and-development.md]]"
+  - "[[wiki/frameworks/employee-engagement.md]]"
+  - "[[wiki/concepts/flexible-work-arrangements.md]]"
+  - "[[wiki/concepts/job-design.md]]"
+  - "[[wiki/concepts/motivation-applications.md]]"
+  - "[[wiki/concepts/motivation-theories.md]]"
+  - "[[wiki/concepts/psychological-capital.md]]"
+  - "[[wiki/concepts/training-and-development.md]]"
 related_frameworks:
-- "[[wiki/frameworks/goal-setting-theory.md]]"
-- "[[wiki/frameworks/humanistic-psychology.md]]"
-- "[[wiki/frameworks/employee-engagement.md]]"
+  - "[[wiki/frameworks/goal-setting-theory.md]]"
+  - "[[wiki/frameworks/humanistic-psychology.md]]"
+  - "[[wiki/frameworks/employee-engagement.md]]"
 ---
 # 自我决定理论 (SDT)
 

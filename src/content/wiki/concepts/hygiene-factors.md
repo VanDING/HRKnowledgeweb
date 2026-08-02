@@ -13,11 +13,6 @@ domains:
   - motivation
   - work-design
   - compensation
-tags:
-  - Herzberg
-  - 保健因素
-  - 工作环境
-  - 组织管理
 sources:
   - "Herzberg, Mausner & Snyderman, The Motivation to Work, 1959, Ch6, Ch8, Ch12"
   - "Herzberg, Work and the Nature of Man, 1966"

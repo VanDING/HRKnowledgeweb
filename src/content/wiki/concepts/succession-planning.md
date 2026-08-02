@@ -10,9 +10,9 @@ domains:
   - talent
   - strategy
 tags:
-  - 继任
-  - 发展
-  - 领导力
+  - succession-planning
+  - development
+  - leadership
 sources:
   - "Dessler, HRM 16e, Ch5, Ch10"
   - "Armstrong, SHRM Handbook 8e, Ch22"

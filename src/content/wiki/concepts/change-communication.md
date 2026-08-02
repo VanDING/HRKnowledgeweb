@@ -11,9 +11,9 @@ domains:
   - leadership
   - communication
 tags:
-  - 变革管理
-  - 沟通
-  - 愿景
+  - change-management
+  - communication
+  - vision
 sources:
   - "Kotter, Leading Change (2012), Ch6"
 source_lines: [884, 1053]

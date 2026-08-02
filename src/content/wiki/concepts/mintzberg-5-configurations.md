@@ -5,9 +5,9 @@ aliases:
   - mintzberg-5-configurations
 description: Mintzberg 五种组织结构
 domains:
-  - "organizational-design"
-  - "organization-development"
-  - "strategy"
+  - organizational-design
+  - organization-development
+  - strategy
 sources:
   - "Mintzberg (1979), The Structuring of Organizations"
 status: draft

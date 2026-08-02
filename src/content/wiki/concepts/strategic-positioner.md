@@ -11,10 +11,8 @@ domains:
   - strategy
   - hrm-foundation
 tags:
-  - 胜任力
-  - 战略
-  - 外部环境
-  - 客户导向
+  - competency
+  - strategy
 sources:
   - Ulrich et al., HR from the Outside In 1e, Ch2
   - Ulrich et al., HR from the Outside In 1e, Ch3

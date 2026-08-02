@@ -15,13 +15,7 @@ domains:
   - compensation
   - talent-management
 tags:
-  - 薪酬
-  - 薪酬结构
-  - 变动薪资
-  - 绩效薪酬
-  - 岗位评估
-  - 内部公平
-  - 外部公平
+  - compensation
 sources:
   - "Robbins, S.P. & Judge, T.A. (2019). Organizational Behavior (18e). Pearson, Chapter 8"
 source_lines: [6808, 6838]

@@ -9,15 +9,11 @@ aliases:
   - "整体-动力论"
 description: "有机体作为有组织的整体——需求, 人格特质作为相互关联的'症候群'模式运作"
 domains:
-  - "OB"
-  - "HR"
-  - "psychology"
+  - organizational-behavior
+  - hr
+  - psychology
 tags:
-  - "holism"
   - "personality"
-  - "Maslow"
-  - "syndrome"
-  - "organismic"
 sources:
   - "Maslow (1970). Motivation and Personality, 2nd ed, Appendix B"
 source_lines: [13000, 14699]

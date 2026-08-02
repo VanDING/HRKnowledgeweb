@@ -8,9 +8,6 @@ description: 对积极目标状态的激活导向,行为方向, 强度和持续�
 domains:
   - psychology
   - motivation
-tags:
-  - 动机心理学
-  - 核心概念
 sources:
   - Rheinberg & Vollmeyer, Motivation 9e, Ch1
 source_lines:

@@ -10,11 +10,9 @@ domains:
   - performance
   - talent-development
 tags:
-  - 反馈
-  - 绩效
-  - 多源
-  - 发展
-  - 360
+  - feedback
+  - performance
+  - development
 sources:
   - "Aguinis, Performance Management 3e, Ch8"
 source_lines: [8895, 10115]

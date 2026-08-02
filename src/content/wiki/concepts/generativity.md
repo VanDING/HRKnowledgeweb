@@ -10,7 +10,6 @@ aliases:
   - 生产力 vs 迟滞
 description: "Erikson's seventh psychosocial stage (middle adulthood), characterized by the drive to contribute to the next generation and leave a lasting legacy—contrasted with stagnation, a self-absorbed withdrawal from generative activities."
 domains: ["psychology", "OB", "HR", "leadership", "culture"]
-tags: ["generativity", "Erikson", "midlife", "stagnation", "mentoring", "career-development"]
 sources:
   - "Berk, Development Through the Lifespan 6e, Ch16"
 source_lines: [37946, 37960]

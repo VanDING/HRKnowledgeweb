@@ -6,12 +6,9 @@ aliases:
   - "Timidity"
 description: "害羞是在社交情境中的不适和抑制,是稳定的人格特质——焦虑性害羞(害怕评价)和自我意识性害羞(过度自我关注)。"
 domains:
-  - "psychology"
-  - "OB"
+  - psychology
+  - organizational-behavior
 tags:
-  - "shyness"
-  - "social-anxiety"
-  - "temperament"
   - "cognition"
 sources:
   - "Burger (2008): Chapter 12"

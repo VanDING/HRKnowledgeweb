@@ -11,11 +11,7 @@ domains:
   - motivation
   - emotion
 tags:
-  - 目标速度
-  - 情感
-  - 自我调节
-  - 巡航控制
-  - 控制理论
+  - self-regulation
 sources:
   - "Locke & Latham (2013): Chapter 8"
 source_lines: [2172, 2202]

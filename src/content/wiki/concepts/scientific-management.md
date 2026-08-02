@@ -11,10 +11,9 @@ description: 弗雷德里克·泰勒在1911年提出的管理哲学——以精�
 domains:
   - hrm-foundation
 tags:
-  - 核心概念
-  - 管理思想史
-  - 工作设计
-  - 动机理论
+  - history
+  - work-design
+  - motivation-theory
 sources:
   - Taylor, Scientific Management, 1911
   - Dessler, HRM 16e

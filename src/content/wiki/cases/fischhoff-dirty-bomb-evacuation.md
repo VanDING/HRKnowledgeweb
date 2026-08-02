@@ -12,9 +12,6 @@ domains:
   - national-security
 tags:
   - case-study
-  - emergency-response
-  - terrorism
-  - risk-communication
 sources:
   - Fischhoff (2012), Chapter 17
 created: 2026-07-07

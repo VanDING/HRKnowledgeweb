@@ -13,11 +13,7 @@ domains:
   - ethics
   - performance-management
 tags:
-  - 陷阱
-  - 目标框架
-  - 风险承担
-  - 伦理
-  - 目标忽视
+  - ethics
 sources:
   - 'Locke & Latham (2013): Chapter 34'
 source_lines:

@@ -9,8 +9,7 @@ description: 民法典中与劳动人事管理相关的隐私权, 人格权, 合
 domains:
   - legal
 tags:
-  - 跨领域
-  - 法律合规
+  - compliance
 sources:
   - "全国人大:中华人民共和国民法典(2020)"
 source_lines: [6, 2657]

@@ -2,35 +2,33 @@
 type: concept
 title: 从众 (Conformity)
 aliases:
-- conformity
-- 从众行为
+  - conformity
+  - 从众行为
 description: 按照隐含或明确的群体规范调整自己的行为以保持一致的压力
 domains:
-- OB
-- leadership
-- culture-change
+  - organizational-behavior
+  - leadership
+  - culture-change
 tags:
-- group
-- norm
-- influence
+  - influence
 sources:
 - Baron & Branscombe, Social Psychology 13e, Ch8
 source_lines:
-- 15026
-- 15600
+  - 15026
+  - 15600
 status: draft
 created: 2026-07-05
 updated: 2026-07-05
 related_frameworks:
 - "[[wiki/frameworks/social-identity-theory.md]]"
 related_cases:
-- "[[wiki/cases/asch-conformity-experiment.md]]"
-- "[[wiki/cases/stanford-prison-experiment.md]]"
+  - "[[wiki/cases/asch-conformity-experiment.md]]"
+  - "[[wiki/cases/stanford-prison-experiment.md]]"
 related_concepts:
-- "[[wiki/concepts/groupthink.md]]"
-- "[[wiki/concepts/social-influence.md]]"
-- "[[wiki/concepts/social-loafing.md]]"
-- "[[wiki/concepts/group-behavior.md]]"
+  - "[[wiki/concepts/groupthink.md]]"
+  - "[[wiki/concepts/social-influence.md]]"
+  - "[[wiki/concepts/social-loafing.md]]"
+  - "[[wiki/concepts/group-behavior.md]]"
 ---
 # 从众 (Conformity)
 

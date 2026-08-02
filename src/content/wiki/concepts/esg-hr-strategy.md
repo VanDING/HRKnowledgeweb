@@ -9,15 +9,11 @@ aliases:
 description: The integration of environmental, social, and governance criteria into HR strategy — defining how people management contributes to sustainability, stakeholder wellbeing, and ethical governance
 domains:
   - strategy
-  - HR
+  - hr
   - sustainability
 tags:
   - ESG
   - sustainability
-  - governance
-  - environmental
-  - social
-  - reporting
 sources:
   - 'Armstrong (2021): Chapter 20'
 source_lines:

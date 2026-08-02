@@ -6,16 +6,16 @@ aliases:
 description: A model for understanding organizational culture based on competing values
   of flexibility vs control and internal vs external focus
 domains:
-- ob
+- organizational-behavior
 tags:
 - hr
 sources:
 - Cameron, K.S. & Quinn, R.E. (2011). Diagnosing and Changing Organizational Culture
 related_concepts:
-- "[[wiki/concepts/organizational-effectiveness.md]]"
-- "[[wiki/frameworks/denison-culture-model.md]]"
-- "[[wiki/concepts/organizational-culture.md]]"
-- "[[wiki/frameworks/schein-culture-model.md]]"
+  - "[[wiki/concepts/organizational-effectiveness.md]]"
+  - "[[wiki/frameworks/denison-culture-model.md]]"
+  - "[[wiki/concepts/organizational-culture.md]]"
+  - "[[wiki/frameworks/schein-culture-model.md]]"
 status: draft
 created: 2026-07-06
 updated: 2026-07-06

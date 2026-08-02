@@ -11,12 +11,6 @@ domains:
   - motivation
   - culture
   - training-development
-tags:
-  - 社会认知
-  - 观察学习
-  - 建模
-  - 替代学习
-  - 环境互动
 sources:
   - "Bandura (1986), Social Foundations of Thought and Action, Ch1"
   - "Bandura (1986), Social Foundations of Thought and Action, Ch2"

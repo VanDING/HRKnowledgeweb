@@ -8,9 +8,6 @@ domains:
   - change-management
 tags:
   - case-study
-  - branding
-  - culture-change
-  - employee-value-proposition
 sources:
   - Ulrich, D. et al. Victory Through Organization, Ch9
 status: draft

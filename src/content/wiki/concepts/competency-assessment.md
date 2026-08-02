@@ -12,11 +12,9 @@ domains:
   - performance
   - training-development
 tags:
-  - 胜任力
-  - 评估
-  - 能力模型
-  - 人才发展
-  - 测评
+  - competency
+  - assessment
+  - talent-development
 sources:
   - "Dessler, HRM 16e, Ch4"
   - "Armstrong, Handbook of HRM Practice, 8e"

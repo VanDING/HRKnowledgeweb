@@ -10,10 +10,8 @@ domains:
   - culture
   - talent
 tags:
-  - 嫉妒
-  - 配偶保留
-  - 性别差异
-  - 冲突
+  - gender-differences
+  - conflict
 sources:
   - "Buss (Ed.), The Handbook of EP, 2e"
   - "Buss, Evolutionary Psychology 6e, Ch11"

@@ -10,11 +10,7 @@ domains:
   - leadership
   - hrm-foundation
 tags:
-  - 特质
-  - 大五人格
-  - 情商
-  - 领导力
-  - Northouse
+  - leadership
 sources:
   - 'Northouse (2019): Chapter 2'
 source_lines:

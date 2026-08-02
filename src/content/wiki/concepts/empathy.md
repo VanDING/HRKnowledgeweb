@@ -9,7 +9,7 @@ description: 理解他人情绪状态并与其情感共鸣的能力——包含�
 domains:
   - psychology
   - developmental-psychology
-  - HR
+  - hr
 sources:
   - "Berk, L.E., Development Through the Lifespan 6e, Ch7"
 related_concepts:

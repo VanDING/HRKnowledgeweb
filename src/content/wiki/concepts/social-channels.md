@@ -10,9 +10,6 @@ domains:
   - culture-change
 tags:
   - field-theory
-  - Lewin
-  - channels
-  - group-dynamics
 sources:
   - Lewin, K. (1951). Field Theory in Social Science. Harper & Brothers, Ch8.
   - Lewin, K. (1943). Forces Behind Food Habits and Methods of Change. Bulletin of the National Research Council, 108.

@@ -12,10 +12,9 @@ domains:
   - evolutionary-psychology
   - organization-development
 tags:
-  - 领导力
-  - 进化
-  - 地位
-  - 社会层级
+  - leadership
+  - evolution
+  - status
 sources:
   - "外部研究: Van Vugt, M., & Ronay, R. (2014). The Evolutionary Psychology of Leadership: Theory, Review, and Roadmap. Organizational Psychology Review, 4(1), 74-95."
   - "外部研究: King, A. J., Johnson, D. D. P., & Van Vugt, M. (2009). The Origins and Evolution of Leadership. Current Biology, 19(19), R861-R867."

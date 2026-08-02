@@ -11,10 +11,8 @@ domains:
   - leadership
   - organization-development
 tags:
-  - 传承
-  - 继任
-  - 人才管道
-  - 领导力
+  - succession-planning
+  - leadership
 sources:
   - "Dessler, G. (2020). Human Resource Management (16e). Pearson, Ch10."
 related_concepts:

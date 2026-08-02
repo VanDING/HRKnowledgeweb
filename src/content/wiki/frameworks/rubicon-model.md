@@ -12,10 +12,6 @@ domains:
   - psychology
   - motivation
   - volition
-tags:
-  - 行动调控
-  - Heckhausen
-  - 意志心理学
 sources:
   - Rheinberg & Vollmeyer, Motivation 9e, Ch7
 source_lines:
@@ -38,6 +34,8 @@ related_concepts:
   - "[[wiki/concepts/volitional-processes.md]]"
 related_frameworks:
 
+  - "[[wiki/frameworks/extended-cognitive-motivation-model.md]]"
+  - "[[wiki/frameworks/extended-cognitive-motivation-model.md]]"
 ---
 
 # 鲁比孔模型（Rubikonmodell des Handelns）

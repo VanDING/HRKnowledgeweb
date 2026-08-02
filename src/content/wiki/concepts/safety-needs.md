@@ -7,14 +7,11 @@ aliases:
   - "安全需要"
 description: "对安全, 稳定, 依赖, 保护, 免于恐惧和焦虑的需求——生理需求满足后的第二层级"
 domains:
-  - "OB"
-  - "HR"
-  - "employee-wellbeing"
+  - organizational-behavior
+  - hr
+  - employee-wellbeing
 tags:
   - "needs"
-  - "safety"
-  - "Maslow"
-  - "psychological-safety"
 sources:
   - "Maslow (1970). Motivation and Personality, 2nd ed, Ch4"
 source_lines: [2601, 2750]

@@ -12,11 +12,7 @@ domains:
   - talent-management
   - hrm
 tags:
-  - 雇主品牌
-  - 人才吸引
-  - 员工体验
-  - 价值主张
-  - 留任
+  - employee-experience
 sources:
   - "Armstrong, Handbook of HRM Practice, 8e"
   - "Dessler, HRM 16e, Ch5"

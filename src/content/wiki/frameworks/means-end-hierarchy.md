@@ -12,11 +12,11 @@ domains:
   - strategy
   - hrm-foundation
 tags:
-  - 目标
-  - 决策
-  - 组织设计
-  - 战略
-  - 理性
+  - goal
+  - decision-making
+  - organizational-design
+  - strategy
+  - rationality
 sources:
   - "Simon(1947/1997): Chapter IV"
   - "March & Simon(1958): Organizations"

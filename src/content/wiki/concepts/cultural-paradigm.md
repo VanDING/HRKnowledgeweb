@@ -10,11 +10,7 @@ description: Schein 提出的概念——一组相互关联的深层假设形成
 domains:
   - culture-change
 tags:
-  - Schein
-  - 组织文化
-  - 范式
-  - 深层假设
-  - 文化本质
+  - organizational-culture
 sources:
   - Schein, E.H. with Schein, P. (2017). Organizational Culture and Leadership, 5th ed. Wiley, Ch2.
   - Schein, E.H. with Schein, P. (2017). Organizational Culture and Leadership, 5th ed. Wiley, Ch3.

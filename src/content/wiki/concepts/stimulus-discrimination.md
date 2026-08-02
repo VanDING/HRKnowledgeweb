@@ -11,9 +11,8 @@ domains:
   - training-development
   - performance
 tags:
-  - 行为主义
-  - 操作条件反射
-  - 刺激控制
+  - behaviorism
+  - operant-conditioning
 sources:
   - 'Skinner, Science and Human Behavior (1953): Ch7'
 source_lines:

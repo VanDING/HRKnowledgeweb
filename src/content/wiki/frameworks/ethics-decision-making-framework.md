@@ -9,17 +9,12 @@ aliases:
   - "行为伦理学"
 description: "Robbins 提出的伦理决策分析框架——以功利主义, 权利和公正三大伦理标准为决策过滤机制,结合行为伦理学的洞见,帮助管理者在复杂情境中做出符合伦理的决策"
 domains:
-  - "ethics"
-  - "decision-making"
-  - "governance"
-  - "leadership"
+  - ethics
+  - decision-making
+  - governance
+  - leadership
 tags:
   - "ethics"
-  - "ethical decision making"
-  - "utilitarianism"
-  - "rights"
-  - "justice"
-  - "behavioral ethics"
 sources:
   - "Robbins, S.P. & Judge, T.A. (2019). Organizational Behavior (18e). Pearson, Chapter 5"
 source_lines: [149, 178]

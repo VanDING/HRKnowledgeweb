@@ -10,16 +10,11 @@ aliases:
   - "圈内-圈外理论"
 description: "基于领导者与不同下属建立差异化关系的实证观察——LMX 理论解释领导者如何将下属划分为内群(Ingroup, 高 LMX关系)和外群(Outgroup, 低 LMX关系),以及这种差异化关系对绩效, 满意度和组织行为的影响"
 domains:
-  - "leadership"
-  - "organizational-behavior"
-  - "team-dynamics"
+  - leadership
+  - organizational-behavior
+  - team-dynamics
 tags:
-  - "LMX"
-  - "leader-member exchange"
   - "leadership"
-  - "ingroup"
-  - "outgroup"
-  - "relational leadership"
 sources:
   - "Robbins, S.P. & Judge, T.A. (2019). Organizational Behavior (18e). Pearson, Chapter 13"
 source_lines: [3477, 3507]

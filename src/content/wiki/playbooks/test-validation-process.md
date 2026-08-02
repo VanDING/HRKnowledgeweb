@@ -6,9 +6,7 @@ domains:
   - hr-analytics
   - talent
 tags:
-  - 测试
-  - 效度
-  - 流程
+  - process-management
 sources:
   - Dessler, HRM 16e, Ch6
 related_sources:

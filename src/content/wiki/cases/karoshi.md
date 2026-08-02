@@ -14,11 +14,7 @@ sources:
   - "Pega, F. et al., WHO/ILO Joint Estimates of Work-related Burden of Disease, 2021"
   - "Wikipedia, Karoshi（条目综述）"
 tags:
-  - overwork
-  - occupational-death
-  - work-hours
   - case-study
-  - japan
 related_frameworks:
   - "[[wiki/frameworks/job-strain.md]]"
   - "[[wiki/frameworks/occupational-burnout.md]]"

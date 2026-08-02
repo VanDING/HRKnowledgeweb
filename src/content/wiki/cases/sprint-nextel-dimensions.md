@@ -8,9 +8,6 @@ domains:
 tags:
   - case-study
   - performance
-  - competencies
-  - merger
-  - sprint
 sources:
   - "Aguinis, H. Performance Management, 4e"
   - "Cummings, T.G. & Worley, C.G. Organization Development & Change, 9e, Ch22"

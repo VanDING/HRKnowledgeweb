@@ -11,10 +11,7 @@ domains:
   - canada
   - hrm-foundation
 tags:
-  - 法律
-  - 加拿大
-  - 雇佣法
-  - 人权
+  - employment-law
 sources:
   - Noe et al., Strategic HRM 2ce, Ch3
 source_lines:

@@ -11,13 +11,8 @@ domains:
   - organizational-culture
   - leadership
 tags:
-  - 沟通
-  - 组织层级
-  - 告密
-  - 群体思维
-  - 危机
-  - 决策
-  - NASA
+  - communication
+  - decision-making
 book_source: "Robbins & Judge, OB 18e"
 related_concepts:
   - "[[wiki/concepts/communication-in-organizations.md]]"

@@ -9,9 +9,6 @@ domains:
 tags:
   - case-study
   - compensation
-  - benefits
-  - global
-  - rio-tinto
 sources:
   - Ulrich, D. et al. Victory Through Organization, Ch9
 status: draft

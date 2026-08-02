@@ -4,7 +4,7 @@ title: 问题解决循环 (Problem-Solving Cycle)
 aliases: ["problem-solving cycle", "问题解决周期", "PSC", "七步问题解决"]
 description: "问题解决的七个阶段:识别, 定义, 策略, 组织, 资源, 监控, 评估"
 domains: ["training-development", "leadership-teams", "strategy"]
-tags: ["问题解决", "认知", "决策"]
+tags: ["problem-solving"]
 sources:
   - "Sternberg & Sternberg (2016): Ch11"
 source_lines: [20960, 21020]

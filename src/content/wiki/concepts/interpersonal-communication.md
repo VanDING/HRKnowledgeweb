@@ -2,37 +2,34 @@
 type: concept
 title: 人际沟通 (Interpersonal Communication)
 aliases:
-- Interpersonal Communication
-- 沟通
-- 组织沟通
-- 人际交流
-- Communication
-- 沟通障碍
+  - Interpersonal Communication
+  - 沟通
+  - 组织沟通
+  - 人际交流
+  - Communication
+  - 沟通障碍
 description: 信息在组织成员之间传递, 接收和理解的过程——包括沟通渠道, 方向(上下行与横向), 正式与非正式网络,以及影响沟通有效性的各种障碍
 domains:
-- individual-behavior
-- group-behavior
-- management
+  - individual-behavior
+  - group-behavior
+  - management
 tags:
-- 沟通
-- 人际沟通
-- 沟通渠道
-- 组织沟通
-- 反馈
+  - communication
+  - feedback
 sources:
 - Robbins, S.P. & Judge, T.A. (2019). Organizational Behavior (18e). Pearson, Chapter 12
 source_lines:
-- 5041
-- 5071
+  - 5041
+  - 5071
 status: draft
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:
-- "[[wiki/concepts/emotional-alignment.md]]"
-- "[[wiki/concepts/group-cohesion.md]]"
-- "[[wiki/frameworks/team-effectiveness.md]]"
-- "[[wiki/concepts/communication-in-organizations.md]]"
-- "[[wiki/concepts/active-listening.md]]"
+  - "[[wiki/concepts/emotional-alignment.md]]"
+  - "[[wiki/concepts/group-cohesion.md]]"
+  - "[[wiki/frameworks/team-effectiveness.md]]"
+  - "[[wiki/concepts/communication-in-organizations.md]]"
+  - "[[wiki/concepts/active-listening.md]]"
 ---
 # 人际沟通 (Interpersonal Communication)
 

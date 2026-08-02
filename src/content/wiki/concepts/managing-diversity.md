@@ -9,7 +9,6 @@ aliases:
   - 工作场所多样性
 description: "Diversity in organizations encompasses both surface-level demographic differences and deep-level differences in values, personality, and beliefs that shape workplace dynamics and outcomes."
 domains: ["HR", "OB", "management", "deib"]
-tags: ["diversity", "inclusion", "discrimination", "individual-differences"]
 sources:
   - "Edwards, Edwards & Jang, Predictive HR Analytics 3e, Ch4"
   - "Noe et al. (2016): Chapter 3"

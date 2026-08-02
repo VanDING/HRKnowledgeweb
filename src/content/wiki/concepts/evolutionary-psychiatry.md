@@ -10,11 +10,8 @@ description: 从进化角度理解精神障碍——为何自然选择没有消�
 domains:
   - culture
 tags:
-  - 精神健康
-  - 进化
-  - Nesse
-  - 焦虑
-  - 抑郁
+  - evolution
+  - anxiety
 sources:
   - "Nesse (2016): Ch43"
 source_lines: [35544, 36000]

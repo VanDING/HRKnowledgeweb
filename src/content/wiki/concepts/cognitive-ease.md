@@ -9,15 +9,13 @@ aliases:
   - illusory truth
 description: System 1 将字体的清晰度, 重复曝光, 好心情全部汇合成单一'轻松'信号——任何来源的流畅感都伪装成真相
 domains:
-  - OB
+  - organizational-behavior
   - communication
   - training
   - change-management
   - culture
 tags:
   - cognition
-  - fluency
-  - truth
   - perception
 sources:
   - Kahneman, D. (2011). Thinking, Fast and Slow.

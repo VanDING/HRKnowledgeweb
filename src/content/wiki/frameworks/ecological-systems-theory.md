@@ -12,13 +12,7 @@ domains:
   - psychology
   - organizational-behavior
   - culture
-  - OD
-tags:
-  - Bronfenbrenner
-  - ecological
-  - systems
-  - environment
-  - nested
+  - organization-development
 sources:
   - "Berk, Development Through the Lifespan 6e, Ch1"
 source_lines: [2338, 2400]

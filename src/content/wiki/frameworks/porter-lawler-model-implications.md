@@ -11,9 +11,6 @@ domains:
   - compensation
 tags:
   - motivation
-  - expectancy-theory
-  - pay
-  - role-perceptions
   - performance
   - rewards
   - leadership

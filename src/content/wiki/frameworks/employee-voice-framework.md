@@ -9,12 +9,11 @@ aliases:
 description: Processes and structures that allow employees to communicate concerns and participate in organizational decisions.
 domains:
   - communication
-  - ob
+  - organizational-behavior
   - legal
 tags:
-  - 员工参与
-  - 劳动关系
-  - 建言机制
+  - employee-engagement
+  - labor-relations
 sources:
   - "Dessler, G. (2020). Human Resource Management (16e). Pearson, Chapters 14-15"
 source_lines: [11, 40]

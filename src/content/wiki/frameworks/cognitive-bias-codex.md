@@ -2,27 +2,25 @@
 type: framework
 title: 认知偏见法典 (Cognitive Bias Codex)
 aliases:
-- cognitive bias codex
-- 认知偏见法典
-- Benson bias taxonomy
+  - cognitive bias codex
+  - 认知偏见法典
+  - Benson bias taxonomy
 description: Buster Benson 对 200+ 认知偏见的系统分类框架——将偏见归纳为4大元问题(信息过多, 意义不足, 需快速行动, 记忆限制)
 domains:
-- OB
-- decision-making
-- HR-analytics
-- performance-management
-- selection
+  - organizational-behavior
+  - decision-making
+  - hr-analytics
+  - performance-management
+  - selection
 tags:
-- cognitive-bias
-- taxonomy
-- decision-making
-- rationality
+  - cognitive-bias
+  - decision-making
 sources:
-- Benson, B. (2016). Cognitive bias cheat sheet. Better Humans.
-- Benson, B. (2019). Pocket Biases.
-- Kahneman, D. (2011). Thinking, Fast and Slow. FSG, Ch1-Ch10(系统 1 与系统 2 的认知偏差)
-- Tversky, A. & Kahneman, D. (1974). Judgment under Uncertainty. Science, 185(启发式与偏差研究纲领)
-- Ariely, D. (2008). Predictably Irrational. HarperCollins, Ch1-Ch6(可预测的非理性行为)
+  - Benson, B. (2016). Cognitive bias cheat sheet. Better Humans.
+  - Benson, B. (2019). Pocket Biases.
+  - Kahneman, D. (2011). Thinking, Fast and Slow. FSG, Ch1-Ch10(系统 1 与系统 2 的认知偏差)
+  - Tversky, A. & Kahneman, D. (1974). Judgment under Uncertainty. Science, 185(启发式与偏差研究纲领)
+  - Ariely, D. (2008). Predictably Irrational. HarperCollins, Ch1-Ch6(可预测的非理性行为)
 provenance: mined
 source_kb: busterbenson.com/piles/cognitive-biases
 source_kb_url: https://busterbenson.com/piles/cognitive-biases
@@ -32,16 +30,16 @@ status: draft
 created: 2026-07-05
 updated: 2026-07-09
 related_concepts:
-- [[wiki/concepts/anchoring-bias.md]]
-- [[wiki/concepts/confirmation-bias.md]]
-- [[wiki/concepts/decision-making-biases.md]]
-- [[wiki/concepts/dunning-kruger-effect.md]]
-- [[wiki/concepts/fundamental-attribution-error.md]]
-- [[wiki/concepts/halo-effect.md]]
-- [[wiki/concepts/heuristics.md]]
+  - [[wiki/concepts/anchoring-bias.md]]
+  - [[wiki/concepts/confirmation-bias.md]]
+  - [[wiki/concepts/decision-making-biases.md]]
+  - [[wiki/concepts/dunning-kruger-effect.md]]
+  - [[wiki/concepts/fundamental-attribution-error.md]]
+  - [[wiki/concepts/halo-effect.md]]
+  - [[wiki/concepts/heuristics.md]]
 related_frameworks:
-- [[wiki/frameworks/attribution-theory.md]]
-- [[wiki/frameworks/prospect-theory.md]]
+  - [[wiki/frameworks/attribution-theory.md]]
+  - [[wiki/frameworks/prospect-theory.md]]
 ---
 # 认知偏见法典 (Cognitive Bias Codex)
 

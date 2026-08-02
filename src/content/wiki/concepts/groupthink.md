@@ -6,7 +6,7 @@ aliases:
   - group-think
 description: "高凝聚力群体成员假设其决策不可能错误,所有人必须强烈支持的倾向"
 domains: ["OB", "leadership", "strategy"]
-tags: ["decision-making", "group", "bias", "leadership"]
+tags: ["decision-making"]
 sources:
   - "Baron & Branscombe, Social Psychology 13e, Ch11"
 source_lines: [21920, 22000]

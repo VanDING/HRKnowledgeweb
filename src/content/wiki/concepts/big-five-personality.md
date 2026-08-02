@@ -7,15 +7,10 @@ aliases:
   - Big Five
 description: The five broad dimensions of personality — Openness, Conscientiousness, Extraversion, Agreeableness, and Neuroticism — that capture most individual differences
 domains:
-  - ob
+  - organizational-behavior
   - personality
   - performance
   - hrm
-tags:
-  - 大五人格
-  - OCEAN
-  - 人格特质
-  - 人事甄选
 sources:
   - "Robbins, S.P. & Judge, T.A. (2019). Organizational Behavior (18e). Pearson, Chapter 4"
 source_lines: [11363, 11393]

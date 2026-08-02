@@ -8,11 +8,6 @@ description: 工作场所心理社会压力的核心形态——低薪资、高�
 domains:
   - wellbeing
   - employee-relations
-tags:
-  - occupational-stress
-  - cardiovascular-health
-  - psychosocial-risk
-  - work-hours
 sources:
   - "Wikipedia, Job strain"
 related_concepts:

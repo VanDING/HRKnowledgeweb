@@ -9,11 +9,9 @@ aliases:
 description: 个体对自我概念的积极或消极评价
 domains:
   - psychology
-  - OB
+  - organizational-behavior
   - leadership
 tags:
-  - 自尊
-  - 自我
   - self-concept
 sources:
   - "Burger, Personality 7e, Ch7"

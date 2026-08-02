@@ -14,12 +14,8 @@ domains:
   - organizational-behavior
   - strategy
 tags:
-  - 组织身份
-  - 组织认同
-  - 社会身份
-  - 归属感
-  - 承诺
-  - 文化
+  - commitment
+  - culture
 sources:
   - Robbins, S.P. & Judge, T.A. (2019). Organizational Behavior (18e). Pearson, Chapters 9, 15
 source_lines:

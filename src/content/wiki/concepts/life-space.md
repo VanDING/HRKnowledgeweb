@@ -11,9 +11,6 @@ domains:
   - leadership-teams
 tags:
   - field-theory
-  - Lewin
-  - psychological-environment
-  - boundary-zone
 sources:
   - Lewin, K. (1951). Field Theory in Social Science. Harper & Brothers, Ch3.
   - Lewin, K. (1936). Principles of Topological Psychology. McGraw-Hill.

@@ -13,13 +13,6 @@ domains:
   - neuroscience
   - creativity
   - problem-solving
-tags:
-  - insight
-  - creativity
-  - problem solving
-  - David Rock
-  - gamma waves
-  - AHA
 sources:
   - Rock, Your Brain at Work, 2009, Scene 6
   - Rock, Quiet Leadership, 2006, Step 4

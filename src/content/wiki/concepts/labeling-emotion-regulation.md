@@ -13,12 +13,6 @@ domains:
   - emotion
   - stress-management
   - leadership
-tags:
-  - labeling
-  - emotion regulation
-  - David Rock
-  - Matthew Lieberman
-  - self-awareness
 sources:
   - Rock, Your Brain at Work, 2009, Scene 7-8
 source_lines:

@@ -10,8 +10,7 @@ domains:
   - legal
   - deib
 tags:
-  - 就业用工
-  - 就业平等
+  - employment
 sources:
   - "国务院:残疾人就业条例(2007)"
 source_lines: [5, 61]

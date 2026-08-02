@@ -7,12 +7,12 @@ aliases:
   - three categories of organismic design
 description: "有机体设计特征可分为三类:真正的适应性, 适应性的副产品, 进化噪声"
 domains:
-  - "psychology"
-  - "evolutionary-biology"
+  - psychology
+  - evolutionary-biology
 tags:
-  - "适应性"
-  - "进化心理学"
-  - "方法论"
+  - adaptability
+  - evolutionary-psychology
+  - methodology
 sources:
   - "Tooby & Cosmides, The Handbook of EP, 2e, Ch1"
 source_lines: [961, 5310]

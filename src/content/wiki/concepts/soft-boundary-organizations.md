@@ -11,10 +11,9 @@ domains:
   - culture-change
   - strategy
 tags:
-  - 组织设计
-  - 边界
-  - 关系
-  - 协作
+  - organizational-design
+  - relationships
+  - collaboration
 sources:
   - "Gergen, An Invitation to Social Construction 4e, Ch8"
 source_lines: [8886, 8930]

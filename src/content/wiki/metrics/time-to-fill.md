@@ -10,11 +10,10 @@ aliases:
 description: 从职位申请批准到候选人接受 offer 的平均天数——衡量招聘流程速度
 domains:
   - recruitment
-  - hranalytics
+  - hr-analytics
 tags:
-  - 招聘
-  - 效率
-  - 周期
+  - recruitment
+  - efficiency
 sources:
   - "Dessler, HRM 16e, Ch5"
   - "Armstrong, SHRM Handbook 8e, Ch41"

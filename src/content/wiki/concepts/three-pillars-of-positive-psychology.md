@@ -2,40 +2,38 @@
 type: concept
 title: 积极心理学三大支柱 (Three Pillars of Positive Psychology)
 aliases:
-- Three Pillars
-- Positive Psychology Three Pillars
-- 三大支柱
+  - Three Pillars
+  - Positive Psychology Three Pillars
+  - 三大支柱
 description: 积极心理学的三大研究领域:积极主观体验, 积极个体特质, 积极制度
 domains:
-- psychology
-- wellbeing
-- culture
+  - psychology
+  - wellbeing
+  - culture
 tags:
-- positive-psychology
-- framework
-- three-pillars
+  - positive-psychology
 sources:
 - 'Peterson (2006): Chapter 1'
 source_lines:
-- 886
-- 893
-- "[[wiki/concepts/positive-psychology.md]]"
-- "[[wiki/concepts/positive-psychology-happiness.md]]"
-- "[[wiki/concepts/subjective-well-being.md]]"
-- "[[wiki/frameworks/humanistic-psychology.md]]"
+  - 886
+  - 893
+  - "[[wiki/concepts/positive-psychology.md]]"
+  - "[[wiki/concepts/positive-psychology-happiness.md]]"
+  - "[[wiki/concepts/subjective-well-being.md]]"
+  - "[[wiki/frameworks/humanistic-psychology.md]]"
 status: draft
 created: 2026-07-05
 updated: 2026-07-05
 related_playbooks:
-- "[[wiki/playbooks/psychological-safety-building.md]]"
-- "[[wiki/playbooks/psychological-safety-toolkit.md]]"
+  - "[[wiki/playbooks/psychological-safety-building.md]]"
+  - "[[wiki/playbooks/psychological-safety-toolkit.md]]"
 related_templates:
 - "[[wiki/templates/psychological-safety-survey.md]]"
 related_concepts:
-- "[[wiki/concepts/positive-psychology.md]]"
-- "[[wiki/concepts/signature-strengths.md]]"
-- "[[wiki/concepts/via-classification.md]]"
-- "[[wiki/concepts/eudaimonia.md]]"
+  - "[[wiki/concepts/positive-psychology.md]]"
+  - "[[wiki/concepts/signature-strengths.md]]"
+  - "[[wiki/concepts/via-classification.md]]"
+  - "[[wiki/concepts/eudaimonia.md]]"
 ---
 # 积极心理学三大支柱 (Three Pillars of Positive Psychology)
 

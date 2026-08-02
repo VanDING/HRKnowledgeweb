@@ -12,11 +12,9 @@ domains:
   - legal
   - employee-relations
 tags:
-  - 劳动法
-  - 雇佣法
-  - 劳工权益
-  - 法律合规
-  - 劳动标准
+  - labor-law
+  - employment-law
+  - compliance
 sources:
   - "Wikipedia, Labor Law"
 related_concepts:

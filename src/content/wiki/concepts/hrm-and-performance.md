@@ -10,9 +10,8 @@ domains:
   - hrm-foundation
   - hr-analytics
 tags:
-  - 绩效
-  - HR价值
-  - 战略
+  - performance
+  - strategy
 sources:
   - "Dessler, HRM 16e, Ch1, Ch3"
   - "Armstrong, SHRM Handbook 8e, Ch8 (AMO)"

@@ -3,7 +3,7 @@ type: framework
 title: "薪酬结构设计(Pay Structure Design)"
 description: "Milkovich 提出的系统化薪酬结构设计方法——整合市场调查(外部竞争力)和工作评估(内部对齐)数据,构建薪资等级, 区间和宽带"
 domains: ["compensation", "hrm-foundation"]
-tags: ["薪酬", "结构", "设计", "薪资等级", "宽带"]
+tags: ["compensation"]
 sources:
   - "Milkovich, Newman & Gerhart (2014): Chapter 8"
 source_lines: [13028, 13100]

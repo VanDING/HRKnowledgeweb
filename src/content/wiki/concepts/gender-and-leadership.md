@@ -12,12 +12,7 @@ domains:
   - diversity-inclusion
   - deib
 tags:
-  - 性别
-  - 玻璃天花板
-  - 领导力迷宫
-  - 角色一致性理论
-  - 偏见
-  - Northouse
+  - bias
 sources:
   - 'Northouse (2019): Chapter 15'
 source_lines:

@@ -5,9 +5,7 @@ description: 从组织层面到个人层面的系统化培训需求识别与分�
 domains:
   - training-development
 tags:
-  - 培训需求
-  - 分析
-  - 流程
+  - process-management
 sources:
   - "Noe et al., Strategic HRM 2ce, Ch7"
   - "Dessler, HRM 16e, Ch8"

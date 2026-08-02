@@ -10,9 +10,8 @@ domains:
   - performance
   - talent
 tags:
-  - 绩效评估
-  - 绩效考核
-  - 反馈
+  - performance-appraisal
+  - feedback
 sources:
   - "Dessler, G. (2020). Human Resource Management (16e). Pearson, Chapter 9"
 source_lines: [216, 245]

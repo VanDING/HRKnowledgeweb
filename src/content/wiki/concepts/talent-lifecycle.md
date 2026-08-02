@@ -11,10 +11,8 @@ domains:
   - talent-management
   - hr-operations
 tags:
-  - 人才管理
-  - 生命周期
-  - 员工体验
-  - 端到端
+  - talent-management
+  - employee-experience
 sources:
   - "Armstrong, M. & Taylor, S. (2014). Armstrong's Handbook of Human Resource Management Practice (13e). Kogan Page, Chapter 21-22"
 source_lines: [293, 322]

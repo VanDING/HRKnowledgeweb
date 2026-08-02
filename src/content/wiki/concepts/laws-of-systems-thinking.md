@@ -11,10 +11,9 @@ domains:
   - organizational-behavior
   - systems-thinking
 tags:
-  - Senge
-  - 系统思考
-  - 组织学习
-  - 组织诊断
+  - systems-thinking
+  - organizational-learning
+  - organizational-diagnosis
 sources:
   - 'Senge, P.M. (1990): Chapter 4'
 source_lines:

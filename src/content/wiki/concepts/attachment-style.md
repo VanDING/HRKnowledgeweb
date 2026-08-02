@@ -9,14 +9,11 @@ aliases:
 description: 个体在亲密关系中形成的稳定情感连接模式,源于早期与照养者的互动经验。
 domains:
   - psychology
-  - OB
+  - organizational-behavior
   - leadership
   - team-dynamics
 tags:
-  - Bowlby
-  - Ainsworth
   - relationships
-  - attachment
   - development
 sources:
   - 'Burger (2008): Chapter 6'

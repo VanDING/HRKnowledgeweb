@@ -12,10 +12,8 @@ domains:
   - organization-development
   - strategy
 tags:
-  - 信号
-  - 进化
-  - 合作
-  - Zahavi
+  - evolution
+  - cooperation
 sources:
   - "Buss (Ed.), The Handbook of EP, 2e"
   - "Buss, Evolutionary Psychology 6e, Ch9"

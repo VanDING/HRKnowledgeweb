@@ -11,10 +11,9 @@ domains:
   - ethics
   - leadership
 tags:
-  - 道德
-  - 伦理
-  - 自我调节
-  - 组织行为
+  - ethics
+  - self-regulation
+  - organizational-behavior
 sources:
   - "Bandura (1986): Chapter 8"
 source_lines: [25851, 27554]

@@ -11,11 +11,9 @@ domains:
   - organization-development
   - talent-development
 tags:
-  - 团队
-  - 协作
-  - 组织设计
-  - 管理
-  - 高层管理
+  - teams
+  - collaboration
+  - organizational-design
 sources:
   - "McGregor, The Human Side of Enterprise, 1960, Ch16"
 source_lines: [10939, 11560]

@@ -11,10 +11,7 @@ domains:
   - learning
   - culture
 tags:
-  - 替代经验
-  - 动机
-  - 社会比较
-  - 激励对比
+  - motivation
 sources:
   - 'Bandura (1986): Chapter 7'
 source_lines:

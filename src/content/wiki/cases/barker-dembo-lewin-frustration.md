@@ -9,9 +9,6 @@ domains:
   - organizational-culture
 tags:
   - case-study
-  - psychology
-  - experiment
-  - frustration
 sources:
   - "Barker, Dembo & Lewin (1941). Frustration and Regression"
 source_lines: [167, 196]

@@ -12,10 +12,8 @@ domains:
   - culture-change
   - leadership
 tags:
-  - 变革
-  - OD
-  - 阻力
-  - 变革准备度
+  - change
+  - organization-development
 sources:
   - "Cummings & Worley, Organization Development & Change 9e, Ch10"
 source_lines: [9411, 9600]

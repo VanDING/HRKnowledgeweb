@@ -12,9 +12,6 @@ domains:
   - strategic-hrm
 tags:
   - ESG
-  - sustainability-reporting
-  - GRI
-  - disclosure
 sources:
   - "GRI Standards"
   - "Armstrong, Armstrong's Handbook of Strategic HRM 8e"

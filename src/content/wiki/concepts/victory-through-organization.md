@@ -10,12 +10,10 @@ aliases:
 description: Ulrich R7的核心实证发现:HR部门对业务成果的综合影响是个体HR专业人员的3-4倍——挑战了"人才战争"范式,确立了"组织能力优先于个体才能"的战略逻辑
 domains:
   - strategy
-  - organizational-development
+  - organization-development
 tags:
-  - 组织能力
-  - 人力资源战略
-  - 理论基石
-  - 竞争优势
+  - organizational-capability
+  - competitive-advantage
 reference_books:
   - Ulrich, Victory Through Organization 1e, 2017
 sources:
@@ -28,6 +26,13 @@ sources:
   - Collins, J. (2001). Good to Great. HarperBusiness, Ch1-Ch3（第五级领导力与组织建设）
   - "[[wiki/concepts/organization-capability.md]]"
   - "[[wiki/concepts/talent-management.md]]"
+  - "[[wiki/concepts/hr-deliverables.md]]"
+  - "[[wiki/concepts/hrm-functions.md]]"
+  - "[[wiki/concepts/hr-change-champion.md]]"
+  - "[[wiki/concepts/hr-for-hr.md]]"
+  - "[[wiki/frameworks/organizational-diagnosis.md]]"
+  - "[[wiki/concepts/employee-engagement.md]]"
+  - "[[wiki/concepts/organizational-change-stress.md]]"
   - "[[wiki/concepts/strategic-hrm.md]]"
   - "[[wiki/concepts/strategic-hrm.md]]"
   - "[[wiki/frameworks/ulrich-hr-roles.md]]"
@@ -42,6 +47,13 @@ related_concepts:
   - "[[wiki/concepts/organization-capability.md]]"
   - "[[wiki/concepts/strategic-positioner.md]]"
   - "[[wiki/concepts/talent-management.md]]"
+  - "[[wiki/concepts/hr-deliverables.md]]"
+  - "[[wiki/concepts/hrm-functions.md]]"
+  - "[[wiki/concepts/hr-change-champion.md]]"
+  - "[[wiki/concepts/hr-for-hr.md]]"
+  - "[[wiki/frameworks/organizational-diagnosis.md]]"
+  - "[[wiki/concepts/employee-engagement.md]]"
+  - "[[wiki/concepts/organizational-change-stress.md]]"
 related_cases:
   - "[[wiki/cases/amazon-warehouse-2021.md]]"
 ---

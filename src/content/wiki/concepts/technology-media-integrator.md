@@ -12,11 +12,7 @@ domains:
   - hr-analytics
   - hrm-foundation
 tags:
-  - 胜任力
-  - 技术
-  - 社交媒体
-  - 信息管理
-  - 基础赋能者
+  - competency
 reference_books:
   - Ulrich, Victory Through Organization 1e, 2017
   - Ulrich et al., HR from the Outside In 1e, 2012 (R6 Technology Proponent)

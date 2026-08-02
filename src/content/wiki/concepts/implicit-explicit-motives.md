@@ -12,10 +12,6 @@ domains:
   - psychology
   - motivation
   - personality
-tags:
-  - McClelland
-  - 动机诊断
-  - 自我概念
 sources:
   - Rheinberg & Vollmeyer, Motivation 9e, Ch8
 source_lines:

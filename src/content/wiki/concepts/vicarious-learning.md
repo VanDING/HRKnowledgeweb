@@ -10,11 +10,6 @@ domains:
   - learning
   - motivation
   - culture
-tags:
-  - 社会学习
-  - 替代经验
-  - 观察
-  - 建模
 sources:
   - "Bandura (1986), Social Foundations of Thought and Action, Ch7"
 source_lines:

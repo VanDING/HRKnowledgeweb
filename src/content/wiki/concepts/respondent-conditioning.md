@@ -10,9 +10,7 @@ domains:
   - training-development
   - organization-development
 tags:
-  - 行为主义
-  - 条件反射
-  - Pavlov
+  - behaviorism
 sources:
   - 'Skinner, Science and Human Behavior (1953): Ch4-Ch5'
 source_lines:

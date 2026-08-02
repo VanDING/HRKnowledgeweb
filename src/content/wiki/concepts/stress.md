@@ -10,13 +10,11 @@ description: 个体在面对超出其应对能力的需求和挑战时产生的�
 domains:
   - psychology
   - health
-  - OB
+  - organizational-behavior
   - stress-management
 tags:
-  - 压力
-  - 应激
-  - 健康
-  - 应对机制
+  - stress
+  - health
 sources:
   - "Burger, Personality 7e, Ch8"
 related_concepts:

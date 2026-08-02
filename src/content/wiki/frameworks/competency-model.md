@@ -31,7 +31,8 @@ related_playbooks:
   - "wiki/playbooks/conduct-effective-interview.md"
 
 related_frameworks:
-  - "wiki/frameworks/personnel-selection.md"---
+  - "wiki/frameworks/personnel-selection.md"
+---
 
 # 胜任力模型 (Competency Model)
 

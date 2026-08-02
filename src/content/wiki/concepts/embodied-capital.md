@@ -11,9 +11,7 @@ domains:
   - evolutionary-biology
   - economics
 tags:
-  - 生命史
-  - 投资
-  - 进化心理学
+  - evolutionary-psychology
 sources:
   - Del Giudice, Gangestad & Kaplan, The Handbook of EP, 2e, Ch2
 source_lines:

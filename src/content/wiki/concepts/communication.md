@@ -6,13 +6,11 @@ aliases:
   - 组织沟通
 description: Communication is the transfer and understanding of meaning. In organizations, it encompasses the communication process, downward/upward/lateral flows, interpersonal and organizational modes, barriers to effectiveness, and cross-cultural dynamics.
 domains:
-  - OB
+  - organizational-behavior
   - management
-  - HR
+  - hr
 tags:
   - communication
-  - information-flow
-  - interpersonal-skills
 sources:
   - 'Robbins & Judge (2019): Chapter 12'
 source_lines:
@@ -21,6 +19,10 @@ source_lines:
 status: draft
 created: 2026-07-05
 updated: 2026-07-05
+has_evidence: true
+related_evidence:
+  - "[[wiki/evidence/chamberlin-2017-voice-meta.md]]"
+  - "[[wiki/evidence/hao-2022-employee-silence.md]]"
 related_concepts:
   - "[[wiki/concepts/conflict-negotiation.md]]"
   - "[[wiki/concepts/information-sync-five-elements.md]]"

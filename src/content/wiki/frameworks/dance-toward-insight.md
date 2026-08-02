@@ -6,13 +6,12 @@ aliases:
   - "洞察对话流程"
 description: "帮助他人在对话中自主产生洞察的四要素循环模型"
 domains:
-  - "leadership"
-  - "coaching"
-  - "communication"
+  - leadership
+  - coaching
+  - communication
 tags:
-  - "对话"
-  - "洞察"
-  - "辅导"
+  - dialogue
+  - coaching
 sources:
   - "Rock, Quiet Leadership (2006), Step 4"
 source_lines: [4341, 6317]

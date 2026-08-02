@@ -10,10 +10,7 @@ domains:
   - leadership
   - cross-cultural
 tags:
-  - GLOBE
-  - 文化
-  - 跨文化领导力
-  - 全球领导力
+  - culture
 sources:
   - Northouse, Leadership 8e, Ch16
   - House et al., Culture, Leadership, and Organizations, 2004

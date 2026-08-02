@@ -11,11 +11,8 @@ domains:
   - culture-change
   - hr-analytics
 tags:
-  - Koffka
   - Gestalt
-  - 环境
-  - 行为
-  - 场论
+  - behavior
 sources:
   - 'Koffka (1935): Ch2'
 source_lines:

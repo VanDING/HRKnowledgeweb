@@ -10,11 +10,6 @@ domains:
   - hr-analytics
   - measurement
   - strategy
-tags:
-  - LAMP
-  - HR测量
-  - 决策科学
-  - 分析成熟度
 sources:
   - "Cascio & Boudreau (2011): Chapter 1"
 source_lines: [108, 137]

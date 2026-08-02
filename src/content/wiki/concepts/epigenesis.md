@@ -7,7 +7,6 @@ aliases:
   - "表观遗传框架"
 description: "Epigenesis 是发展由遗传与所有层次环境之间持续的, 双向的交换所产生的结果——基因影响行为和经验,但经验和行为也影响基因表达。"
 domains: ["psychology", "developmental-psychology", "HR"]
-tags: ["epigenesis", "gene-environment", "plasticity", "development"]
 sources:
   - "Berk, Development Through the Lifespan 6e, Ch2"
 source_lines: [6410, 6448]

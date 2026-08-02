@@ -10,12 +10,7 @@ domains:
   - strategy
   - problem-solving
   - innovation
-  - HR
-tags:
-  - thinking-tool
-  - innovation
-  - problem-solving
-  - rationality
+  - hr
 sources:
   - Aristotle. Metaphysics.
   - Ridley, M. (2015). The Evolution of Everything.

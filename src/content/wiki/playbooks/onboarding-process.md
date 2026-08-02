@@ -5,9 +5,9 @@ description: 从 Offer 接受起到员工融入团队的系统化入职操作流
 domains:
   - talent
 tags:
-  - 入职
-  - 新员工
-  - 流程
+  - onboarding
+  - new-hire
+  - process-management
 sources:
   - "Dessler, HRM 16e, Ch8"
   - "Noe et al., Strategic HRM 2ce, Ch6"

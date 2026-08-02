@@ -24,7 +24,8 @@ created: 2026-07-09
 updated: 2026-07-09
 
 related_frameworks:
-  - "wiki/frameworks/incentive-program.md"---
+  - "wiki/frameworks/incentive-program.md"
+---
 
 # 团队薪酬（Team-Based Pay）
 

@@ -11,8 +11,6 @@ domains:
   - performance
 tags:
   - leadership
-  - management-effectiveness
-  - team-performance
 sources:
   - "Robbins & Judge, Organizational Behavior 18e, Ch13"
   - "Northouse, Leadership 8e"

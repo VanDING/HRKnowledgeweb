@@ -10,8 +10,6 @@ domains:
   - compensation
   - performance-compensation
 tags:
-  - gainsharing
-  - group incentive
   - productivity
 sources:
   - "Dessler, HRM 16e, Ch12"

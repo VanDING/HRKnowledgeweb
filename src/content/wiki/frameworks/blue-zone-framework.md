@@ -13,12 +13,9 @@ domains:
   - culture
   - leadership
 tags:
-  - 蓝筹公司
-  - 可持续卓越
-  - 组织能力
-  - 长期价值
-  - 文化
-  - 创新
+  - organizational-capability
+  - culture
+  - innovation
 sources:
   - "Nyberg, Ulrich et al., The Age of HR, 2026, Ch36"
   - "Collins, J. (2001). Good to Great, Ch1(第五级领导力与飞轮效应)"

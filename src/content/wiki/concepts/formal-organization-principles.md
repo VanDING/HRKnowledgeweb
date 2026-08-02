@@ -13,14 +13,7 @@ domains:
   - organizational-behavior
   - organization-design
 tags:
-  - Argyris
-  - 正式组织
-  - 组织设计
-  - 任务专门化
-  - 指挥链
-  - 统一指挥
-  - 控制幅度
-  - 理性组织
+  - organizational-design
 sources:
   - 'Argyris, C. (1957): Personality and Organization, Ch III'
 source_lines:

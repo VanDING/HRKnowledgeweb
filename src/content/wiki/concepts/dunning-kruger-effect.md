@@ -7,15 +7,12 @@ aliases:
   - 邓宁-克鲁格效应
 description: 能力不足的人会高估自己的能力(不知道自己不知道),而真正有能力的人会低估自己(知道更多所以意识到未知更多)
 domains:
-  - OB
+  - organizational-behavior
   - performance-management
   - training
   - selection
 tags:
   - cognitive-bias
-  - self-assessment
-  - metacognition
-  - training
 sources:
   - Kruger, J., & Dunning, D. (1999). Unskilled and unaware of it. Journal of Personality and Social Psychology, 77(6), 1121-1134.
   - "[[wiki/frameworks/cognitive-bias-codex.md]]"

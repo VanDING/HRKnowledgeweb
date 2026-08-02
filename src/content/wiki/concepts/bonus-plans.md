@@ -12,10 +12,8 @@ domains:
   - reward
   - performance
 tags:
-  - 薪酬
-  - 奖金
-  - 激励
-  - 可变薪酬
+  - compensation
+  - motivation
 sources:
   - "Milkovich, G.T., Newman, J.M. & Gerhart, B. (2014). Compensation (11e). McGraw-Hill, Chapter 10"
   - "[[wiki/concepts/stock-options.md]]"

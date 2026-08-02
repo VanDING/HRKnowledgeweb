@@ -13,10 +13,8 @@ domains:
   - compensation
   - deib
 tags:
-  - 同工同酬
-  - 性别平等
-  - 薪酬
-  - 反歧视
+  - compensation
+  - anti-discrimination
 sources:
   - "Dessler, Human Resource Management 16e, Ch11"
   - "Dessler, Human Resource Management 16e, Ch2"

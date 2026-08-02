@@ -8,9 +8,7 @@ description: 风险沟通是关于健康、安全或环境风险的信息在专�
 domains:
   - decision-making
 tags:
-  - 决策
-  - 风险
-  - 公共政策
+  - decision-making
 sources:
   - 'Fischhoff, B. (2012). Risk Analysis and Human Behavior. Earthscan, Ch13 & Ch17.'
 related_concepts:

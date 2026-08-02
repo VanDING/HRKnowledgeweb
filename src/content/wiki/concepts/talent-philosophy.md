@@ -12,11 +12,9 @@ domains:
   - strategy
   - leadership
 tags:
-  - 人才管理
-  - 人才理念
-  - 价值观
-  - 决策框架
-  - 组织文化
+  - talent-management
+  - values
+  - organizational-culture
 sources:
   - Nyberg, Ulrich et al., The Age of HR, 2026, Ch21
 source_lines:

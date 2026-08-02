@@ -11,11 +11,11 @@ domains:
   - strategy
   - organization-design
 tags:
-  - 胜任力
-  - 组织能力
-  - 文化
-  - 意义感
+  - competency
+  - organizational-capability
+  - culture
 sources:
+  - "Ulrich, D. (1997). Human Resource Champions"
   - "Ulrich et al., HR from the Outside In 1e, Ch2"
   - "Ulrich et al., Victory Through Organization, Ch2"
   - "Ulrich et al., HR from the Outside In 1e, Ch5"

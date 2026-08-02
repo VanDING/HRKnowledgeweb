@@ -41,7 +41,8 @@ related_cases:
 
 has_evidence: true
 related_evidence:
-  - "[[wiki/evidence/harvard-2025-leadership-development.md]]"---
+  - "[[wiki/evidence/harvard-2025-leadership-development.md]]"
+---
 # Emotional Intelligence (EI)
 
 ## 共识定义

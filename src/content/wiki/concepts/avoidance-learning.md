@@ -12,10 +12,8 @@ domains:
   - organization-development
   - culture-change
 tags:
-  - 行为主义
-  - 回避
-  - 焦虑
-  - 厌恶
+  - behaviorism
+  - anxiety
 sources:
   - "Skinner, Science and Human Behavior (1953): Ch11"
 source_lines: [1093, 1156]

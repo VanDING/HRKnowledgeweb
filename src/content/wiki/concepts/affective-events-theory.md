@@ -5,7 +5,7 @@ aliases:
   - "Affective Events Theory"
 description: Theory explaining how workplace events trigger emotional reactions that influence attitudes and behaviors
 domains:
-  - ob
+  - organizational-behavior
 tags:
   - hr
 sources:

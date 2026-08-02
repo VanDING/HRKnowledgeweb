@@ -10,11 +10,6 @@ domains:
   - wellbeing
   - hr-analytics
   - performance
-tags:
-  - presenteeism
-  - health-metrics
-  - productivity-loss
-  - absenteeism-alternative
 sources:
   - "Armstrong, Armstrong's Handbook of Strategic HRM 8e, Ch27"
   - "Spector, I-O Psychology 7e, Ch11"

@@ -7,14 +7,10 @@ aliases:
   - Employee Lifecycle
 description: The sum total of all interactions between an organization and its employees across the employee lifecycle — from attraction through separation — shaping what it feels like to work there
 domains:
-  - HR
+  - hr
   - culture
   - engagement
 tags:
-  - employee-experience
-  - employee-lifecycle
-  - EVP
-  - employer-brand
   - engagement
 sources:
   - Armstrong, SHRM Handbook 8e
@@ -38,7 +34,20 @@ related_cases:
 
 has_evidence: true
 related_evidence:
-  - "[[wiki/evidence/deloitte-2026-hc-trends.md]]"---
+  - "[[wiki/evidence/deloitte-2026-hc-trends.md]]"
+  - "[[wiki/evidence/aon-2026-human-capital-trends.md]]"
+source_lines: 
+- [5115, 5620]
+---
+
+## 书中定义(原文)
+
+> "The employee experience is the totality of interactions an employee has with their organization, from recruitment through to exit. It encompasses the physical environment, technology, culture, and relationships, and significantly impacts engagement, performance, and retention."
+>
+> — Armstrong, M. (2021). Armstrong's Handbook of Strategic HRM, 8e, Ch13
+
+Card 的Armstrong (2021)定义
+
 # Employee Experience
 
 ## 共识定义

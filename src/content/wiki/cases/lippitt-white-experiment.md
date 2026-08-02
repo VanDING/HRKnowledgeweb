@@ -9,8 +9,6 @@ domains:
   - organizational-culture
 tags:
   - case-study
-  - psychology
-  - experiment
   - leadership
 sources:
   - "Lippitt, R. & White, R. K. (1939-1940). Leadership Style Experiment"

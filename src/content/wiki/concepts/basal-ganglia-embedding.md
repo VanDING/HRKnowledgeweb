@@ -14,10 +14,6 @@ domains:
   - performance
   - habit-formation
 tags:
-  - basal ganglia
-  - automaticity
-  - habit
-  - David Rock
   - self-regulation
 sources:
   - Rock, Your Brain at Work, 2009, Scene 3-5

@@ -9,8 +9,8 @@ description: 规定职工患病或非因工负伤时依法享有的医疗期期�
 domains:
   - legal
 tags:
-  - 安全健康
-  - 员工关系
+  - occupational-health-safety
+  - employee-relations
 sources:
   - "劳动部:企业职工患病或非因工负伤医疗期规定(1994)"
 source_lines: [11, 25]

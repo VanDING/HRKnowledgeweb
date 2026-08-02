@@ -10,10 +10,7 @@ description: 通过系统化的方法对学习者的知识、技能和能力进�
 domains:
   - training-development
 tags:
-  - 评估
-  - 学习测量
-  - 培训评估
-  - 教育测量
+  - assessment
 sources:
   - "learning-theories.com, Bloom's Taxonomy"
 related_concepts:

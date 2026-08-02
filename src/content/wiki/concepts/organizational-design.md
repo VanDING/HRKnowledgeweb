@@ -30,7 +30,8 @@ related_frameworks:
 
 has_evidence: true
 related_evidence:
-  - "[[wiki/evidence/mckinsey-2026-state-of-organizations.md]]"---
+  - "[[wiki/evidence/mckinsey-2026-state-of-organizations.md]]"
+---
 # 组织设计 (Organizational Design)
 ## 书中定义(原文)
 

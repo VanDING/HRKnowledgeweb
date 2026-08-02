@@ -9,9 +9,9 @@ description: 规范集体合同签订, 协商程序和备案审查的部门规�
 domains:
   - legal
 tags:
-  - 劳动合同
-  - 工会
-  - 员工关系
+  - employment-contract
+  - labor-union
+  - employee-relations
 sources:
   - "劳动和社会保障部:集体合同规定(2004)"
 source_lines: [15, 185]

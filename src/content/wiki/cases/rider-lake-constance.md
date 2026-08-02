@@ -7,12 +7,9 @@ aliases:
 description: "暴风雪中骑马穿越结冰的康斯坦茨湖而不自知的经典案例,说明行为由行为环境而非地理环境决定"
 book_source: "Koffka (1935), Ch2"
 domains:
-  - "culture-change"
+  - culture-change
 tags:
-  - "Koffka"
   - "Gestalt"
-  - "案例"
-  - "行为环境"
 source_lines: [335, 349]
 status: draft
 created: 2026-07-06

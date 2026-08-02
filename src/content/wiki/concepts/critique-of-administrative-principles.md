@@ -12,13 +12,8 @@ domains:
   - hrm-foundation
   - organizational-design
 tags:
-  - 组织设计
-  - 管理原则
-  - 管理哲学
-  - 管理历史
-  - 批判
-  - 429
-  - 636
+  - organizational-design
+  - management-philosophy
 sources:
   - Simon, Administrative Behavior
   - McGregor, The Human Side of Enterprise

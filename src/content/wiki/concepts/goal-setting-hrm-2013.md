@@ -12,11 +12,8 @@ domains:
   - hrm
   - performance-management
 tags:
-  - 情境面试
-  - 行为观察量表
-  - 口头自我指导
-  - 绩效管理
-  - 选拔
+  - performance-management
+  - selection
 sources:
   - "Locke & Latham (2013): Chapter 21"
 source_lines: [9931, 10130]

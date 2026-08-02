@@ -9,11 +9,10 @@ description: 情绪在决策和领导力中先于理性,理性-情绪二分法�
 domains:
   - leadership-teams
 tags:
-  - 情绪
-  - 理性
-  - 决策
-  - 神经科学
-  - 情绪智力
+  - emotion
+  - rationality
+  - decision-making
+  - neuroscience
 sources:
   - 'Teboul & Damier (2023): Ch3'
   - 'Teboul & Damier (2023): Ch4'

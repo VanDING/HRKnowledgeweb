@@ -7,14 +7,11 @@ aliases:
   - 乐观主义
 description: "对未来将充满好事, 坏事将稀少的全局期望"
 domains:
-  - "psychology"
-  - "wellbeing"
-  - "performance"
+  - psychology
+  - wellbeing
+  - performance
 tags:
   - "positive-psychology"
-  - "optimism"
-  - "Scheier"
-  - "Carver"
 sources:
   - "Peterson (2006): Chapter 5"
 source_lines: [4754, 4935]

@@ -8,9 +8,8 @@ description: 通过暴露文化图标, 语言或叙事来激活特定文化框�
 domains:
   - culture-change
 tags:
-  - 研究方法
-  - 跨文化
-  - 启动
+  - research-methods
+  - cross-cultural
 sources:
   - 'Heine (2020): Ch4'
 source_lines:

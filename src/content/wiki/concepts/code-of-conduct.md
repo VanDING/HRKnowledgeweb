@@ -2,31 +2,31 @@
 type: concept
 title: 行为准则 (Code of Conduct)
 aliases:
-- Code of Conduct
-- 道德守则
-- 行为规范
-- 伦理守则
+  - Code of Conduct
+  - 道德守则
+  - 行为规范
+  - 伦理守则
 description: 一套列明组织或个人规范、规则、责任和适当实践的标准，指导决策、程序和行为
 domains:
-- hr-compliance
-- ethics
-- compliance
-- governance
-- organizational-culture
+  - hr-compliance
+  - ethics
+  - compliance
+  - governance
+  - organizational-culture
 sources:
 - Wikipedia, Code of conduct
 related_concepts:
-- "[[wiki/concepts/business-ethics.md]]"
-- "[[wiki/concepts/ethics-and-corporate-culture.md]]"
-- "[[wiki/concepts/compliance.md]]"
-- "[[wiki/concepts/conflict-of-interest.md]]"
-- "[[wiki/concepts/ethics-in-hr.md]]"
-- "[[wiki/concepts/values.md]]"
-- "[[wiki/concepts/hr-policy.md]]"
+  - "[[wiki/concepts/business-ethics.md]]"
+  - "[[wiki/concepts/ethics-and-corporate-culture.md]]"
+  - "[[wiki/concepts/compliance.md]]"
+  - "[[wiki/concepts/conflict-of-interest.md]]"
+  - "[[wiki/concepts/ethics-in-hr.md]]"
+  - "[[wiki/concepts/values.md]]"
+  - "[[wiki/concepts/hr-policy.md]]"
 related_frameworks:
-- "[[wiki/frameworks/compliance-program.md]]"
-- "[[wiki/frameworks/ethics-decision-making-framework.md]]"
-- "[[wiki/frameworks/organizational-ethics.md]]"
+  - "[[wiki/frameworks/compliance-program.md]]"
+  - "[[wiki/frameworks/ethics-decision-making-framework.md]]"
+  - "[[wiki/frameworks/organizational-ethics.md]]"
 status: draft
 created: 2026-07-08
 updated: 2026-07-08

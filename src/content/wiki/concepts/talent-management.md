@@ -10,9 +10,7 @@ domains:
   - talent
   - hrm-foundation
 tags:
-  - 人才
-  - 整合
-  - 核心概念
+  - integration
 sources:
   - "Dessler, HRM 16e, Ch4"
   - "Armstrong, SHRM Handbook 8e, Ch22"

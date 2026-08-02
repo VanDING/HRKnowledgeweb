@@ -8,14 +8,8 @@ aliases:
   - "Implementation Gap"
 description: "The process of translating HR strategic intent into operational reality, overcoming barriers including the say-do gap, line manager capability issues, and the distinction between intended and implemented HRM"
 domains:
-  - "strategy"
-  - "HR"
-tags:
-  - "implementation"
-  - "say-do-gap"
-  - "execution"
-  - "line-managers"
-  - "change-management"
+  - strategy
+  - hr
 sources:
   - "Armstrong (2021): Chapter 11"
   - "Guest and Bos-Nehles (2013)"
@@ -32,7 +26,17 @@ related_frameworks:
 related_templates:
   - "[[wiki/templates/strategy-map-canvas.md]]"
 related_cases: []
+source_lines: [4319, 4698]
 ---
+
+## 书中定义(原文)
+
+> "Implementing HR strategy requires a systematic approach to translating strategic HR intentions into reality. This involves planning and managing change, allocating resources effectively, developing detailed action plans, and continuously monitoring progress."
+>
+> — Armstrong, M. (2021). Armstrong's Handbook of Strategic HRM, 8e, Ch11
+
+Card 的Armstrong (2021)定义
+
 # HR Strategy Implementation
 
 ## 共识定义

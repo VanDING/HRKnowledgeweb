@@ -10,10 +10,8 @@ domains:
   - performance
   - strategy
 tags:
-  - 战略
-  - PM
-  - 对齐
-  - 目标分解
+  - strategy
+  - alignment
 sources:
   - "Aguinis, Performance Management 3e, Ch3"
 source_lines: [2763, 3971]

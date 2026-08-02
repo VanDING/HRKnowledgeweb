@@ -10,10 +10,7 @@ domains:
   - motivation
   - work-design
 tags:
-  - 反馈
-  - 哈克曼
-  - 工作特征模型
-  - 工作再设计
+  - feedback
 sources:
   - "Hackman & Oldham, 1980. Work Redesign. Addison-Wesley."
 source_lines: [115, 144]
@@ -35,6 +32,7 @@ related_templates:
 has_evidence: true
 related_evidence:
   - "[[wiki/evidence/kluger-denis-1996-feedback.md]]"
+  - "[[wiki/evidence/chamberlin-2017-voice-meta.md]]"
 ---
 # 工作反馈 Feedback in Work Design
 

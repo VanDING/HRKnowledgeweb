@@ -4,7 +4,7 @@ title: "规划者-行动者模型 (Planner-Doer Model)"
 aliases: ["planner-doer model", "规划者-行动者模型", "self-control model"]
 description: "解释自我控制冲突的双重自利模型——长期导向的'规划者'与当下导向的'行动者'在同一身体内博弈"
 domains: ["decision-making", "behavioral-economics", "change-management", "compensation"]
-tags: ["self-control", "behavioral-economics", "intertemporal-choice", "commitment"]
+tags: ["self-control"]
 sources:
   - "Thaler, R. H. (2015). Misbehaving: The Making of Behavioral Economics. W. W. Norton, Ch12"
 source_lines: [3500, 3966]

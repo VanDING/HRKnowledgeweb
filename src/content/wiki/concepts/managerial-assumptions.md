@@ -11,10 +11,8 @@ domains:
   - leadership
   - culture-change
 tags:
-  - 管理哲学
-  - 人性假设
-  - 元认知
-  - 管理自觉
+  - management-philosophy
+  - metacognition
 sources:
   - McGregor, The Human Side of Enterprise, 1960, Ch1
   - McGregor, The Human Side of Enterprise, 1960, Ch2

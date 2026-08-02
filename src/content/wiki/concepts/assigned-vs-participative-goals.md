@@ -9,12 +9,6 @@ description: "目标设定方式(指定, 参与, 自设)对绩效的影响差异
 domains:
   - motivation
   - performance-management
-tags:
-  - 指定目标
-  - 参与式目标
-  - 自设目标
-  - 目标设定方式
-  - Locke & Latham
 sources:
   - "Locke, E. A. & Latham, G. P. (1990): Chapter 7"
 source_lines: [7826, 8766]

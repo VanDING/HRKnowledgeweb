@@ -6,9 +6,9 @@ description: 神经科学, 认知心理学和领导力研究的交叉领域,运�
 domains:
   - leadership-teams
 tags:
-  - 神经科学
-  - 领导力
-  - 认知
+  - neuroscience
+  - leadership
+  - cognition
 sources:
   - Riddle & Linsky (2015). The Neuroleadership Handbook.
   - Rock (2009). Your Brain at Work.

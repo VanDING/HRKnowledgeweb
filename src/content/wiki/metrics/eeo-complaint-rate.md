@@ -12,13 +12,12 @@ formula: EEO投诉率 = (正式EEO投诉案件数 ÷ 平均员工总数) × 100%
 domains:
   - hr-compliance
   - legal
-  - hranalytics
+  - hr-analytics
   - deib
 tags:
   - EEO
-  - 合规
-  - 歧视
-  - 投诉
+  - compliance
+  - discrimination
 sources:
   - "Dessler, HRM 16e, Ch2"
 source_lines: [2128, 4423]

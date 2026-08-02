@@ -11,11 +11,7 @@ description: "Argyris 提出的组织行为分析框架:个体, 群体, 正式�
 domains:
   - organizational-behavior
 tags:
-  - Argyris
-  - 分析框架
-  - 组织行为
-  - 多层次分析
-  - 涌现
+  - organizational-behavior
 sources:
   - "Argyris, C. (1957): Personality and Organization, Ch I"
 source_lines:

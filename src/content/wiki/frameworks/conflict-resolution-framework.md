@@ -2,28 +2,24 @@
 type: framework
 title: 冲突解决框架(Conflict Resolution Framework)
 aliases:
-- Conflict Resolution Framework
-- 冲突解决
-- 冲突管理
-- 冲突处理模式
-- Thomas-Kilmann
+  - Conflict Resolution Framework
+  - 冲突解决
+  - 冲突管理
+  - 冲突处理模式
+  - Thomas-Kilmann
 description: 基于冲突的五种处理模式(竞争, 合作, 回避, 迁就, 妥协)以及冲突过程分析的系统框架——从冲突类型识别到谈判策略选择,为组织和团队提供结构化冲突解决路径
 domains:
-- group-behavior
-- conflict-resolution
-- negotiation
+  - group-behavior
+  - conflict-resolution
+  - negotiation
 tags:
-- conflict
-- negotiation
-- resolution
-- competing
-- collaborating
-- compromising
+  - conflict
+  - negotiation
 sources:
 - Robbins, S.P. & Judge, T.A. (2019). Organizational Behavior (18e). Pearson, Chapter 18
 source_lines:
-- 31380
-- 31410
+  - 31380
+  - 31410
 status: draft
 created: 2026-07-06
 updated: 2026-07-06
@@ -32,14 +28,14 @@ prerequisites:
 leads_to:
 - group-dynamics
 related_concepts:
-- "[[wiki/concepts/group-cohesion.md]]"
-- "[[wiki/concepts/groupthink.md]]"
-- "[[wiki/concepts/interpersonal-communication.md]]"
-- "[[wiki/frameworks/team-effectiveness.md]]"
-- "[[wiki/concepts/negotiation-theory.md]]"
-- "[[wiki/concepts/interest-based-relational-approach.md]]"
-- "[[wiki/concepts/mediation.md]]"
-- "[[wiki/concepts/negotiation.md]]"
+  - "[[wiki/concepts/group-cohesion.md]]"
+  - "[[wiki/concepts/groupthink.md]]"
+  - "[[wiki/concepts/interpersonal-communication.md]]"
+  - "[[wiki/frameworks/team-effectiveness.md]]"
+  - "[[wiki/concepts/negotiation-theory.md]]"
+  - "[[wiki/concepts/interest-based-relational-approach.md]]"
+  - "[[wiki/concepts/mediation.md]]"
+  - "[[wiki/concepts/negotiation.md]]"
 related_frameworks:
 - "[[wiki/frameworks/group-dynamics.md]]"
 ---

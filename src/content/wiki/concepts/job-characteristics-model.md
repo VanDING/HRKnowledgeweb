@@ -11,14 +11,12 @@ aliases:
   - MPS
 description: Hackman & Oldham 提出的工作设计理论——描述五种核心工作特征如何通过关键心理状态影响员工动机和满意度
 domains:
-  - OB
+  - organizational-behavior
   - hrm-foundation
   - performance
 tags:
-  - 工作设计
+  - work-design
   - motivation
-  - Hackman
-  - job-design
 sources:
   - "Spector, I-O Psychology 7e, Ch9"
   - "Spector, I-O Psychology 7e, Ch10"

@@ -13,11 +13,8 @@ domains:
   - organizational-design
   - performance-compensation
 tags:
-  - 代理问题
-  - 治理
-  - 激励
-  - 道德风险
-  - 信息不对称
+  - governance
+  - motivation
 sources:
   - "Barney & Hesterly, Strategic Management and Competitive Advantage 4e, Ch8"
   - "Jensen & Meckling, Theory of the Firm, 1976"

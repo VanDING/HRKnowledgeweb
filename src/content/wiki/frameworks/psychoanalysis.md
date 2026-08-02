@@ -7,9 +7,9 @@ domains:
   - culture-change
   - leadership-teams
 tags:
-  - 精神分析
-  - 潜意识
-  - 人格
+  - psychoanalysis
+  - unconscious
+  - personality
 sources:
   - "Freud (1900). The Interpretation of Dreams."
   - "Burger (2008): Chapter 3, 4"

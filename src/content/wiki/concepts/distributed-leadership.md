@@ -12,12 +12,7 @@ domains:
   - leadership
   - teamwork
 tags:
-  - 团队领导
-  - 共享领导
-  - 分布式
-  - 授权
-  - 虚拟团队
-  - Northouse
+  - empowerment
 sources:
   - "Northouse, P.G. (2019). Leadership: Theory and Practice (8e). Sage, Ch14"
 source_lines: [13442, 13446]

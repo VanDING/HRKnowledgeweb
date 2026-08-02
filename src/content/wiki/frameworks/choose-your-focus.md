@@ -6,13 +6,11 @@ aliases:
   - "Five Mental Frames"
 description: "识别并选择五种思维框架(愿景/规划/细节/问题/戏剧)的元认知模型"
 domains:
-  - "leadership"
-  - "coaching"
-  - "communication"
+  - leadership
+  - coaching
+  - communication
 tags:
-  - "思维"
-  - "元认知"
-  - "聚焦"
+  - metacognition
 sources:
   - "Rock, Quiet Leadership (2006), Step 1"
 source_lines: [1760, 1810]

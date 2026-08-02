@@ -9,7 +9,6 @@ aliases:
   - Full Range Leadership Model
 description: "Northouse 对变革型领导理论的系统阐述——Bass 的四 I 模型(理想化影响, 激励, 智力激发, 个性化关怀)和全谱领导力模型,领导者通过变革追随者来超越预期的绩效"
 domains: ["leadership", "organization-development"]
-tags: ["变革型", "四I", "Bass", "Burns", "MLQ", "交易型", "Northouse"]
 sources:
   - "Northouse (2019): Chapter 8"
 source_lines: [6177, 7363]

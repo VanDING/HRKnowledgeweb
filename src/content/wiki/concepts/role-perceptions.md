@@ -12,10 +12,8 @@ domains:
   - performance-management
   - job-design
 tags:
-  - role-perceptions
   - performance
   - motivation
-  - effort
 sources:
   - "Porter & Lawler, Managerial Attitudes and Performance, 1968, Ch2, Ch5"
 status: stable

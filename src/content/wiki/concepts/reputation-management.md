@@ -12,10 +12,7 @@ domains:
   - culture
   - organization-development
 tags:
-  - 声誉
-  - 合作
-  - 信号
-  - Barclay
+  - cooperation
 sources:
   - "Barclay (2016): Ch33"
 source_lines: [17389, 17500]

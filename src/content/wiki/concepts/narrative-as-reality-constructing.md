@@ -12,10 +12,8 @@ domains:
   - employee-relations
   - organization-development
 tags:
-  - 叙事
-  - 身份
-  - 故事
-  - 建构
+  - narrative
+  - identity
 sources:
   - Gergen, An Invitation to Social Construction 4e, Ch2
 source_lines:

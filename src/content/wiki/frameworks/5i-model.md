@@ -14,10 +14,7 @@ domains:
   - performance
   - strategy
 tags:
-  - 人才管理
-  - 资本配置
-  - 关键角色
-  - 人才质量
+  - talent-management
   - ROI
 sources:
   - "Nyberg, Ulrich et al., The Age of HR, 2026, Ch25"

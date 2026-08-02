@@ -2,37 +2,32 @@
 type: framework
 title: AI治理三权分立架构
 aliases:
-- AI Tripartite Governance
-- 三权分立治理
-- AI治理权力制衡
-- 伦理委员会架构
+  - AI Tripartite Governance
+  - 三权分立治理
+  - AI治理权力制衡
+  - 伦理委员会架构
 description: AI治理中的决策权、执行权、监督权三权分立架构——以CHRO、首席AI架构师、资深法律顾问为核心席位，配合外部伦理顾问与员工代表的议会式治理模型
 domains:
-- ai
-- governance
-- strategic-hrm
-- leadership
-- technology-management
+  - ai
+  - governance
+  - strategic-hrm
+  - leadership
+  - technology-management
 tags:
-- AI治理
-- 三权分立
-- 伦理委员会
-- 权力制衡
-- 合规
-- 治理架构
+  - compliance
 sources:
 - 原创写作, AI人力资源转型模块 模块8：AI安全与伦理委员会
 created: 2026-07-07
 updated: 2026-07-07
 related_concepts:
-- "[[wiki/concepts/ai-and-hr.md]]"
-- "[[wiki/concepts/ai-five-ethics-principles.md]]"
-- "[[wiki/concepts/ai-ethics.md]]"
-- "[[wiki/concepts/ml-in-hr.md]]"
+  - "[[wiki/concepts/ai-and-hr.md]]"
+  - "[[wiki/concepts/ai-five-ethics-principles.md]]"
+  - "[[wiki/concepts/ai-ethics.md]]"
+  - "[[wiki/concepts/ml-in-hr.md]]"
 related_frameworks:
-- "[[wiki/frameworks/esia-framework.md]]"
-- "[[wiki/frameworks/corporate-governance-model.md]]"
-- "[[wiki/frameworks/ethics-decision-making-framework.md]]"
+  - "[[wiki/frameworks/esia-framework.md]]"
+  - "[[wiki/frameworks/corporate-governance-model.md]]"
+  - "[[wiki/frameworks/ethics-decision-making-framework.md]]"
 ---
 # AI治理三权分立架构
 

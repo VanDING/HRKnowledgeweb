@@ -1,7 +1,7 @@
 ---
 type: index
 title: HR 知识库 — Wiki
-description: 1501 概念 + 506 框架 + 73 SOP + 50 指标 + 40 模板 + 217 案例 + 72 证据
+description: 124 概念 + 41 框架 + 45 SOP + 24 指标 + 20 模板
 status: draft
 ---
 
@@ -9,14 +9,12 @@ status: draft
 
 | 类型 | 数量 |
 |:-----|:----:|
-| [概念卡](concepts/_index.md) | 1501 |
-| [框架卡](frameworks/_index.md) | 506 |
-| [SOP/Playbook](playbooks/_index.md) | 73 |
-| [指标](metrics/_index.md) | 50 |
-| [模板](templates/_index.md) | 40 |
-| [案例](cases/_index.md) | 217 |
-| [证据](evidence/_index.md) | 72 |
-| **合计** | **2459** |
+| [概念卡](concepts/_index.md) | 124 |
+| [框架卡](frameworks/_index.md) | 41 |
+| [SOP/Playbook](playbooks/_index.md) | 45 |
+| [指标](metrics/_index.md) | 24 |
+| [模板](templates/_index.md) | 20 |
+| **合计** | **254** |
 
 ## 快速入口
 

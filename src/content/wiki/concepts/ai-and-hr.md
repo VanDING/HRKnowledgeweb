@@ -20,11 +20,6 @@ domains:
   - technology-management
 tags:
   - AI
-  - 人工智能
-  - 劳动力编排
-  - 决策架构
-  - 未来工作
-  - 数字转型
 sources:
   - Nyberg, Ulrich et al., The Age of HR, 2026, Ch1
   - Nyberg, Ulrich et al., The Age of HR, 2026, Ch9

@@ -9,10 +9,8 @@ description: 通过提前大规模产能投资抑制竞争者扩张,但可能导
 domains:
   - strategy
 tags:
-  - 战略
-  - Porter
-  - 产能
-  - 承诺
+  - strategy
+  - commitment
 sources:
   - Porter, Competitive Strategy (1980), Ch15
 source_lines:

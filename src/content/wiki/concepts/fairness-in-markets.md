@@ -15,8 +15,6 @@ domains:
 tags:
   - behavioral-economics
   - fairness
-  - dual-entitlement
-  - reference-points
 sources:
   - 'Thaler, R. H. (2015). Misbehaving: The Making of Behavioral Economics. W. W. Norton, Ch14'
 source_lines:

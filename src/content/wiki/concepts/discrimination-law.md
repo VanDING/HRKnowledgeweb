@@ -6,24 +6,27 @@ aliases:
 description: Laws prohibiting employment discrimination based on protected characteristics such as race, gender, age, and
   disability
 domains:
-- legal
-- deib
+  - legal
+  - deib
 tags:
 - hr
 sources:
-- Title VII of Civil Rights Act (1964); ADEA; ADA; UK Equality Act (2010)
-- "[[wiki/concepts/equal-employment-opportunity.md]]"
-- "[[wiki/concepts/adverse-impact.md]]"
-- "[[wiki/concepts/affirmative-action.md]]"
+  - Title VII of Civil Rights Act (1964); ADEA; ADA; UK Equality Act (2010)
+  - "[[wiki/concepts/equal-employment-opportunity.md]]"
+  - "[[wiki/concepts/adverse-impact.md]]"
+  - "[[wiki/concepts/affirmative-action.md]]"
 status: draft
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:
-- "[[wiki/concepts/adverse-impact.md]]"
-- "[[wiki/concepts/affirmative-action.md]]"
-- "[[wiki/concepts/eeo-compliance.md]]"
-- "[[wiki/concepts/equal-employment-opportunity.md]]"
+  - "[[wiki/concepts/adverse-impact.md]]"
+  - "[[wiki/concepts/affirmative-action.md]]"
+  - "[[wiki/concepts/eeo-compliance.md]]"
+  - "[[wiki/concepts/equal-employment-opportunity.md]]"
 has_misconceptions: true
+has_evidence: true
+related_evidence:
+  - "[[wiki/evidence/manpower-2025-employment-compliance.md]]"
 ---
 # 反歧视法 (Discrimination Law)
 

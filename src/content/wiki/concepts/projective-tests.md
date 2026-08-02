@@ -7,15 +7,11 @@ aliases:
   - "TAT"
 description: "投射测验通过向被试呈现模糊刺激,让其自由投射无意识需求, 动机和冲突。"
 domains:
-  - "psychology"
-  - "assessment"
-  - "HR"
+  - psychology
+  - assessment
+  - hr
 tags:
-  - "Rorschach"
-  - "TAT"
-  - "projective"
   - "assessment"
-  - "psychoanalysis"
 sources:
   - "Burger (2008): Chapter 3"
 source_lines: [125, 154]

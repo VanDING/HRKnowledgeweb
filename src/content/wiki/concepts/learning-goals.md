@@ -9,11 +9,6 @@ description: "当个体缺乏完成任务所需的知识或技能时,应设定�
 domains:
   - motivation
   - learning
-tags:
-  - 学习目标
-  - 策略发现
-  - 复杂任务
-  - 绩效目标替代
 sources:
   - "Locke & Latham (2013): Chapter 13"
 source_lines: [76, 106]

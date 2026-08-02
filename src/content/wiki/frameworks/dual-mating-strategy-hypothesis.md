@@ -7,12 +7,11 @@ aliases:
   - estrus vs extended sexuality
 description: "女性拥有两种功能不同的性兴趣系统:受孕期的动情期(estrus)和非受孕期的扩展性欲(extended sexuality)"
 domains:
-  - "psychology"
-  - "evolutionary-biology"
+  - psychology
+  - evolutionary-biology
 tags:
-  - "进化心理学"
-  - "择偶"
-  - "性策略"
+  - evolutionary-psychology
+  - mate-choice
 sources:
   - "Gangestad, Thornhill & Garver-Apgar, The Handbook of EP, 2e, Ch14"
 source_lines: [20882, 22038]

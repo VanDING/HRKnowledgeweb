@@ -7,9 +7,9 @@ domains:
   - training-development
   - leadership-teams
 tags:
-  - 认知
-  - 信息加工
-  - 记忆
+  - cognition
+  - information-processing
+  - memory
 sources:
   - "Sternberg & Sternberg (2016): Ch1"
   - "Sternberg & Sternberg (2017). Cognitive Psychology (8e)."

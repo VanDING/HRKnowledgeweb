@@ -12,10 +12,9 @@ domains:
   - leadership
   - organizational-culture
 tags:
-  - 包容性
-  - 领导力
-  - 心理安全感
-  - 多元化
+  - inclusion
+  - leadership
+  - diversity
 sources:
   - "Shore, L. M. et al. (2011). Inclusive leadership. In The Oxford Handbook of Leadership and Organizations."
   - "Nembhard, I. M. & Edmondson, A. C. (2006). Making it safe: The effects of leader inclusiveness and professional status on psychological safety. Journal of Organizational Behavior."

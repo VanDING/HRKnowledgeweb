@@ -12,10 +12,7 @@ domains:
   - legal
   - employee-relations
 tags:
-  - 雇佣法
-  - 解雇
-  - 员工权利
-  - 普通法
+  - employment-law
 sources:
   - "Budd, Labor Relations: Striking a Balance 5e, Ch1"
   - "Budd, Labor Relations: Striking a Balance 5e, Ch2"

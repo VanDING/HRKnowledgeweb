@@ -12,10 +12,7 @@ domains:
   - medicine
   - risk-communication
 tags:
-  - 知情同意
-  - 风险评估
-  - 医学伦理
-  - 决策
+  - decision-making
 sources:
   - "Fischhoff (2012), Chapter 13 & Chapter 17"
 related_concepts:

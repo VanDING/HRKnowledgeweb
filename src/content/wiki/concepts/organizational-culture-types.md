@@ -13,13 +13,7 @@ domains:
   - organizational-design
   - strategy
 tags:
-  - 组织文化
-  - 竞争价值观框架
-  - 文化分类
-  - Clan
-  - Adhocracy
-  - Market
-  - Hierarchy
+  - organizational-culture
 sources:
   - Robbins, S.P. & Judge, T.A. (2019). Organizational Behavior (18e). Pearson, Chapter 15
 source_lines:

@@ -30,7 +30,8 @@ created: 2026-07-09
 updated: 2026-07-09
 
 related_frameworks:
-  - "wiki/frameworks/employee-socialization.md"---
+  - "wiki/frameworks/employee-socialization.md"
+---
 
 # 组织社会化 Organizational Socialization
 

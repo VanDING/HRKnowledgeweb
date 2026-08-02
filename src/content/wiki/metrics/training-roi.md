@@ -12,9 +12,8 @@ domains:
   - performance
   - training-development
 tags:
-  - 培训
+  - training-development
   - ROI
-  - Kirkpatrick
 sources:
   - "Kirkpatrick, Kirkpatrick Model"
   - "Noe, Strategic HRM 2ce, Ch6"

@@ -9,7 +9,7 @@ aliases:
   - eyewitness memory
 description: "记忆是建构性的,可以被已有知识, 事后信息和暗示扭曲"
 domains: ["training-development", "hr-analytics", "leadership-teams"]
-tags: ["记忆", "扭曲", "目击者证词", "错误记忆"]
+tags: ["memory"]
 sources:
   - "Sternberg & Sternberg (2016): Ch6"
 source_lines: [12400, 12899]

@@ -2,39 +2,33 @@
 type: concept
 title: 反生产工作行为(CWB)
 aliases:
-- Counterproductive Work Behavior
-- CWB
-- Workplace Deviance
-- 反生产行为
+  - Counterproductive Work Behavior
+  - CWB
+  - Workplace Deviance
+  - 反生产行为
 description: CWB 是对组织及组织内成员造成伤害的故意行为——包括攻击, 敌意, 破坏, 盗窃, 退缩五大类别,由压力源-情绪模型解释其触发机制
 domains:
-- organizational-behavior
-- employee-relations
-tags:
-- CWB
-- deviance
-- withdrawal
-- aggression
-- Spector
+  - organizational-behavior
+  - employee-relations
 sources:
 - Spector, I-O Psychology 7e, Ch10
 source_lines:
-- 10926
-- 11983
-- "[[wiki/concepts/productive-counterproductive-cultures.md]]"
-- "[[wiki/concepts/organizational-commitment.md]]"
-- "[[wiki/concepts/job-attitudes.md]]"
-- "[[wiki/concepts/employee-wellbeing.md]]"
-- "[[wiki/concepts/counterproductive-work-behavior.md]]"
-- "[[wiki/metrics/employee-turnover-rate.md]]"
+  - 10926
+  - 11983
+  - "[[wiki/concepts/productive-counterproductive-cultures.md]]"
+  - "[[wiki/concepts/organizational-commitment.md]]"
+  - "[[wiki/concepts/job-attitudes.md]]"
+  - "[[wiki/concepts/employee-wellbeing.md]]"
+  - "[[wiki/concepts/counterproductive-work-behavior.md]]"
+  - "[[wiki/metrics/employee-turnover-rate.md]]"
 status: draft
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:
-- "[[wiki/concepts/employee-wellbeing.md]]"
-- "[[wiki/concepts/job-attitudes.md]]"
-- "[[wiki/concepts/organizational-commitment.md]]"
-- "[[wiki/concepts/productive-counterproductive-cultures.md]]"
+  - "[[wiki/concepts/employee-wellbeing.md]]"
+  - "[[wiki/concepts/job-attitudes.md]]"
+  - "[[wiki/concepts/organizational-commitment.md]]"
+  - "[[wiki/concepts/productive-counterproductive-cultures.md]]"
 related_metrics:
 - "[[wiki/metrics/employee-turnover-rate.md]]"
 related_frameworks:
@@ -42,7 +36,9 @@ related_frameworks:
 
 has_evidence: true
 related_evidence:
-  - "[[wiki/evidence/hershcovis-2007-workplace-aggression.md]]"---
+  - "[[wiki/evidence/hershcovis-2007-workplace-aggression.md]]"
+  - "[[wiki/evidence/lee-2019-honesty-humility-performance.md]]"
+---
 # 反生产工作行为（CWB）
 
 ## 书中定义(原文)

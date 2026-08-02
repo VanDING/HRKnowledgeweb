@@ -6,7 +6,6 @@ aliases:
   - "同龄人群体"
 description: "同龄群体是儿童自发形成的集体组织,具有独特的价值观, 行为规范和社会结构(领导者和追随者),在儿童中期对社交技能发展, 身份认同和社会化起核心作用。"
 domains: ["psychology", "developmental-psychology", "OB", "HR"]
-tags: ["peer-groups", "peer-relations", "social-development", "group-dynamics"]
 sources:
   - "Berk, Development Through the Lifespan 6e, Ch10"
 source_lines: [24356, 24430]

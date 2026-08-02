@@ -11,9 +11,7 @@ domains:
   - legal
   - performance
 tags:
-  - 纪律处分
-  - 员工行为
-  - 合规
+  - compliance
 sources:
   - "Dessler, G. (2020). Human Resource Management (16e). Pearson, Chapter 14"
 source_lines: [29473, 29502]

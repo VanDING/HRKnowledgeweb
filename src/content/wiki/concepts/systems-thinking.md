@@ -15,7 +15,8 @@ tags:
   - 圣吉
   - 学习型组织
   - 整体论
-sources: ["Wikipedia, Systems thinking"]
+sources:
+  - "Wikipedia, Systems thinking"
   - "Senge, 1990/2006. The Fifth Discipline (Rev. ed.). Currency/Doubleday, Ch1, Ch4."
 source_lines: [241, 245]
 status: draft
@@ -26,7 +27,8 @@ related_concepts:
   - "wiki/concepts/whole-systems-transformation.md"
 related_frameworks:
   - "wiki/frameworks/ecological-systems-theory.md"
-  - "wiki/frameworks/systems-thinking.md"---
+  - "wiki/frameworks/systems-thinking.md"
+---
 
 # 系统思考 Systems Thinking
 

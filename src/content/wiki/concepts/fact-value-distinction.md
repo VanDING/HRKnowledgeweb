@@ -12,11 +12,9 @@ domains:
   - hr-analytics
   - leadership
 tags:
-  - 决策
-  - 伦理
-  - 科学
-  - 行政
-  - 认识论
+  - decision-making
+  - ethics
+  - epistemology
 sources:
   - "Simon, Administrative Behavior"
   - "McGregor, The Human Side of Enterprise"

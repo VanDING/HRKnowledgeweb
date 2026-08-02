@@ -9,10 +9,8 @@ domains:
   - leadership-teams
   - culture
 tags:
-  - 领导力
-  - 人本
-  - 人文
-  - 组织变革
+  - leadership
+  - organizational-change
 sources:
   - 'Teboul & Damier (2023): Ch12'
 source_lines:

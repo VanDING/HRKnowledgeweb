@@ -7,7 +7,7 @@ aliases:
   - perception
 description: "识别, 组织并解释感觉的心理过程"
 domains: ["training-development", "leadership-teams"]
-tags: ["知觉", "视觉", "模式识别"]
+tags: ["perception"]
 sources:
   - "Sternberg & Sternberg (2016): Ch3"
 source_lines: [4718, 4770]

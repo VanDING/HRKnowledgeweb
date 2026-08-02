@@ -11,11 +11,7 @@ domains:
   - organization-design
   - decision-making
 tags:
-  - 助推
-  - 塞勒
-  - 选择架构
-  - 行为经济学
-  - 自由意志家长制
+  - behavioral-economics
 has_misconceptions: true
 sources:
   - "Thaler, 2015. Misbehaving: The Making of Behavioral Economics. W.W. Norton."

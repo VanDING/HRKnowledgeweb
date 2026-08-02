@@ -2,42 +2,44 @@
 type: concept
 title: Decision-Making Biases and Models
 aliases:
-- decision biases
-- rational decision making
-- bounded rationality
-- 决策偏差
+  - decision biases
+  - rational decision making
+  - bounded rationality
+  - 决策偏差
 description: Decision making in organizations is affected by systematic cognitive biases that cause deviations from rationality.
   Understanding bounded rationality, intuition, and common biases enables better organizational decisions.
 domains:
-- OB
-- management
-- HR
+  - organizational-behavior
+  - management
+  - hr
 tags:
-- decision-making
-- biases
-- cognition
-- rationality
+  - decision-making
+  - cognition
 sources:
-- 'Robbins & Judge (2019): Chapter 5'
-- 'Thaler, R. H. (2015). Misbehaving: The Making of Behavioral Economics. W. W. Norton, Ch3, Ch18'
-- 'Teboul & Damier (2023): Ch10'
+  - 'Robbins & Judge (2019): Chapter 5'
+  - 'Thaler, R. H. (2015). Misbehaving: The Making of Behavioral Economics. W. W. Norton, Ch3, Ch18'
+  - 'Teboul & Damier (2023): Ch10'
 status: draft
 created: 2026-07-05
 updated: 2026-07-06
+has_evidence: true
+related_evidence:
+  - "[[wiki/evidence/sleesman-2012-escalation-commitment.md]]"
+  - "[[wiki/evidence/burkhard-2022-ceo-overconfidence.md]]"
 related_concepts:
-- "[[wiki/concepts/anomalies-approach.md]]"
-- "[[wiki/concepts/behavioral-economics.md]]"
-- "[[wiki/concepts/conflict-negotiation.md]]"
-- "[[wiki/concepts/emotional-brain-rationality.md]]"
-- "[[wiki/concepts/foggy-decision-making.md]]"
-- "[[wiki/concepts/leadership-theories.md]]"
-- "[[wiki/concepts/organizational-behavior.md]]"
-- "[[wiki/concepts/perception-and-attribution.md]]"
-- "[[wiki/concepts/seven-capital-biases.md]]"
-- "[[wiki/concepts/the-list.md]]"
-- "[[wiki/concepts/ethical-decision-making.md]]"
-- "[[wiki/concepts/three-bounds.md]]"
-- "[[wiki/concepts/heuristics.md]]"
+  - "[[wiki/concepts/anomalies-approach.md]]"
+  - "[[wiki/concepts/behavioral-economics.md]]"
+  - "[[wiki/concepts/conflict-negotiation.md]]"
+  - "[[wiki/concepts/emotional-brain-rationality.md]]"
+  - "[[wiki/concepts/foggy-decision-making.md]]"
+  - "[[wiki/concepts/leadership-theories.md]]"
+  - "[[wiki/concepts/organizational-behavior.md]]"
+  - "[[wiki/concepts/perception-and-attribution.md]]"
+  - "[[wiki/concepts/seven-capital-biases.md]]"
+  - "[[wiki/concepts/the-list.md]]"
+  - "[[wiki/concepts/ethical-decision-making.md]]"
+  - "[[wiki/concepts/three-bounds.md]]"
+  - "[[wiki/concepts/heuristics.md]]"
 related_frameworks: []
 related_cases: []
 ---

@@ -6,12 +6,12 @@ aliases:
   - "反馈三种场景"
 description: "基于 Quiet Leadership 六步法的三种反馈场景流程:优秀表现, 低于预期, 糟糕表现"
 domains:
-  - "leadership"
-  - "performance"
+  - leadership
+  - performance
 tags:
-  - "反馈"
-  - "绩效"
-  - "流程"
+  - feedback
+  - performance
+  - process-management
 sources:
   - "Rock, Quiet Leadership (2006), Part Three: Give Feedback"
 source_lines: [8223, 8778]

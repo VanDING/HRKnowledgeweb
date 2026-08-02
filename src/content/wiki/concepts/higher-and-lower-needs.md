@@ -7,13 +7,11 @@ aliases:
   - 需求层级区分
 description: Maslow 从进化, 发生, 紧迫性, 主观价值等 16 个维度系统区分需求层级
 domains:
-  - OB
-  - HR
+  - organizational-behavior
+  - hr
   - psychology
 tags:
   - needs
-  - hierarchy
-  - Maslow
   - values
 sources:
   - Maslow (1970). Motivation and Personality, 2nd ed, Ch7

@@ -11,11 +11,8 @@ domains:
   - strategy
   - culture
 tags:
-  - 领导力
-  - Bennis
-  - 直觉
-  - 复杂思维
-  - 决策
+  - leadership
+  - decision-making
 sources:
   - 'Bennis (2009): Chapter 5'
 source_lines:

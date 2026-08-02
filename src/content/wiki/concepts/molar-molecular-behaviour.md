@@ -10,10 +10,9 @@ domains:
   - culture-change
   - hr-analytics
 tags:
-  - Koffka
   - Gestalt
-  - 行为
-  - 方法论
+  - behavior
+  - methodology
 sources:
   - 'Koffka (1935): Ch2'
 source_lines:

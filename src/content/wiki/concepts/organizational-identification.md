@@ -13,13 +13,8 @@ domains:
   - leadership
   - organizational-design
 tags:
-  - 认同
-  - 忠诚
-  - 决策
-  - 组织行为
-  - 心理机制
-  - 3177
-  - 3390
+  - decision-making
+  - organizational-behavior
 sources:
   - Simon, Administrative Behavior
   - McGregor, The Human Side of Enterprise

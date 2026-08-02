@@ -11,7 +11,8 @@ domains:
   - psychology-foundation
   - organization-development
   - training-development
-sources: ["Wikipedia, Mindfulness"]
+sources:
+  - "Wikipedia, Mindfulness"
   - "Wikipedia, Mindfulness"
 related_concepts:
   - "wiki/concepts/mindfulness-director.md"
@@ -20,7 +21,8 @@ related_concepts:
   - "wiki/concepts/emotional-intelligence.md"
 status: draft
 created: 2026-07-08
-updated: 2026-07-08---
+updated: 2026-07-08
+---
 
 
 # 正念 (Mindfulness)

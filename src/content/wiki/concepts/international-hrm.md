@@ -11,9 +11,8 @@ domains:
   - strategy
   - global
 tags:
-  - 国际化
-  - 外派
-  - 跨文化
+  - expatriate
+  - cross-cultural
 sources:
   - "Dessler, HRM 16e, Ch17"
   - "Armstrong, SHRM Handbook 8e, Ch4, Ch29"

@@ -12,9 +12,6 @@ domains:
   - psychology
   - motivation
   - cognitive-psychology
-tags:
-  - Lewin
-  - 动机机制
 sources:
   - Rheinberg & Vollmeyer, Motivation 9e, Ch3
 source_lines:

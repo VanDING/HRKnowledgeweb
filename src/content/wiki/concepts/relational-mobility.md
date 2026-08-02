@@ -9,9 +9,8 @@ description: 人们在社交关系间移动的自由度,高流动性社会关系
 domains:
   - culture-change
 tags:
-  - 关系
-  - 社会结构
-  - 跨文化
+  - relationships
+  - cross-cultural
 sources:
   - 'Heine (2020): Ch11'
 source_lines:

@@ -11,9 +11,7 @@ domains:
   - hrm-foundation
   - performance
 tags:
-  - 绩效
-  - 系统
-  - HR实践
+  - performance
 sources:
   - Dessler, HRM 16e, Ch3
   - Armstrong, SHRM Handbook 8e, Ch8

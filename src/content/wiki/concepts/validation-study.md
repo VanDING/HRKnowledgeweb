@@ -9,13 +9,10 @@ aliases:
   - "Concurrent Validity"
 description: 通过实证研究验证选拔工具与工作绩效等效标之间关系的系统过程
 domains:
-  - "hr-analytics"
-  - "talent-management"
+  - hr-analytics
+  - talent-management
 tags:
   - "selection"
-  - "validity"
-  - "psychometrics"
-  - "people analytics"
 sources:
   - "Spector, I-O Psychology 7e, Ch6"
 source_lines: [6600, 6660]

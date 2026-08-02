@@ -14,7 +14,6 @@ domains:
   - learning
 tags:
   - cognitive-bias
-  - hindsight
   - decision-making
   - learning
 sources:

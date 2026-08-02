@@ -13,11 +13,10 @@ domains:
   - leadership
   - strategy
 tags:
-  - 组织文化
-  - 心理安全
-  - 学习型组织
-  - 创新
-  - 坦诚
+  - organizational-culture
+  - psychological-safety
+  - learning-organization
+  - innovation
 sources:
   - "Edmondson, The Fearless Organization, 2018, Ch5"
   - "Edmondson, The Fearless Organization, 2018, Ch6"

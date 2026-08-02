@@ -6,9 +6,7 @@ domains:
   - hr-compliance
   - employee-relations
 tags:
-  - 安全
-  - 工伤
-  - 应急
+  - safety
 sources:
   - "Dessler, HRM 16e, Ch16"
 related_sources:

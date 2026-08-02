@@ -12,11 +12,9 @@ domains:
   - organization-development
   - leadership
 tags:
-  - 组织设计
-  - 直线职能
-  - 权威
-  - 协作
-  - 专业角色
+  - organizational-design
+  - authority
+  - collaboration
 sources:
   - "McGregor, The Human Side of Enterprise, 1960, Ch11"
   - "McGregor, The Human Side of Enterprise, 1960, Ch12"

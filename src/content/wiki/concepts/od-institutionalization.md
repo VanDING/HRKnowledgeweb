@@ -10,10 +10,8 @@ domains:
   - organization-development
   - culture-change
 tags:
-  - OD
-  - 制度化
-  - 变革持续
-  - 组织学习
+  - organization-development
+  - organizational-learning
 sources:
   - Cummings & Worley, Organization Development & Change 9e, Ch11
 source_lines:

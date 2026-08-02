@@ -10,10 +10,8 @@ description: Pinker认为"群体选择"概念混淆了多种不同的现象,亲�
 domains:
   - culture
 tags:
-  - 选择层次
-  - 群体
-  - 进化
-  - Pinker
+  - group
+  - evolution
 sources:
   - "Pinker (2016): Ch36"
 source_lines: [22812, 23200]

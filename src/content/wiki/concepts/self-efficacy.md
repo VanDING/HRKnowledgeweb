@@ -12,18 +12,14 @@ domains:
   - learning
   - leadership
 tags:
-  - 效能
-  - 自信
-  - 信念
-  - 动机
-  - 能力
+  - motivation
+  - competency
 has_misconceptions: true
 has_evidence: true
 related_evidence:
 
-
-- "[[wiki/evidence/webb-sheeran-2006-intention-behavior.md]]"
-- "[[wiki/evidence/stajkovic-1998-self-efficacy.md]]"
+  - "[[wiki/evidence/webb-sheeran-2006-intention-behavior.md]]"
+  - "[[wiki/evidence/stajkovic-1998-self-efficacy.md]]"
 sources:
   - 'Bandura (1986): Chapter 9'
   - 'Locke, E. A. & Latham, G. P. (1990): Chapter 3'

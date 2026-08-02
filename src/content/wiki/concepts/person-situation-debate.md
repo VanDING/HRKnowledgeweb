@@ -7,15 +7,9 @@ aliases:
   - "Interactionism"
 description: "Mischel 1968 年批评人格特质对行为的预测力弱(r < .30),行为具有情境特异性——引发共识转变:特质和情境交互决定行为。"
 domains:
-  - "psychology"
-  - "OB"
-  - "assessment"
-tags:
-  - "Mischel"
-  - "person-situation"
-  - "traits"
-  - "situation"
-  - "interactionism"
+  - psychology
+  - organizational-behavior
+  - assessment
 sources:
   - "Burger (2008): Chapter 7"
 source_lines: [11120, 11149]

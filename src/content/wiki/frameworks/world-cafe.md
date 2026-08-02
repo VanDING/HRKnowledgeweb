@@ -13,7 +13,8 @@ created: 2026-07-07
 updated: 2026-07-07
 
 related_frameworks:
-  - "wiki/frameworks/gallery-walk.md"------
+  - "wiki/frameworks/gallery-walk.md"
+---
 
 # 世界咖啡（World Café）
 

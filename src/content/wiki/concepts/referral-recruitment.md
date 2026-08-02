@@ -7,10 +7,6 @@ aliases:
 description: Using current employees' networks to source and recruit new candidates, often incentivized by referral bonuses, producing higher-quality and longer-tenure hires.
 domains:
   - talent
-tags:
-  - 内推
-  - 招聘渠道
-  - 员工推荐
 sources:
   - "Dessler, G. (2020). Human Resource Management (16e). Pearson, Chapter 5"
 source_lines: [5540, 5569]

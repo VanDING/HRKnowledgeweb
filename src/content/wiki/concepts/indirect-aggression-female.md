@@ -9,11 +9,6 @@ aliases:
 description: 女性偏好的攻击形式是散布谣言, 排斥和污名化,以降低被报复的风险
 domains:
   - culture
-tags:
-  - 攻击
-  - 女性
-  - 竞争
-  - Campbell
 sources:
   - "Campbell (2016): Ch27"
 source_lines: [5983, 5995]

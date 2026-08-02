@@ -11,10 +11,9 @@ domains:
   - training-development
   - hr-analytics
 tags:
-  - 技术
-  - 数字化
-  - 学习
-  - 创新
+  - digital-transformation
+  - learning
+  - innovation
 sources:
   - "Noe (2023): Chapter 8"
 source_lines: [15842, 18169]

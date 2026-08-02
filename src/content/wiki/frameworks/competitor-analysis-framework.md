@@ -9,10 +9,7 @@ description: Porter 提出的系统化竞争者分析框架,通过分析竞争�
 domains:
   - strategy
 tags:
-  - 战略
-  - Porter
-  - 竞争者分析
-  - 竞争情报
+  - strategy
 sources:
   - "Porter, Competitive Strategy (1980), Ch3"
 source_lines: [934, 1407]

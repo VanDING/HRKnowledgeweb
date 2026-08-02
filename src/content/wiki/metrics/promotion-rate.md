@@ -5,7 +5,7 @@ aliases:
   - "晋升率"
 description: "The percentage of employees who receive a promotion within a specified time period"
 domains:
-  - "hr-analytics"
+  - hr-analytics
 tags:
   - "metric"
 sources:

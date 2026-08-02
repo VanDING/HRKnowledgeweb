@@ -10,13 +10,10 @@ aliases:
 description: 员工通过正式和非正式渠道参与组织决策过程的各种机制，包括信息参与、咨询参与、共同决定和自主管理等形式
 domains:
   - employee-relations
-  - organization-dev
+  - organization-development
 tags:
-  - 员工参与
-  - 民主管理
-  - 共同决定
-  - 工作场所民主
-  - 员工关系
+  - employee-engagement
+  - employee-relations
 sources:
   - "Wikipedia, Industrial democracy"
 related_concepts:

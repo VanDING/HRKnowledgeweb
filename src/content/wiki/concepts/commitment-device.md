@@ -8,7 +8,7 @@ aliases:
   - 承诺策略
 description: 当前自我为约束未来自我所采取的限制未来选择的行动
 domains: ["decision-making", "behavioral-economics"]
-tags: ["self-control", "behavioral-economics", "commitment", "planner-doer"]
+tags: ["self-control"]
 sources:
   - "Thaler, R. H. (2015). Misbehaving: The Making of Behavioral Economics. W. W. Norton, Ch12"
 source_lines: [3420, 3500]

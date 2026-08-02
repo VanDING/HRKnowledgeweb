@@ -12,9 +12,9 @@ domains:
   - employee-relations
   - leadership
 tags:
-  - 决策
-  - 员工参与
-  - 领导力
+  - decision-making
+  - employee-engagement
+  - leadership
 sources:
   - "Wikipedia, Participative decision-making"
   - "Wikipedia, Employee engagement"

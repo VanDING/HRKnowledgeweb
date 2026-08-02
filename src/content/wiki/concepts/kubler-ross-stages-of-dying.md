@@ -7,7 +7,6 @@ aliases:
   - "临终五阶段模型"
 description: "Kübler-Ross 基于对200多名临终患者的访谈,提出了面对死亡的五种典型反应——否认, 愤怒, 讨价还价, 抑郁, 接受——但强调这些应被视为应对策略而非固定阶段序列。"
 domains: ["psychology", "developmental-psychology"]
-tags: ["Kübler-Ross", "death", "dying", "grief", "bereavement", "coping"]
 sources:
   - "Berk, Development Through the Lifespan 6e, Ch19"
 source_lines: [45960, 46050]

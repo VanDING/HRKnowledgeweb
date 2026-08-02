@@ -13,9 +13,8 @@ domains:
   - legal
   - culture
 tags:
-  - 安全
-  - 健康
-  - OSHA
+  - safety
+  - health
 sources:
   - Dessler, HRM 16e, Ch16
   - Armstrong, SHRM Handbook 8e, Ch30

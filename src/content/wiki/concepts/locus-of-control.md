@@ -9,12 +9,10 @@ aliases:
 description: 个体对自身行为与所获结果之间因果关系的普遍性信念倾向。
 domains:
   - psychology
-  - OB
+  - organizational-behavior
   - motivation
   - health
 tags:
-  - Rotter
-  - social-learning
   - individual-differences
   - attribution
 sources:

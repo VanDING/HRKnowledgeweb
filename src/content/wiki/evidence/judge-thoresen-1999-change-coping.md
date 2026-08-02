@@ -1,6 +1,6 @@
 ---
 type: evidence
-title: Judge, Thoresen, Pucik & Welbourne (1999) — 管理者应对组织变革的倾向性视角
+title: Judge, Thoresen, Pucik & Welbourne (1999) — 管理人员的组织变革应对
 source: Journal of Applied Psychology
 report_type: 学术论文
 year: 1999
@@ -18,3 +18,24 @@ applicability:
 supported_concepts:
   - "[[wiki/concepts/resistance-to-change.md]]"
   - "[[wiki/concepts/change-management.md]]"
+---
+
+## 引用信息
+
+Judge, T. A., Thoresen, C. J., Pucik, V., & Welbourne, T. M. (1999). Managerial coping with organizational change: A dispositional perspective. *Journal of Applied Psychology*, *84*(1), 107-122. https://doi.org/10.1037/0021-9010.84.1.107
+
+## 效应量概览
+
+- **内控型与变革应对**：r ≈ .28，中等正相关
+- **自尊与变革应对**：r ≈ .26，中等正相关
+- **自我效能与变革应对**：r ≈ .34，较强正相关
+- **工作不安全感**：与满意度 r ≈ -.48，与承诺 r ≈ -.36，与离职 r ≈ .47
+
+## 理论基础与实践启示
+
+**理论基础**：整合了性格特质理论与认知评估理论——内控型、高自尊和高自我效能的个体更倾向于将变革视为挑战而非威胁。
+
+**实践启示**：
+1. **选拔内控型、高自尊和高自我效能的候选人**担任变革期管理岗位
+2. **通过参与决策、提供培训和明确角色期望**提升员工的感知控制
+3. **高层管理者应公开表达对变革的持续承诺**，传递组织支持信号

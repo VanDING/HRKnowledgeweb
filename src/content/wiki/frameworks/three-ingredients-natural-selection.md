@@ -10,9 +10,8 @@ domains:
   - organization-development
   - strategy
 tags:
-  - 进化
-  - 达尔文
-  - 适应
+  - evolution
+  - adaptation
 sources:
   - "Buss, Evolutionary Psychology 6e, Ch1"
   - "Buss (Ed.), The Handbook of EP, 2e"

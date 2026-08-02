@@ -7,12 +7,11 @@ aliases:
   - "Step 1"
 description: 领导者关注他人思维方式而非思考内容的元认知能力
 domains:
-  - "leadership"
-  - "coaching"
+  - leadership
+  - coaching
 tags:
-  - "元认知"
-  - "领导力"
-  - "思维"
+  - metacognition
+  - leadership
 sources:
   - "Rock, Quiet Leadership (2006), Step 1"
 source_lines: [1810, 3226]

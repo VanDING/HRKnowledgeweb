@@ -6,15 +6,13 @@ aliases:
   - 实践学习
 description: An educational and organizational development process where people learn by working on real problems, reflecting on their actions, and implementing solutions
 domains:
-  - ob
-  - od
+  - organizational-behavior
+  - organization-development
   - learning
   - development
 tags:
-  - 行动学习
-  - 组织发展
-  - 学习型组织
-  - 团队学习
+  - organization-development
+  - learning-organization
 sources:
   - "Robbins, S.P. & Judge, T.A. (2019). Organizational Behavior (18e). Pearson, Chapter 17 (OD methods), Chapter 16 (Training)"
 source_lines: [1927, 1957]

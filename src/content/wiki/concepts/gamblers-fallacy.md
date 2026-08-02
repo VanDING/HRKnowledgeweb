@@ -7,7 +7,7 @@ aliases:
   - 蒙特卡罗谬误
 description: "错误地认为独立随机事件过去的频率会影响未来的概率——'已经连续出5次正面了,下一次该出反面了吧'"
 domains: ["OB", "decision-making", "HR-analytics"]
-tags: ["cognitive-bias", "statistical-thinking", "decision-making", "probability"]
+tags: ["cognitive-bias"]
 sources:
   - "Tversky, A., & Kahneman, D. (1971). Belief in the law of small numbers. Psychological Bulletin, 76(2), 105-110."
 status: draft

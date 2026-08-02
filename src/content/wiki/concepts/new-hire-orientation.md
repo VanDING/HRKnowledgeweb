@@ -9,10 +9,6 @@ description: The process of familiarizing new employees with the organization, j
 domains:
   - training
   - talent
-tags:
-  - 新员工入职
-  - 上岗引导
-  - 融入
 sources:
   - "Dessler, G. (2020). Human Resource Management (16e). Pearson, Chapter 8"
 source_lines: [40041, 40071]

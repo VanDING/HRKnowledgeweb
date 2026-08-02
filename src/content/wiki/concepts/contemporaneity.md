@@ -11,9 +11,6 @@ domains:
   - leadership-teams
 tags:
   - field-theory
-  - Lewin
-  - causation
-  - time
 sources:
   - Lewin, K. (1951). Field Theory in Social Science. Harper & Brothers, Ch3.
 source_lines:

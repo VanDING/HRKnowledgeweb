@@ -12,7 +12,6 @@ domains:
   - compensation
   - benefits
 tags:
-  - mental-accounting
   - behavioral-economics
   - decision-making
   - framing

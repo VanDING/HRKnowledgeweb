@@ -15,12 +15,8 @@ domains:
   - employee-relations
   - legal
 tags:
-  - 劳动法
-  - NLRA
-  - 工会
-  - 法律
-  - 不公平劳动行为
-  - NLRB
+  - labor-law
+  - labor-union
 sources:
   - 'Budd, Labor Relations: Striking a Balance 5e, Ch4'
   - "[[wiki/concepts/us-labor-history.md]]"

@@ -11,10 +11,8 @@ domains:
   - motivation
   - performance
 tags:
-  - 学习
-  - 经验
-  - 反馈
-  - 行为后果
+  - learning
+  - feedback
 sources:
   - 'Bandura (1986): Chapter 3'
 source_lines:

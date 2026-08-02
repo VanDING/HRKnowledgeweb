@@ -8,10 +8,9 @@ domains:
   - culture
   - employee-relations
 tags:
-  - 申诉
-  - 员工关系
-  - 工会
-  - 合规
+  - employee-relations
+  - labor-union
+  - compliance
 sources:
   - "Dessler, HRM 16e, Ch15"
 has_pitfalls: true

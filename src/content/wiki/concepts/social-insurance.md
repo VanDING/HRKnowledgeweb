@@ -14,10 +14,8 @@ domains:
   - labor-relations
   - hris
 tags:
-  - 社保
-  - 合规
-  - 薪酬福利
-  - 劳动关系
+  - compliance
+  - labor-relations
 sources:
   - "全国人民代表大会常务委员会. (2018). 中华人民共和国劳动法."
   - "全国人民代表大会常务委员会. (2012). 中华人民共和国劳动合同法."

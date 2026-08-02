@@ -4,7 +4,7 @@ title: "Big Five Personality Model (OCEAN)"
 aliases: ["OCEAN", "Big Five", "五大人格模型", "FFM"]
 description: "The Big Five model proposes five basic dimensions underlying human personality: Openness, Conscientiousness, Extraversion, Agreeableness, and Neuroticism (Emotional Stability). It is the most validated framework for workplace personality assessment."
 domains: ["OB", "HR", "psychology"]
-tags: ["personality", "assessment", "individual-differences", "selection"]
+tags: ["personality"]
 sources:
   - "Robbins & Judge (2019): Chapter 4"
   - "Burger (2008): Chapter 7"

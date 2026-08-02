@@ -12,10 +12,7 @@ domains:
   - management
   - strategy
 tags:
-  - 决策
-  - 伦理决策
-  - 组织约束
-  - 个体差异
+  - decision-making
 sources:
   - Robbins, S.P. & Judge, T.A. (2019). Organizational Behavior (18e). Pearson, Chapter 5
 source_lines:
@@ -31,10 +28,14 @@ related_concepts:
 has_evidence: true
 related_evidence:
   - "[[wiki/evidence/decision-biases-hr-review.md]]"
+  - "[[wiki/evidence/sleesman-2012-escalation-commitment.md]]"
+  - "[[wiki/evidence/burkhard-2022-ceo-overconfidence.md]]"
   - "[[wiki/concepts/organizational-culture-types.md]]"
 
 
-
+  - "[[wiki/evidence/harvard-2026-no-stable-ground.md]]"
+  - "[[wiki/evidence/deloitte-2026-hc-trends.md]]"
+  - "[[wiki/concepts/ethical-decision-making.md]]"
 related_frameworks:
   - "[[wiki/frameworks/ethics-decision-making-framework.md]]"
 ---

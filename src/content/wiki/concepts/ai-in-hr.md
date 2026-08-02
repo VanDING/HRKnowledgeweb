@@ -14,10 +14,6 @@ domains:
   - global
 tags:
   - AI
-  - 人工智能
-  - 自动化
-  - 智能HR
-  - 人力资源技术
 sources:
   - "Nyberg, Ulrich et al., The Age of HR, 2026, Ch1"
   - "Nyberg, Ulrich et al., The Age of HR, 2026, Ch9"
@@ -42,7 +38,9 @@ updated: 2026-07-09
 
 has_evidence: true
 related_evidence:
-  - "[[wiki/evidence/mckinsey-2026-hr-monitor.md]]"---
+  - "[[wiki/evidence/mckinsey-2026-hr-monitor.md]]"
+  - "[[wiki/evidence/aon-2026-human-capital-trends.md]]"
+---
 
 # 人力资源中的AI(AI in HR)
 

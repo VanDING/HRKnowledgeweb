@@ -8,7 +8,7 @@ aliases:
   - 员工参与
 domains:
   - management
-  - ob
+  - organizational-behavior
   - leadership
 sources:
   - "Robbins, Organizational Behavior 18e, Ch7/Ch10"

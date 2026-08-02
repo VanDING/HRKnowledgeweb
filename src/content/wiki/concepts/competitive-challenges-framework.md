@@ -9,9 +9,7 @@ domains:
   - strategy
   - hrm-foundation
 tags:
-  - 战略
-  - 竞争力
-  - 框架
+  - strategy
 sources:
   - 'Noe et al. (2016): Chapter 1'
 source_lines:

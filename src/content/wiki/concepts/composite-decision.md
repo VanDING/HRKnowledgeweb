@@ -12,13 +12,10 @@ domains:
   - strategy
   - leadership
 tags:
-  - 决策
-  - 组织设计
-  - 协调
-  - 规划
-  - 审查
-  - 3524
-  - 3763
+  - decision-making
+  - organizational-design
+  - coordination
+  - planning
 sources:
   - Simon, Administrative Behavior
   - McGregor, The Human Side of Enterprise

@@ -6,10 +6,7 @@ domains:
   - compensation
   - legal
 tags:
-  - 薪酬公平
-  - 性别平等
-  - 合规
-  - 分析
+  - compliance
 sources:
   - "Nyberg, Ulrich et al., The Age of HR, 2026, Ch48"
   - "Dessler, HRM 16e, Ch11"

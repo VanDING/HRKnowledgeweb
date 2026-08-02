@@ -7,7 +7,7 @@ aliases:
   - 成功智力理论
 description: "智力包含分析, 创造和实践三种能力的理论"
 domains: ["hr-analytics", "talent-lifecycle", "training-development"]
-tags: ["智力", "人才测评", "认知"]
+tags: ["intelligence"]
 sources:
   - "Sternberg & Sternberg (2016): Ch13"
 source_lines: [26025, 26175]

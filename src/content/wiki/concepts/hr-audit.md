@@ -8,13 +8,8 @@ aliases:
 description: "A systematic review and evaluation of HR policies, practices, and systems to assess compliance, effectiveness, and alignment with organizational strategy"
 domains:
   - hr-compliance
-  - "HR"
-  - "compliance"
-tags:
-  - "audit"
-  - "compliance"
-  - "HR-system"
-  - "evaluation"
+  - hr
+  - compliance
 sources:
   - "Armstrong (2021): Chapter 17"
 source_lines: [7151, 7525]

@@ -13,23 +13,23 @@ sources:
   - "Wikipedia, Work–Life Balance"
 status: draft
 created: 2026-07-06
-updated: 2026-07-08
+updated: 2026-07-18
 has_misconceptions: true
 related_concepts:
-  - wiki/concepts/employee-wellbeing.md
-  - wiki/concepts/flexible-work.md
-  - wiki/concepts/health-promotion.md
-
+  - "[[wiki/concepts/employee-wellbeing.md]]"
+  - "[[wiki/concepts/flexible-work.md]]"
+  - "[[wiki/concepts/health-promotion.md]]"
 related_frameworks:
-  - "wiki/frameworks/job-sharing.md"
+  - "[[wiki/frameworks/job-sharing.md]]"
 has_evidence: true
 related_evidence:
-  - "[[wiki/evidence/work-institute-2026-retention.md]]"---
+  - "[[wiki/evidence/work-institute-2026-retention.md]]"
+---
 # 工作生活平衡 (Work-Life Balance)
 
 The equilibrium between professional responsibilities and personal/family life.
 
-## 书中定义(原文)
+## 共识定义
 
 > "Work-life balance is defined as the extent to which an individual's effectiveness and satisfaction in work and family roles are compatible with the individual's life priorities."
 >
@@ -108,9 +108,9 @@ The equilibrium between professional responsibilities and personal/family life.
 - [[wiki/concepts/flexible-work.md|Flexible Work]]
 - [[wiki/concepts/health-promotion.md|Health Promotion]]
 
-## 书中案例
+## 相关案例
 
-- 暂未提取（待从原书补充）
+- 暂无
 
 
 ## 当代研究证据

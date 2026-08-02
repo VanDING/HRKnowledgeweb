@@ -11,10 +11,8 @@ domains:
   - strategy
   - performance
 tags:
-  - 无形资产
-  - 价值创造
-  - 战略
-  - 衡量
+  - value-creation
+  - strategy
 sources:
   - "Kaplan & Norton, Strategy Maps, 2004, Ch1"
   - "Kaplan & Norton, Strategy Maps, 2004, Ch2"

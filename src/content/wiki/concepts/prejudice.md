@@ -7,7 +7,7 @@ aliases:
   - 偏见
 description: 基于群体成员身份对他人的负面情绪反应或反感
 domains: ["culture-change", "leadership-teams", "talent"]
-tags: ["bias", "discrimination", "diversity", "intergroup"]
+tags: ["bias"]
 sources:
   - "Baron & Branscombe, Social Psychology 13e, Ch6"
   - "Allport (1954). The Nature of Prejudice."

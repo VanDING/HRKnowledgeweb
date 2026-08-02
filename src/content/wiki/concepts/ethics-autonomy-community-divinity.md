@@ -9,7 +9,7 @@ aliases:
   - 道德伦理三准则
 description: "Shweder提出的三种道德伦理:自主(个人自由), 社区(角色义务), 神性(圣洁秩序)"
 domains: ["culture-change"]
-tags: ["道德", "跨文化", "伦理"]
+tags: ["ethics"]
 sources:
   - "Heine (2020): Ch12"
   - "Shweder (1990)"

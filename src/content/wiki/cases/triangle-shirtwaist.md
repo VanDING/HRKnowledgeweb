@@ -11,10 +11,6 @@ domains:
 tags:
   - case-study
   - history
-  - safety
-  - fire
-  - Triangle
-  - labor-law
 updated: 2026-07-07
 related_concepts:
   - "[[wiki/concepts/labor-problem.md]]"

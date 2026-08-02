@@ -10,10 +10,8 @@ domains:
   - performance
   - leadership
 tags:
-  - 绩效面谈
-  - 评估
-  - 沟通
-  - 管理者
+  - assessment
+  - communication
 sources:
   - "Aguinis, Performance Management 3e, Ch9"
 source_lines: [11100, 11350]

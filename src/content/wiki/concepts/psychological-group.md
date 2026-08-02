@@ -13,11 +13,9 @@ domains:
   - culture-change
   - leadership-teams
 tags:
-  - Koffka
   - Gestalt
-  - 社会心理学
-  - 群体
-  - 人格
+  - group
+  - personality
 sources:
   - 'Koffka (1935): Ch14'
 source_lines:

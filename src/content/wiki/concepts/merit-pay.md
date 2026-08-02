@@ -10,9 +10,7 @@ domains:
   - performance
   - compensation
 tags:
-  - 绩效薪酬
-  - 加薪
-  - 激励
+  - motivation
 sources:
   - "Dessler, HRM 16e, Ch12"
   - "Milkovich, Compensation 11e, Ch9-Ch10"

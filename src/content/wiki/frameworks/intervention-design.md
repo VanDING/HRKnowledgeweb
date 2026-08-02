@@ -10,10 +10,8 @@ domains:
   - organization-development
   - culture-change
 tags:
-  - OD
-  - 干预
-  - 设计
-  - 变革
+  - organization-development
+  - change
 sources:
   - "Cummings & Worley, Organization Development & Change 9e, Ch9"
 source_lines: [8823, 9410]

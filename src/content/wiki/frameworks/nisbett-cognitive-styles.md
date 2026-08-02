@@ -6,9 +6,8 @@ description: "Nisbett 提出西方人偏向分析性思维(聚焦对象属性),�
 domains:
   - culture-change
 tags:
-  - 认知
-  - 思维风格
-  - 跨文化
+  - cognition
+  - cross-cultural
 sources:
   - "Heine (2020): Ch9"
   - "Nisbett (2003)"

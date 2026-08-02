@@ -8,10 +8,7 @@ description: 领导力是领导者, 追随者和情境三者互动的动态过�
 domains:
   - leadership-teams
 tags:
-  - 领导力
-  - 追随力
-  - 情境
-  - 神经领导力
+  - leadership
 sources:
   - 'Teboul & Damier (2023): Introduction'
   - 'Teboul & Damier (2023): Ch1'

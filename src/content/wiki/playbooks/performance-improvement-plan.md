@@ -9,10 +9,6 @@ domains:
   - performance-management
   - employee-relations
   - talent
-tags:
-  - 绩效改进
-  - PIP
-  - 员工发展
 sources:
   - "Dessler, G. (2020). Human Resource Management (16e). Pearson, Ch9-Ch10."
 related_concepts:

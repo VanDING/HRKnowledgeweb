@@ -2,36 +2,31 @@
 type: framework
 title: 文化形成模型 (Culture Formation in New Groups)
 aliases:
-- Culture Formation Model
-- 文化形成
-- Group Formation Stages
-- 群体形成阶段
-- Tuckman-Schein 文化形成
+  - Culture Formation Model
+  - 文化形成
+  - Group Formation Stages
+  - 群体形成阶段
+  - Tuckman-Schein 文化形成
 description: Schein 借用的群体发展阶段模型——文化在新群体中如何通过解决权威和亲密问题而形成
 domains:
 - culture-change
 tags:
-- Schein
-- 群体动力学
-- 文化形成
-- 发展阶段
-- 权威
-- 亲密
+  - authority
 sources:
 - Schein, E.H. with Schein, P. (2017). Organizational Culture and Leadership, 5th
   ed. Wiley, Ch8.
 source_lines:
-- 3772
-- 4357
+  - 3772
+  - 4357
 status: draft
 created: 2026-07-04
 updated: 2026-07-05
 related_concepts:
-- "[[wiki/concepts/cultural-paradigm.md]]"
-- "[[wiki/concepts/founder-role-culture-creation.md]]"
-- "[[wiki/concepts/organizational-culture-definition.md]]"
-- "[[wiki/concepts/primary-embedding-mechanisms.md]]"
-- "[[wiki/concepts/culture-formation-model.md]]"
+  - "[[wiki/concepts/cultural-paradigm.md]]"
+  - "[[wiki/concepts/founder-role-culture-creation.md]]"
+  - "[[wiki/concepts/organizational-culture-definition.md]]"
+  - "[[wiki/concepts/primary-embedding-mechanisms.md]]"
+  - "[[wiki/concepts/culture-formation-model.md]]"
 related_cases:
 - "[[wiki/cases/dec-digital-equipment.md]]"
 ---

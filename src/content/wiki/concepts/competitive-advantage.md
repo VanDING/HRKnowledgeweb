@@ -9,9 +9,7 @@ domains:
   - strategy
   - organizational-design
 tags:
-  - 战略
-  - 竞争
-  - 商业模式
+  - strategy
 sources:
   - "Wikipedia, Porter's generic strategies"
 related_concepts:

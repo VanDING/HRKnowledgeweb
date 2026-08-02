@@ -10,9 +10,8 @@ domains:
   - organizational-behavior
   - team-management
 tags:
-  - 领导力
-  - 管理
-  - 组织行为
+  - leadership
+  - organizational-behavior
 sources:
   - "Wikipedia, Leadership"
   - "Northouse, P. G. (2022). Leadership: Theory and Practice (9e). SAGE."
@@ -45,6 +44,8 @@ related_evidence:
 
   - "[[wiki/evidence/eagly-johannesen-2003-leadership-gender.md]]"
   - "[[wiki/evidence/dirks-ferrin-2002-trust.md]]"
+  - "[[wiki/evidence/lee-2019-servant-leadership.md]]"
+  - "[[wiki/evidence/hoch-2018-ethical-servant-leadership.md]]"
 # 领导力（Leadership）
 
 ## 来源原文

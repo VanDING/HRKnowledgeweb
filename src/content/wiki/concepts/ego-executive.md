@@ -11,11 +11,8 @@ description: 自我是心物场中的动态子系统,执行系统是释放场中
 domains:
   - culture-change
 tags:
-  - Koffka
   - Gestalt
-  - 自我
-  - 执行
-  - 行动
+  - self-concept
 sources:
   - 'Koffka (1935): Ch8'
 source_lines:

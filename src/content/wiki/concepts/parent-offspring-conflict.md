@@ -11,10 +11,8 @@ domains:
   - organization-development
   - culture
 tags:
-  - 冲突
-  - 进化
-  - 家庭
-  - Trivers
+  - conflict
+  - evolution
 sources:
   - "Buss (Ed.), The Handbook of EP, 2e"
   - "Buss, Evolutionary Psychology 6e, Ch7"

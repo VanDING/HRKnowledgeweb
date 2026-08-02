@@ -2,33 +2,30 @@
 type: concept
 title: 自我决定理论(Self-Determination Theory, SDT)
 aliases:
-- Self-Determination Theory
-- SDT
-- 自我决定理论
-- 内在动机
-- Deci & Ryan
+  - Self-Determination Theory
+  - SDT
+  - 自我决定理论
+  - 内在动机
+  - Deci & Ryan
 description: 人类具有自主性, 胜任感和关系感三种基本心理需求,其满足程度决定内在动机和心理健康水平的理论
 domains:
-- psychology
-- organizational-behavior
-- employee-experience
+  - psychology
+  - organizational-behavior
+  - employee-experience
 tags:
-- motivation
-- intrinsic motivation
-- autonomy
-- self-determination
+  - motivation
 has_misconceptions: true
 sources:
-- Spector, I-O Psychology 7e, Ch8
-- Rheinberg & Vollmeyer, Motivation 9e, Ch6
-- 9086
-- 9185
-- "[[wiki/concepts/motivation-theories.md]]"
-- "[[wiki/concepts/self-efficacy.md]]"
-- "[[wiki/concepts/equity-theory.md]]"
-- "[[wiki/frameworks/expectancy-theory.md]]"
-- "[[wiki/concepts/goal-setting-theory-core.md]]"
-- "[[wiki/frameworks/kapp-gamification-three-layers.md]]"
+  - Spector, I-O Psychology 7e, Ch8
+  - Rheinberg & Vollmeyer, Motivation 9e, Ch6
+  - 9086
+  - 9185
+  - "[[wiki/concepts/motivation-theories.md]]"
+  - "[[wiki/concepts/self-efficacy.md]]"
+  - "[[wiki/concepts/equity-theory.md]]"
+  - "[[wiki/frameworks/expectancy-theory.md]]"
+  - "[[wiki/concepts/goal-setting-theory-core.md]]"
+  - "[[wiki/frameworks/kapp-gamification-three-layers.md]]"
 status: draft
 created: 2026-07-05
 updated: 2026-07-05
@@ -37,10 +34,10 @@ related_evidence:
   - "[[wiki/evidence/deci-1999-extrinsic-rewards.md]]"
 related_cases: []
 related_concepts:
-- "[[wiki/concepts/intrinsic-motivation.md]]"
-- "[[wiki/concepts/autonomy-self-determination.md]]"
-- "[[wiki/concepts/self-regulation.md]]"
-- "[[wiki/concepts/motivation-theories.md]]"
+  - "[[wiki/concepts/intrinsic-motivation.md]]"
+  - "[[wiki/concepts/autonomy-self-determination.md]]"
+  - "[[wiki/concepts/self-regulation.md]]"
+  - "[[wiki/concepts/motivation-theories.md]]"
 ---
 # 自我决定理论（Self-Determination Theory, SDT）
 

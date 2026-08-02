@@ -11,11 +11,7 @@ domains:
   - talent-development
   - leadership
 tags:
-  - 管理发展
-  - 培训
-  - 管理者培养
-  - 实践学习
-  - T小组
+  - training-development
 sources:
   - McGregor, The Human Side of Enterprise, 1960, Ch14
   - McGregor, The Human Side of Enterprise, 1960, Ch15

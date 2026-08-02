@@ -9,9 +9,8 @@ domains:
   - hr-analytics
   - talent
 tags:
-  - Koffka
   - Gestalt
-  - 方法论
+  - methodology
 sources:
   - 'Koffka (1935): Ch2'
 source_lines:

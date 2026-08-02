@@ -8,10 +8,7 @@ description: Porter 定义的竞争对手通过行动传递的关于其意图, �
 domains:
   - strategy
 tags:
-  - 战略
-  - Porter
-  - 市场信号
-  - 竞争者分析
+  - strategy
 sources:
   - "Porter, Competitive Strategy (1980), Ch4"
 source_lines: [1408, 1557]

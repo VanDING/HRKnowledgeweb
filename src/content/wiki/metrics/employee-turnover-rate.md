@@ -12,14 +12,12 @@ aliases:
 description: 特定时期内离开组织的员工数占总员工数的比例——根据自愿/非自愿, 功能/失能分类计算
 formula: 分离率 = (期间离职人数 ÷ 期间平均总员工数) × 100%
 domains:
-  - hranalytics
+  - hr-analytics
   - talent
   - performance
 tags:
-  - 离职
-  - 流失
-  - 人员流动
-  - 保留
+  - turnover
+  - retention
 sources:
   - "Edwards, Predictive HR Analytics 3e, Ch6"
   - "Cascio, Investing in People 2e, Ch3"

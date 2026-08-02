@@ -7,7 +7,7 @@ aliases:
   - 社会认同理论
 domains:
   - social-psychology
-  - ob
+  - organizational-behavior
   - diversity
   - deib
 sources:

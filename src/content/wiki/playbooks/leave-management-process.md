@@ -6,9 +6,7 @@ domains:
   - employee-relations
   - performance-compensation
 tags:
-  - 休假
-  - 考勤
-  - 流程
+  - process-management
 sources:
   - "Dessler, HRM 16e, Ch13"
 related_sources:

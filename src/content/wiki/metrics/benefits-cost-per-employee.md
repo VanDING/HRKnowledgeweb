@@ -11,11 +11,9 @@ description: 每名员工平均的福利支出——衡量总薪酬中福利部�
 formula: 人均福利成本 = 年度福利总支出 ÷ 平均员工数(FTE)
 domains:
   - compensation
-  - hranalytics
+  - hr-analytics
 tags:
-  - 福利
-  - 成本
-  - 总薪酬
+  - benefits
 sources:
   - "Dessler, HRM 16e, Ch12"
   - "Nyberg, Ulrich et al., The Age of HR, 2026, Ch56"

@@ -11,10 +11,9 @@ domains:
   - talent
   - communication
 tags:
-  - 员工关系
-  - 沟通
-  - 参与
-  - 建言
+  - employee-relations
+  - communication
+  - engagement
 sources:
   - "Dessler, G. (2020). Human Resource Management (16e). Pearson, Chapter 14"
   - "Wikipedia, Employee voice"
@@ -22,6 +21,10 @@ source_lines: [28029, 28033]
 status: draft
 created: 2026-07-06
 updated: 2026-07-08
+has_evidence: true
+related_evidence:
+  - "[[wiki/evidence/chamberlin-2017-voice-meta.md]]"
+  - "[[wiki/evidence/hao-2022-employee-silence.md]]"
 related_concepts:
   - "[[wiki/concepts/employee-relations.md]]"
   - "[[wiki/frameworks/employee-engagement.md]]"

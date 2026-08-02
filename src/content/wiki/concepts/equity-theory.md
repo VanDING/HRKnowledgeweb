@@ -1,11 +1,40 @@
 ---
 type: concept
 title: 公平理论(Equity Theory)
+aliases:
+  - Equity Theory
+  - Adams Equity Theory
+  - 亚当斯公平理论
+  - 社会比较理论
+description: 员工将自己的投入产出比与他人比较以判断公平性,感知到不公平时产生动机恢复公平的理论
 domains:
+  - psychology
+  - hrm-foundation
+  - organizational-behavior
+  - deib
+tags:
+  - motivation
+  - fairness
 sources:
+- Spector, I-O Psychology 7e, Ch8
+source_lines:
+  - 9186
+  - 9285
+  - "[[wiki/concepts/motivation-theories.md]]"
+  - "[[wiki/concepts/job-satisfaction.md]]"
+  - "[[wiki/frameworks/organizational-justice.md]]"
+  - "[[wiki/frameworks/equity-theory.md]]"
+  - "[[wiki/frameworks/organizational-justice.md]]"
 status: draft
 created: 2026-07-05
 updated: 2026-07-05
+related_concepts:
+  - "[[wiki/concepts/justice-perceptions.md]]"
+  - "[[wiki/concepts/counterproductive-work-behavior.md]]"
+  - "[[wiki/concepts/motivation-theories.md]]"
+  - "[[wiki/concepts/social-comparison.md]]"
+related_frameworks:
+- "[[wiki/frameworks/organizational-justice.md]]"
 ---
 
 # 公平理论（Equity Theory）

@@ -14,11 +14,9 @@ domains:
   - team
   - leadership
 tags:
-  - 心理安全
-  - 绩效标准
-  - 团队效能
-  - 学习
-  - 创新
+  - psychological-safety
+  - learning
+  - innovation
 sources:
   - "Edmondson, The Fearless Organization, 2018, Ch1"
 source_lines: [1075, 1125]

@@ -6,12 +6,11 @@ aliases:
   - Participative Management
 description: Practices that give employees input and influence over decisions affecting their work, including suggestion programs, quality circles, and involvement teams.
 domains:
-  - ob
+  - organizational-behavior
   - communication
 tags:
-  - 员工参与
-  - 参与式管理
-  - 组织行为
+  - employee-engagement
+  - organizational-behavior
 sources:
   - "Dessler, G. (2020). Human Resource Management (16e). Pearson, Chapter 14"
 source_lines: [34028, 34058]

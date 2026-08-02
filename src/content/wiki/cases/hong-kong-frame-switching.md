@@ -6,9 +6,7 @@ description: "Hong 等人通过文化启动实验证明香港华人在西方和�
 domains:
   - culture-change
 tags:
-  - 双文化
-  - 认知
-  - 启动
+  - cognition
 sources:
   - "Heine (2020): Ch7"
   - "Hong, Morris, Chiu & Benet-Martínez (2000)"

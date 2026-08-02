@@ -9,7 +9,6 @@ aliases:
   - 10年规则
 description: 专家与新手的差异源于组织更好的知识结构和大量刻意练习
 domains: ["training-development", "talent-lifecycle"]
-tags: ["专长", "刻意练习", "知识组织", "学习"]
 sources:
   - "Sternberg & Sternberg (2016): Ch11"
 source_lines: [21200, 22400]

@@ -11,11 +11,7 @@ domains:
   - research-methodology
   - motivation
 tags:
-  - Herzberg
-  - 内容分析
-  - 定性研究
-  - 编码
-  - 研究设计
+  - research-design
 sources:
   - "Herzberg, F., Mausner, B., & Snyderman, B.B. (1959). The Motivation to Work. Wiley, Ch4, Appendix II."
   - "Berelson, B. (1952). Content Analysis in Communication Research. Free Press."

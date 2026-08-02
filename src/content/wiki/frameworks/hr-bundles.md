@@ -9,14 +9,8 @@ aliases:
   - "Configurational HR"
 description: "The strategic integration of multiple HR practices so they complement and reinforce each other, creating synergistic effects that exceed the sum of individual practices"
 domains:
-  - "strategy"
-  - "HR"
-tags:
-  - "bundling"
-  - "horizontal-fit"
-  - "HR-system"
-  - "synergy"
-  - "configurational"
+  - strategy
+  - hr
 sources:
   - "Armstrong (2021): Chapter 6"
   - "MacDuffie (1995)"
@@ -35,7 +29,18 @@ related_concepts:
 related_frameworks:
   - "[[wiki/frameworks/amo-framework.md]]"
 related_cases: []
+source_lines: 
+- [1907, 2296]
 ---
+
+## 书中定义(原文)
+
+> "HR bundles are combinations of mutually reinforcing HR practices, such as selective hiring, extensive training, and performance-based pay, working together synergistically to produce greater performance outcomes."
+>
+> — Armstrong, M. (2021). Armstrong's Handbook of Strategic HRM, 8e, Ch6
+
+Armstrong (2021)框架定位
+
 # HR Bundles (HR Practice Bundling)
 
 ## 框架定位

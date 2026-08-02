@@ -10,9 +10,8 @@ domains:
   - performance
   - culture-change
 tags:
-  - 行为主义
-  - 强化
-  - 操作条件反射
+  - behaviorism
+  - operant-conditioning
 sources:
   - "Skinner, Science and Human Behavior (1953): Ch6"
 source_lines: [645, 732]

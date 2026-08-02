@@ -7,7 +7,7 @@ aliases:
   - 启发式
 description: 人们在判断与决策中使用的心理捷径及其系统性错误
 domains: ["hr-analytics", "leadership-teams", "strategy"]
-tags: ["决策", "启发式", "认知偏差", "判断"]
+tags: ["decision-making"]
 sources:
   - "Sternberg & Sternberg (2016): Ch12"
 source_lines: [23000, 23350]

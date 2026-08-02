@@ -11,11 +11,9 @@ description: 规范雇主与雇员个人雇佣关系的法律体系——与劳�
 domains:
   - legal
 tags:
-  - 雇佣法
-  - 就业法
-  - 法律
-  - 合规
-  - 劳动法
+  - employment-law
+  - compliance
+  - labor-law
 sources:
   - "Budd, Labor Relations: Striking a Balance 5e, Ch4"
   - "Dessler, Human Resource Management 16e, Ch2"

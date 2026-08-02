@@ -12,11 +12,8 @@ domains:
   - hr-development
   - learning
 tags:
-  - 培训
-  - 学习
-  - 迁移
-  - 培训效果
-  - 培训设计
+  - training-development
+  - learning
 sources:
   - "Armstrong, M. & Taylor, S. (2014). Armstrong's Handbook of Human Resource Management Practice (13e). Kogan Page, Chapter 23"
 source_lines: [53, 82]

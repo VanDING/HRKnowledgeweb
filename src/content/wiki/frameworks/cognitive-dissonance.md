@@ -5,10 +5,6 @@ description: Festinger 提出的社会心理学理论,个体持有矛盾认知�
 domains:
   - leadership-teams
   - culture-change
-tags:
-  - 认知失调
-  - 一致性
-  - 态度改变
 has_failure_modes: true
 sources:
   - "Festinger (1957). A Theory of Cognitive Dissonance."

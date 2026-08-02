@@ -9,10 +9,7 @@ description: Porter 定义的阻碍新进入者进入行业的六大结构性壁
 domains:
   - strategy
 tags:
-  - 战略
-  - Porter
-  - 进入壁垒
-  - 行业分析
+  - strategy
 sources:
   - Porter, Competitive Strategy (1980), Ch1
 source_lines:

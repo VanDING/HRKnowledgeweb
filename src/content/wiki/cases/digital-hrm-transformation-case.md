@@ -9,9 +9,6 @@ domains:
 tags:
   - case-study
   - digital-transformation
-  - AI-in-HR
-  - Unilever
-  - 数字化
 status: draft
 created: 2026-07-09
 updated: 2026-07-09

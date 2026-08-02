@@ -11,15 +11,11 @@ description: Kahneman & Tversky 提出的预测方法——通过参考类似项
 domains:
   - psychology
   - decision-making
-  - OB
+  - organizational-behavior
   - strategy
 tags:
-  - 预测
-  - 决策
-  - Kahneman
-  - 参考类
-  - 规划谬误
-  - debiasing
+  - prediction
+  - decision-making
 sources:
   - "Kahneman & Tversky, Judgment Under Uncertainty, 1982"
   - "Fischhoff, Judgment and Decision Making, 2012"

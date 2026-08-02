@@ -7,15 +7,11 @@ aliases:
   - "Feminine Psychology"
 description: "霍妮从社会文化视角出发,认为神经症源于基本焦虑——在冷漠, 不一致的养育环境中形成的孤立和无助感。"
 domains:
-  - "psychology"
-  - "OB"
-  - "leadership"
+  - psychology
+  - organizational-behavior
+  - leadership
 tags:
-  - "Horney"
-  - "neurosis"
-  - "anxiety"
   - "coping"
-  - "feminine-psychology"
 sources:
   - "Burger (2008): Chapter 5"
 source_lines: [156, 185]

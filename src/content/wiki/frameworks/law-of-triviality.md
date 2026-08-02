@@ -4,7 +4,7 @@ title: 琐碎定律（Law of Triviality / Bike-Shedding）
 description: Parkinson（1957）提出的组织决策偏差——人们对琐碎、易理解的问题投入不成比例的时间，而忽视复杂、重要的问题
 domains:
   - decision-making
-  - organization-dev
+  - organization-development
 sources:
   - "Wikipedia, Law of triviality"
 related_frameworks:

@@ -8,10 +8,6 @@ description: 将HRM活动按战略价值分为事务型, 传统型和变革型�
 domains:
   - hrm
   - strategy
-tags:
-  - HRM活动
-  - 战略价值
-  - Noe
 sources:
   - 'Noe et al. (2016): Chapter 1'
 source_lines:

@@ -6,9 +6,9 @@ domains:
   - training-development
   - talent
 tags:
-  - 培训
-  - 流程
-  - 发展
+  - training-development
+  - process-management
+  - development
 sources:
   - "Noe et al., Strategic HRM 2ce, Ch7"
   - "Dessler, HRM 16e, Ch8"

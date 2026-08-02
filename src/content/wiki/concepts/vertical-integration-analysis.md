@@ -10,10 +10,7 @@ description: Porter 关于前后向整合的战略收益与成本分析框架—
 domains:
   - strategy
 tags:
-  - 战略
-  - Porter
-  - 纵向整合
-  - 垂直整合
+  - strategy
 sources:
   - "Porter, Competitive Strategy (1980), Ch14"
 source_lines: [4059, 4326]

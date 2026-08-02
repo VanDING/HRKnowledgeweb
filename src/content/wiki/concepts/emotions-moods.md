@@ -2,40 +2,36 @@
 type: concept
 title: Emotions and Moods in the Workplace
 aliases:
-- affect
-- emotional states
-- 情绪与心境
+  - affect
+  - emotional states
+  - 情绪与心境
 description: Affect is a broad term covering emotions (intense, short-lived, event-specific feelings) and moods (longer, less
   intense, often causeless feelings) that profoundly influence workplace behavior, decision making, and performance.
 domains:
-- OB
-- psychology
-- HR
+  - organizational-behavior
+  - psychology
+  - hr
 tags:
-- emotions
-- moods
-- affect
-- well-being
-- emotional-intelligence
+  - wellbeing
 sources:
-- 'Robbins & Judge (2019): Chapter 6'
-- Spector, I-O Psychology 7e, Ch9
+  - 'Robbins & Judge (2019): Chapter 6'
+  - Spector, I-O Psychology 7e, Ch9
 status: draft
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:
-- "[[wiki/concepts/attitudes-and-dissonance.md]]"
-- "[[wiki/concepts/emotional-intelligence.md]]"
-- "[[wiki/frameworks/emotional-labor.md]]"
-- "[[wiki/concepts/leadership-theories.md]]"
-- "[[wiki/concepts/organizational-behavior.md]]"
-- "[[wiki/concepts/attitudes.md]]"
+  - "[[wiki/concepts/attitudes-and-dissonance.md]]"
+  - "[[wiki/concepts/emotional-intelligence.md]]"
+  - "[[wiki/frameworks/emotional-labor.md]]"
+  - "[[wiki/concepts/leadership-theories.md]]"
+  - "[[wiki/concepts/organizational-behavior.md]]"
+  - "[[wiki/concepts/attitudes.md]]"
 related_frameworks:
-- "[[wiki/frameworks/affective-events-theory.md]]"
-- "[[wiki/frameworks/broaden-and-build-theory.md]]"
+  - "[[wiki/frameworks/affective-events-theory.md]]"
+  - "[[wiki/frameworks/broaden-and-build-theory.md]]"
 related_cases:
-- 14045
-- 11747
+  - 14045
+  - 11747
 ---
 # Emotions and Moods in the Workplace
 ## 共识定义

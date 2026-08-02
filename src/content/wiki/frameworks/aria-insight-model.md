@@ -8,16 +8,10 @@ aliases:
   - "Awareness Reflection Insight Action"
 description: "描述大脑产生洞察前, 中, 后四个阶段——意识, 反思, 洞察, 行动。"
 domains:
-  - "neuroscience"
-  - "creativity"
-  - "problem-solving"
-  - "leadership"
-tags:
-  - "insight"
-  - "creativity"
-  - "problem solving"
-  - "David Rock"
-  - "gamma waves"
+  - neuroscience
+  - creativity
+  - problem-solving
+  - leadership
 sources:
   - "Rock, Your Brain at Work, 2009, Scene 6"
 source_lines: [777, 908]

@@ -4,7 +4,6 @@ title: "权变领导力理论(Fiedler)"
 aliases: ["Fiedler Contingency Model", "Fiedler Contingency Theory", "LPC Contingency Model", "权变领导模型"]
 description: "Northouse 对 Fiedler 权变领导力理论的系统阐述——领导有效性取决于领导风格(任务驱动 vs. 关系驱动,通过 LPC 量表测量)与情境控制程度(领导-成员关系, 任务结构, 职位权力)的匹配"
 domains: ["leadership"]
-tags: ["权变", "Fiedler", "LPC", "情境控制", "领导风格匹配", "Northouse"]
 sources:
   - "Northouse (2019): Chapter 6"
 source_lines: [4585, 5374]

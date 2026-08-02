@@ -8,12 +8,9 @@ aliases:
   - "最小最大原理"
 description: 心理组织总会向当前条件允许的最'好'形式发展
 domains:
-  - "culture-change"
+  - culture-change
 tags:
-  - "Koffka"
   - "Gestalt"
-  - "Prägnanz"
-  - "知觉组织"
 sources:
   - "Koffka (1935): Ch4"
 source_lines: [882, 910]

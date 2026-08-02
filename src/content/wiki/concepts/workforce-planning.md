@@ -26,10 +26,11 @@ related_metrics:
 
 has_evidence: true
 related_evidence:
-  - "[[wiki/evidence/mckinsey-2026-hr-monitor.md]]"---
+  - "[[wiki/evidence/mckinsey-2026-hr-monitor.md]]"
+  - "[[wiki/evidence/deloitte-2026-hc-trends.md]]"
+---
 # 劳动力规划 (Workforce Planning)
 
-  - "[[wiki/evidence/deloitte-2026-hc-trends.md]]"
 Strategic process of aligning workforce needs with organizational goals through supply and demand analysis.
 
 ## 书中定义(原文)

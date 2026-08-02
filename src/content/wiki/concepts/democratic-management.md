@@ -9,8 +9,7 @@ description: 规范企业实行民主管理, 建立职工代表大会制度的�
 domains:
   - legal
 tags:
-  - 基础法律
-  - 员工关系
+  - employee-relations
 sources:
   - "中纪委/中组部/全国总工会等:企业民主管理规定(2012)"
 source_lines: [15, 83]

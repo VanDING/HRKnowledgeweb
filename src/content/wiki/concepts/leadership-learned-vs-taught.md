@@ -10,11 +10,9 @@ domains:
   - talent
   - strategy
 tags:
-  - 领导力
-  - Bennis
-  - 学习
-  - 发展
-  - 教育
+  - leadership
+  - learning
+  - development
 sources:
   - 'Bennis (2009): Chapter 2'
   - 'Bennis (2009): Chapter 4'

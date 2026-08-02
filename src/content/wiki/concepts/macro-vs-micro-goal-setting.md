@@ -10,11 +10,7 @@ domains:
   - motivation
   - strategy
 tags:
-  - 宏观目标
-  - 微观目标
-  - 研究方法
-  - 组织战略
-  - Locke & Latham
+  - research-methods
 sources:
   - 'Locke, E. A. & Latham, G. P. (1990): Chapter 14'
 source_lines:

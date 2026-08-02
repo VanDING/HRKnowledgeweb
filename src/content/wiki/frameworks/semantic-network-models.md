@@ -4,7 +4,6 @@ title: 语义网络模型 (Semantic Network Models)
 aliases: ["semantic network", "语义网络", "spreading activation theory", "Collins-Quillian", "Collins-Loftus"]
 description: "知识组织为节点-链接网络的模型,激活沿连接扩散,解释语义启动和类别验证效应"
 domains: ["training-development", "hr-analytics"]
-tags: ["知识组织", "语义网络", "记忆", "启动效应"]
 sources:
   - "Sternberg & Sternberg (2016): Ch8"
 source_lines: [17030, 17120]

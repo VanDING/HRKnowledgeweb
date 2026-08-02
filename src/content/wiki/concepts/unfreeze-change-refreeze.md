@@ -10,15 +10,11 @@ aliases:
 description: Kurt Lewin 提出的经典三阶段变革模型——将成功的变革分解为解冻现状, 推进变革和再冻结新状态三个步骤,是所有现代变革管理方法的基础原型
 domains:
   - change-management
-  - organizational-development
+  - organization-development
   - leadership
 tags:
-  - Lewin
-  - 变革模型
-  - 解冻
-  - 再冻结
-  - 变革管理
-  - 组织变革
+  - change-management
+  - organizational-change
 sources:
   - Robbins, S.P. & Judge, T.A. (2019). Organizational Behavior (18e). Pearson, Chapter 17
 source_lines:

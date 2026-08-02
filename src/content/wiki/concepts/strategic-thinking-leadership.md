@@ -8,10 +8,9 @@ description: 设定长期方向, 质疑现状, 预见变革的领导力核心能
 domains:
   - strategy
 tags:
-  - 战略
-  - 领导力
-  - 长期思维
-  - 创新
+  - strategy
+  - leadership
+  - innovation
 sources:
   - 'Teboul & Damier (2023): Ch7'
 source_lines:

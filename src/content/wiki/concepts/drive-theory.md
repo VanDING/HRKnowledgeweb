@@ -12,8 +12,8 @@ domains:
   - psychoanalysis
   - motivation
 tags:
-  - 动机理论
-  - 精神分析
+  - motivation-theory
+  - psychoanalysis
 sources:
   - Rheinberg & Vollmeyer, Motivation 9e, Ch2
 source_lines:

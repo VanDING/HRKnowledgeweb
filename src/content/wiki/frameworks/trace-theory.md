@@ -8,13 +8,10 @@ aliases:
   - "格式塔痕迹理论"
 description: "记忆是动态痕迹系统的组织,痕迹遵循格式塔定律发生自主变化"
 domains:
-  - "hr-analytics"
+  - hr-analytics
 tags:
-  - "Koffka"
-  - "Gestalt"
-  - "记忆"
-  - "痕迹"
-  - "理论"
+  - Gestalt
+  - memory
 sources:
   - "Koffka (1935): Ch10, Ch11"
 source_lines: [3536, 4474]

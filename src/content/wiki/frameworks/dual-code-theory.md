@@ -4,7 +4,6 @@ title: 双编码理论 (Dual-Code Theory)
 aliases: ["Paivio dual-code theory", "dual coding", "双编码理论", "Paivio's dual-code"]
 description: "心理表征存在两种形式——言语码(logogens)和意象码(imagens),独立但相互连接的系统"
 domains: ["training-development"]
-tags: ["心理表征", "编码", "意象", "语言"]
 sources:
   - "Sternberg & Sternberg (2016): Ch7"
 source_lines: [13480, 13560]

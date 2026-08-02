@@ -9,10 +9,8 @@ domains:
   - legal-ethics
   - technology-management
 tags:
-  - AI 治理
-  - 人机协作
-  - 风险管理
-  - 伦理
+  - risk-management
+  - ethics
 sources:
   - "原创写作, AI人力资源转型模块 模块7：人机协作机制"
 status: draft

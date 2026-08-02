@@ -16,9 +16,6 @@ court: "最高人民法院"
 judgment_year: 2023
 keywords: "民事 劳动争议 确认劳动关系 新业态用工 代驾司机 必要 运营管理 不存在劳动关系"
 source_pdf: "[[raw/canonical/law/cases/指导性案例240号：秦某丹诉北京某汽车技术开发服务有限公司劳动争议案.pdf]]"
-tags:
-  - 法律案例
-  - 指导性案例
 status: draft
 created: 2026-07-09
 updated: 2026-07-09

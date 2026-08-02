@@ -8,7 +8,6 @@ aliases:
   - executive control advantage
 description: "双语使用对认知功能的影响,包括执行控制增强和神经可塑性效应"
 domains: ["training-development", "leadership-teams"]
-tags: ["双语", "语言", "执行控制", "认知"]
 sources:
   - "Sternberg & Sternberg (2016): Ch10"
 source_lines: [19750, 20000]

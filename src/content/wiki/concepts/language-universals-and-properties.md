@@ -7,7 +7,7 @@ aliases:
   - 结构层次
 description: "所有人类语言共享的六大属性——交际性, 符号性, 结构性, 层次性, 生成性和动态性"
 domains: ["training-development", "leadership-teams"]
-tags: ["语言", "语言学", "沟通", "结构"]
+tags: ["language"]
 sources:
   - "Sternberg & Sternberg (2016): Ch9"
 source_lines: [17573, 17861]

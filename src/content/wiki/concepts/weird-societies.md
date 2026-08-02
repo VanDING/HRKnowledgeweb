@@ -9,9 +9,7 @@ domains:
   - hr-analytics
   - culture-change
 tags:
-  - 研究方法
-  - 样本偏差
-  - 普适性
+  - research-methods
 sources:
   - 'Heine (2020): Ch1'
 source_lines:

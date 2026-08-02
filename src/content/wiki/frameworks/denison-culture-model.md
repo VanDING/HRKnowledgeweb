@@ -2,28 +2,22 @@
 type: framework
 title: Denison 文化模型(Denison Culture Model)
 aliases:
-- Denison Culture Model
-- Denison 组织文化模型
-- Daniel Denison
-- Denison 文化特质
-- 文化一致性模型
+  - Denison Culture Model
+  - Denison 组织文化模型
+  - Daniel Denison
+  - Denison 文化特质
+  - 文化一致性模型
 description: Daniel Denison 提出的组织文化评估框架——基于四个文化特质(参与性, 一致性, 适应性, 使命),每个特质包含三个子维度,连接文化特征与组织有效性指标
 domains:
-- organizational-culture
-- organizational-effectiveness
-- organizational-development
-tags:
-- Denison
-- organizational culture
-- culture assessment
-- organizational effectiveness
-- culture traits
+  - organizational-culture
+  - organizational-effectiveness
+  - organization-development
 sources:
 - Robbins, S.P. & Judge, T.A. (2019). Organizational Behavior (18e). Pearson, Chapter
   15
 source_lines:
-- 33582
-- 33611
+  - 33582
+  - 33611
 has_failure_modes: true
 status: draft
 created: 2026-07-06
@@ -33,12 +27,12 @@ prerequisites:
 leads_to:
 - organizational-diagnosis
 related_concepts:
-- "[[wiki/concepts/organizational-climate.md]]"
-- "[[wiki/concepts/organizational-culture-types.md]]"
-- "[[wiki/frameworks/organizational-diagnosis.md]]"
-- "[[wiki/concepts/organizational-identity.md]]"
-- "[[wiki/concepts/organizational-culture.md]]"
-- "[[wiki/concepts/cultural-web.md]]"
+  - "[[wiki/concepts/organizational-climate.md]]"
+  - "[[wiki/concepts/organizational-culture-types.md]]"
+  - "[[wiki/frameworks/organizational-diagnosis.md]]"
+  - "[[wiki/concepts/organizational-identity.md]]"
+  - "[[wiki/concepts/organizational-culture.md]]"
+  - "[[wiki/concepts/cultural-web.md]]"
 related_frameworks:
 - "[[wiki/frameworks/schein-culture-model.md]]"
 ---

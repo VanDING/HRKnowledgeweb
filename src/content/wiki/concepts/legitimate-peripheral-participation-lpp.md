@@ -10,11 +10,6 @@ description: Lave 与 Wenger 提出的学习理论核心概念，描述新手通
 domains:
   - training-development
   - organization-development
-tags:
-  - 实践社区
-  - 情境学习
-  - 学徒制
-  - 社会化
 sources:
   - "learning-theories.com, Communities of Practice"
 related_concepts:

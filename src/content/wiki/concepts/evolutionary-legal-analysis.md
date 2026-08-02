@@ -10,10 +10,7 @@ description: 法律体系的设计需要基于准确的人类本性模型,进化
 domains:
   - culture
 tags:
-  - 法律
-  - 进化
-  - 刑事
-  - Jones
+  - evolution
 sources:
   - "Jones (2016): Ch52"
 source_lines: [51255, 52000]

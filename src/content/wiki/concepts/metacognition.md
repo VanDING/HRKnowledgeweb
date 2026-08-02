@@ -13,10 +13,7 @@ domains:
   - training-development
   - psychology-foundation
 tags:
-  - 学习策略
-  - 自我调节
-  - 认知监控
-  - 终身学习
+  - self-regulation
 sources:
   - "learning-theories.com, Metacognition Theory"
 related_concepts:

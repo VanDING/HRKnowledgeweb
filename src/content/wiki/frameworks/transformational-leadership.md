@@ -2,43 +2,40 @@
 type: framework
 title: 变革型领导(Transformational Leadership)
 aliases:
-- Transformational Leadership
-- Bass Transformational Leadership
-- 变革型领导理论
-- 转换型领导
+  - Transformational Leadership
+  - Bass Transformational Leadership
+  - 变革型领导理论
+  - 转换型领导
 description: 领导者通过理想化影响, 鼓舞动机, 智力激发和个性化关怀四个维度激发下属超越自身利益追求更高目标的领导方式
 domains:
-- psychology
-- leadership
-- organizational-behavior
+  - psychology
+  - leadership
+  - organizational-behavior
 tags:
-- leadership
-- transformational
-- Bass
-- change management
+  - leadership
 sources:
 - Spector, I-O Psychology 7e, Ch13
 source_lines:
-- 14820
-- 14870
+  - 14820
+  - 14870
 status: draft
 created: 2026-07-05
 updated: 2026-07-05
 prerequisites:
-- leadership-theories
-- power-and-politics
+  - leadership-theories
+  - power-and-politics
 leads_to:
-- leader-member-exchange
-- abusive-supervision
+  - leader-member-exchange
+  - abusive-supervision
 related_concepts:
-- "[[wiki/frameworks/leader-member-exchange.md]]"
-- "[[wiki/concepts/leadership-theories.md]]"
-- "[[wiki/concepts/power-and-politics.md]]"
-- "[[wiki/concepts/transformational-leadership-northouse.md]]"
+  - "[[wiki/frameworks/leader-member-exchange.md]]"
+  - "[[wiki/concepts/leadership-theories.md]]"
+  - "[[wiki/concepts/power-and-politics.md]]"
+  - "[[wiki/concepts/transformational-leadership-northouse.md]]"
 related_frameworks:
-- "[[wiki/frameworks/situational-leadership.md]]"
-- "[[wiki/frameworks/leader-member-exchange.md]]"
-- "[[wiki/frameworks/full-range-leadership.md]]"
+  - "[[wiki/frameworks/situational-leadership.md]]"
+  - "[[wiki/frameworks/leader-member-exchange.md]]"
+  - "[[wiki/frameworks/full-range-leadership.md]]"
 related_cases: []
 ---
 # 变革型领导（Transformational Leadership）

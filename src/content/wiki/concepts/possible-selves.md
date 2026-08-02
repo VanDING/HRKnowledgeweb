@@ -8,13 +8,10 @@ aliases:
 description: 可能自我是个体关于未来可能成为什么样的人的认知表征,包括希望成为, 预期成为和害怕成为的自我,是行为的激励和解释框架。
 domains:
   - psychology
-  - HR
+  - hr
   - coaching
   - motivation
 tags:
-  - Markus & Nurius
-  - self-concept
-  - future-orientation
   - motivation
 sources:
   - 'Burger (2008): Chapter 15'

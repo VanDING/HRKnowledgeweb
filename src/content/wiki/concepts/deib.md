@@ -14,11 +14,8 @@ domains:
   - organizational-culture
   - leadership
 tags:
-  - 多元共融
-  - 归属感
-  - 反歧视
-  - 包容性文化
-  - 员工体验
+  - anti-discrimination
+  - employee-experience
 sources:
   - "Wikipedia, Diversity, equity, and inclusion"
   - "Robbins & Judge, Organizational Behavior 18e, Ch2"

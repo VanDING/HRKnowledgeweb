@@ -13,11 +13,10 @@ domains:
   - legal
   - employee-relations
 tags:
-  - 争议解决
-  - 员工关系
-  - 调解
-  - 仲裁
-  - 谈判
+  - dispute-resolution
+  - employee-relations
+  - arbitration
+  - negotiation
 sources:
   - "Budd, Labor Relations: Striking a Balance 5e, Ch8"
   - "人力资源和社会保障部:企业劳动争议协商调解规定(2011)"

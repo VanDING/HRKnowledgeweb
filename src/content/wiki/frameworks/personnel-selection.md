@@ -19,7 +19,8 @@ related_concepts:
   - "wiki/concepts/assessment-centers.md"
   - "wiki/concepts/work-sampling.md"
 related_frameworks:
-  - "wiki/frameworks/competency-model.md"---
+  - "wiki/frameworks/competency-model.md"
+---
 
 # Personnel Selection Framework（人员选拔框架）
 

@@ -11,10 +11,8 @@ description: 道德不是行为指南,而是协调冲突中"站队"的适应机�
 domains:
   - culture
 tags:
-  - 道德
-  - 判断
-  - 冲突
-  - Kurzban
+  - ethics
+  - conflict
 sources:
   - "Kurzban & DeScioli (2016): Ch31"
 source_lines: [13633, 14200]

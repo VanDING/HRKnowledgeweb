@@ -6,7 +6,6 @@ aliases:
   - "遗传 vs 环境"
 description: Nature vs. nurture 是关于人类发展受遗传(先天)还是环境(后天)影响更大的经典争论。现代观点认为二者通过持续的双向交换共同塑造发展。
 domains: ["psychology", "developmental-psychology", "HR"]
-tags: ["nature-nurture", "heredity", "environment", "epigenesis"]
 sources:
   - "Berk, Development Through the Lifespan 6e, Ch2"
 source_lines: [6424, 6448]

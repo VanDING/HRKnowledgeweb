@@ -12,10 +12,9 @@ domains:
   - legal-ethics-compliance
   - employee-relations
 tags:
-  - 劳动法
-  - 集体谈判
-  - 合同管理
-  - 劳动关系
+  - labor-law
+  - collective-bargaining
+  - labor-relations
 sources:
   - "Budd, Labor Relations, Ch1"
   - "Dessler, HRM 16e, Ch15"

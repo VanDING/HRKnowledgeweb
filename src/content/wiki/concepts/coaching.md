@@ -8,7 +8,8 @@ domains:
   - training
 tags:
   - hr
-sources: ["Wikipedia, Coaching"]
+sources:
+  - "Wikipedia, Coaching"
   - International Coaching Federation (ICF); Whitmore, J. (2017). Coaching for Performance
   - "Wikipedia, Coaching"
 status: draft
@@ -19,7 +20,8 @@ related_concepts:
   - wiki/concepts/mentoring.md
   - wiki/concepts/performance-coaching.md
 related_frameworks:
-  - wiki/frameworks/grow-model.md---
+  - wiki/frameworks/grow-model.md
+---
 
 
 # 教练式辅导 (Coaching)

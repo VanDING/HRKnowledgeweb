@@ -10,10 +10,6 @@ domains:
   - organization-development
   - change-management
   - technology-management
-tags:
-  - joint optimization
-  - work design
-  - Trist and Bamforth
 sources:
   - "Spector, I-O Psychology 7e, Ch14"
 related_concepts:

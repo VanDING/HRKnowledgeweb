@@ -10,12 +10,6 @@ domains:
   - strategy
   - organizational-design
   - corporate-governance
-tags:
-  - organizational-structure
-  - M-form
-  - corporate-governance
-  - diversification
-  - Barney
 sources:
   - "Barney, J.B. & Hesterly, W.S. (2012). Strategic Management and Competitive Advantage (4e). Pearson. Ch8."
 source_lines: [12400, 13888]

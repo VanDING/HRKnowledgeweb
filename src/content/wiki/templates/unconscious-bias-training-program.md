@@ -6,11 +6,10 @@ domains:
   - deib
   - training-development
 tags:
-  - 偏见
-  - 培训
+  - bias
+  - training-development
   - DEIB
-  - 课程设计
-  - 包容性
+  - inclusion
 sources:
   - "Dessler, HRM 16e, Ch2"
   - "Robbins & Judge, Organizational Behavior 18e, Ch2"

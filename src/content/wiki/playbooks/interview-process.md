@@ -4,7 +4,7 @@ title: "Structured Interview Process"
 aliases: ["behavioral interviewing", "structured selection interview"]
 description: "A step-by-step process for conducting structured employment interviews that maximize predictive validity, minimize bias, and provide a fair and consistent candidate experience."
 domains: ["HR"]
-tags: ["selection", "interviewing", "hiring", "assessment"]
+tags: ["selection"]
 sources:
   - "Robbins & Judge (2019): Chapter 16"
 source_lines: [34451, 34750]

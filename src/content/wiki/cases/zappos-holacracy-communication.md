@@ -12,8 +12,6 @@ related_concepts:
   - "[[wiki/concepts/organizational-design.md]]"
 tags:
   - case-study
-  - holacracy
-  - organizational-structure
 status: draft
 created: 2026-07-09
 updated: 2026-07-09

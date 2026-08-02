@@ -11,10 +11,6 @@ domains:
   - psychology
   - personality
   - motivation
-tags:
-  - Zuckerman
-  - 个性差异
-  - 风险行为
 sources:
   - Rheinberg & Vollmeyer, Motivation 9e, Ch6
   - 'Burger (2008): Chapter 8'

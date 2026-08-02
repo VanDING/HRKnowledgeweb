@@ -10,9 +10,7 @@ domains:
   - culture-change
 tags:
   - field-theory
-  - Lewin
   - motivation
-  - goal-setting
 sources:
   - Lewin, K. (1951). Field Theory in Social Science. Harper & Brothers, Ch4.
   - Lewin, K. (1935). A Dynamic Theory of Personality.

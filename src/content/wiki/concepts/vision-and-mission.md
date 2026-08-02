@@ -12,10 +12,9 @@ domains:
   - strategy
   - culture
 tags:
-  - 愿景
-  - 使命
-  - 领导力
-  - 战略
+  - vision
+  - leadership
+  - strategy
 sources:
   - "Bennis (2009): Chapter 1"
 related_concepts:

@@ -9,13 +9,12 @@ aliases:
   - Planning Fallacy (related)
 description: 个体系统性地高估积极结果概率、低估消极结果概率的认知偏差
 domains:
-  - OB
+  - organizational-behavior
   - psychology
   - decision-making
 tags:
-  - 认知偏差
-  - 决策
-  - 乐观
+  - cognitive-bias
+  - decision-making
   - heuristics
 sources:
   - "Robbins & Judge, Organizational Behavior 18e, Ch6"

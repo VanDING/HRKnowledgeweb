@@ -7,14 +7,8 @@ aliases:
   - PE Fit
 description: 个体特征与环境特征之间的兼容性——涵盖人-组织匹配、人-工作匹配、人-群体匹配等多个子域，是 I/O 心理学中解释工作满意度、绩效与留任的核心框架
 domains:
-  - organization-dev
+  - organization-development
   - wellbeing
-tags:
-  - person-environment-fit
-  - recruitment
-  - job-satisfaction
-  - organizational-culture
-  - employee-retention
 sources:
   - "Wikipedia, Person–environment fit"
 related_concepts:

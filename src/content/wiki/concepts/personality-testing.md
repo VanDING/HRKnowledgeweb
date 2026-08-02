@@ -15,13 +15,7 @@ domains:
   - hr
   - talent-management
 tags:
-  - 人格测试
-  - Big Five
-  - MBTI
-  - 自我报告
-  - 观察者评价
-  - 人格特质
-  - 招聘
+  - recruitment
 sources:
   - Robbins, S.P. & Judge, T.A. (2019). Organizational Behavior (18e). Pearson, Chapter 4
 source_lines:
@@ -30,6 +24,10 @@ source_lines:
 status: draft
 created: 2026-07-06
 updated: 2026-07-06
+has_evidence: true
+related_evidence:
+  - "[[wiki/evidence/salgado-2015-forced-choice-personality.md]]"
+  - "[[wiki/evidence/lee-2019-honesty-humility-performance.md]]"
 related_concepts:
   - "[[wiki/concepts/decision-making-competence.md]]"
   - "[[wiki/concepts/leadership-and-culture.md]]"

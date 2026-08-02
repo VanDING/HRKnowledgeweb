@@ -15,7 +15,6 @@ domains:
 tags:
   - assessment
   - testing
-  - cognitive-ability
   - selection
 sources:
   - Spector, I-O Psychology 7e, Ch5

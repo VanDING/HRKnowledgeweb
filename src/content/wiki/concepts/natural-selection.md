@@ -11,10 +11,8 @@ domains:
   - strategy
   - talent
 tags:
-  - 进化
-  - 生物学
-  - 适应
-  - 达尔文
+  - evolution
+  - adaptation
 sources:
   - Buss, Evolutionary Psychology 6e, Ch1
   - Buss (Ed.), The Handbook of EP, 2e
@@ -27,6 +25,11 @@ related_concepts:
   - "[[wiki/concepts/sexual-selection.md]]"
 related_frameworks:
 
+  - "[[wiki/frameworks/intrasexual-intersexual-selection.md]]"
+  - "[[wiki/frameworks/three-ingredients-natural-selection.md]]"
+  - "[[wiki/frameworks/intrasexual-intersexual-selection.md]]"
+  - 483
+  - 520
 related_playbooks:
   - "[[wiki/playbooks/conduct-effective-interview.md]]"
   - "[[wiki/playbooks/selection-process.md]]"

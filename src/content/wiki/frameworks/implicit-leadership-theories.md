@@ -12,13 +12,6 @@ description: "Northouse 对 Lord & Maher 内隐领导理论的阐述——个体
 domains:
   - leadership
   - cross-cultural
-tags:
-  - 内隐理论
-  - 领导认知
-  - 文化集群
-  - GLOBE
-  - 原型
-  - Northouse
 sources:
   - "Northouse, P.G. (2019). Leadership: Theory and Practice (8e). Sage, Ch16"
 source_lines: [16036, 16063]

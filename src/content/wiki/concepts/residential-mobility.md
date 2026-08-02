@@ -8,8 +8,7 @@ description: 个体改变居住地的频率,关系流动性的物理基础
 domains:
   - culture-change
 tags:
-  - 社会结构
-  - 跨文化
+  - cross-cultural
 sources:
   - 'Heine (2020): Ch11'
 source_lines:

@@ -10,11 +10,7 @@ description: 进化人类学通过古人类学, 小型社会田野研究和跨�
 domains:
   - culture
 tags:
-  - 人类学
-  - 方法论
-  - EEA
-  - 田野
-  - Fessler
+  - methodology
 sources:
   - "Fessler, Clark & Clint (2016): Ch44"
 source_lines: [37562, 38400]

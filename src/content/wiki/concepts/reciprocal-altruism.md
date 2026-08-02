@@ -11,10 +11,9 @@ domains:
   - organization-development
   - strategy
 tags:
-  - 合作
-  - 进化
-  - 利他
-  - Trivers
+  - cooperation
+  - evolution
+  - altruism
 sources:
   - "Barclay (2016): Ch33"
   - "Buss, Evolutionary Psychology 6e, Ch9"

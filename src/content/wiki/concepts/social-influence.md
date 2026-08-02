@@ -2,35 +2,32 @@
 type: concept
 title: 社会影响 (Social Influence)
 aliases:
-- social pressure
-- 社会压力
+  - social pressure
+  - 社会压力
 description: 他人改变个体行为, 态度或信念的各种方式
 domains:
-- OB
-- leadership
-- culture-change
+  - organizational-behavior
+  - leadership
+  - culture-change
 tags:
-- influence
-- conformity
-- compliance
-- obedience
+  - influence
 sources:
 - Baron & Branscombe, Social Psychology 13e, Ch8
 source_lines:
-- 15026
-- 16913
+  - 15026
+  - 16913
 status: draft
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:
-- "[[wiki/concepts/conformity.md]]"
-- "[[wiki/concepts/social-comparison.md]]"
-- "[[wiki/concepts/social-anxiety.md]]"
+  - "[[wiki/concepts/conformity.md]]"
+  - "[[wiki/concepts/social-comparison.md]]"
+  - "[[wiki/concepts/social-anxiety.md]]"
 related_frameworks:
 - "[[wiki/frameworks/social-identity-theory.md]]"
 related_cases:
-- "[[wiki/cases/milgram-obedience-experiment.md]]"
-- "[[wiki/cases/stanford-prison-experiment.md]]"
+  - "[[wiki/cases/milgram-obedience-experiment.md]]"
+  - "[[wiki/cases/stanford-prison-experiment.md]]"
 ---
 # 社会影响 (Social Influence)
 

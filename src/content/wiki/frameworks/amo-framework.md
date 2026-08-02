@@ -8,16 +8,12 @@ aliases:
   - "Performance Formula"
 description: "Employee performance is a multiplicative function of Ability, Motivation, and Opportunity — all three must be present for effective performance"
 domains:
-  - "performance"
-  - "strategy"
-  - "HR"
+  - performance
+  - strategy
+  - hr
 tags:
-  - "AMO"
-  - "ability"
   - "motivation"
-  - "opportunity"
   - "performance"
-  - "HR-system"
 sources:
   - "Armstrong (2021): Chapter 8"
   - "Boxall and Purcell (2003)"
@@ -41,7 +37,18 @@ related_frameworks:
   - "[[wiki/frameworks/hr-bundles.md]]"
   - "[[wiki/frameworks/rbv-framework.md]]"
 related_cases: []
+source_lines: 
+- [2684, 2941]
 ---
+
+## 书中定义(原文)
+
+> "The AMO framework posits that an individual's performance is a product of their Ability (A), Motivation (M), and the Opportunity to perform (O). Effective HRM practices must therefore enhance employee skills, foster high levels of motivation, and provide supportive working environments."
+>
+> — Armstrong, M. (2021). Armstrong's Handbook of Strategic HRM, 8e, Ch8
+
+Armstrong (2021)框架定位
+
 # AMO Framework (Ability-Motivation-Opportunity)
 
 ## 框架定位

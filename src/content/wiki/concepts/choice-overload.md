@@ -11,10 +11,7 @@ domains:
   - decision-making
   - organization-design
 tags:
-  - 选择过载
-  - 选择瘫痪
-  - 行为经济学
-  - 认知负荷
+  - behavioral-economics
 sources:
   - "Thaler, 2015. Misbehaving: The Making of Behavioral Economics. W.W. Norton."
   - "Iyengar & Lepper, 2000. When Choice is Demotivating. JPSP."

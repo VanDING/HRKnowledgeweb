@@ -12,10 +12,7 @@ domains:
   - hr-operations
   - governance
 tags:
-  - 政策
-  - 制度
-  - 合规
-  - HR运营
+  - compliance
 sources:
   - "Armstrong, M. & Taylor, S. (2014). Armstrong's Handbook of Human Resource Management Practice (13e). Kogan Page, Chapter 23"
 source_lines: [444, 473]

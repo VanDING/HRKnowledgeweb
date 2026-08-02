@@ -7,14 +7,11 @@ aliases:
   - allocare
 description: "人类作为合作繁殖物种,食物分享和子女照护在亲属和非亲属间广泛存在"
 domains:
-  - "psychology"
-  - "evolutionary-biology"
-  - "anthropology"
+  - psychology
+  - evolutionary-biology
+  - anthropology
 tags:
-  - "进化心理学"
-  - "繁殖"
-  - "家庭"
-  - "狩猎采集"
+  - evolutionary-psychology
 sources:
   - "Apicella & Crittenden, The Handbook of EP, 2e, Ch23"
 source_lines: [29410, 30452]

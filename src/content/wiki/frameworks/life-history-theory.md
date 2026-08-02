@@ -11,9 +11,7 @@ domains:
   - evolutionary-biology
   - development
 tags:
-  - 进化心理学
-  - 生命史
-  - 权衡
+  - evolutionary-psychology
 sources:
   - Del Giudice, Gangestad & Kaplan, The Handbook of EP, 2e, Ch2
 source_lines:

@@ -8,14 +8,11 @@ aliases:
 description: 被中断的任务比已完成的任务更容易被回忆,证明自我中的张力系统
 book_source: Koffka (1935), Ch9
 domains:
-  - hranalytics
+  - hr-analytics
 tags:
-  - Koffka
   - Gestalt
-  - Zeigarnik
-  - 记忆
-  - 张力系统
-  - 实验
+  - memory
+  - experiment
 source_lines: [6073, 6103]
 status: draft
 created: 2026-07-06

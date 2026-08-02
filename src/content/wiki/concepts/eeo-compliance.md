@@ -2,40 +2,39 @@
 type: concept
 title: EEO合规
 aliases:
-- Equal Employment Opportunity Compliance
-- 平等就业机会合规
-- EEO Compliance
-- 公平就业合规
+  - Equal Employment Opportunity Compliance
+  - 平等就业机会合规
+  - EEO Compliance
+  - 公平就业合规
 description: 雇主遵守平等就业机会法律的实践——防止基于种族、肤色、宗教、性别、国籍、年龄、残疾等特征的就业歧视
 domains:
-- hr-compliance
-- legal
-- talent
+  - hr-compliance
+  - legal
+  - talent
 tags:
-- EEO
-- 合规
-- 反歧视
-- 就业法
+  - EEO
+  - compliance
+  - anti-discrimination
 sources:
 - Dessler, Human Resource Management 16e, Ch2
 source_lines:
-- 2128
-- 2400
+  - 2128
+  - 2400
 status: draft
 created: 2026-07-07
 updated: 2026-07-07
 related_concepts:
-- "[[wiki/concepts/equal-employment-opportunity.md]]"
-- "[[wiki/concepts/discrimination-law.md]]"
-- "[[wiki/concepts/affirmative-action.md]]"
-- "[[wiki/concepts/employment-law.md]]"
-- "[[wiki/concepts/legal-issues-in-hr.md]]"
-- "[[wiki/concepts/equal-pay.md]]"
+  - "[[wiki/concepts/equal-employment-opportunity.md]]"
+  - "[[wiki/concepts/discrimination-law.md]]"
+  - "[[wiki/concepts/affirmative-action.md]]"
+  - "[[wiki/concepts/employment-law.md]]"
+  - "[[wiki/concepts/legal-issues-in-hr.md]]"
+  - "[[wiki/concepts/equal-pay.md]]"
 related_frameworks:
 - "[[wiki/frameworks/eeo-compliance-framework.md]]"
 related_playbooks:
-- "[[wiki/playbooks/data-privacy-hr.md]]"
-- "[[wiki/playbooks/hr-compliance-review.md]]"
+  - "[[wiki/playbooks/data-privacy-hr.md]]"
+  - "[[wiki/playbooks/hr-compliance-review.md]]"
 related_metrics:
 - "[[wiki/metrics/eeo-complaint-rate.md]]"
 ---

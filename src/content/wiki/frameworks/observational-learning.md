@@ -11,10 +11,7 @@ domains:
   - motivation
   - culture
 tags:
-  - 建模
-  - 示范
-  - 学习
-  - 替代经验
+  - learning
 sources:
   - "Bandura (1986): Chapter 2"
   - "Burger (2008): Chapter 13, 14"

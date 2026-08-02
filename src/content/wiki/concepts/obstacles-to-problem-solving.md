@@ -9,7 +9,7 @@ aliases:
   - negative transfer
 description: "阻碍有效问题解决的认知障碍——心理定势, 功能固着, 确认偏差, 负向迁移"
 domains: ["training-development", "leadership-teams", "strategy"]
-tags: ["问题解决", "定势", "固着", "迁移"]
+tags: ["problem-solving"]
 sources:
   - "Sternberg & Sternberg (2016): Ch11"
 source_lines: [21150, 21200]

@@ -3,7 +3,6 @@ type: framework
 title: "工作评估方法(Job Evaluation Methods)"
 description: "Milkovich 提出的四种工作评估方法——排序法, 分类法, 因素比较法, 计点法——用于系统化确定岗位相对价值,构建内部薪酬等级"
 domains: ["compensation", "hrm-foundation"]
-tags: ["工作评估", "薪酬结构", "内部对齐", "工作分析"]
 sources:
   - "Milkovich, Newman & Gerhart (2014): Chapter 5"
 source_lines: [250, 279]

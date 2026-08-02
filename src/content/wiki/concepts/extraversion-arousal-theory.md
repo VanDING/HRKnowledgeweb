@@ -6,14 +6,8 @@ aliases:
   - "Optimal Level of Arousal"
 description: "Eysenck 认为外向者基线皮层唤醒低于内向者,因此寻求更多刺激以达到最佳水平；内向者避免过度刺激。"
 domains:
-  - "psychology"
-  - "OB"
-tags:
-  - "Eysenck"
-  - "extraversion"
-  - "introversion"
-  - "arousal"
-  - "optimal-stimulation"
+  - psychology
+  - organizational-behavior
 sources:
   - "Burger (2008): Chapter 10"
 source_lines: [239, 268]

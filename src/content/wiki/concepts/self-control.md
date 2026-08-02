@@ -10,9 +10,9 @@ domains:
   - performance
   - organization-development
 tags:
-  - 行为主义
-  - 自我管理
-  - 行为改变
+  - behaviorism
+  - self-management
+  - behavior-change
 sources:
   - 'Skinner, Science and Human Behavior (1953): Ch15'
 source_lines:

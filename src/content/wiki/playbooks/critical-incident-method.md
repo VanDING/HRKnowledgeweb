@@ -12,11 +12,7 @@ domains:
   - research-methodology
   - motivation
 tags:
-  - Herzberg
-  - 研究方法
-  - 关键事件法
-  - 定性研究
-  - 访谈技术
+  - research-methods
 sources:
   - "Herzberg, F., Mausner, B., & Snyderman, B.B. (1959). The Motivation to Work. Wiley, Ch2-5, Appendix I."
   - "Flanagan, J.C. (1954). The critical incident technique. Psychological Bulletin, 51(4), 327-358."

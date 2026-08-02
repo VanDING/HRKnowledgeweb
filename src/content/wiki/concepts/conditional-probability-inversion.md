@@ -12,10 +12,7 @@ domains:
   - judgment
   - research-methods
 tags:
-  - 概率
-  - 统计推理
-  - 认知偏差
-  - 贝叶斯
+  - cognitive-bias
 sources:
   - "外部研究: Kahneman, D. (2011). Thinking, Fast and Slow. Farrar, Straus and Giroux."
   - "外部研究: Mlodinow, L. (2008). The Drunkard's Walk: How Randomness Rules Our Lives. Pantheon."

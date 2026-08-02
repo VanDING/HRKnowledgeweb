@@ -8,12 +8,9 @@ description: ADHD 涉及注意缺陷, 冲动性和过度活动,是儿童期最�
 domains:
   - psychology
   - developmental-psychology
-  - HR
+  - hr
 tags:
-  - ADHD
   - attention
-  - executive-function
-  - neurodiversity
 sources:
   - Berk, Development Through the Lifespan 6e, Ch9
 source_lines:

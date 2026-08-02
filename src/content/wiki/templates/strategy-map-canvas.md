@@ -5,9 +5,7 @@ description: 基于 Kaplan & Norton 战略地图的标准化画布——将战�
 domains:
   - strategy
 tags:
-  - 战略
-  - 地图
-  - 画布
+  - strategy
 sources:
   - "Kaplan, R.S. & Norton, D.P. (2004). Strategy Maps."
 source_lines: [26, 45]

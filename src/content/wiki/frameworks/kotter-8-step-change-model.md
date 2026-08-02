@@ -2,42 +2,40 @@
 type: framework
 title: 科特八步变革模型 (Kotter's 8-Step Change Model)
 aliases:
-- 科特变革模型
-- 八步变革计划
-- Kotter变革框架
+  - 科特变革模型
+  - 八步变革计划
+  - Kotter变革框架
 has_failure_modes: true
 description: A detailed eight-step framework for implementing organizational change,
   building on Lewin's three-step model
 domains:
-- ob
-- change-management
-- leadership
+  - organizational-behavior
+  - change-management
+  - leadership
 tags:
-- 科特变革
-- 八步模型
-- 变革管理
-- 领导力
+  - change-management
+  - leadership
 sources:
 - Robbins, S.P. & Judge, T.A. (2019). Organizational Behavior (18e). Pearson, Chapter
   17
 source_lines:
-- 1970
-- 2000
+  - 1970
+  - 2000
 status: draft
 created: 2026-07-06
 updated: 2026-07-06
 prerequisites:
 - change-vision-kotter
 related_concepts:
-- "[[wiki/concepts/change-vision-kotter.md]]"
-- "[[wiki/concepts/change-management.md]]"
-- "[[wiki/concepts/organizational-change.md]]"
-- "[[wiki/concepts/resistance-to-change.md]]"
-- "[[wiki/concepts/change-communication.md]]"
+  - "[[wiki/concepts/change-vision-kotter.md]]"
+  - "[[wiki/concepts/change-management.md]]"
+  - "[[wiki/concepts/organizational-change.md]]"
+  - "[[wiki/concepts/resistance-to-change.md]]"
+  - "[[wiki/concepts/change-communication.md]]"
 related_frameworks:
-- "[[wiki/frameworks/force-field-analysis.md]]"
-- "[[wiki/frameworks/schein-change-management-model.md]]"
-- "[[wiki/frameworks/lewin-change-process.md]]"
+  - "[[wiki/frameworks/force-field-analysis.md]]"
+  - "[[wiki/frameworks/schein-change-management-model.md]]"
+  - "[[wiki/frameworks/lewin-change-process.md]]"
 related_playbooks:
 - "[[wiki/playbooks/change-management-process.md]]"
 ---

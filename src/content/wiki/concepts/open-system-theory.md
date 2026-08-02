@@ -5,9 +5,9 @@ aliases:
   - open-system-theory
 description: 开放系统理论（Open System Theory）
 domains:
-  - "organization-development"
-  - "organizational-design"
-  - "strategy"
+  - organization-development
+  - organizational-design
+  - strategy
 sources:
   - "Katz & Kahn (1966); Scott (2003)"
 related_concepts:

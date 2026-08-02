@@ -15,11 +15,6 @@ domains:
   - organization-development
   - organizational-behavior
   - political-philosophy
-tags:
-  - 秩序
-  - 制度
-  - 规则
-  - 稳定性
 sources:
   - "外部研究: Hayek, F. A. (1973). Law, Legislation and Liberty, Vol. 1: Rules and Order. University of Chicago Press."
   - "外部研究: Parsons, T. (1951). The Social System. Free Press."

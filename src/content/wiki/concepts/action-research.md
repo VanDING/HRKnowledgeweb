@@ -9,9 +9,8 @@ domains:
   - culture-change
 tags:
   - field-theory
-  - Lewin
   - methodology
-  - OD
+  - organization-development
 sources:
   - "Lewin, K. (1951). Field Theory in Social Science. Harper & Brothers, Ch6, Ch7, Ch9"
   - "Lewin, K. (1946). Action Research and Minority Problems"

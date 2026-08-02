@@ -9,9 +9,8 @@ description: 移民在其东道主国家的健康结果优于其经济地位预�
 domains:
   - culture-change
 tags:
-  - 健康
-  - 移民
-  - 跨文化
+  - health
+  - cross-cultural
 sources:
   - "Heine (2020): Ch13"
 source_lines: [20478, 20507]

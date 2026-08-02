@@ -11,11 +11,9 @@ domains:
   - employee-relations
   - legal
 tags:
-  - 工会
-  - 民主
-  - 治理
-  - 劳动关系
-  - Landrum-Griffin
+  - labor-union
+  - governance
+  - labor-relations
 sources:
   - "Budd, Labor Relations: Striking a Balance 5e, Ch4"
 source_lines: [6550, 6750]

@@ -2,36 +2,33 @@
 type: concept
 title: 积极倾听 Active Listening
 aliases:
-- 主动倾听
-- 深层倾听
+  - 主动倾听
+  - 深层倾听
 description: 阿吉里斯提出的超越表面对话, 关注未说出的假设和防御机制,以促进真学习(双环学习)的倾听方法
 domains:
-- leadership
-- communication
-- organization-development
+  - leadership
+  - communication
+  - organization-development
 tags:
-- 倾听
-- 阿吉里斯
-- 双环学习
-- 防卫机制
-- 沟通
+  - double-loop-learning
+  - communication
 sources:
-- Argyris, 2010. Organizational Traps. Oxford University Press.
-- Wikipedia, Active listening
+  - Argyris, 2010. Organizational Traps. Oxford University Press.
+  - Wikipedia, Active listening
 source_lines:
-- 173
-- 202
+  - 173
+  - 202
 has_misconceptions: true
 status: draft
 created: 2026-07-06
 updated: 2026-07-08
 related_concepts:
-- "[[wiki/concepts/active-constructive-responding.md]]"
-- "[[wiki/concepts/interest-based-relational-approach.md]]"
-- "[[wiki/concepts/dialogue-bohm.md]]"
-- "[[wiki/concepts/mediation.md]]"
-- "[[wiki/concepts/interpersonal-communication.md]]"
-- "[[wiki/concepts/negotiation.md]]"
+  - "[[wiki/concepts/active-constructive-responding.md]]"
+  - "[[wiki/concepts/interest-based-relational-approach.md]]"
+  - "[[wiki/concepts/dialogue-bohm.md]]"
+  - "[[wiki/concepts/mediation.md]]"
+  - "[[wiki/concepts/interpersonal-communication.md]]"
+  - "[[wiki/concepts/negotiation.md]]"
 ---
 # 积极倾听 Active Listening
 

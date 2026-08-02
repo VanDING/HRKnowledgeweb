@@ -12,11 +12,7 @@ domains:
   - organizational-behavior
   - leadership
 tags:
-  - Argyris
-  - 指令型领导
-  - 独裁领导
-  - 领导力
-  - 组织陷阱
+  - leadership
 sources:
   - 'Argyris, C. (1957): Personality and Organization, Ch V'
 source_lines:

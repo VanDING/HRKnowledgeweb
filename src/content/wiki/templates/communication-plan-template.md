@@ -10,10 +10,6 @@ domains:
   - communication
   - change-management
   - project-management
-tags:
-  - communication-plan
-  - change-communication
-  - stakeholder-communication
 sources:
   - "Robbins & Judge, Organizational Behavior 18e, Ch12"
   - "Kotter, Leading Change, 1996"

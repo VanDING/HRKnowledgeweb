@@ -10,11 +10,9 @@ domains:
   - talent
   - culture
 tags:
-  - 领导力
-  - Bennis
-  - 学习
-  - 发展
-  - 经验
+  - leadership
+  - learning
+  - development
 sources:
   - 'Bennis (2009): Chapter 4'
 source_lines:

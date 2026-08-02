@@ -1,22 +1,31 @@
 ---
 type: evidence
-title: Global HR Census (2026) — Who Are We? HR行业的自我审视
+title: "Global HR Census (2026) — 全球HR从业者心态与敬业度"
 source: Global HR Census
 report_type: 行业调查
 year: 2026
 key_findings:
-  - HR内部存在四种截然不同的心态群体：Commercial Optimist（35%，最接近CHRO画像，敬业度77%），及其他三个群体——HR不是同质化的职业
-  - 50%的HR从业者不认同"企业是向善力量"；相当比例的HR不认为自己的首要使命是帮助企业实现商业成功——这一世界观鸿沟可能削弱HR的战略执行力
-  - HR中层塌陷：9-15年经验、距CHRO差3级的HR从业者敬业度仅44%，低于均值21个百分点——是HR行业中最不敬业的群体
-  - CHRO层高度敬业（82%高/极高度敬业，0%不敬业），与基层HR形成鲜明对比，表明HR职业发展到顶端后体验显著改善
-  - HR从业者普遍工作压力大、时间长，但在高压状态下仍保持较高敬业度（73%）
-methodology: Global HR Census年度调查，面向全球HR从业者，覆盖从CHRO到入门级各层级，分析HR职业群体的态度、信念和敬业度
+  - HR内部四种心态群体：Commercial Optimist(35%,敬业77%)、Transformation Driver(24%,71%)、Stable Supporter(25%,63%)、Risk Avoider(16%,52%)
+  - 50%HR不认同"企业是向善力量"
+  - HR中层塌陷：9-15年经验者敬业仅44%（低于均值21ppt）
+  - CHRO层高度敬业82%，与基层形成鲜明对比
+  - HR高压但敬业73%
+methodology: 全球HR从业者普查，n=24,300，全球覆盖各职级
 credibility_level: B
 applicability:
   industry: 全行业
   region: 全球
-  scale: 全规模
+  scale: 所有规模
 supported_concepts:
-  - "[[wiki/concepts/hr-as-strategic-partner.md]]"
+  - "[[wiki/concepts/hr-metrics.md]]"
+  - "[[wiki/concepts/people-analytics.md]]"
   - "[[wiki/concepts/employee-engagement.md]]"
-  - "[[wiki/concepts/career-development.md]]"
+---
+
+## 调查方法与样本
+
+全球HR从业者普查（n=24,300），覆盖从CHRO到入门级各层级，全球各区域、各行业。
+
+## 实践启示
+
+50%从业者对企业"向善"持否定态度，组织需从薪酬公平、社会影响等实质举措重塑信任。中层塌陷最危险（9-15年敬业仅44%）——需设计"中层复兴计划"。CHRO层82%敬业是被低估的资产，促使其弥合层级之间的敬业鸿沟。高压+73%敬业的"HR悖论"提示敬业不一定可持续，需借助AI将事务性工作占比降至25%以下。

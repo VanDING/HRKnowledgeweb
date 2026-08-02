@@ -16,13 +16,7 @@ domains:
   - technology-management
 tags:
   - AI
-  - 学习平台
-  - 能力熔炉
-  - 能力星图
-  - 个性化学习
-  - 知识管理
-  - AI人力资源转型
-  - 学习生态系统
+  - knowledge-management
 sources:
   - "原创写作, AI人力资源转型模块 模块2：智能知识库(RAG)"
 related_concepts:

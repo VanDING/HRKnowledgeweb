@@ -9,12 +9,6 @@ description: 继父母对非亲生子女的暴力风险显著高于亲生父母
 domains:
   - culture
   - talent
-tags:
-  - 亲代投资
-  - 暴力
-  - 家庭
-  - Daly
-  - Wilson
 sources:
   - "Daly (2016): Ch26"
 source_lines: [4480, 4530]

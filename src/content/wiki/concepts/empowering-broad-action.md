@@ -11,9 +11,8 @@ domains:
   - leadership
   - culture
 tags:
-  - 变革管理
-  - 授权
-  - 组织障碍
+  - change-management
+  - empowerment
 sources:
   - Kotter, Leading Change (2012), Ch7
 source_lines:

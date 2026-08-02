@@ -10,14 +10,11 @@ aliases:
   - Markus & Kitayama 模型
 description: 个体对自我的认知表征,包括独立型(以内在对质定义自我)和互依型(以社会关系和角色定义自我)两种基本模式
 domains:
-  - OB
+  - organizational-behavior
   - cross-cultural
   - leadership
 tags:
-  - self-concept
-  - identity
   - culture
-  - self-construal
 sources:
   - Heine, Cultural Psychology 4e, Ch6
 source_lines:

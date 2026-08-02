@@ -8,14 +8,12 @@ aliases:
   - 关键少数法则
 description: 在许多系统中,约80%的后果源自20%的原因——少数关键因素贡献了大部分结果
 domains:
-  - OB
-  - HR-analytics
+  - organizational-behavior
+  - hr-analytics
   - performance-management
   - strategy
 tags:
-  - statistical-thinking
   - productivity
-  - HR-analytics
   - performance
 sources:
   - Juran, J. M. (1954). Universals in management planning and control.

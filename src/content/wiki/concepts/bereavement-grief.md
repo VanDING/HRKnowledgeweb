@@ -7,7 +7,6 @@ aliases:
   - "哀伤"
 description: "丧亲后的哀伤反应——包含 grief(强烈的身心痛苦), mourning(文化规定的哀悼表达)和 grieving 过程(从回避到面对到重建的渐进任务)。"
 domains: ["psychology", "developmental-psychology", "HR"]
-tags: ["bereavement", "grief", "mourning", "death", "employee-wellbeing"]
 sources:
   - "Berk, Development Through the Lifespan 6e, Ch19"
 source_lines: [46898, 47000]

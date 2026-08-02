@@ -20,3 +20,24 @@ supported_concepts:
   - "[[wiki/concepts/justice.md]]"
   - "[[wiki/concepts/leadership.md]]"
   - "[[wiki/concepts/organizational-commitment.md]]"
+---
+
+## 引用信息
+
+Colquitt, J. A., Scott, B. A., & LePine, J. A. (2007). Trust, trustworthiness, and trust propensity: A meta-analytic test of their unique relationships with risk taking and job performance. *Journal of Applied Psychology*, *92*(4), 909–927. https://doi.org/10.1037/0021-9010.92.4.909
+
+## 效应量概览
+
+- **信任与风险承担**：ρ = .53，强正相关——信任的核心结果是促进风险承担行为
+- **信任与工作绩效**：ρ = .16，弱正相关——信任通过风险承担间接影响绩效
+- **可信赖性三个维度**：正直（ρ = .58）最强，能力和善意次之
+- **信任倾向**：对信任的独立贡献较小（ρ = .20）
+
+## 理论基础与实践启示
+
+**理论基础**：本研究以 Mayer 等（1995）的信任整合模型为框架，证实了可信赖性是信任的核心前因，而信任倾向作为个体差异变量仅发挥辅助作用。信任通过强化员工的风险承担行为（如共享信息、团队协作）间接提升工作绩效。
+
+**实践启示**：
+1. **优先关注管理者的正直品格**（言行一致、公平公正），其对信任建立的贡献最为突出
+2. **招聘中评估信任倾向**以识别高信任潜质
+3. **营造鼓励风险承担的心理安全氛围**，方能将信任转化为实际绩效收益

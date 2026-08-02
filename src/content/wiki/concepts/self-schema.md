@@ -10,11 +10,10 @@ aliases:
 description: 用于组织和加工自我相关信息的一种认知结构
 domains:
   - psychology
-  - OB
+  - organizational-behavior
 tags:
-  - 自我
-  - 图式
-  - 认知
+  - self-concept
+  - cognition
 sources:
   - "Burger, Personality 7e, Ch11"
 source_lines: [18006, 18070]

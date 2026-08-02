@@ -10,10 +10,6 @@ domains:
 tags:
   - case-study
   - history
-  - Mother-Jones
-  - organizer
-  - UMW
-  - coal
 updated: 2026-07-07
 related_concepts:
   - "[[wiki/concepts/union-and-management-strategies.md]]"

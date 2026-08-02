@@ -8,11 +8,6 @@ aliases:
 description: Greenleaf提出、Northouse系统阐述的服务型领导十大核心特征——从倾听到建设社区
 domains:
   - leadership
-tags:
-  - 服务型领导
-  - 特征
-  - 品质
-  - 追随者发展
 sources:
   - Northouse, Leadership 8e, Ch10
   - Greenleaf, Servant Leadership, 1977

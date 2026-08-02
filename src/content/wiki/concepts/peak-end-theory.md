@@ -12,10 +12,7 @@ domains:
   - decision-making
 tags:
   - positive-psychology
-  - Kahneman
-  - memory
   - emotion
-  - peak-end
 sources:
   - 'Peterson (2006): Chapter 3'
 source_lines:

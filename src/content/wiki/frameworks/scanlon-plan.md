@@ -14,7 +14,8 @@ created: 2026-07-08
 updated: 2026-07-08
 
 related_concepts:
-  - "wiki/concepts/group-incentives.md"---
+  - "wiki/concepts/group-incentives.md"
+---
 
 # Scanlon Plan（斯坎伦计划）
 

@@ -8,12 +8,6 @@ aliases:
 description: 由慢性未管理的工作场所压力导致的职业现象——WHO ICD-11 将其定义为以能量耗竭、心理疏离和职业效能降低为特征的综合征，非独立医学疾病
 domains:
   - wellbeing
-tags:
-  - burnout-syndrome
-  - icd-11
-  - chronic-stress
-  - work-related-stress
-  - employee-health
 sources:
   - "Wikipedia, Occupational burnout"
 related_concepts:

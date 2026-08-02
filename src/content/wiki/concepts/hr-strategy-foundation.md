@@ -8,13 +8,7 @@ aliases:
 description: HR strategy is a declaration of intent defining how an organization manages, develops, rewards, and looks after its employees — the action vehicle that translates SHRM concepts into specific courses of direction
 domains:
   - strategy
-  - HR
-tags:
-  - HR-strategy
-  - strategic-HRM
-  - strategy-formulation
-  - emergent-strategy
-  - deliberate-strategy
+  - hr
 sources:
   - 'Armstrong (2021): Chapter 9'
   - Mintzberg (1987)
@@ -33,7 +27,18 @@ related_templates:
 related_cases:
   - 3587
   - 2942
+source_lines: 
+- [2942, 3587]
 ---
+
+
+## 书中定义(原文)
+
+> "HR strategy sets out what the organization intends to do about the management of its human resources. It defines the direction in which HRM intends to go, providing the basis for developing integrated HR policies, practices, and plans."
+>
+> — Armstrong, M. (2021). Armstrong's Handbook of Strategic HRM, 8e, Ch9
+
+Card 的Armstrong (2021)定义
 
 # HR Strategy Foundation
 

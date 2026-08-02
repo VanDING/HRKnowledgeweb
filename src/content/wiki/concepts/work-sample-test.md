@@ -8,12 +8,11 @@ aliases:
   - "模拟测试"
 description: 要求候选人在标准化条件下实际演示其执行工作任务能力的评估方法
 domains:
-  - "talent-management"
-  - "selection"
+  - talent-management
+  - selection
 tags:
   - "assessment"
   - "selection"
-  - "simulation"
   - "testing"
 sources:
   - "Spector, I-O Psychology 7e, Ch5"

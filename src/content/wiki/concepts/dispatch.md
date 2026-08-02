@@ -9,8 +9,7 @@ description: 规范劳务派遣适用范围, 用工比例和同工同酬的部�
 domains:
   - legal
 tags:
-  - 劳动合同
-  - 用工形式
+  - employment-contract
 sources:
   - "人力资源和社会保障部:劳务派遣暂行规定(2014)"
 source_lines: [15, 115]

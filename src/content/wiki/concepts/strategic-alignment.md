@@ -10,14 +10,8 @@ aliases:
   - "Horizontal Integration"
 description: The degree to which HR strategies are consistent with business strategy (vertical fit) and mutually reinforcing across HR policy areas (horizontal fit)
 domains:
-  - "strategy"
-  - "HR"
-tags:
-  - "strategic-alignment"
-  - "vertical-fit"
-  - "horizontal-fit"
-  - "bundling"
-  - "strategic-integration"
+  - strategy
+  - hr
 sources:
   - "Armstrong, SHRM Handbook 8e, Ch1, Ch5"
   - "Porter, Competitive Advantage"
@@ -38,7 +32,20 @@ related_templates:
   - "[[wiki/templates/hr-alignment-diagnostics.md]]"
 related_cases:
   - "[[wiki/cases/southwest-airlines-vrio.md]]"
+source_lines:
+    - [832, 1087]
+    - [1678, 1906]
+    - [1907, 2296]
 ---
+
+## 书中定义(原文)
+
+> "Strategic alignment is the process of ensuring that HR strategies are fully congruent with the organization's business strategy. It involves systematically integrating people management decisions with strategic business objectives to enhance organizational effectiveness."
+>
+> — Armstrong, M. (2021). Armstrong's Handbook of Strategic HRM, 8e, Ch2, Ch5, Ch6
+
+Card 的Armstrong (2021)定义
+
 # Strategic Alignment (Strategic Fit)
 
 ## 共识定义

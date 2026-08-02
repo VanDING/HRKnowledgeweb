@@ -8,14 +8,11 @@ aliases:
   - 积极制度
 description: "能够促进积极结果的社会制度——家庭, 学校, 工作场所, 社区"
 domains:
-  - "psychology"
-  - "culture"
-  - "strategy"
+  - psychology
+  - culture
+  - strategy
 tags:
   - "positive-psychology"
-  - "institutions"
-  - "positive-education"
-  - "good-work"
 sources:
   - "Peterson (2006): Chapter 11"
 source_lines: [11404, 12653]

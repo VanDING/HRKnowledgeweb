@@ -22,7 +22,8 @@ related_templates:
 
 has_evidence: true
 related_evidence:
-  - "[[wiki/evidence/manpower-2026-human-edge.md]]"---
+  - "[[wiki/evidence/manpower-2026-human-edge.md]]"
+---
 # 弹性工作 (Flexible Work)
 
 Work arrangements that give employees flexibility in when, where, and how they work.

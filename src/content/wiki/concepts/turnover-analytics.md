@@ -13,10 +13,8 @@ domains:
   - hr-analytics
   - talent
 tags:
-  - 离职
-  - 预测
-  - 留存
-  - 生存分析
+  - turnover
+  - prediction
 sources:
   - "Edwards, Edwards & Jang, Predictive HR Analytics 3e, Ch3"
   - "Edwards, Edwards & Jang, Predictive HR Analytics 3e, Ch6"

@@ -19,10 +19,8 @@ description: Budd 对劳资双方策略的系统分析——工会策略从商�
 domains:
   - employee-relations
 tags:
-  - 工会
-  - 策略
-  - 劳动关系
-  - 管理
+  - labor-union
+  - labor-relations
 sources:
   - 'Budd, Labor Relations: Striking a Balance 5e, Ch5'
   - "[[wiki/concepts/four-schools-of-thought.md]]"

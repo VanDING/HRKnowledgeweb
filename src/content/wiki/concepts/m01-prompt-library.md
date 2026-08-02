@@ -15,12 +15,7 @@ domains:
   - technology-management
 tags:
   - AI
-  - 提示词工程
-  - CO-STAR
-  - 提示词库
-  - 知识管理
-  - RAG
-  - AI人力资源转型
+  - knowledge-management
 sources:
   - "原创写作, AI人力资源转型模块 模块2：智能知识库(RAG)"
 related_concepts:

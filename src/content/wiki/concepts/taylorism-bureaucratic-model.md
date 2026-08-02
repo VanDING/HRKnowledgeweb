@@ -9,11 +9,6 @@ description: 以劳动分工, 标准化, 层级结构和策划-执行分离为�
 domains:
   - strategy
   - leadership-teams
-tags:
-  - 泰勒主义
-  - 官僚制
-  - 科学管理
-  - 工业革命
 sources:
   - 'Teboul & Damier (2023): Ch2'
 source_lines:

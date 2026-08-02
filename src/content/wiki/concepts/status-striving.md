@@ -13,10 +13,9 @@ domains:
   - organization-development
   - leadership
 tags:
-  - 地位
-  - 动机
-  - 进化
-  - 声誉
+  - status
+  - motivation
+  - evolution
 sources:
   - "Buss (Ed.), The Handbook of EP, 2e"
   - "Buss, Evolutionary Psychology 6e, Ch12"

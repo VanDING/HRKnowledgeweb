@@ -10,15 +10,12 @@ aliases:
   - 职业福祉
 description: "关注工作环境对员工心理健康的影响——包括工作要求与资源的平衡、心理社会风险因素识别以及组织层面的心理健康促进"
 domains:
-  - HR
+  - hr
   - employee-wellbeing
   - health-safety
 tags:
-  - 心理健康
-  - 工作
-  - 福祉
-  - 压力
-  - 组织健康
+  - mental-health
+  - stress
 sources:
   - "Armstrong (2021): Chapter 27"
   - "Spector, I-O Psychology 7e, Ch11"

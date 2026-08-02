@@ -6,9 +6,9 @@ domains:
   - hr-compliance
   - employee-relations
 tags:
-  - 员工关系
-  - 调查
-  - 流程
+  - employee-relations
+  - survey
+  - process-management
 sources:
   - "Dessler, HRM 16e, Ch14"
   - "Dessler, HRM 16e, Ch15"

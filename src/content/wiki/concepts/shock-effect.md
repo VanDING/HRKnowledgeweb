@@ -12,9 +12,8 @@ domains:
   - learning
   - emotion
 tags:
-  - 情感
-  - 学习
-  - 变革
+  - learning
+  - change
 sources:
   - "外部研究: Berlyne, D. E. (1960). Conflict, Arousal, and Curiosity. McGraw-Hill."
   - "外部研究: Kahneman, D. (2011). Thinking, Fast and Slow. Farrar, Straus and Giroux."

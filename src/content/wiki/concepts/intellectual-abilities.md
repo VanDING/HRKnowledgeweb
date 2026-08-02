@@ -8,11 +8,10 @@ aliases:
   - 智力能力
 description: Intellectual abilities are capacities for mental activities including thinking, reasoning, and problem-solving. General mental ability (GMA) is a broad factor underlying seven specific dimensions and is the single best predictor of job performance across occupations.
 domains:
-  - OB
-  - HR
+  - organizational-behavior
+  - hr
   - psychology
 tags:
-  - ability
   - cognition
   - selection
   - individual-differences

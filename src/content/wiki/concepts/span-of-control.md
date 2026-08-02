@@ -5,7 +5,7 @@ aliases:
   - Span Of Control
 description: The number of subordinates a manager can effectively supervise in an organizational structure
 domains:
-  - ob
+  - organizational-behavior
 tags:
   - hr
 sources:

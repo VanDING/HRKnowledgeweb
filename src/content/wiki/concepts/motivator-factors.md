@@ -13,10 +13,8 @@ domains:
   - work-design
   - performance
 tags:
-  - Herzberg
-  - 激励因素
-  - 工作设计
-  - 内在动机
+  - work-design
+  - intrinsic-motivation
 sources:
   - "Herzberg, Mausner & Snyderman, The Motivation to Work, 1959, Ch6, Ch8, Ch12"
   - "Herzberg, Work and the Nature of Man, 1966"

@@ -13,9 +13,8 @@ description: 人类在选择模仿对象时遵循的三种认知偏差——声�
 domains:
   - culture-change
 tags:
-  - 学习
-  - 进化
-  - 文化传递
+  - learning
+  - evolution
 sources:
   - 'Heine (2020): Ch2'
 source_lines:

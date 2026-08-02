@@ -6,7 +6,6 @@ aliases:
   - "青春期风险行为"
 description: "青春期冒险行为源于大脑情绪/社会网络发展快于认知控制网络的时间差,加上想象观众和个人神话两种认知扭曲,导致青少年高估即时奖励, 低估风险。"
 domains: ["psychology", "developmental-psychology"]
-tags: ["adolescence", "risk-taking", "decision-making", "brain-development"]
 sources:
   - "Berk, Development Through the Lifespan 6e, Ch11"
 source_lines: [27760, 27800]

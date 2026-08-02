@@ -13,10 +13,8 @@ domains:
   - strategic-hrm
   - organization-development
 tags:
-  - 组织目的
-  - 使命
-  - 组织设计
-  - 战略
+  - organizational-design
+  - strategy
 sources:
   - "Ulrich, Victory Through Organization, Ch3-4"
 related_concepts:

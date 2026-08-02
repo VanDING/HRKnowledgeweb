@@ -12,10 +12,7 @@ domains:
   - strategy
   - culture
 tags:
-  - 进化
-  - 性别
-  - 亲代投资
-  - Trivers
+  - evolution
 sources:
   - "Buss, Evolutionary Psychology 6e, Ch7"
   - "Buss (Ed.), The Handbook of EP, 2e"

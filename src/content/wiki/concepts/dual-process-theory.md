@@ -9,7 +9,7 @@ aliases:
   - 快思考慢思考
 description: 人类思维运作分为两个系统:直觉自动的 System 1 和审慎努力 System 2。这是理解认知偏见, 决策偏差和学习行为的基础框架
 domains:
-  - OB
+  - organizational-behavior
   - decision-making
   - learning
   - training
@@ -19,7 +19,6 @@ tags:
   - decision-making
   - heuristics
   - bias
-  - dual-process
 sources:
   - Kahneman, D. (2011). Thinking, Fast and Slow. Farrar, Straus and Giroux.
   - Kahneman, D. (2003). A perspective on judgment and choice. American Psychologist,

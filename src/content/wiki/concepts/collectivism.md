@@ -8,14 +8,12 @@ aliases:
   - Collectivistic Culture
 description: 将集体目标置于个人目标之上, 重视群体和谐与关系的社会文化取向
 domains:
-  - OB
+  - organizational-behavior
   - cross-cultural
   - leadership
 tags:
   - culture
-  - individualism
   - values
-  - cross-cultural
 sources:
   - Heine, Cultural Psychology 4e, Ch6
 source_lines:

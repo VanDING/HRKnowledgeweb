@@ -14,9 +14,6 @@ domains:
   - organizational-behavior
 tags:
   - leadership
-  - LMX
-  - dyadic relationship
-  - in-group
 sources:
   - Spector, I-O Psychology 7e, Ch13
 source_lines:

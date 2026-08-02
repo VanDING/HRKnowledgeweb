@@ -7,12 +7,11 @@ aliases:
   - 从众效应
 description: 人们在不确定情境中倾向于模仿他人的行为,尤其是当他人数量众多或与自己相似时
 domains:
-  - OB
+  - organizational-behavior
   - culture
   - change-management
   - leadership
 tags:
-  - social-psychology
   - influence
   - culture
   - change

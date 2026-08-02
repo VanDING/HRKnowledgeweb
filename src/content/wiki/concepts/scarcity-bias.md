@@ -8,7 +8,7 @@ aliases:
   - scarcity mindset
 description: 人们倾向于对稀缺的事物赋予更高的价值——机会越少,我们越想得到它
 domains:
-  - OB
+  - organizational-behavior
   - compensation
   - talent-management
   - change-management
@@ -16,7 +16,6 @@ tags:
   - cognitive-bias
   - influence
   - compensation
-  - talent
 sources:
   - 'Cialdini, R. B. (1984). Influence: The Psychology of Persuasion.'
   - 'Mullainathan, S., & Shafir, E. (2013). Scarcity: Why Having Too Little Means So Much.'

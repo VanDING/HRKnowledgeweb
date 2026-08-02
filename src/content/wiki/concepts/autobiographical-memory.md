@@ -9,7 +9,7 @@ aliases:
   - 生命叙事
 description: "对个人生活事件的记忆——建构性的,10-30岁间记忆更多(回忆隆起),保留对情感强烈事件的生动记忆"
 domains: ["training-development", "leadership-teams"]
-tags: ["记忆", "自传体记忆", "人生叙事", "发展"]
+tags: ["memory"]
 sources:
   - "Sternberg & Sternberg (2016): Ch6"
 source_lines: [12410, 12550]

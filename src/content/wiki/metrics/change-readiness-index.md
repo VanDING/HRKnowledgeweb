@@ -13,11 +13,10 @@ domains:
   - organization-development
   - leadership
 tags:
-  - 变革
-  - 准备度
-  - 评估
-  - 转型
-  - 组织能力
+  - change
+  - readiness
+  - assessment
+  - organizational-capability
 sources:
   - "Cummings & Worley, OD & Change 9e, Ch2"
   - "Kotter, Leading Change, 1996"

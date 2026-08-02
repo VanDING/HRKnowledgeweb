@@ -22,7 +22,8 @@ created: 2026-07-09
 updated: 2026-07-09
 
 related_frameworks:
-  - "wiki/frameworks/job-sharing.md"---
+  - "wiki/frameworks/job-sharing.md"
+---
 
 # 灵活工作模型（Flexible Work Models）
 

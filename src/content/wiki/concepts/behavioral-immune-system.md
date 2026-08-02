@@ -7,14 +7,12 @@ aliases:
   - pathogen avoidance psychology
 description: "一组古老的功能特异的刺激-反应机制,提供预防病原体感染的防护性行为"
 domains:
-  - "psychology"
-  - "health"
-  - "social-psychology"
+  - psychology
+  - health
+  - social-psychology
 tags:
-  - "进化心理学"
-  - "免疫"
-  - "病原体回避"
-  - "偏见"
+  - evolutionary-psychology
+  - bias
 sources:
   - "Schaller, The Handbook of EP, 2e, Ch7"
 source_lines: [10908, 11865]

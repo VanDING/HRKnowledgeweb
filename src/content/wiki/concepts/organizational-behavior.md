@@ -6,13 +6,11 @@ aliases:
   - 组织行为学
 description: OB is a field of study that investigates the impact individuals, groups, and structure have on behavior within organizations, aiming to apply that knowledge to improve organizational effectiveness.
 domains:
-  - OB
-  - HR
+  - organizational-behavior
+  - hr
   - management
 tags:
-  - ob-foundation
   - methodology
-  - three-level-analysis
 sources:
   - 'Robbins & Judge (2019): Chapter 1'
   - Spector, I-O Psychology 7e, Ch1

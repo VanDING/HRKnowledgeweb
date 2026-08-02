@@ -6,11 +6,11 @@ domains:
   - training-development
   - hr-analytics
 tags:
-  - 培训
+  - training-development
   - ROI
-  - 评估
+  - assessment
   - AI
-  - 数据分析
+  - data-analysis
 sources:
   - "原创写作, AI人力资源转型模块 模块6：外部AI培训"
 status: draft

@@ -13,13 +13,7 @@ domains:
   - leadership
   - hrm-foundation
 tags:
-  - 行为
-  - 任务行为
-  - 关系行为
-  - Ohio State
-  - Michigan
-  - 管理方格
-  - Northouse
+  - behavior
 sources:
   - 'Northouse (2019): Chapter 4'
 source_lines:

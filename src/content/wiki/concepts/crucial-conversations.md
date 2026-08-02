@@ -12,10 +12,10 @@ domains:
   - culture
   - leadership
 tags:
-  - 沟通
-  - 变革
-  - 对话
-  - 领导力
+  - communication
+  - change
+  - dialogue
+  - leadership
 sources:
   - "Carter et al., The Change Champion's Field Guide 1e, Ch29"
 source_lines: [8801, 8831]

@@ -9,7 +9,7 @@ aliases:
   - 问题类型
 description: "问题的分类——结构良好/不良,转换问题/顿悟问题"
 domains: ["training-development", "leadership-teams", "strategy"]
-tags: ["问题解决", "问题分类", "认知"]
+tags: ["problem-solving"]
 sources:
   - "Sternberg & Sternberg (2016): Ch11"
 source_lines: [21020, 21150]

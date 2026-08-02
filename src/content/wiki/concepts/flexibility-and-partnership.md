@@ -15,12 +15,8 @@ description: Budd 对战后工作组织变迁对劳动关系影响的分析—�
 domains:
   - employee-relations
 tags:
-  - 灵活性
-  - 赋权
-  - 合伙
-  - 工作设计
-  - 精益生产
-  - 变革
+  - work-design
+  - change
 sources:
   - 'Budd, Labor Relations: Striking a Balance 5e, Ch10'
   - "[[wiki/concepts/collective-bargaining-budd.md]]"

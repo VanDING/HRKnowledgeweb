@@ -10,10 +10,6 @@ domains:
   - employee-relations
 tags:
   - case-study
-  - Supreme-Court
-  - NLRB
-  - Wagner-Act
-  - constitutional
 updated: 2026-07-07
 related_concepts:
   - "[[wiki/concepts/labor-law.md]]"

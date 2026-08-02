@@ -8,11 +8,8 @@ domains:
   - safety
 tags:
   - case-study
-  - analytics
-  - safety
   - engagement
   - leadership
-  - shell
 sources:
   - Ulrich, D. et al. Victory Through Organization, Ch10
 status: draft

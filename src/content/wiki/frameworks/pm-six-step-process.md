@@ -9,10 +9,9 @@ domains:
   - performance
   - hrm-foundation
 tags:
-  - 绩效管理
-  - 流程
-  - 持续改进
-  - Aguinis
+  - performance-management
+  - process-management
+  - continuous-improvement
 sources:
   - "Aguinis, Performance Management 3e, Ch2"
 source_lines: [1796, 2762]

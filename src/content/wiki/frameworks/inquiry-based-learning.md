@@ -10,10 +10,7 @@ description: 一种以真实疑问为起点、通过自主探究过程建构理�
 domains:
   - training-development
 tags:
-  - 探究
-  - 建构主义
-  - 自主学习
-  - 批判思维
+  - constructivism
 sources:
   - "Dewey, J. (1938). Experience and Education. Collier, Ch1-Ch4（经验学习与探究的哲学基础）"
   - "Piaget, J. (1970). Science of Education and the Psychology of the Child. Viking, Ch2（认知发展理论与建构主义学习）"

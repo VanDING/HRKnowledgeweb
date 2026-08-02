@@ -11,10 +11,8 @@ domains:
   - strategy
   - performance
 tags:
-  - 战略
-  - 可视化
-  - 因果链
-  - 价值创造
+  - strategy
+  - value-creation
 sources:
   - "Kaplan & Norton, Strategy Maps, 2004, Ch2-Ch6"
   - "Kaplan & Norton, Strategy Maps, 2004, Ch11"

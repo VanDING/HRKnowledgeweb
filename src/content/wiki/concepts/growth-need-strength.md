@@ -12,12 +12,6 @@ domains:
   - motivation
   - hrm-foundation
   - talent
-tags:
-  - 个体差异
-  - 成长需求
-  - JCM
-  - 调节变量
-  - Hackman & Oldham
 sources:
   - "Hackman, J. R. & Oldham, G. R. (1980). Work Redesign. Addison-Wesley, Ch4."
 source_lines: [3450, 3490]

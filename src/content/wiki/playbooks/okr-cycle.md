@@ -11,9 +11,9 @@ domains:
   - strategy
 tags:
   - OKR
-  - 流程
-  - 目标
-  - 绩效
+  - process-management
+  - goal
+  - performance
 sources:
   - "Doerr, Measure What Matters 1e, R1"
   - "Doerr, Measure What Matters 1e, R2"

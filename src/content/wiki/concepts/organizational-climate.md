@@ -14,12 +14,7 @@ domains:
   - organizational-behavior
   - hr
 tags:
-  - 组织氛围
-  - 心理氛围
-  - 工作氛围
-  - 组织文化
-  - 安全氛围
-  - 伦理气候
+  - organizational-culture
 sources:
   - "Robbins, S.P. & Judge, T.A. (2019). Organizational Behavior (18e). Pearson, Chapter 15"
 source_lines: [2084, 2113]

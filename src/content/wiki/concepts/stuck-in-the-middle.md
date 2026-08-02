@@ -8,9 +8,7 @@ description: 企业未能选择任一通用战略,在成本, 差异化和聚焦�
 domains:
   - strategy
 tags:
-  - 战略
-  - Porter
-  - 竞争战略
+  - strategy
 sources:
   - Porter, Competitive Strategy (1980), Ch2
 source_lines:

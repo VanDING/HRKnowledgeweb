@@ -18,7 +18,8 @@ related_frameworks:
   - "wiki/frameworks/flexible-work-models.md"
   - "wiki/frameworks/flextime.md"
   - "wiki/frameworks/job-enlargement.md"
-  - "wiki/frameworks/job-rotation.md"---
+  - "wiki/frameworks/job-rotation.md"
+---
 
 # Job Sharing（岗位共享）
 

@@ -15,11 +15,9 @@ description: Budd 对集体谈判的系统分析——工会和雇主通过协�
 domains:
   - employee-relations
 tags:
-  - 谈判
-  - 合同
-  - 工会
-  - 集体谈判
-  - 协商
+  - negotiation
+  - labor-union
+  - collective-bargaining
 sources:
   - 'Budd, Labor Relations: Striking a Balance 5e, Ch7'
   - "[[wiki/concepts/union-and-management-strategies.md]]"

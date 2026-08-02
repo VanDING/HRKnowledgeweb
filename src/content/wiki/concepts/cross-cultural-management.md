@@ -11,10 +11,7 @@ domains:
   - global-management
   - deib
 tags:
-  - 跨文化
-  - 宏观文化
-  - 文化智能
-  - 沙因
+  - cross-cultural
 sources:
   - "Schein, 2017. Organizational Culture and Leadership (5th ed.). Wiley, Ch6, Ch7."
 source_lines: [84, 113]

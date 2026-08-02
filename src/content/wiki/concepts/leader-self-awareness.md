@@ -12,12 +12,7 @@ domains:
   - leadership
   - personal-development
 tags:
-  - 自我意识
-  - 真实型领导
-  - 自知
-  - 情绪智力
-  - 领导力发展
-  - Northouse
+  - leadership-development
 sources:
   - "Northouse, P.G. (2019). Leadership: Theory and Practice (8e). Sage, Ch9"
 source_lines: [7589, 7613]

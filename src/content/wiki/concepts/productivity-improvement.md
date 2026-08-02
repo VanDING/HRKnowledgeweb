@@ -13,10 +13,8 @@ domains:
   - performance-compensation
   - strategic-hrm
 tags:
-  - 生产效率
-  - 工作设计
-  - 流程再造
-  - 绩效管理
+  - work-design
+  - performance-management
 sources:
   - "Dessler, HRM 16e, Ch4"
 related_concepts:

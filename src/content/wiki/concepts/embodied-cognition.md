@@ -8,7 +8,6 @@ aliases:
   - 体验认知
 description: 认知过程植根于身体状态和感觉运动系统——思维非纯抽象的
 domains: ["training-development", "leadership-teams"]
-tags: ["具身认知", "认知", "身体", "体验"]
 sources:
   - "Sternberg & Sternberg (2016): Ch11"
   - "learning-theories.com, Embodied Cognition"

@@ -2,22 +2,19 @@
 type: concept
 title: 自主与自我决定
 aliases:
-- Autonomy and Self-Determination
-- Self-Determination Theory
-- SDT
-- Psychological Autonomy
-- 自我决定理论
-- 心理自主性
+  - Autonomy and Self-Determination
+  - Self-Determination Theory
+  - SDT
+  - Psychological Autonomy
+  - 自我决定理论
+  - 心理自主性
 domains:
-- motivation
-- psychology
-- employee-wellbeing
-- leadership
+  - motivation
+  - psychology
+  - employee-wellbeing
+  - leadership
 tags:
-- 自主
-- 内在动机
-- 自我决定
-- 基本心理需求
+  - intrinsic-motivation
 sources:
 - '外部研究: Ryan, R. M., & Deci, E. L. (2000). Self-Determination Theory and the Facilitation of Intrinsic Motivation, Social
   Development, and Well-Being. American Psychologist, 55(1), 68-78.'
@@ -26,16 +23,16 @@ status: draft
 created: 2026-07-07
 updated: 2026-07-07
 related_concepts:
-- [[wiki/concepts/autonomy-support.md]]
-- [[wiki/frameworks/employee-engagement.md]]
-- [[wiki/concepts/flow-experience.md]]
-- [[wiki/concepts/intrinsic-extrinsic-motivation.md]]
-- [[wiki/frameworks/self-determination-theory.md]]
-- [[wiki/concepts/self-determination-theory.md]]
+  - [[wiki/concepts/autonomy-support.md]]
+  - [[wiki/frameworks/employee-engagement.md]]
+  - [[wiki/concepts/flow-experience.md]]
+  - [[wiki/concepts/intrinsic-extrinsic-motivation.md]]
+  - [[wiki/frameworks/self-determination-theory.md]]
+  - [[wiki/concepts/self-determination-theory.md]]
 related_frameworks:
-- [[wiki/frameworks/self-determination-framework.md]]
-- [[wiki/frameworks/job-characteristics-model.md]]
-- [[wiki/frameworks/self-determination-theory.md]]
+  - [[wiki/frameworks/self-determination-framework.md]]
+  - [[wiki/frameworks/job-characteristics-model.md]]
+  - [[wiki/frameworks/self-determination-theory.md]]
 ---
 
 # 自主与自我决定

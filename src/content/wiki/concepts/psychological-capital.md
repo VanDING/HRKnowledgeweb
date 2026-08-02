@@ -6,9 +6,7 @@ domains:
   - training-development
   - leadership-teams
 tags:
-  - 心理资本
-  - 积极心理学
-  - 韧性
+  - positive-psychology
 sources:
   - Luthans, Youssef & Avolio (2007). Psychological Capital.
   - Luthans (2002). Positive organizational behavior.

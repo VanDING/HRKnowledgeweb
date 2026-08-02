@@ -11,10 +11,9 @@ domains:
   - talent
   - culture
 tags:
-  - 进化心理学
-  - 心理机制
-  - 信息加工
-  - 适应
+  - evolutionary-psychology
+  - information-processing
+  - adaptation
 sources:
   - Buss, Evolutionary Psychology 6e, Ch2
   - Tooby & Cosmides, The Handbook of EP, 2e, Ch1

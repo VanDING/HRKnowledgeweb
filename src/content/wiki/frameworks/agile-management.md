@@ -9,18 +9,18 @@ domains:
   - organization-development
   - strategic-hrm
   - training-development
-sources: ["Wikipedia, Agile management"]
-  - "Wikipedia, Agile management"
+sources: '["Wikipedia, Agile management"] [[Wikipedia, Agile management]]'
 related_concepts:
-  - "wiki/concepts/organizational-learning.md"
+  - - - wiki/concepts/organizational-learning.md
 related_frameworks:
-  - "wiki/frameworks/lean-management.md"
-  - "wiki/frameworks/design-thinking.md"
-  - "wiki/frameworks/systems-thinking.md"
-  - "wiki/frameworks/facilitation.md"
+  - - - wiki/frameworks/lean-management.md
+  - - - wiki/frameworks/design-thinking.md
+  - - - wiki/frameworks/systems-thinking.md
+  - - - wiki/frameworks/facilitation.md
 status: draft
 created: 2026-07-08
-updated: 2026-07-08---
+updated: 2026-07-08
+---
 
 
 # 敏捷管理 (Agile Management)

@@ -3,7 +3,6 @@ type: framework
 title: "总报酬战略(Total Compensation Strategy)"
 description: "Milkovich 提出的四步法薪酬战略制定流程——从评估总报酬含义到实施与再对齐的完整战略周期"
 domains: ["compensation", "strategy"]
-tags: ["薪酬战略", "总报酬", "战略规划", "对齐"]
 sources:
   - "Milkovich, Newman & Gerhart (2014): Chapter 2"
 source_lines: [3335, 3400]

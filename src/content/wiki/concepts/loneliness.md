@@ -6,13 +6,10 @@ aliases:
   - "Social Loneliness"
 description: "孤独是与他人隔离的痛苦感受,区别于独处——社会性孤独(缺乏社交网络)和情感性孤独(缺乏亲密依恋)。"
 domains:
-  - "psychology"
-  - "OB"
-  - "wellbeing"
+  - psychology
+  - organizational-behavior
+  - wellbeing
 tags:
-  - "loneliness"
-  - "solitude"
-  - "attachment"
   - "cognition"
 sources:
   - "Burger (2008): Chapter 12"

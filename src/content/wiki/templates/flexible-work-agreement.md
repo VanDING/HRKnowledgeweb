@@ -5,10 +5,6 @@ description: 用于员工与雇主协商并正式确认弹性工作安排的标�
 domains:
   - employee-relations
   - operations
-tags:
-  - 弹性工作
-  - 协议
-  - 远程办公
 sources:
   - "Dessler, HRM 16e, Ch13"
   - "Dessler, HRM 16e, Ch3"

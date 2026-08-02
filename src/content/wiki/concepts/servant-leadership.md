@@ -8,13 +8,17 @@ aliases:
   - SLQ
 description: "Northouse 对服务型领导理论的系统阐述——始于 Greenleaf'领导者首先是仆人'的核心主张,经由 Spears 十项特征和 Liden 七项行为模型,以追随者成长和福祉为领导力的首要目标"
 domains: ["leadership", "ethics-values"]
-tags: ["服务型", "仆人领导", "Greenleaf", "利他", "授权", "Northouse"]
 sources:
   - "Northouse (2019): Chapter 10"
   - "Senge (1990): Chapter 15"
 status: draft
 created: 2026-07-04
 updated: 2026-07-05
+has_evidence: true
+related_evidence:
+  - "[[wiki/evidence/hoch-2018-ethical-servant-leadership.md]]"
+  - "[[wiki/evidence/legood-2020-trust-leadership.md]]"
+  - "[[wiki/evidence/lee-2019-servant-leadership.md]]"
 related_concepts:
   - [[wiki/frameworks/authentic-leadership.md]]
   - [[wiki/concepts/leader-roles.md]]

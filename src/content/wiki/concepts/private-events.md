@@ -10,10 +10,7 @@ domains:
   - training-development
   - organization-development
 tags:
-  - 行为主义
-  - 意识
-  - 内省
-  - 自我知识
+  - behaviorism
 sources:
   - 'Skinner, Science and Human Behavior (1953): Ch17'
 source_lines:

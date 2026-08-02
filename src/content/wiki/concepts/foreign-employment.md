@@ -9,8 +9,7 @@ description: 规范外国人在中国境内就业许可和管理的部门规章
 domains:
   - legal
 tags:
-  - 就业用工
-  - 外国人就业
+  - employment
 sources:
   - "人力资源和社会保障部:外国人在中国就业管理规定(2017)"
 source_lines: [15, 65]

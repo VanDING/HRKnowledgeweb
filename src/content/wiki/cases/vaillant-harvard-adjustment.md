@@ -5,7 +5,7 @@ description: George Vaillant 主持的哈佛纵向研究追踪男性一生的适
 domains:
   - psychology
   - developmental-psychology
-  - HR
+  - hr
   - leadership
 book_source: "Berk, Development Through the Lifespan 6e; Burger, Personality 7e, Ch5"
 related_concepts:

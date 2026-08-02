@@ -10,9 +10,7 @@ domains:
   - costing
   - leadership
 tags:
-  - 高管薪酬
-  - 激励
-  - 股权
+  - motivation
 sources:
   - "Dessler, G. (2020). Human Resource Management (16e). Pearson, Chapter 12"
 source_lines: [12056, 12086]

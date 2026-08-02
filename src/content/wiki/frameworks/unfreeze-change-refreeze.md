@@ -10,16 +10,9 @@ aliases:
   - "三阶段变革模型"
 description: "Kurt Lewin 的经典组织变革三阶段模型——通过力场分析(驱动力 vs 抑制力)理解现状,然后依次经历解冻(打破平衡), 变革(实施转变)和再冻结(稳定新状态),是所有现代变革管理框架的理论基础"
 domains:
-  - "change-management"
-  - "organizational-development"
-  - "leadership"
-tags:
-  - "Lewin"
-  - "change model"
-  - "unfreeze"
-  - "refreeze"
-  - "force field analysis"
-  - "organizational change"
+  - change-management
+  - organization-development
+  - leadership
 sources:
   - "Robbins, S.P. & Judge, T.A. (2019). Organizational Behavior (18e). Pearson, Chapter 17"
 source_lines: [1970, 2000]

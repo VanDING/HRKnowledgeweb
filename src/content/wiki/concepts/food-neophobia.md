@@ -12,10 +12,8 @@ domains:
   - psychology
   - nutrition
 tags:
-  - 进化心理学
-  - 食物
-  - 回避
-  - 适应
+  - evolutionary-psychology
+  - adaptation
 sources:
   - "Rozin & Todd, The Handbook of EP, 2e, Ch6"
 source_lines: [10083, 10100]

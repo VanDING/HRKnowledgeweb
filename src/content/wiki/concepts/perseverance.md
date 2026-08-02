@@ -13,10 +13,7 @@ domains:
   - motivation
   - volition
 tags:
-  - 意志
-  - 动机
-  - 行动控制
-  - 目标实现
+  - motivation
 sources:
   - "Rheinberg & Vollmeyer, Motivation 9e, Ch7"
 related_concepts:

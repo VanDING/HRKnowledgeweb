@@ -10,11 +10,6 @@ domains:
   - wellbeing
   - hrm-foundation
   - performance-management
-tags:
-  - workload
-  - stress management
-  - job design
-  - work-life balance
 sources:
   - "Dessler, HRM 16e, Ch14"
 related_concepts:

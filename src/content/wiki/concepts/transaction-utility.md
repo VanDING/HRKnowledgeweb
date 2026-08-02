@@ -7,7 +7,7 @@ aliases:
   - 交易效用理论
 description: 消费者从交易本身的'质量'中获得的心理效用——感知到的'划算'或'被宰'
 domains: ["decision-making", "behavioral-economics", "compensation"]
-tags: ["behavioral-economics", "decision-making", "framing", "psychology-of-pricing"]
+tags: ["behavioral-economics"]
 sources:
   - "Thaler, R. H. (2015). Misbehaving: The Making of Behavioral Economics. W. W. Norton, Ch7"
 source_lines: [2070, 2200]

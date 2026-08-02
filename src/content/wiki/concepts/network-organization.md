@@ -5,8 +5,8 @@ aliases:
   - network-organization
 description: 网络组织
 domains:
-  - "organizational-design"
-  - "organization-development"
+  - organizational-design
+  - organization-development
 sources:
   - "Wikipedia, Network Organization"
 status: draft

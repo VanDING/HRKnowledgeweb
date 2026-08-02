@@ -10,11 +10,8 @@ domains:
   - motivation
   - performance-management
 tags:
-  - 目标设定
-  - 动机
-  - 意识
-  - 行动调节
-  - Locke & Latham
+  - goal-setting
+  - motivation
 sources:
   - 'Locke, E. A. & Latham, G. P. (1990): Chapter 1'
 source_lines:

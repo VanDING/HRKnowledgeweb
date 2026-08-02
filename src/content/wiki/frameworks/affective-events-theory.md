@@ -2,42 +2,39 @@
 type: framework
 title: 情感事件理论(Affective Events Theory, AET)
 aliases:
-- Affective Events Theory
-- AET
-- Weiss & Cropanzano
-- 情感事件模型
+  - Affective Events Theory
+  - AET
+  - Weiss & Cropanzano
+  - 情感事件模型
 description: 工作事件→情感反应→态度与行为——解释工作场所中情绪如何中介环境因素对员工态度和行为的影响
 domains:
-- psychology
-- organizational-behavior
-- employee-experience
+  - psychology
+  - organizational-behavior
+  - employee-experience
 tags:
-- emotions
-- attitudes
-- job satisfaction
-- affect
+  - attitudes
 sources:
 - Spector, I-O Psychology 7e, Ch9
 source_lines:
-- 10010
-- 10110
+  - 10010
+  - 10110
 status: draft
 created: 2026-07-05
 updated: 2026-07-05
 prerequisites:
-- job-satisfaction
-- emotions-moods
+  - job-satisfaction
+  - emotions-moods
 leads_to:
-- emotional-labor
-- counterproductive-work-behavior
+  - emotional-labor
+  - counterproductive-work-behavior
 related_concepts:
-- "[[wiki/frameworks/emotional-labor.md]]"
-- "[[wiki/concepts/emotions-moods.md]]"
-- "[[wiki/concepts/job-satisfaction.md]]"
-- "[[wiki/concepts/organizational-commitment.md]]"
+  - "[[wiki/frameworks/emotional-labor.md]]"
+  - "[[wiki/concepts/emotions-moods.md]]"
+  - "[[wiki/concepts/job-satisfaction.md]]"
+  - "[[wiki/concepts/organizational-commitment.md]]"
 related_frameworks:
-- "[[wiki/frameworks/employee-engagement.md]]"
-- "[[wiki/frameworks/emotional-labor.md]]"
+  - "[[wiki/frameworks/employee-engagement.md]]"
+  - "[[wiki/frameworks/emotional-labor.md]]"
 related_cases:
 - "[[wiki/cases/staw-bell-clausen-longitudinal-study.md]]"
 ---

@@ -6,7 +6,6 @@ aliases:
   - "具体运算思维"
 description: "具体运算阶段(7-11岁)是Piaget认知发展理论的第三阶段,思维比儿童早期更加逻辑, 灵活和有组织,能进行守恒, 分类, 序列化等心理操作,但仍局限于具体, 可感知的情境。"
 domains: ["psychology", "developmental-psychology"]
-tags: ["Piaget", "concrete-operational", "cognitive-development", "developmental-psychology"]
 sources:
   - "Berk, Development Through the Lifespan 6e, Ch9"
 source_lines: [21478, 21615]

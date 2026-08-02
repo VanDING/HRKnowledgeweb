@@ -11,9 +11,7 @@ domains:
   - performance
   - strategy
 tags:
-  - 变革管理
-  - 短期成效
-  - 变革动力
+  - change-management
 sources:
   - "Kotter, Leading Change (2012), Ch8"
 source_lines: [1238, 1416]

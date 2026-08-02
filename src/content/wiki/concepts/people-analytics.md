@@ -2,55 +2,50 @@
 type: concept
 title: 人员分析 (People Analytics)
 aliases:
-- 人力数据分析
-- HR Analytics
-- 人才分析
-- Talent Analytics
-- 人力资本分析
+  - 人力数据分析
+  - HR Analytics
+  - 人才分析
+  - Talent Analytics
+  - 人力资本分析
 description: 运用数据, 统计分析和预测建模来优化人力资源决策的过程
 domains:
-- hr-analytics
-- strategy
-tags:
-- 数据
-- 分析
-- HR技术
-- 决策架构
+  - hr-analytics
+  - strategy
 sources:
-- Dessler, HRM 16e, Ch3
-- Armstrong, SHRM Handbook 8e, Ch28
-- Cascio & Boudreau, Investing in People 2e, Ch1-Ch2
-- Nyberg & Ulrich et al., The Age of HR, Ch1, Ch44, Ch47
-- Edwards, Edwards & Jang, Predictive HR Analytics 3e, Ch1-Ch3, Ch10
-- Becker, Huselid & Ulrich, The HR Scorecard, Ch4-Ch5
-- Ulrich et al., Victory Through Organization, Ch10
-- Carter et al., The Change Champion's Field Guide, Ch37
+  - Dessler, HRM 16e, Ch3
+  - Armstrong, SHRM Handbook 8e, Ch28
+  - Cascio & Boudreau, Investing in People 2e, Ch1-Ch2
+  - Nyberg & Ulrich et al., The Age of HR, Ch1, Ch44, Ch47
+  - Edwards, Edwards & Jang, Predictive HR Analytics 3e, Ch1-Ch3, Ch10
+  - Becker, Huselid & Ulrich, The HR Scorecard, Ch4-Ch5
+  - Ulrich et al., Victory Through Organization, Ch10
+  - Carter et al., The Change Champion's Field Guide, Ch37
 status: stable
 created: 2026-07-03
 updated: 2026-07-08
 has_misconceptions: true
 related_concepts:
-- [[wiki/concepts/evidence-based-hrm.md]]
-- [[wiki/concepts/strategic-hrm.md]]
-- [[wiki/concepts/hrm-and-performance.md]]
-- [[wiki/concepts/analytics-designer-interpreter.md]]
-- [[wiki/concepts/hr-innovator-integrator.md]]
-- [[wiki/concepts/ml-in-hr.md]]
-- [[wiki/concepts/evidence-based-hr.md]]
-related_frameworks:
-- [[wiki/frameworks/hr-scorecard.md]]
-- [[wiki/frameworks/acai-model.md]]
-- [[wiki/frameworks/lamp-framework.md]]
-related_playbooks:
-- [[wiki/playbooks/people-analytics-project.md]]
-- [[wiki/playbooks/salary-survey-process.md]]
-- [[wiki/playbooks/test-validation-process.md]]
-related_metrics:
-- [[wiki/metrics/engagement-score.md]]
-- [[wiki/metrics/hr-metrics-overview.md]]
+  - [[wiki/concepts/evidence-based-hrm.md]]
+  - [[wiki/concepts/strategic-hrm.md]]
+  - [[wiki/concepts/hrm-and-performance.md]]
+  - [[wiki/concepts/analytics-designer-interpreter.md]]
+  - [[wiki/concepts/hr-innovator-integrator.md]]
+  - [[wiki/concepts/ml-in-hr.md]]
+  - [[wiki/concepts/evidence-based-hr.md]]
 has_evidence: true
 related_evidence:
-- "[[wiki/evidence/cmap-database.md]]"
+  - "[[wiki/evidence/aon-2026-human-capital-trends.md]]"
+related_frameworks:
+  - [[wiki/frameworks/hr-scorecard.md]]
+  - [[wiki/frameworks/acai-model.md]]
+  - [[wiki/frameworks/lamp-framework.md]]
+related_playbooks:
+  - [[wiki/playbooks/people-analytics-project.md]]
+  - [[wiki/playbooks/salary-survey-process.md]]
+  - [[wiki/playbooks/test-validation-process.md]]
+related_metrics:
+  - [[wiki/metrics/engagement-score.md]]
+  - [[wiki/metrics/hr-metrics-overview.md]]
 ---
 # 人员分析 (People Analytics)
 ## 共识定义

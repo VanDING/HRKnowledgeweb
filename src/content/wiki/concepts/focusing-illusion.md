@@ -6,7 +6,7 @@ aliases:
   - 聚焦错觉
 description: 任何你正在注意的生活方面在整体判断中被赋予不成比例的重要性——'很多事当你去想它时才重要'
 domains:
-  - OB
+  - organizational-behavior
   - employee-engagement
   - culture
   - wellbeing

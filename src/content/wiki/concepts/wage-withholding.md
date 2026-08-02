@@ -9,8 +9,8 @@ description: 最高人民法院关于拒不支付劳动报酬罪法律适用问�
 domains:
   - legal
 tags:
-  - 争议解决
-  - 工资工时
+  - dispute-resolution
+  - work-hours
 sources:
   - "最高人民法院:关于审理拒不支付劳动报酬刑事案件适用法律若干问题的解释(2013)"
 source_lines: [18, 37]

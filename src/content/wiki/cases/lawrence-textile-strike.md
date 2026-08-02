@@ -10,9 +10,6 @@ domains:
 tags:
   - case-study
   - history
-  - IWW
-  - Bread and Roses
-  - textile
   - strike
 updated: 2026-07-07
 related_concepts:

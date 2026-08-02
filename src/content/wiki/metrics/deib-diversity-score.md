@@ -12,10 +12,6 @@ domains:
   - employee-relations
 tags:
   - DEIB
-  - diversity
-  - inclusion
-  - belonging
-  - equity
 sources:
   - "Robbins & Judge, Organizational Behavior 18e, Ch2"
 status: draft

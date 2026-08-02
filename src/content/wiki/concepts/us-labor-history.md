@@ -10,11 +10,9 @@ description: Budd 对美国劳动关系发展史的系统梳理——从 uplift 
 domains:
   - employee-relations
 tags:
-  - 历史
-  - 工会
-  - 劳动法
-  - 劳动关系
-  - 劳工运动
+  - labor-union
+  - labor-law
+  - labor-relations
 sources:
   - 'Budd, Labor Relations: Striking a Balance 5e, Ch3'
   - "[[wiki/concepts/us-labor-law.md]]"

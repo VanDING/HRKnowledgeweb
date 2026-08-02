@@ -10,12 +10,9 @@ description: Sullivan 等人提出的企业级变革方法论——以整个组�
 domains:
   - culture
   - strategy
-  - OD
+  - organization-development
 tags:
-  - 企业转型
-  - 大规模变革
-  - OD
-  - 敏捷组织
+  - organization-development
 sources:
   - Carter et al., The Change Champion's Field Guide 1e, Ch11
 source_lines:

@@ -11,11 +11,8 @@ description: Schein 的 12 种文化嵌入和传递机制——6 种主要(领�
 domains:
   - culture-change
 tags:
-  - Schein
-  - 领导力
-  - 文化嵌入
-  - 文化传递
-  - 组织行为
+  - leadership
+  - organizational-behavior
 sources:
   - "Schein, E.H. with Schein, P. (2017). Organizational Culture and Leadership, 5th ed. Wiley, Ch10."
 source_lines: [5205, 5917]

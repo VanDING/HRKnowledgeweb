@@ -12,12 +12,6 @@ domains:
   - talent
   - culture
   - leadership
-tags:
-  - attachment
-  - Bowlby
-  - Ainsworth
-  - secure base
-  - internal working model
 sources:
   - "Berk, Development Through the Lifespan 6e, Ch6"
 source_lines: [13850, 14500]

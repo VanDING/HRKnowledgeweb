@@ -13,12 +13,6 @@ domains:
   - neuroscience
   - emotion
   - stress-management
-tags:
-  - amygdala
-  - emotional hijack
-  - limbic system
-  - David Rock
-  - threat response
 sources:
   - Rock, Your Brain at Work, 2009, Scene 7
 source_lines:

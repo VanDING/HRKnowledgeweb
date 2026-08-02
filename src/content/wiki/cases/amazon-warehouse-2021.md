@@ -8,9 +8,6 @@ domains:
   - operations
 tags:
   - case-study
-  - warehouse
-  - unionization
-  - gig-economy
 sources:
   - "Dessler, HRM 16e, Ch1 & Ch5"
   - "Budd, Labor Relations 5e, Ch1"

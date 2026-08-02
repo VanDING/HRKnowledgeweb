@@ -11,12 +11,9 @@ aliases:
 description: 组织中绩效评级的统计分布(通常呈钟形曲线)——用于评估评级校准质量和识别评级偏差
 domains:
   - performance
-  - hranalytics
+  - hr-analytics
 tags:
-  - 绩效
-  - 评级
-  - 分布
-  - 校准
+  - performance
 sources:
   - "Edwards, Predictive HR Analytics 3e, Ch7"
   - "Dessler, HRM 16e, Ch10"

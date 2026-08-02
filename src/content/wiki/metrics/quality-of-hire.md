@@ -12,9 +12,7 @@ domains:
   - recruitment
   - performance
 tags:
-  - 招聘
-  - 质量
-  - 人才
+  - recruitment
 sources:
   - "Becker et al., The HR Scorecard, 2001"
   - "Cascio, Investing in People 2e, Ch8"

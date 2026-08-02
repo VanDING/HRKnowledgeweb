@@ -11,10 +11,8 @@ domains:
   - culture
   - strategy
 tags:
-  - 进化
-  - 亲属选择
-  - 利他
-  - Hamilton
+  - evolution
+  - altruism
 sources:
   - Buss (Ed.), The Handbook of EP, 2e
   - Buss, Evolutionary Psychology 6e, Ch1

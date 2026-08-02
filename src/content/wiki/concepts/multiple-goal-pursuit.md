@@ -11,13 +11,6 @@ description: 个体或组织同时追求多个目标时的资源竞争, 目标�
 domains:
   - motivation
   - performance-management
-tags:
-  - 多重目标
-  - 目标冲突
-  - 资源分配
-  - 目标协同
-  - 解释水平
-  - 超级目标
 sources:
   - 'Locke & Latham (2013): Chapter 12'
 source_lines:

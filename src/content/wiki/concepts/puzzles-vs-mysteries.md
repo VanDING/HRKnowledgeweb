@@ -11,9 +11,7 @@ domains:
   - epistemology
   - leadership
 tags:
-  - 认知框架
-  - 决策
-  - 不确定性
+  - decision-making
 sources:
   - '外部研究: Tetlock, P. E., & Gardner, D. (2015). Superforecasting: The Art and Science of Prediction. Crown.'
   - '外部研究: Taleb, N. N. (2007). The Black Swan: The Impact of the Highly Improbable. Random House.'

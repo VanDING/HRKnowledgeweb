@@ -10,9 +10,8 @@ domains:
   - culture-change
   - international-hrm
 tags:
-  - 情绪
-  - 表达
-  - 跨文化
+  - emotion
+  - cross-cultural
 sources:
   - 'Heine (2020): Ch10'
 source_lines:

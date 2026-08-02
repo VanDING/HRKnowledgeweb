@@ -23,7 +23,8 @@ updated: 2026-07-08
 
 has_evidence: true
 related_evidence:
-  - "[[wiki/evidence/talent-strategy-2026-pm.md]]"---
+  - "[[wiki/evidence/talent-strategy-2026-pm.md]]"
+---
 
 # 目标设定理论（Goal Setting Theory）
 

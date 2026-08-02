@@ -11,10 +11,9 @@ domains:
   - culture
   - leadership
 tags:
-  - 人格
-  - 择偶
-  - 进化
-  - 暗黑特质
+  - personality
+  - mate-choice
+  - evolution
 sources:
   - "Buss (Ed.), The Handbook of EP, 2e"
   - "Buss, Evolutionary Psychology 6e, Ch6"

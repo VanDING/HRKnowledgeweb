@@ -12,10 +12,10 @@ domains:
   - training-development
   - culture-change
 tags:
-  - 多元化
-  - 入职
-  - 跨文化
-  - 合规
+  - diversity
+  - onboarding
+  - cross-cultural
+  - compliance
 sources:
   - "Noe (2023): Chapter 10"
 source_lines: [20685, 22999]

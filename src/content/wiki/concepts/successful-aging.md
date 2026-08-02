@@ -7,7 +7,6 @@ aliases:
   - "成功老化"
 description: "成功老龄化涉及三个关键概念:选择性优化与补偿(SOC)模型——缩小目标范围, 优化优势资源, 补偿功能损失；以及发病压缩——通过健康生活方式推迟失能期。"
 domains: ["psychology", "developmental-psychology", "HR"]
-tags: ["successful-aging", "selective-optimization", "SOC", "compression-of-morbidity", "aging-workforce"]
 sources:
   - "Berk, Development Through the Lifespan 6e, Ch17"
 source_lines: [40950, 41020]

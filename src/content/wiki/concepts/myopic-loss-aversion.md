@@ -13,9 +13,6 @@ domains:
   - compensation
 tags:
   - behavioral-economics
-  - loss-aversion
-  - narrow-framing
-  - investment
   - risk
 sources:
   - 'Thaler, R. H. (2015). Misbehaving: The Making of Behavioral Economics. W. W. Norton, Ch20'

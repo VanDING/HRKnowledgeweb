@@ -4,7 +4,7 @@ title: 智力因素理论 (Factor Theories of Intelligence)
 aliases: ["Spearman's g", "CHC theory", "Cattell-Horn-Carroll", "流体晶体智力", "智力因素"]
 description: "使用因素分析识别智力结构的理论体系——从单一g因素到多层次模型的演进"
 domains: ["talent-lifecycle", "hr-analytics"]
-tags: ["智力", "因素分析", "g因素", "CHC理论"]
+tags: ["intelligence"]
 sources:
   - "Sternberg & Sternberg (2016): Ch13"
 source_lines: [25000, 25800]

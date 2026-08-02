@@ -6,13 +6,13 @@ aliases:
   - "Step 3"
 description: "以简洁, 具体, 慷慨为原则,最大化改善对方思维可能性的沟通方式"
 domains:
-  - "leadership"
-  - "coaching"
-  - "communication"
+  - leadership
+  - coaching
+  - communication
 tags:
-  - "沟通"
-  - "对话"
-  - "领导力"
+  - communication
+  - dialogue
+  - leadership
 sources:
   - "Rock, Quiet Leadership (2006), Step 3"
 source_lines: [3710, 4341]

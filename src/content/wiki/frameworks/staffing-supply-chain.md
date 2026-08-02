@@ -12,10 +12,8 @@ domains:
   - talent-acquisition
   - workforce-planning
 tags:
-  - 供应链
-  - 招聘
-  - 选拔
-  - 人才流动
+  - recruitment
+  - selection
 sources:
   - "Cascio & Boudreau (2011): Chapter 8"
   - "Cascio & Boudreau (2011): Chapter 10"

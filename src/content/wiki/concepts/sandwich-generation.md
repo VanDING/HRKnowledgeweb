@@ -9,16 +9,10 @@ aliases:
 description: "描述中年成年人同时需要照顾上一代和下一代的处境——在工作、育儿和赡养老人之间承受多重压力的群体"
 domains:
   - psychology
-  - OB
-  - HR
+  - organizational-behavior
+  - hr
   - leadership
   - culture
-tags:
-  - 代际
-  - 照护
-  - 中年
-  - 职业家庭平衡
-  - 多元世代
 sources:
   - "Berk, Development Through the Lifespan 6e, Ch16"
 source_lines: [39058, 39080]

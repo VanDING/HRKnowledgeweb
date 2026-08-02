@@ -11,11 +11,8 @@ domains:
   - strategy
   - innovation
 tags:
-  - 延伸目标
-  - 创新
-  - 杰克·韦尔奇
-  - GE
-  - 目标设定
+  - innovation
+  - goal-setting
 sources:
   - 'Locke & Latham (2013): Chapter 3'
   - Doerr, Measure What Matters 1e, Ch12-Ch14

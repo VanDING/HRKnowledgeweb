@@ -2,13 +2,13 @@
 type: concept
 title: 周边绩效 (Contextual Performance)
 aliases:
-- Contextual Performance
-- 周边绩效
-- 组织公民行为
-- Organizational Citizenship Behavior
+  - Contextual Performance
+  - 周边绩效
+  - 组织公民行为
+  - Organizational Citizenship Behavior
 domains:
-- performance-management
-- ob
+  - performance-management
+  - organizational-behavior
 sources:
 - Spector, Industrial-Organizational Psychology 7e, Ch4
 source_lines:
@@ -17,12 +17,12 @@ status: draft
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:
-- "[[wiki/concepts/task-performance.md]]"
-- "[[wiki/concepts/performance.md]]"
-- "[[wiki/concepts/organizational-trust.md]]"
+  - "[[wiki/concepts/task-performance.md]]"
+  - "[[wiki/concepts/performance.md]]"
+  - "[[wiki/concepts/organizational-trust.md]]"
 related_playbooks:
-- "[[wiki/playbooks/performance-review-meeting.md]]"
-- "[[wiki/playbooks/performance-review-process.md]]"
+  - "[[wiki/playbooks/performance-review-meeting.md]]"
+  - "[[wiki/playbooks/performance-review-process.md]]"
 related_metrics:
 - "[[wiki/metrics/performance-rating-distribution.md]]"
 related_frameworks:

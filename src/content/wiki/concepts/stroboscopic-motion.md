@@ -12,11 +12,7 @@ description: 静止刺激的序列呈现产生运动知觉,证明运动是直接
 domains:
   - hr-analytics
 tags:
-  - Koffka
-  - Wertheimer
   - Gestalt
-  - 运动知觉
-  - Phi
 sources:
   - 'Koffka (1935): Ch7'
 source_lines:

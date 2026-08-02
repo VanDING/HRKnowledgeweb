@@ -11,12 +11,6 @@ domains:
   - strategy
   - corporate-governance
   - organizational-design
-tags:
-  - agency-theory
-  - corporate-governance
-  - executive-compensation
-  - board-of-directors
-  - Barney
 sources:
   - "Barney, J.B. & Hesterly, W.S. (2012). Strategic Management and Competitive Advantage (4e). Pearson. Ch8."
 source_lines: [12400, 13200]

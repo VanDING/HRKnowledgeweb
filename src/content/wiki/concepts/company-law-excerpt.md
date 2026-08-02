@@ -8,9 +8,6 @@ aliases:
 description: 公司法中与HR管理相关的公司治理, 高管任免, 职工参与等核心规定
 domains:
   - legal
-tags:
-  - 跨领域
-  - 公司治理
 sources:
   - "全国人大常委会:中华人民共和国公司法(2023修订)"
 source_lines: [1, 711]

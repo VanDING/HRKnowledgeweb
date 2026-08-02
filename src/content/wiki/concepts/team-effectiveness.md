@@ -7,7 +7,7 @@ aliases:
   - 团队效能
 description: "A work team generates positive synergy through coordinated effort, producing performance greater than the sum of individual inputs. Team effectiveness depends on context, composition, and process factors working in concert."
 domains: ["OB", "management", "HR"]
-tags: ["teams", "collaboration", "team-effectiveness", "synergy"]
+tags: ["teams"]
 sources:
   - "Robbins & Judge (2019): Chapter 10"
 source_lines: [20658, 22673]

@@ -11,11 +11,7 @@ description: "组织文化嵌套在更广泛的宏观文化(国家, 职业, 区�
 domains:
   - culture-change
 tags:
-  - Schein
-  - 组织文化
-  - 宏观文化
-  - 嵌套
-  - 情境范式
+  - organizational-culture
 sources:
   - "Schein, E.H. with Schein, P. (2017). Organizational Culture and Leadership, 5th ed. Wiley, Ch5."
 source_lines: [2051, 2526]

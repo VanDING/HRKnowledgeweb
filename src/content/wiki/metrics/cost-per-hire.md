@@ -11,11 +11,10 @@ description: 填补一个职位的平均总成本——包括内部成本, 外�
 formula: 人均招聘成本 = (内部招聘成本 + 外部招聘成本) ÷ 总招聘人数
 domains:
   - recruitment
-  - hranalytics
+  - hr-analytics
 tags:
-  - 招聘
-  - 成本
-  - 效率
+  - recruitment
+  - efficiency
 sources:
   - "Dessler, HRM 16e, Ch5"
   - "Armstrong, SHRM Handbook 8e, Ch41"

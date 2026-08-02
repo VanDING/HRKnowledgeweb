@@ -13,30 +13,45 @@ domains:
   - strategy
   - hr-development
 tags:
-  - 组织能力
-  - 核心能力
-  - 组织发展
-  - 绩效
-  - 竞争力
+  - organizational-capability
+  - organization-development
+  - performance
 sources:
+  - "Ulrich, D. (1997). Human Resource Champions, Ch1"
+source_lines:
+  - [368, 1309]
   - Cummings, T.G. & Worley, C.G. (2014). Organization Development & Change (9e), Cengage Learning
   - Senge, P.M. (1990). The Fifth Discipline
-  - 17657
-  - 34964
 status: draft
 created: 2026-07-07
-updated: 2026-07-07
+updated: 2026-07-21
 related_concepts:
   - "[[wiki/concepts/organizational-agility.md]]"
   - "[[wiki/concepts/learning-organization.md]]"
   - "[[wiki/concepts/human-capital-management.md]]"
   - "[[wiki/concepts/competitive-advantage-barney.md]]"
+  - "[[wiki/concepts/victory-through-organization.md]]"
+  - "[[wiki/concepts/outside-in-hr.md]]"
 related_frameworks:
   - "[[wiki/frameworks/resource-based-view.md]]"
 ---
 # 组织能力 (Organization Capability)
 
+## 书中定义(原文)
+
+> "To create value and deliver results, HR professionals must begin not by focusing on the activities or work of HR but by defining the deliverables of that work. Deliverables guarantee outcomes of HR work."
+>
+> — Ulrich (1997), Human Resource Champions, Ch1, p. 1
+
+Ulrich（1997）提出，在成本、技术、分销和产品均已被竞争对手复制的情况下，**组织（organization）是唯一不可复制的竞争优势来源**。
+
 ## 共识定义
+
+Ulrich（1997）在《Human Resource Champions》中提出，在成本、技术、分销和产品均已被竞争对手复制的情况下，**组织（organization）是唯一不可复制的竞争优势来源**。竞争必须超越"准入筹码"（table stakes），聚焦于组织能力：速度、响应力、关系、敏捷性、学习和员工胜任力。
+
+> "New models of competition must go beyond the table stakes of cost, technology, distribution, and product features to identify other capabilities valued by customers. Response to the eight competitive challenges should focus on organizational capabilities such as speed, responsiveness, relationships, agility, learning, and employee competence."
+>
+> — Ulrich (1997), Human Resource Champions, Ch1
 
 Cummings & Worley 在《组织发展与变革》中将组织能力定义为组织核心竞争力的重要来源，是使组织能够持续有效运作和创造竞争优势的内在能力集合。他们特别指出，组织能力正在成为竞争优势中日益重要的来源，尤其是在知识经济和动态环境中。
 

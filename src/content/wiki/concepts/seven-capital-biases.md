@@ -14,10 +14,8 @@ description: 影响领导者行为的七个核心认知偏见,源于大脑的进
 domains:
   - leadership-teams
 tags:
-  - 认知偏见
-  - 决策
-  - 神经科学
-  - 大脑
+  - decision-making
+  - neuroscience
 sources:
   - 'Teboul & Damier (2023): Ch10'
   - 'Teboul & Damier (2023): Introduction'

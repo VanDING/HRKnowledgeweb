@@ -19,7 +19,7 @@ status: draft
 created: 2026-07-05
 updated: 2026-07-05
 domains:
-  - OB
+  - organizational-behavior
   - hrm-foundation
   - diversity-inclusion
   - decision-making

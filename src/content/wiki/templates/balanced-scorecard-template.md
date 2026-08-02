@@ -6,9 +6,7 @@ domains:
   - strategy
   - performance
 tags:
-  - BSC
-  - 平衡计分卡
-  - 战略执行
+  - strategy-implementation
 sources:
   - "Kaplan, R.S. & Norton, D.P. (1996). The Balanced Scorecard."
   - "Kaplan, R.S. & Norton, D.P. (2001). The Strategy-Focused Organization."

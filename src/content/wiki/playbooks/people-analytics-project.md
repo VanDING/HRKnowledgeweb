@@ -3,30 +3,29 @@ type: playbook
 title: 数据分析项目流程 SOP
 description: 从业务问题定义到结果落地的 HR 数据分析项目标准操作流程
 domains:
-- hr-analytics
-- strategic-hr
+  - hr-analytics
+  - strategic-hr
 tags:
-- 数据分析
-- 项目
-- 流程
+  - data-analysis
+  - process-management
 sources:
-- Edwards, Predictive HR Analytics 3e, Ch1-3
-- Cascio & Boudreau, Investing in People 2e, Ch1-2
-- Dessler, HRM 16e, Ch3
+  - Edwards, Predictive HR Analytics 3e, Ch1-3
+  - Cascio & Boudreau, Investing in People 2e, Ch1-2
+  - Dessler, HRM 16e, Ch3
 status: draft
 created: 2026-07-03
 updated: 2026-07-08
 has_pitfalls: true
 related_concepts:
-- "[[wiki/concepts/hr-analytics-ethics.md]]"
-- "[[wiki/concepts/people-analytics.md]]"
-- "[[wiki/concepts/statistical-methods-for-hr.md]]"
-- "[[wiki/concepts/evidence-based-hr.md]]"
+  - "[[wiki/concepts/hr-analytics-ethics.md]]"
+  - "[[wiki/concepts/people-analytics.md]]"
+  - "[[wiki/concepts/statistical-methods-for-hr.md]]"
+  - "[[wiki/concepts/evidence-based-hr.md]]"
 related_frameworks:
 - "[[wiki/frameworks/acai-model.md]]"
 related_playbooks:
-- "[[wiki/playbooks/hr-audit-process.md]]"
-- "[[wiki/playbooks/pay-equity-analysis-process.md]]"
+  - "[[wiki/playbooks/hr-audit-process.md]]"
+  - "[[wiki/playbooks/pay-equity-analysis-process.md]]"
 related_metrics:
 - "[[wiki/metrics/hr-metrics-overview.md]]"
 ---

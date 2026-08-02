@@ -11,11 +11,7 @@ domains:
   - employee-relations
   - organization-development
 tags:
-  - 民主
-  - 产业关系
-  - 发言权
-  - 工人权利
-  - 工会
+  - labor-union
 sources:
   - "Budd, Labor Relations: Striking a Balance 5e, Ch1"
   - "Budd, Labor Relations: Striking a Balance 5e, Ch5"

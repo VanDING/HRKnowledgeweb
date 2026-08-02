@@ -5,9 +5,9 @@ description: 从市场定位到数据分析的系统化薪酬调查操作流程
 domains:
   - performance-compensation
 tags:
-  - 薪酬
-  - 调查
-  - 流程
+  - compensation
+  - survey
+  - process-management
 sources:
   - "Dessler, HRM 16e, Ch11"
   - "Armstrong, SHRM Handbook 8e, Ch26"

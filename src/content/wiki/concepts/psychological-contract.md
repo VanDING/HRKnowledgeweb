@@ -7,15 +7,11 @@ aliases:
   - Unwritten Contract
 description: The set of mutual, unwritten expectations and assumptions about what managers and employees have to offer and are willing to deliver in the employment relationship
 domains:
-  - HR
+  - hr
   - employee-relations
   - engagement
 tags:
-  - psychological-contract
-  - employment-relationship
   - trust
-  - mutuality
-  - expectations
 sources:
   - 'Armstrong (2021): Chapter 25'
   - Guest and Peccei (2001)
@@ -38,7 +34,18 @@ has_misconceptions: true
 related_cases:
   - 9917
   - 9639
+source_lines: 
+- [9639, 9917]
 ---
+
+
+## 书中定义(原文)
+
+> "The psychological contract refers to the unwritten set of expectations and obligations that exist between an employer and an employee. It shapes the employment relationship, influencing attitudes and behavior, and maintaining a positive psychological contract is crucial for fostering engagement, trust, and retention."
+>
+> — Armstrong, M. (2021). Armstrong's Handbook of Strategic HRM, 8e, Ch25
+
+Card 的Armstrong (2021)定义
 
 # Psychological Contract
 

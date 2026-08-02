@@ -7,14 +7,9 @@ aliases:
   - "Personal Constructs"
 description: Kelly 认为人像科学家一样发展个人构念系统来预测和控制事件——任何事件都可以有多个解释(建构替代主义)。
 domains:
-  - "psychology"
-  - "OB"
-  - "coaching"
-tags:
-  - "Kelly"
-  - "personal-constructs"
-  - "constructive-alternativism"
-  - "REP-test"
+  - psychology
+  - organizational-behavior
+  - coaching
 sources:
   - "Burger (2008): Chapter 15"
 source_lines: [101, 131]

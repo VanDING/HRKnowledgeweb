@@ -13,10 +13,8 @@ description: 以团队或群体整体绩效为基础发放激励薪酬的补偿�
 domains:
   - performance-compensation
 tags:
-  - 薪酬
-  - 激励
-  - 团队绩效
-  - 可变薪酬
+  - compensation
+  - motivation
 sources:
   - "Milkovich, Compensation 11e, Ch15"
 related_concepts:

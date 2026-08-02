@@ -8,14 +8,11 @@ aliases:
   - 整体健康
 description: "身体, 心理和社会福祉的完整状态,而不仅仅是没有疾病或虚弱"
 domains:
-  - "psychology"
-  - "wellbeing"
-  - "culture"
+  - psychology
+  - wellbeing
+  - culture
 tags:
   - "positive-psychology"
-  - "wellness"
-  - "health"
-  - "WHO"
 sources:
   - "Peterson (2006): Chapter 9"
 source_lines: [9249, 10333]

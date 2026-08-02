@@ -10,9 +10,8 @@ description: Senge 对学习型组织领导者的三重定义——设计学习�
 domains:
   - leadership
 tags:
-  - Senge
-  - 领导力
-  - 学习型组织
+  - leadership
+  - learning-organization
 sources:
   - "Senge, P.M. (1990): Chapter 15"
 source_lines: [3199, 3422]

@@ -12,11 +12,10 @@ domains:
   - team-building
   - deib
 tags:
-  - 多元化
-  - 包容性
+  - diversity
+  - inclusion
   - DEIB
-  - 培训
-  - 反偏见
+  - training-development
 sources:
   - "Wikipedia, Diversity icebreaker"
 related_concepts:

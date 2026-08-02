@@ -8,9 +8,7 @@ description: The assignment of a numerical or categorical score to employee perf
 domains:
   - performance
 tags:
-  - 绩效评估
-  - 评分方法
-  - 评级
+  - performance-appraisal
 sources:
   - "Dessler, G. (2020). Human Resource Management (16e). Pearson, Chapter 9"
 source_lines: [2158, 2187]

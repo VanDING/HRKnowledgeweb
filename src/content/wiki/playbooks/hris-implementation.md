@@ -7,9 +7,7 @@ domains:
   - hr-analytics
   - technology-management
 tags:
-  - HRIS
-  - 系统
-  - 流程
+  - process-management
 sources:
   - "Armstrong, SHRM Handbook 8e, Ch4"
   - "Dessler, HRM 16e, Ch3"

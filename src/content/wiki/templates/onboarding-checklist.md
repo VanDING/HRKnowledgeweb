@@ -7,9 +7,8 @@ domains:
   - recruitment
   - talent
 tags:
-  - 入职
-  - 新员工
-  - 体验
+  - onboarding
+  - new-hire
 sources:
   - "Dessler, HRM 16e, Ch5"
 source_lines: [7893, 9984]

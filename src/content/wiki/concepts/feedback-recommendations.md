@@ -10,10 +10,9 @@ domains:
   - performance
   - leadership
 tags:
-  - 反馈
-  - 教练
-  - 管理技能
-  - 沟通
+  - feedback
+  - coaching
+  - communication
 sources:
   - "Aguinis, Performance Management 3e, Ch9"
 source_lines: [10650, 10800]

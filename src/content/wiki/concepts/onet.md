@@ -9,10 +9,6 @@ description: 美国劳工部开发的在线职业数据库,系统描述约1,100�
 domains:
   - hrm-foundation
   - talent-management
-tags:
-  - job analysis
-  - occupational classification
-  - KSAO
 sources:
   - Spector, I-O Psychology 7e, Ch3
 source_lines:

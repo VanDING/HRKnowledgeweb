@@ -6,9 +6,8 @@ domains:
   - training-development
   - talent
 tags:
-  - 入职培训
-  - 新员工
-  - 流程
+  - new-hire
+  - process-management
 sources:
   - "Dessler, HRM 16e, Ch8"
   - "Noe et al., Strategic HRM 2ce, Ch6"

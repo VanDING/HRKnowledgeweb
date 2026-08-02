@@ -2,30 +2,25 @@
 type: concept
 title: 社交焦虑 (Social Anxiety)
 aliases:
-- Social Anxiousness
-- 社交恐惧
-- 人际焦虑
+  - Social Anxiousness
+  - 社交恐惧
+  - 人际焦虑
 description: 社交焦虑是在社交情境中体验到的紧张, 不适和恐惧——源于对他人负面评价的担忧和自我关注程度的个体差异。
 domains:
-- psychology
-- OB
-- leadership
-tags:
-- social-anxiety
-- shyness
-- self-focus
-- evaluation-fear
+  - psychology
+  - organizational-behavior
+  - leadership
 sources:
-- 'Burger (2008): Chapter 8'
-- "[[wiki/concepts/social-cognition.md]]"
-- "[[wiki/concepts/self-esteem-burger.md]]"
-- "[[wiki/frameworks/social-cognitive-theory.md]]"
+  - 'Burger (2008): Chapter 8'
+  - "[[wiki/concepts/social-cognition.md]]"
+  - "[[wiki/concepts/self-esteem-burger.md]]"
+  - "[[wiki/frameworks/social-cognitive-theory.md]]"
 status: draft
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:
-- "[[wiki/concepts/social-influence.md]]"
-- "[[wiki/concepts/anxiety.md]]"
+  - "[[wiki/concepts/social-influence.md]]"
+  - "[[wiki/concepts/anxiety.md]]"
 ---
 # 社交焦虑 (Social Anxiety)
 

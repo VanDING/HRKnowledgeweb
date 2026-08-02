@@ -12,11 +12,7 @@ domains:
   - team-dynamics
   - performance
 tags:
-  - 群体凝聚力
-  - 团队建设
-  - 群体动力
-  - 绩效规范
-  - 团队绩效
+  - group-dynamics
 sources:
   - "Robbins, S.P. & Judge, T.A. (2019). Organizational Behavior (18e). Pearson, Chapter 9"
 source_lines: [3799, 3829]

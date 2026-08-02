@@ -7,7 +7,7 @@ aliases:
   - 人性化归因原则
 description: 能用愚蠢(无知/粗心)充分解释的事情,不要归因于恶意——在组织中,大多数看似恶意的行为都源于失误或误解
 domains:
-  - OB
+  - organizational-behavior
   - culture
   - conflict-resolution
   - leadership

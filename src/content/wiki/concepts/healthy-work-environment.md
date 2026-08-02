@@ -11,12 +11,6 @@ domains:
   - wellbeing
   - hrm-foundation
   - occupational-health
-tags:
-  - 工作环境
-  - 健康安全
-  - 职业健康
-  - 人因工程
-  - 安全氛围
 sources:
   - "Spector, I-O Psychology 7e, Ch11"
   - "Armstrong, Armstrong's Handbook of HRM 8e, Ch27"

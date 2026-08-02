@@ -8,15 +8,12 @@ aliases:
   - 如无必要勿增实体
 description: 当面临多种解释时,选择假设最少的那一个——简单解释优于复杂解释,除非复杂性有充分理由
 domains:
-  - OB
+  - organizational-behavior
   - decision-making
   - strategy
   - analytics
 tags:
-  - rationality
   - decision-making
-  - problem-solving
-  - parsimony
 sources:
   - Occam's Razor (philosophical principle, 14th century)
   - [[wiki/frameworks/bounded-rationality.md]]

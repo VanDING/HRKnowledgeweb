@@ -4,7 +4,6 @@ title: 联结主义记忆 (Connectionist/PDP Model)
 aliases: ["PDP model", "neural network model", "parallel distributed processing", "并行分布加工", "联结主义"]
 description: "记忆基于神经网络中节点间的连接权重而非单个节点,支持并行加工和分布式表征"
 domains: ["training-development", "hr-analytics"]
-tags: ["联结主义", "神经网络", "记忆", "并行加工"]
 sources:
   - "Sternberg & Sternberg (2016): Ch5"
 source_lines: [10850, 10950]

@@ -8,13 +8,12 @@ aliases:
   - Overconfidence Effect
 description: 个体对自己知识、能力和判断准确性系统性地过度自信的认知偏差
 domains:
-  - OB
+  - organizational-behavior
   - psychology
   - decision-making
 tags:
-  - 认知偏差
-  - 决策
-  - 过度自信
+  - cognitive-bias
+  - decision-making
   - heuristics
 sources:
   - "Robbins & Judge, Organizational Behavior 18e, Ch6"
@@ -22,6 +21,9 @@ source_lines: [10272, 10282]
 status: draft
 created: 2026-07-07
 updated: 2026-07-07
+has_evidence: true
+related_evidence:
+  - "[[wiki/evidence/burkhard-2022-ceo-overconfidence.md]]"
 related_concepts:
   - "[[wiki/concepts/optimism-bias.md]]"
   - "[[wiki/concepts/escalation-of-commitment.md]]"

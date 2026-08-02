@@ -6,9 +6,8 @@ domains:
   - talent
   - strategy
 tags:
-  - 继任
-  - 关键岗位
-  - 领导力
+  - succession-planning
+  - leadership
 sources:
   - "Nyberg, Ulrich et al., The Age of HR, 2026, Ch28"
 source_lines: [113, 312]

@@ -10,10 +10,7 @@ domains:
   - hr-analytics
   - costing
 tags:
-  - 缺勤成本
-  - 成本计算
-  - 完全负担成本
-  - 流程
+  - process-management
 sources:
   - "Cascio & Boudreau (2011): Chapter 3"
 source_lines: [506, 535]

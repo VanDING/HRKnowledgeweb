@@ -10,11 +10,6 @@ domains:
   - psychology-foundation
   - leadership
   - wellbeing
-tags:
-  - self
-  - identity
-  - Rogers
-  - humanistic
 sources:
   - "Burger, Personality 7e, Ch11"
 related_concepts:

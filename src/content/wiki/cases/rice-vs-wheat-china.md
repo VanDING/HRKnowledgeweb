@@ -5,10 +5,6 @@ aliases: ["Rice vs Wheat China", "Talhelm Rice Theory"]
 description: "中国南方的水稻种植传统(协作密集型)与北方的小麦种植(独立型)预���了不同的文化心理特征"
 domains:
   - culture-change
-tags:
-  - 生态
-  - 文化起源
-  - 中国
 sources:
   - "Heine (2020): Ch3"
   - "Talhelm et al. (2014)"

@@ -13,10 +13,9 @@ domains:
   - hrm-foundation
   - legal
 tags:
-  - 审计
-  - 合规
-  - 评估
-  - 流程
+  - compliance
+  - assessment
+  - process-management
 sources:
   - Dessler, HRM 16e, Ch3
   - Armstrong, SHRM Handbook 8e, Ch41

@@ -2,35 +2,35 @@
 type: concept
 title: Perception and Attribution in Organizations
 aliases:
-- perception
-- attribution theory
-- perceptual biases
-- 感知与归因
+  - perception
+  - attribution theory
+  - perceptual biases
+  - 感知与归因
 description: Perception is the process by which individuals organize and interpret sensory impressions to give meaning to
   their environment. Attribution theory explains how we judge the causes of behavior as internal or external.
 domains:
-- OB
-- HR
-- psychology
+  - organizational-behavior
+  - hr
+  - psychology
 tags:
-- perception
-- attribution
-- bias
-- decision-making
-- individual-differences
+  - perception
+  - attribution
+  - bias
+  - decision-making
+  - individual-differences
 sources:
 - 'Robbins & Judge (2019): Chapter 5'
 source_lines:
-- 9479
-- 9650
+  - 9479
+  - 9650
 status: draft
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:
-- "[[wiki/concepts/decision-making-biases.md]]"
-- "[[wiki/concepts/managing-diversity.md]]"
-- "[[wiki/concepts/organizational-behavior.md]]"
-- "[[wiki/concepts/selection.md]]"
+  - "[[wiki/concepts/decision-making-biases.md]]"
+  - "[[wiki/concepts/managing-diversity.md]]"
+  - "[[wiki/concepts/organizational-behavior.md]]"
+  - "[[wiki/concepts/selection.md]]"
 related_frameworks:
 - "[[wiki/frameworks/attribution-theory.md]]"
 related_cases: []

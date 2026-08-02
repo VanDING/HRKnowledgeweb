@@ -7,7 +7,7 @@ aliases:
   - arbitrage limits
 description: 现实世界中'聪明钱'无法完全纠正错误定价的约束条件
 domains: ["decision-making", "behavioral-economics", "finance"]
-tags: ["behavioral-economics", "finance", "arbitrage", "market-efficiency"]
+tags: ["behavioral-economics"]
 sources:
   - "Thaler, R. H. (2015). Misbehaving: The Making of Behavioral Economics. W. W. Norton, Ch24-Ch26"
 source_lines: [7709, 8523]

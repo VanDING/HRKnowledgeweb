@@ -11,11 +11,8 @@ domains:
   - culture
   - organization-development
 tags:
-  - 偏见
-  - 威胁
-  - 进化
-  - Neuberg
-  - DeScioli
+  - bias
+  - evolution
 sources:
   - "Neuberg & DeScioli (2016): Ch28"
 source_lines: [7705, 7830]

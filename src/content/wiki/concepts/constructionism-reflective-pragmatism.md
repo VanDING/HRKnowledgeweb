@@ -10,10 +10,8 @@ domains:
   - strategy
   - hr-analytics
 tags:
-  - 研究方法
-  - 实用主义
-  - 建构主义
-  - 质性研究
+  - research-methods
+  - constructivism
 sources:
   - "Gergen, An Invitation to Social Construction 4e, Ch3"
 source_lines: [2917, 2943]

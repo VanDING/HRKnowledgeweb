@@ -11,11 +11,7 @@ domains:
   - learning
   - talent-management
 tags:
-  - 培训
-  - 技能发展
-  - 在职培训
-  - 导师制
-  - 职业发展
+  - training-development
 sources:
   - "Dessler, HRM 16e, Ch8"
   - "Noe, Employee Training and Development, 9e"

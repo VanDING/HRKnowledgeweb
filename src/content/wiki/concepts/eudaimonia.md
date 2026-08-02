@@ -2,33 +2,31 @@
 type: concept
 title: 实现论幸福 (Eudaimonia)
 aliases:
-- Eudaimonia
-- 实现论
-- 自我实现幸福
+  - Eudaimonia
+  - 实现论
+  - 自我实现幸福
 description: 真正的幸福在于识别美德, 培养美德并按照美德生活
 domains:
-- psychology
-- wellbeing
-- culture
+  - psychology
+  - wellbeing
+  - culture
 tags:
-- positive-psychology
-- eudaimonia
-- Aristotle
-- happiness
+  - positive-psychology
+  - happiness
 sources:
 - 'Peterson (2006): Chapter 4'
 source_lines:
-- 3234
-- 3239
+  - 3234
+  - 3239
 status: draft
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:
-- "[[wiki/concepts/positive-psychology.md]]"
-- "[[wiki/concepts/subjective-well-being.md]]"
-- "[[wiki/concepts/self-actualization.md]]"
-- "[[wiki/concepts/three-pillars-of-positive-psychology.md]]"
-- "[[wiki/concepts/positive-psychology-happiness.md]]"
+  - "[[wiki/concepts/positive-psychology.md]]"
+  - "[[wiki/concepts/subjective-well-being.md]]"
+  - "[[wiki/concepts/self-actualization.md]]"
+  - "[[wiki/concepts/three-pillars-of-positive-psychology.md]]"
+  - "[[wiki/concepts/positive-psychology-happiness.md]]"
 ---
 # 实现论幸福 (Eudaimonia)
 

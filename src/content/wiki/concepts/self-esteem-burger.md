@@ -7,14 +7,9 @@ aliases:
   - "Rosenberg Self-Esteem Scale"
 description: "自尊是反映整体自我价值的稳定人格特质,通过罗森伯格自尊量表测量。"
 domains:
-  - "psychology"
-  - "OB"
-  - "wellbeing"
-tags:
-  - "self-esteem"
-  - "self-worth"
-  - "Rosenberg"
-  - "self-serving-bias"
+  - psychology
+  - organizational-behavior
+  - wellbeing
 sources:
   - "Burger (2008): Chapter 12"
 source_lines: [279, 308]

@@ -8,7 +8,6 @@ aliases:
   - whig history
 description: "不可避免地以现在的视角和范畴理解过去,从而扭曲对历史的真实理解——历史学家和决策者共同面临的认知陷阱"
 domains: ["psychology", "decision-making", "strategy", "learning"]
-tags: ["hindsight", "history", "cognition", "bias", "judgment"]
 sources:
   - "Fischhoff (2012): Chapter 4"
 source_lines: [1171, 1417]

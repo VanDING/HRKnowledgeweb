@@ -12,11 +12,8 @@ domains:
   - culture
   - performance
 tags:
-  - 认知
-  - 行为
-  - 环境
-  - 交互决定
-  - 人类能动性
+  - cognition
+  - behavior
 sources:
   - "Bandura (1986): Chapter 1"
   - "Burger (2008): Chapter 13"

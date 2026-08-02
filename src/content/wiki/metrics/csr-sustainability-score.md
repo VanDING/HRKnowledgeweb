@@ -14,7 +14,6 @@ tags:
   - CSR
   - ESG
   - sustainability
-  - corporate-social-responsibility
 sources:
   - "Armstrong, Armstrong's Handbook of Strategic HRM 8e"
   - "GRI Standards"

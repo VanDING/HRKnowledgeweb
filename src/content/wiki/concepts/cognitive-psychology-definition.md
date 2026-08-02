@@ -9,9 +9,8 @@ domains:
   - training-development
   - leadership-teams
 tags:
-  - 认知
-  - 信息加工
-  - 认知心理学
+  - cognition
+  - information-processing
 sources:
   - 'Sternberg & Sternberg (2016): Ch1'
   - 'Burger (2008): Ch15, Ch16'

@@ -2,35 +2,32 @@
 type: concept
 title: 组织公民行为(Organizational Citizenship Behavior, OCB)
 aliases:
-- Organizational Citizenship Behavior
-- OCB
-- 组织公民行为
-- 公民行为
-- Contextual Performance
+  - Organizational Citizenship Behavior
+  - OCB
+  - 组织公民行为
+  - 公民行为
+  - Contextual Performance
 description: 员工主动表现出的超出工作核心要求的正面行为,支持组织的社交和心理环境
 domains:
-- psychology
-- organizational-behavior
-- performance-management
+  - psychology
+  - organizational-behavior
+  - performance-management
 tags:
-- performance
-- OCB
-- productive behavior
-- contextual performance
+  - performance
 sources:
 - Spector, I-O Psychology 7e, Ch10
 source_lines:
-- 10949
-- 10952
+  - 10949
+  - 10952
 status: draft
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:
-- "[[wiki/concepts/counterproductive-work-behavior.md]]"
-- "[[wiki/concepts/employee-turnover.md]]"
-- "[[wiki/concepts/job-satisfaction.md]]"
-- "[[wiki/concepts/performance-measurement-methods.md]]"
-- "[[wiki/concepts/attitudes.md]]"
+  - "[[wiki/concepts/counterproductive-work-behavior.md]]"
+  - "[[wiki/concepts/employee-turnover.md]]"
+  - "[[wiki/concepts/job-satisfaction.md]]"
+  - "[[wiki/concepts/performance-measurement-methods.md]]"
+  - "[[wiki/concepts/attitudes.md]]"
 related_frameworks:
 - "[[wiki/frameworks/social-exchange-theory.md]]"
 related_cases: []

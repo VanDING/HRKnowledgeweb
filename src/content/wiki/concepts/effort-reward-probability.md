@@ -7,13 +7,11 @@ aliases:
   - "Effort-Reward Expectancy"
 description: Perceived likelihood that effort leads to rewards
 domains:
-  - "motivation"
-  - "organizational-behavior"
-  - "compensation"
+  - motivation
+  - organizational-behavior
+  - compensation
 tags:
-  - "expectancy"
   - "motivation"
-  - "effort"
   - "rewards"
   - "probability"
   - "performance"

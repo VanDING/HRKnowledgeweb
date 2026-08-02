@@ -10,10 +10,10 @@ domains:
   - training-development
   - strategy
 tags:
-  - 战略
-  - 培训
-  - 对齐
-  - 学习型组织
+  - strategy
+  - training-development
+  - alignment
+  - learning-organization
 sources:
   - "Noe (2023): Chapter 2"
 source_lines: [3619, 6058]

@@ -9,7 +9,7 @@ aliases:
   - CLT
 description: "Northouse 对文化与领导力的系统阐述——GLOBE 项目识别了九大文化维度和六个全球领导力行为,内隐领导力理论指出领导力的有效性取决于观察者所处的文化"
 domains: ["leadership", "global-hr", "diversity-inclusion"]
-tags: ["文化", "GLOBE", "Hofstede", "内隐领导力理论", "跨文化", "Northouse"]
+tags: ["culture"]
 sources:
   - "Northouse (2019): Chapter 16"
 source_lines: [15604, 18908]

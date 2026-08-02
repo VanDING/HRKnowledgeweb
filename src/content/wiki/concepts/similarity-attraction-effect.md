@@ -12,12 +12,8 @@ aliases:
 description: 人们倾向于喜欢与自己相似的人——相似性比互补性更能预测人际吸引
 domains:
   - psychology
-  - OB
+  - organizational-behavior
   - leadership
-tags:
-  - 人际吸引
-  - 相似性
-  - 社会心理学
 sources:
   - "Baron & Branscombe, Social Psychology 13e, Ch7"
 source_lines: [13595, 13690]

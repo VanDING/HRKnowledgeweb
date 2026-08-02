@@ -12,9 +12,7 @@ domains:
   - motivation
   - leadership
 tags:
-  - 经典动机
-  - McClelland
-  - 领导力
+  - leadership
 sources:
   - Rheinberg & Vollmeyer, Motivation 9e, Ch5
 source_lines:

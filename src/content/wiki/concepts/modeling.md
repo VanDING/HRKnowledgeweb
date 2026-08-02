@@ -12,12 +12,6 @@ domains:
   - motivation
   - culture
   - training-development
-tags:
-  - 社会学习
-  - 观察学习
-  - 模仿
-  - 示范
-  - 榜样
 sources:
   - "Bandura (1986), Social Foundations of Thought and Action, Ch2"
 source_lines:

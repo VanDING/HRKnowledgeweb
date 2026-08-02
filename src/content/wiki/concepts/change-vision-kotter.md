@@ -10,9 +10,9 @@ domains:
   - leadership
   - organization-development
 tags:
-  - 变革管理
-  - 愿景
-  - 战略
+  - change-management
+  - vision
+  - strategy
 sources:
   - Kotter, Leading Change (2012), Ch5
 source_lines:

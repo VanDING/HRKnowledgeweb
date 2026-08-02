@@ -7,12 +7,11 @@ aliases:
   - 初级需求
 description: 最优势层级的基本需求——饥饿, 口渴, 睡眠, 性等——未被满足时压倒一切其他需求
 domains:
-  - OB
-  - HR
+  - organizational-behavior
+  - hr
 tags:
   - needs
   - motivation
-  - Maslow
 sources:
   - Maslow (1970). Motivation and Personality, 2nd ed, Ch4
 source_lines:

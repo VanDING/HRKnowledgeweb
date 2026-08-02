@@ -9,8 +9,8 @@ description: 规范企业工资支付形式, 周期, 加班费计算和拖欠处
 domains:
   - legal
 tags:
-  - 工资工时
-  - 薪酬管理
+  - work-hours
+  - compensation
 sources:
   - "劳动部:工资支付暂行规定(1994)"
 related_concepts:

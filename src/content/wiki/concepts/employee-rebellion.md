@@ -9,10 +9,8 @@ domains:
   - leadership-teams
   - culture
 tags:
-  - 组织行为
-  - 反抗
-  - 泰勒主义
-  - 变革
+  - organizational-behavior
+  - change
 sources:
   - 'Teboul & Damier (2023): Ch5'
 source_lines:

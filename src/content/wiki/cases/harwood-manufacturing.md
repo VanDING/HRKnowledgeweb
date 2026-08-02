@@ -3,13 +3,10 @@ type: case
 title: Harwood Manufacturing 行动研究（Lewin学派经典研究）
 description: Lewin及其学生在Harwood Manufacturing公司进行的先驱性行动研究，推动了参与式管理作为克服变革阻力手段的发展
 domains:
-  - organizational-development
+  - organization-development
   - change-management
 tags:
   - case-study
-  - action-research
-  - participation
-  - lewin
 sources:
   - Cummings, T.G. & Worley, C.G. Organization Development & Change, 9e, Ch1
 status: draft

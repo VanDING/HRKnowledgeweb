@@ -10,10 +10,9 @@ domains:
   - training-development
   - hr-analytics
 tags:
-  - 评估
+  - assessment
   - ROI
-  - 效果
-  - 指标
+  - metric
 sources:
   - "Noe (2023): Chapter 6"
   - "Noe et al. (2016): Chapter 6"
@@ -22,10 +21,9 @@ has_evidence: true
 related_evidence:
 
 
-
-- "[[wiki/evidence/harvard-2025-leadership-development.md]]"
-- "[[wiki/evidence/mckinsey-2026-hr-monitor.md]]"
-- "[[wiki/evidence/arthur-2003-training-effectiveness.md]]"
+  - "[[wiki/evidence/harvard-2025-leadership-development.md]]"  
+  - "[[wiki/evidence/mckinsey-2026-hr-monitor.md]]"  
+  - "[[wiki/evidence/arthur-2003-training-effectiveness.md]]"
 status: draft
 created: 2026-07-04
 updated: 2026-07-08

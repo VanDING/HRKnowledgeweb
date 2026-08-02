@@ -10,12 +10,7 @@ domains:
   - strategy
   - leadership
 tags:
-  - HR转型
-  - 战略HR
-  - 业务架构
-  - 财务素养
-  - 客户导向
-  - 学习心态
+  - hr-transformation
 sources:
   - Nyberg, Ulrich et al., The Age of HR, 2026, Ch4
 source_lines:

@@ -10,11 +10,7 @@ description: 激素信号解决模块化心理的协调问题——广播当前�
 domains:
   - culture
 tags:
-  - 激素
-  - 内分沁
-  - 模块
-  - 协调
-  - Roney
+  - coordination
 sources:
   - "Roney (2016): Ch46"
 source_lines: [40960, 41500]

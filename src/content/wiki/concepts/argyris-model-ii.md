@@ -15,12 +15,7 @@ domains:
   - leadership
   - learning
 tags:
-  - Argyris
-  - 行动理论
-  - Model II
-  - 生产性推理
-  - 双环学习
-  - 有效信息
+  - double-loop-learning
 sources:
   - 'Argyris, C. (2010): Chapter 3'
   - 'Argyris, C. (2010): Chapter 6'

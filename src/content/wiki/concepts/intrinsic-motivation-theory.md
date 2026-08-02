@@ -5,8 +5,8 @@ aliases:
   - intrinsic-motivation-theory
 description: 内在动机理论（Intrinsic Motivation Theory）
 domains:
-  - "motivation"
-  - "psychology-foundation"
+  - motivation
+  - psychology-foundation
 sources:
   - "Ryan & Deci (2000), Self-Determination Theory"
 related_concepts:

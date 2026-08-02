@@ -7,11 +7,10 @@ aliases:
   - "推力-拉力模型"
 description: "区分行为被内驱力推动(Druck)或被未来目标吸引(Zug)的两种动机分析范式。"
 domains:
-  - "psychology"
-  - "motivation"
+  - psychology
+  - motivation
 tags:
-  - "动机分析"
-  - "方法论"
+  - methodology
 sources:
   - "Rheinberg & Vollmeyer, Motivation 9e, Ch1"
 source_lines: [237, 268]

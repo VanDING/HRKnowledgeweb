@@ -9,8 +9,8 @@ description: 预防, 控制和消除职业病危害,保护劳动者健康的法�
 domains:
   - legal
 tags:
-  - 安全健康
-  - 劳动保护
+  - occupational-health-safety
+  - labor-protection
 sources:
   - "全国人大常委会:中华人民共和国职业病防治法(2018修正)"
 source_lines: [18, 266]

@@ -7,14 +7,12 @@ aliases:
   - 光环效应
 description: 对一个人某一特质(如外表, 沟通能力)的正面印象会「晕开「,影响对其他独立特质(如专业技能)的评价
 domains:
-  - OB
+  - organizational-behavior
   - performance-management
   - selection
   - leadership
 tags:
   - cognitive-bias
-  - performance-appraisal
-  - interviewing
   - perception
 sources:
   - Thorndike, E. L. (1920). A constant error in psychological ratings. Journal of Applied Psychology, 4(1), 25-29.

@@ -11,10 +11,7 @@ domains:
   - strategy
   - hr-strategy
 tags:
-  - Porter
-  - 战略
-  - 竞争分析
-  - 行业
+  - strategy
 sources:
   - "Armstrong, M. & Taylor, S. (2014). Armstrong's Handbook of Human Resource Management Practice (13e). Kogan Page, Chapter 5"
   - "Milkovich, G.T., Newman, J.M. & Gerhart, B. (2014). Compensation (11e). McGraw-Hill, Chapter 2"

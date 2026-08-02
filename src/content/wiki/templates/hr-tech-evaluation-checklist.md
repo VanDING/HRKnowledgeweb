@@ -10,11 +10,6 @@ domains:
   - technology-management
   - hr-analytics
   - hrm-foundation
-tags:
-  - hr-tech
-  - hris
-  - technology-selection
-  - vendor-evaluation
 sources:
   - "Dessler, HRM 16e, Ch3"
   - "Armstrong, Armstrong's Handbook of Strategic HRM 8e, Ch28 (Digital HRM)"

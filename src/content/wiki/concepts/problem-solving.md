@@ -13,11 +13,8 @@ domains:
   - decision-making
   - management
 tags:
-  - 问题解决
-  - 决策
-  - 分析
-  - 批判性思维
-  - 创造性思维
+  - problem-solving
+  - decision-making
 sources:
   - Robbins, S.P. & Judge, T.A. (2019). Organizational Behavior (18e). Pearson, Chapters 1, 5
 source_lines:

@@ -9,7 +9,6 @@ aliases:
   - 空间表征
 description: 对物理环境(特别是空间关系)的内在心理表征
 domains: ["training-development"]
-tags: ["认知地图", "空间认知", "导航"]
 sources:
   - "Sternberg & Sternberg (2016): Ch8"
 source_lines: [15450, 15800]

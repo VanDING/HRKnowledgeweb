@@ -9,12 +9,6 @@ description: Scaffolding 是教学过程中根据学习者当前表现水平调�
 domains:
   - training-development
   - psychology-foundation
-tags:
-  - Vygotsky
-  - scaffolding
-  - ZPD
-  - training
-  - instructional-design
 sources:
   - "learning-theories.com, Scaffolding Instruction"
   - "Berk, Development Through the Lifespan 6e, Ch7"

@@ -7,15 +7,9 @@ aliases:
   - "Psychic Apparatus"
 description: "Freud 将人格分为三个相互作用的结构:本我(快乐原则), 自我(现实原则)和超我(道德原则),它们的冲突驱动行为。"
 domains:
-  - "psychology"
-  - "OB"
-  - "leadership"
-tags:
-  - "Freud"
-  - "id"
-  - "ego"
-  - "superego"
-  - "psychoanalysis"
+  - psychology
+  - organizational-behavior
+  - leadership
 sources:
   - "Burger (2008): Chapter 3"
 source_lines: [121, 150]

@@ -7,13 +7,10 @@ aliases:
   - male-male competition
 description: "性选择的一种机制,通过武力或以武力威胁将同性竞争者排除在交配机会之外"
 domains:
-  - "psychology"
-  - "evolutionary-biology"
+  - psychology
+  - evolutionary-biology
 tags:
-  - "进化心理学"
-  - "性选择"
-  - "竞争"
-  - "男性"
+  - evolutionary-psychology
 sources:
   - "Puts et al., The Handbook of EP, 2e, Ch13"
 source_lines: [19950, 20881]

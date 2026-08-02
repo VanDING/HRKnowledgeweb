@@ -2,46 +2,44 @@
 type: concept
 title: 组织承诺(Organizational Commitment)
 aliases:
-- Organizational Commitment
-- 三因素模型
-- TCM
-- 情感承诺
-- 持续承诺
-- 规范承诺
+  - Organizational Commitment
+  - 三因素模型
+  - TCM
+  - 情感承诺
+  - 持续承诺
+  - 规范承诺
 description: 员工对组织的心理依恋程度,Meyer & Allen 三因素模型区分为情感承诺(想要), 持续承诺(需要)和规范承诺(应该)
 domains:
-- employee-relations
-- leadership-teams
-- psychology
-tags:
-- commitment
-- organizational behavior
-- turnover
-- job attitudes
+  - employee-relations
+  - leadership-teams
+  - psychology
 sources:
-- 'Meyer & Allen (1991): A three-component conceptualization'
-- 'Meyer & Allen (1997): Commitment in the Workplace'
-- Spector, I-O Psychology 7e, Ch9
+  - 'Meyer & Allen (1991): A three-component conceptualization'
+  - 'Meyer & Allen (1997): Commitment in the Workplace'
+  - Spector, I-O Psychology 7e, Ch9
 status: draft
 created: 2026-07-03
 updated: 2026-07-08
 related_concepts:
-- [[wiki/concepts/employee-turnover.md]]
-- [[wiki/concepts/employee-wellbeing.md]]
-- [[wiki/concepts/job-satisfaction.md]]
-- [[wiki/concepts/organizational-citizenship-behavior.md]]
-- [[wiki/frameworks/psychological-contract.md]]
-- [[wiki/concepts/attitudes.md]]
+  - [[wiki/concepts/employee-turnover.md]]
+  - [[wiki/concepts/employee-wellbeing.md]]
+  - [[wiki/concepts/job-satisfaction.md]]
+  - [[wiki/concepts/organizational-citizenship-behavior.md]]
+  - [[wiki/frameworks/psychological-contract.md]]
+  - [[wiki/concepts/attitudes.md]]
 related_frameworks:
-- [[wiki/frameworks/social-exchange-theory.md]]
-- [[wiki/frameworks/affective-events-theory.md]]
+  - [[wiki/frameworks/social-exchange-theory.md]]
+  - [[wiki/frameworks/affective-events-theory.md]]
 has_misconceptions: true
 has_evidence: true
 related_evidence:
   - "[[wiki/evidence/riketta-2002-commitment-performance.md]]"
 
+  - "[[wiki/evidence/griffeth-hom-2000-turnover.md]]"
 
-
+  - "[[wiki/evidence/colquitt-2007-trust-meta.md]]"  
+  - "[[wiki/evidence/dirks-ferrin-2002-trust.md]]"  
+  - "[[wiki/evidence/harrison-2006-job-attitudes.md]]"
 related_cases:
 - spector-io-psych-ch9
 ---

@@ -11,10 +11,7 @@ description: 通过结构化或非结构化的面试过程评估候选人知识�
 domains:
   - talent-acquisition
 tags:
-  - 面试
-  - 候选人评估
-  - 选拔
-  - 结构化面试
+  - selection
 sources:
   - "Dessler, HRM 16e, Ch7"
 related_concepts:

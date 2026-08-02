@@ -30,7 +30,8 @@ updated: 2026-07-08
 
 has_evidence: true
 related_evidence:
-  - "[[wiki/evidence/deloitte-2026-hc-trends.md]]"---
+  - "[[wiki/evidence/deloitte-2026-hc-trends.md]]"
+---
 
 # AI 伦理 (Ethics of Artificial Intelligence)
 

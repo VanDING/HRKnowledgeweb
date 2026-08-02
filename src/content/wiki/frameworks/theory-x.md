@@ -10,10 +10,7 @@ domains:
   - leadership
   - culture-change
 tags:
-  - 人性假设
-  - 管理哲学
-  - 控制导向
-  - 科学管理
+  - management-philosophy
 sources:
   - "McGregor, The Human Side of Enterprise, 1960, Ch3"
 source_lines: [2784, 3258]

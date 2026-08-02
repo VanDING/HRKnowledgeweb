@@ -9,31 +9,30 @@ description: 规范安全生产条件, 防止和减少生产安全事故的基�
 domains:
   - legal
 tags:
-  - 安全健康
-  - 劳动保护
+  - occupational-health-safety
+  - labor-protection
 sources:
   - "全国人大常委会:中华人民共和国安全生产法(2021修正)"
 related_concepts:
   - "[[wiki/concepts/occupational-disease.md]]"
   - "[[wiki/concepts/work-injury-insurance.md]]"
   - "[[wiki/concepts/safety-and-health.md]]"
-
+  - "[[wiki/concepts/employee-wellbeing.md]]"
+  - "[[wiki/concepts/heat-protection.md]]"
+  - "[[wiki/concepts/injury-identification.md]]"
 source_lines: [6, 295]
----
-# Sub-laws referencing this card
-  - "wiki/concepts/heat-protection.md"
-  - "wiki/concepts/injury-identification.md"
 related_frameworks:
-  - "wiki/frameworks/china-labor-law-system.md"related_sources:
-  - "raw/canonical/law/work-safety-2021/work-safety.md"
+  - "[[wiki/frameworks/china-labor-law-system.md]]"
 status: draft
 created: 2026-07-06
-updated: 2026-07-06
+updated: 2026-07-18
 related_playbooks:
-  - "wiki/playbooks/return-to-work.md"
-  - "wiki/playbooks/safety-incident-response.md"
+  - "[[wiki/playbooks/return-to-work.md]]"
+  - "[[wiki/playbooks/safety-incident-response.md]]"
 related_templates:
-  - "wiki/templates/psychological-safety-survey.md"
+  - "[[wiki/templates/psychological-safety-survey.md]]"
+---
+
 
 # 中华人民共和国安全生产法
 ## 书中定义(原文)
@@ -66,11 +65,34 @@ related_templates:
 - 《生产安全事故报告和调查处理条例》——事故等级划分与调查程序
 - 《中华人民共和国劳动法》——劳动安全卫生基本原则
 
+## 实践含义
+
+- **安全培训档案管理**：建立并保存三级安全教育记录和培训档案，避免因培训缺失承担法律责任
+- **特种作业资质核查**：对电工、焊工、起重工等特种作业人员，核查并保留资格证书复印件，确保持证上岗
+- **应急预案演练**：定期组织应急演练，确保员工熟悉逃生路线和紧急职责
+
 ## 常见误区
 
-**误区：工作安全只是雇主责任。**澄清：员工也有安全义务。
-**误区：安全只指身体安全。**澄清：还包括心理安全和职业健康。
-**误区：安全投入影响效率。**澄清：安全提高长期效率。
+### 误区一：工作安全只是雇主的责任
+
+- **表现**：认为安全完全是公司的事，员工只需服从指令
+- **后果**：员工缺乏主动安全意识，事故隐患增加
+- **避免方法**：落实全员安全生产责任制，明确各岗位安全职责
+- **来源**：《中华人民共和国安全生产法(2021修正)》第三条
+
+### 误区二：安全只指身体安全
+
+- **表现**：仅关注物理安全（防护设备、操作规程），忽视心理安全
+- **后果**：员工心理疲劳、职业倦怠未被识别，长期影响健康
+- **避免方法**：将心理安全纳入安全管理体系，建立心理支持机制
+- **来源**：《中华人民共和国安全生产法(2021修正)》
+
+### 误区三：安全投入影响效率
+
+- **表现**：认为安全培训、防护设备投入是额外成本，降低生产效率
+- **后果**：事故频发导致停工损失大于安全投入
+- **避免方法**：将安全视为长期投资，安全的工作环境提高员工效率和留存率
+- **来源**：《中华人民共和国安全生产法(2021修正)》
 
 ## 参考文献
 - 全国人大常委会:中华人民共和国安全生产法(2021修正)

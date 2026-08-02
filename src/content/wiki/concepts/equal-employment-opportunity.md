@@ -2,64 +2,63 @@
 type: concept
 title: 公平就业机会 (EEO)
 aliases:
-- Equal Employment Opportunity
-- 就业平等
-- 平等就业机会
+  - Equal Employment Opportunity
+  - 就业平等
+  - 平等就业机会
 description: 禁止基于种族, 肤色, 宗教, 性别或国籍的就业歧视的法律框架和原则
 domains:
-- legal
-- hrm-foundation
-- deib
+  - legal
+  - hrm-foundation
+  - deib
 tags:
-- EEO
-- 法律合规
-- 歧视
-- 受保护群体
+  - EEO
+  - compliance
+  - discrimination
 sources:
-- 'Noe et al. (2016): Chapter 3'
-- Dessler, HRM 16e, Ch2
-- Noe et al., Strategic HRM 2ce, Ch3
-- "[[wiki/concepts/disparate-treatment-vs-impact.md]]"
-- "[[wiki/concepts/affirmative-action.md]]"
-- "[[wiki/concepts/sexual-harassment.md]]"
-- "[[wiki/concepts/managing-diversity.md]]"
-- "[[wiki/concepts/age-discrimination.md]]"
-- "[[wiki/concepts/americans-with-disabilities-act.md]]"
-- "[[wiki/concepts/canadian-legal-framework.md]]"
-- "[[wiki/concepts/employment-equity-act.md]]"
-- "[[wiki/concepts/bona-fide-occupational-requirement.md]]"
-- "[[wiki/concepts/duty-to-accommodate.md]]"
-- "[[wiki/concepts/stereotype-threat.md]]"
-- "[[wiki/concepts/affirmative-action.md]]"
-- "[[wiki/concepts/adverse-impact.md]]"
-- "[[wiki/concepts/disparate-treatment-vs-impact.md]]"
-- "[[wiki/frameworks/hrm-value-chain.md]]"
-- raw/canonical/law/labor-law-2018/labor-law.md
-- raw/canonical/law/employment-promotion-2015/employment-promotion.md
-- raw/canonical/law/women-rights-2022/women-rights.md
-- raw/canonical/law/disabled-employment-2007/disabled-employment.md
-- "[[raw/canonical/law/judicial-interpretation-1-2020/judicial-interpretation-1.md- wiki/playbooks/recruitment-process.md]]"
-- "[[wiki/playbooks/conduct-effective-interview.md]]"
-- 2128
-- 4423
+  - 'Noe et al. (2016): Chapter 3'
+  - Dessler, HRM 16e, Ch2
+  - Noe et al., Strategic HRM 2ce, Ch3
+  - "[[wiki/concepts/disparate-treatment-vs-impact.md]]"
+  - "[[wiki/concepts/affirmative-action.md]]"
+  - "[[wiki/concepts/sexual-harassment.md]]"
+  - "[[wiki/concepts/managing-diversity.md]]"
+  - "[[wiki/concepts/age-discrimination.md]]"
+  - "[[wiki/concepts/americans-with-disabilities-act.md]]"
+  - "[[wiki/concepts/canadian-legal-framework.md]]"
+  - "[[wiki/concepts/employment-equity-act.md]]"
+  - "[[wiki/concepts/bona-fide-occupational-requirement.md]]"
+  - "[[wiki/concepts/duty-to-accommodate.md]]"
+  - "[[wiki/concepts/stereotype-threat.md]]"
+  - "[[wiki/concepts/affirmative-action.md]]"
+  - "[[wiki/concepts/adverse-impact.md]]"
+  - "[[wiki/concepts/disparate-treatment-vs-impact.md]]"
+  - "[[wiki/frameworks/hrm-value-chain.md]]"
+  - raw/canonical/law/labor-law-2018/labor-law.md
+  - raw/canonical/law/employment-promotion-2015/employment-promotion.md
+  - raw/canonical/law/women-rights-2022/women-rights.md
+  - raw/canonical/law/disabled-employment-2007/disabled-employment.md
+  - "[[raw/canonical/law/judicial-interpretation-1-2020/judicial-interpretation-1.md- wiki/playbooks/recruitment-process.md]]"
+  - "[[wiki/playbooks/conduct-effective-interview.md]]"
+  - 2128
+  - 4423
 status: draft
 created: 2026-07-03
 updated: 2026-07-03
 related_concepts:
-- "[[wiki/concepts/affirmative-action.md]]"
-- "[[wiki/concepts/age-discrimination.md]]"
-- "[[wiki/concepts/bona-fide-occupational-requirement.md]]"
-- "[[wiki/concepts/duty-to-accommodate.md]]"
-- "[[wiki/concepts/employment-equity-act.md]]"
-- "[[wiki/concepts/human-resource-management.md]]"
-- "[[wiki/concepts/strategic-hrm.md]]"
-- "[[wiki/concepts/discrimination-law.md]]"
+  - "[[wiki/concepts/affirmative-action.md]]"
+  - "[[wiki/concepts/age-discrimination.md]]"
+  - "[[wiki/concepts/bona-fide-occupational-requirement.md]]"
+  - "[[wiki/concepts/duty-to-accommodate.md]]"
+  - "[[wiki/concepts/employment-equity-act.md]]"
+  - "[[wiki/concepts/human-resource-management.md]]"
+  - "[[wiki/concepts/strategic-hrm.md]]"
+  - "[[wiki/concepts/discrimination-law.md]]"
 related_playbooks:
-- "[[wiki/playbooks/conduct-effective-interview.md]]"
-- "[[wiki/playbooks/data-privacy-hr.md]]"
-- "[[wiki/playbooks/hr-compliance-review.md]]"
-- "[[wiki/playbooks/layoff-implementation.md]]"
-- "[[wiki/playbooks/recruitment-process.md]]"
+  - "[[wiki/playbooks/conduct-effective-interview.md]]"
+  - "[[wiki/playbooks/data-privacy-hr.md]]"
+  - "[[wiki/playbooks/hr-compliance-review.md]]"
+  - "[[wiki/playbooks/layoff-implementation.md]]"
+  - "[[wiki/playbooks/recruitment-process.md]]"
 ---
 # 公平就业机会 (EEO)
 

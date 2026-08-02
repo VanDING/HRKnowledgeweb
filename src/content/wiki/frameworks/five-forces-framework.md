@@ -10,10 +10,7 @@ description: 通过五种竞争力量系统评估行业盈利潜力,为企业战
 domains:
   - strategic-hrm
 tags:
-  - 战略
-  - Porter
-  - 五力模型
-  - 行业分析
+  - strategy
 sources:
   - "Porter, Competitive Strategy (1980), Ch1"
   - "Cambridge IfM, Porter's 5 Forces"

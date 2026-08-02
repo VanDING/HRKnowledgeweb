@@ -11,10 +11,8 @@ domains:
   - decision-making
   - research-methods
 tags:
-  - 模型
-  - 统计
-  - 方法论
-  - 预测
+  - methodology
+  - prediction
 sources:
   - "Hastie, T., Tibshirani, R., & Friedman, J. (2009). The Elements of Statistical Learning (2nd ed.). Springer."
   - "Tetlock, P. E., & Gardner, D. (2015). Superforecasting: The Art and Science of Prediction. Crown."

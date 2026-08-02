@@ -7,7 +7,6 @@ aliases:
   - "后形式思维"
 description: "后形式运算思维是Piaget形式运算阶段之后的认知发展——从二元论思维(非对即错)经过相对主义思维,最终达到承诺性相对主义(在多元框架中形成个人立场)。"
 domains: ["psychology", "developmental-psychology", "HR"]
-tags: ["postformal-thought", "epistemic-cognition", "cognitive-development", "adult-learning"]
 sources:
   - "Berk, Development Through the Lifespan 6e, Ch13"
 source_lines: [32235, 32360]

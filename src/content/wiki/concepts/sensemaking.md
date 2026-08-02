@@ -9,12 +9,11 @@ aliases:
 description: 人们在复杂和不确定的情境中赋予集体经验以意义、创造情境认知和理解的过程
 domains:
   - leadership
-  - organizational-development
+  - organization-development
 tags:
-  - 意义建构
-  - 组织学习
-  - 变革管理
-  - 决策
+  - organizational-learning
+  - change-management
+  - decision-making
 sources:
   - "Wikipedia, Sensemaking"
 related_concepts:

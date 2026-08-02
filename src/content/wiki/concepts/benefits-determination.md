@@ -11,10 +11,8 @@ domains:
   - compensation
   - employee-relations
 tags:
-  - 福利
-  - 报酬
-  - 总报酬
-  - 福利设计
+  - benefits
+  - total-rewards
 sources:
   - Milkovich, Newman & Gerhart, Compensation 11e, Ch12-Ch13
 source_lines:

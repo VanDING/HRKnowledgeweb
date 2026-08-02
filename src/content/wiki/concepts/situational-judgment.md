@@ -14,7 +14,6 @@ tags:
   - selection
   - assessment
   - testing
-  - interview
 sources:
   - "Dessler, HRM 16e, Ch6"
 related_concepts:

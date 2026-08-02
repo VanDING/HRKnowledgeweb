@@ -9,8 +9,6 @@ domains:
   - strategy
 tags:
   - strategy
-  - strategic-management
-  - Barney
 sources:
   - "Barney, J.B. & Hesterly, W.S. (2012). Strategic Management and Competitive Advantage (4e). Pearson. Ch1."
 source_lines: [960, 1500]

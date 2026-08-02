@@ -23,10 +23,9 @@ has_evidence: true
 related_evidence:
 
 
-
-- "[[wiki/evidence/mercer-2025-skills-survey.md]]"
-- "[[wiki/evidence/harvard-2025-leadership-development.md]]"
-- "[[wiki/evidence/linkedin-2025-learning-report.md]]"
+  - "[[wiki/evidence/mercer-2025-skills-survey.md]]"  
+  - "[[wiki/evidence/harvard-2025-leadership-development.md]]"  
+  - "[[wiki/evidence/linkedin-2025-learning-report.md]]"
 status: draft
 created: 2026-07-09
 updated: 2026-07-09

@@ -15,12 +15,7 @@ domains:
   - technology-management
 tags:
   - AI
-  - RAG
-  - 检索增强生成
-  - 知识管理
-  - 向量检索
-  - 智能知识库
-  - LLM
+  - knowledge-management
 sources:
   - "原创写作, AI人力资源转型模块 模块2：智能知识库(RAG)"
 status: draft

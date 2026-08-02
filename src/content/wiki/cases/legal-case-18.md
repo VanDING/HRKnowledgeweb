@@ -16,9 +16,6 @@ keywords: "民事 劳动合同 单方解除"
 legal_provisions:
   - "《中华人民共和国劳动合同法》第三十九条"
 source_pdf: "[[raw/canonical/law/cases/指导案例18号：中兴通讯（杭州）有限责任公司诉王鹏劳动合同纠纷案.pdf]]"
-tags:
-  - 法律案例
-  - 指导性案例
 status: draft
 created: 2026-07-09
 updated: 2026-07-09

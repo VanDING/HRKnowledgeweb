@@ -8,11 +8,6 @@ aliases:
 description: Northouse 提出的领导力共创视角——领导力是领导者和追随者在互动中共同创造的动态关系过程
 domains:
   - leadership
-tags:
-  - 追随力
-  - 关系过程
-  - 社会建构
-  - 互动
 sources:
   - Northouse, Leadership 8e, Ch12
   - Uhl-Bien et al., Followership Theory, 2014

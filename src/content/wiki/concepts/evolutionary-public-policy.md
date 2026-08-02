@@ -11,10 +11,7 @@ domains:
   - culture
   - strategy
 tags:
-  - 政策
-  - 行为
-  - 制度
-  - Baumard
+  - behavior
 sources:
   - "Baumard (2016): Ch49"
 source_lines: [46157, 46900]

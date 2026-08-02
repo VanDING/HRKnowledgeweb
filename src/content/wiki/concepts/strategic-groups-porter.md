@@ -10,10 +10,7 @@ description: Porter 提出的通过战略集团分析行业内部竞争结构的
 domains:
   - strategy
 tags:
-  - 战略
-  - Porter
-  - 战略集团
-  - 移动壁垒
+  - strategy
 sources:
   - Porter, Competitive Strategy (1980), Ch7
 source_lines:

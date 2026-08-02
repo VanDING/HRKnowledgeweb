@@ -12,9 +12,8 @@ domains:
   - talent
   - strategy
 tags:
-  - 继任
-  - 领导力
-  - 管道
+  - succession-planning
+  - leadership
 sources:
   - "Nyberg, Ulrich et al., The Age of HR, 2026, Ch28"
   - "Armstrong, SHRM Handbook 8e, Ch41"

@@ -7,11 +7,6 @@ aliases:
   - 全渠道悖论
   - omnichannel paradox
 description: Staples面对在线低价与实体店高成本之间的结构性张力,通过在矛盾两极之间导航(而非选边)实现了零售全渠道转型
-tags:
-  - 悖论导航
-  - 全渠道
-  - 零售转型
-  - 在线vs线下
 domains:
   - strategy
   - change-management

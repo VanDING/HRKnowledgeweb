@@ -9,11 +9,6 @@ description: 通过分析组织的内部优势与劣势及外部机会与威胁,
 domains:
   - strategic-hrm
   - organization-development
-tags:
-  - 战略分析
-  - 诊断工具
-  - 竞争分析
-  - 组织评估
 sources:
   - "Porter, M.E. (1980). Competitive Strategy, Ch1 — Industry Structure Analysis"
   - "Barney, J.B. & Hesterly, W.S. (2012). Strategic Management and Competitive Advantage, Ch2"

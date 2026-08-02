@@ -16,9 +16,6 @@ legal_provisions:
   - "《中华人民共和国劳动法》第4条"
   - "《中华人民共和国劳动合同法》第3条"
 source_pdf: "[[raw/canonical/law/cases/指导案例182号：彭宇翔诉南京市城市建设开发（集团）有限责任公司追索劳动报酬纠纷案.pdf]]"
-tags:
-  - 法律案例
-  - 指导性案例
 status: draft
 created: 2026-07-09
 updated: 2026-07-09

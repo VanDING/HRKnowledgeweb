@@ -2,46 +2,46 @@
 type: concept
 title: 组织发展(OD)
 aliases:
-- Organization Development
-- OD
+  - Organization Development
+  - OD
 description: 将行为科学知识系统化应用于组织的战略, 结构和流程的计划性发展, 改进和强化,以提高组织有效性
 domains:
-- organization-development
-- culture-change
-- leadership
+  - organization-development
+  - culture-change
+  - leadership
 tags:
-- OD
-- 变革
-- 行为科学
-- 组织有效性
+  - organization-development
+  - change
 sources:
-- Cummings & Worley, Organization Development & Change 9e, Ch1
-- Spector, I-O Psychology 7e, Ch14
-- Wikipedia, Organization Development
+  - Cummings & Worley, Organization Development & Change 9e, Ch1
+  - Spector, I-O Psychology 7e, Ch14
+  - Wikipedia, Organization Development
 has_misconceptions: true
 status: draft
 created: 2026-07-04
 updated: 2026-07-08
 related_concepts:
-- [[wiki/concepts/action-research.md]]
-- [[wiki/concepts/hr-change-champion.md]]
-- [[wiki/concepts/od-practitioner.md]]
-- [[wiki/concepts/organizational-change-stress.md]]
-- [[wiki/concepts/organizational-culture-ob.md]]
+  - [[wiki/concepts/action-research.md]]
+  - [[wiki/concepts/hr-change-champion.md]]
+  - [[wiki/concepts/od-practitioner.md]]
+  - [[wiki/concepts/organizational-change-stress.md]]
+  - [[wiki/concepts/organizational-culture-ob.md]]
 related_frameworks:
-- [[wiki/frameworks/planned-change-model.md]]
-- [[wiki/frameworks/lewin-change-process.md]]
-- [[wiki/frameworks/organizational-diagnosis.md]]
-- [[wiki/frameworks/force-field-analysis.md]]
-- [[wiki/frameworks/gap-analysis.md]]
+  - [[wiki/frameworks/planned-change-model.md]]
+  - [[wiki/frameworks/lewin-change-process.md]]
+  - [[wiki/frameworks/organizational-diagnosis.md]]
+  - [[wiki/frameworks/force-field-analysis.md]]
+  - [[wiki/frameworks/gap-analysis.md]]
 related_cases:
-- [[wiki/cases/alegent-health.md]]
-- [[wiki/cases/harwood-manufacturing.md]]
-- [[wiki/cases/san-diego-county-airport.md]]
+  - [[wiki/cases/alegent-health.md]]
+  - [[wiki/cases/harwood-manufacturing.md]]
+  - [[wiki/cases/san-diego-county-airport.md]]
 
 has_evidence: true
 related_evidence:
-  - "[[wiki/evidence/deloitte-2026-hc-trends.md]]"---
+  - "[[wiki/evidence/deloitte-2026-hc-trends.md]]"
+  - "[[wiki/evidence/collins-2004-leadership-development.md]]"
+---
 # 组织发展（OD）
 
 ## 共识定义

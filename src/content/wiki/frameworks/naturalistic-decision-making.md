@@ -4,7 +4,7 @@ title: 自然决策 (Naturalistic Decision Making)
 aliases: ["recognition-primed decision model", "NDM", "Klein model", "自然决策"]
 description: "基于专家在真实高风险环境中的决策研究——情境识别驱动决策"
 domains: ["leadership-teams", "hr-analytics", "strategy"]
-tags: ["决策", "专长", "情境", "自然环境"]
+tags: ["decision-making"]
 sources:
   - "Sternberg & Sternberg (2016): Ch12"
 source_lines: [23311, 23330]

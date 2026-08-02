@@ -10,10 +10,7 @@ domains:
   - talent
   - culture
 tags:
-  - 冒险
-  - 男性
-  - 进化
-  - 攻击
+  - evolution
 sources:
   - "Buss (Ed.), The Handbook of EP, 2e"
   - "Buss, Evolutionary Psychology 6e, Ch10"

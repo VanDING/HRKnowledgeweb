@@ -5,8 +5,8 @@ aliases:
   - holacracy
 description: 合弄制
 domains:
-  - "organizational-design"
-  - "organization-development"
+  - organizational-design
+  - organization-development
 sources:
   - "Robertson (2015); Wikipedia, Holacracy"
 status: draft

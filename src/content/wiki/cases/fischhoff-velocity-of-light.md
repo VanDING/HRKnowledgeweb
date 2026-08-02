@@ -12,10 +12,6 @@ domains:
   - physics
 tags:
   - case-study
-  - overconfidence
-  - calibration
-  - expert-judgment
-  - measurement-uncertainty
 sources:
   - Fischhoff (2012), Chapter 9
 created: 2026-07-07

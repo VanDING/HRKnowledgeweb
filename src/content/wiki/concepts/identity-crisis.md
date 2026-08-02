@@ -9,13 +9,10 @@ aliases:
 description: Erikson理论中个体在身份形成阶段的心理冲突状态
 domains:
   - psychology
-  - OB
+  - organizational-behavior
   - leadership
 tags:
-  - 身份
-  - Erikson
-  - 发展心理学
-  - 自我认同
+  - identity
 sources:
   - Burger, Personality 7e, Ch4
 source_lines:

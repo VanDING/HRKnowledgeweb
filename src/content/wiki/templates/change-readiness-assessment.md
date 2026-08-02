@@ -6,9 +6,8 @@ domains:
   - organization-development
   - strategy
 tags:
-  - 变革
-  - 准备度
-  - 转型
+  - change
+  - readiness
 sources:
   - "Carter, The Change Champion's Field Guide, 2013"
 source_lines: [1949, 1970]

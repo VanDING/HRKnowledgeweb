@@ -11,9 +11,9 @@ domains:
   - legal
   - deib
 tags:
-  - 法律合规
+  - compliance
   - EEO
-  - 员工关系
+  - employee-relations
 sources:
   - Dessler, HRM 16e, Ch2
 source_lines:

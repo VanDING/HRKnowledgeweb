@@ -7,14 +7,10 @@ aliases:
   - "Surface Traits"
 description: "Cattell 通过因素分析从数千个表面特质中识别出 16 个根源特质,编制了 16PF 人格问卷。"
 domains:
-  - "psychology"
-  - "assessment"
-  - "HR"
+  - psychology
+  - assessment
+  - hr
 tags:
-  - "Cattell"
-  - "16PF"
-  - "factor-analysis"
-  - "source-traits"
   - "personality"
 sources:
   - "Burger (2008): Chapter 7"

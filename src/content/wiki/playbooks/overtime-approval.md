@@ -7,9 +7,7 @@ domains:
   - employee-relations
   - performance-compensation
 tags:
-  - 加班
-  - 考勤
-  - 合规
+  - compliance
 sources:
   - "劳动法第四章(工作时间和休息休假)"
   - "工资支付暂行规定"

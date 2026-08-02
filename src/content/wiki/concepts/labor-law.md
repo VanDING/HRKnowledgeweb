@@ -9,9 +9,8 @@ description: 中国劳动关系的基本法律,涵盖劳动合同, 工资工时,
 domains:
   - legal
 tags:
-  - 基础法律
-  - 劳动法
-  - 法律合规
+  - labor-law
+  - compliance
 sources:
   - "全国人大常委会:中华人民共和国劳动法(2018修正)"
 related_concepts:

@@ -10,11 +10,9 @@ domains:
   - performance
   - strategy
 tags:
-  - 目标
-  - 绩效
-  - 管理
-  - 对齐
-  - 聚焦
+  - goal
+  - performance
+  - alignment
 sources:
   - "Doerr, Measure What Matters 1e, Ch1"
   - "Doerr, Measure What Matters 1e, Ch2"

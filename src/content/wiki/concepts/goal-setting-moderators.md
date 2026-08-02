@@ -8,11 +8,7 @@ description: "能力, 任务复杂性, 情境限制等变量调节目标-绩效�
 domains:
   - motivation
 tags:
-  - 调节变量
-  - 能力
-  - 任务复杂性
-  - 情境限制
-  - Locke & Latham
+  - competency
 sources:
   - "Locke, E. A. & Latham, G. P. (1990): Chapter 9"
 source_lines: [10381, 11199]

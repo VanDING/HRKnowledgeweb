@@ -10,11 +10,6 @@ description: 基于证据,系统化的绩效改进方法论,用于分析,设计,
 domains:
   - training-development
   - performance-compensation
-tags:
-  - 绩效改进
-  - HPT
-  - ISPI
-  - 系统化
 sources:
   - "Gilbert, T.F. (1978). Human Competence: Engineering Worthy Performance. McGraw-Hill"
   - "Rummler, G.A. & Brache, A.P. (1995). Improving Performance 2e, Ch2"

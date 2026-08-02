@@ -6,11 +6,8 @@ aliases:
   - Personnel Management
 description: The process of acquiring, training, appraising, and compensating employees, and attending to labor relations, health and safety, and fairness concerns.
 domains:
-  - HR
+  - hr
   - hrm-foundation
-tags:
-  - core-concept
-  - HRM
 sources:
   - 'Dessler (2020): Chapter 1'
   - 'Noe et al. (2016): Chapter 1'

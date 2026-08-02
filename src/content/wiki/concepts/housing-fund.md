@@ -8,9 +8,6 @@ aliases:
 description: 规范住房公积金的缴存, 提取, 使用和管理的行政法规
 domains:
   - legal
-tags:
-  - 基础法律
-  - 员工福利
 sources:
   - "国务院:住房公积金管理条例(2019修订)"
 source_lines: [4, 119]

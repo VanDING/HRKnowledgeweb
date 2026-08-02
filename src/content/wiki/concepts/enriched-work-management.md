@@ -14,12 +14,7 @@ domains:
   - organization-development
   - performance-management
 tags:
-  - 工作丰富化
-  - 消失效应
-  - 中层管理者
-  - 薪酬
-  - 监督变化
-  - Hackman & Oldham
+  - compensation
 sources:
   - "Hackman, J. R. & Oldham, G. R. (1980). Work Redesign. Addison-Wesley, Ch7."
 source_lines: [6295, 7001]

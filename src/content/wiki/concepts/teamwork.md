@@ -8,12 +8,12 @@ aliases:
 description: 团队合作是团队成员通过协调努力、共享目标和互补技能共同完成任务的过程。
 domains:
   - team-dynamics
-  - organizational-development
+  - organization-development
   - leadership
 tags:
-  - 团队
-  - 协作
-  - 组织行为
+  - teams
+  - collaboration
+  - organizational-behavior
 sources:
   - "Wikipedia, Team building"
   - "Wikipedia, Team effectiveness"

@@ -10,11 +10,7 @@ domains:
   - organizational-behavior
   - leadership
 tags:
-  - Senge
-  - 心智模式
-  - 反思
-  - 学习型组织
-  - Argyris
+  - learning-organization
 sources:
   - 'Senge, P.M. (1990): Chapter 9'
 source_lines:

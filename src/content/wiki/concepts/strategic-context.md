@@ -9,15 +9,8 @@ aliases:
   - "VUCA"
 description: "The internal and external factors that shape an organization's environment, influencing HR strategies and requiring organizational agility and resilience to navigate disruptions"
 domains:
-  - "strategy"
-  - "HR"
-tags:
-  - "context"
-  - "PESTLE"
-  - "VUCA"
-  - "agility"
-  - "resilience"
-  - "contingency"
+  - strategy
+  - hr
 sources:
   - "Armstrong (2021): Chapter 3"
   - "Holbeche (2023)"
@@ -33,7 +26,18 @@ related_frameworks:
 related_playbooks:
   - "[[wiki/playbooks/strategic-planning-process.md]]"
 related_cases: []
+source_lines: 
+- [1088, 1341]
 ---
+
+## 书中定义(原文)
+
+> "The context of strategic HRM is shaped by the external environment, including economic, social, technological, and political factors, as well as the internal environment of the organization, such as its culture, structure, and leadership style."
+>
+> — Armstrong, M. (2021). Armstrong's Handbook of Strategic HRM, 8e, Ch3
+
+Card 的Armstrong (2021)定义
+
 # Strategic Context
 
 ## 共识定义

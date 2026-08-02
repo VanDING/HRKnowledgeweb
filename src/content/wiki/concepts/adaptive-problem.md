@@ -7,12 +7,11 @@ aliases:
   - adaptive challenge
 description: "在进化历史上反复出现的, 会影响繁殖成功的环境条件或因果关系"
 domains:
-  - "psychology"
-  - "evolutionary-biology"
+  - psychology
+  - evolutionary-biology
 tags:
-  - "进化心理学"
-  - "适应性"
-  - "自然选择"
+  - evolutionary-psychology
+  - adaptability
 sources:
   - "Tooby & Cosmides, The Handbook of EP, 2e, Ch1"
 source_lines: [961, 5310]

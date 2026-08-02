@@ -9,9 +9,6 @@ description: 动因是稳定的个人偏好,动机是当前情境激活的状态
 domains:
   - psychology
   - motivation
-tags:
-  - 核心概念
-  - 动机心理学
 sources:
   - Rheinberg & Vollmeyer, Motivation 9e, Ch1
 source_lines:

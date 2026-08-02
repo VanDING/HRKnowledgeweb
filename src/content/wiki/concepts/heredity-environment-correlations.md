@@ -8,7 +8,6 @@ aliases:
   - "基因环境相关"
 description: "基因-环境相关指个体的基因构成影响其所接触的环境——包括被动型(父母提供), 唤起型(他人反应)和主动型/生态位选择(自我选择)三种形式。"
 domains: ["psychology", "developmental-psychology", "HR"]
-tags: ["gene-environment", "niche-picking", "heredity", "development"]
 sources:
   - "Berk, Development Through the Lifespan 6e, Ch2"
 source_lines: [6286, 6348]

@@ -13,12 +13,8 @@ domains:
   - leadership
   - strategy
 tags:
-  - 悖论
-  - 竞争价值
-  - 组织发展
-  - 变革管理
-  - 复杂性
-  - 双元性
+  - organization-development
+  - change-management
 sources:
   - "Cummings, T.G. & Worley, C.G. (2014). Organization Development & Change (9e), Ch20 — Competing Values Approach"
   - "Smith & Lewis, Toward a Theory of Paradox: A Dynamic Equilibrium Model of Organizing, 2011"

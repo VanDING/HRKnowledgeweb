@@ -13,10 +13,7 @@ domains:
   - organizational-change
 tags:
   - RBV
-  - VRIO
-  - imitability
   - history
-  - Barney
 sources:
   - Barney, J.B. & Hesterly, W.S. (2012). Strategic Management and Competitive Advantage (4e). Pearson. Ch3.
 source_lines:

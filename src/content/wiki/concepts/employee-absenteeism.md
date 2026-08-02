@@ -12,11 +12,6 @@ domains:
   - psychology
   - hr-analytics
   - employee-experience
-tags:
-  - absenteeism
-  - withdrawal behavior
-  - attendance
-  - organizational behavior
 sources:
   - Spector, I-O Psychology 7e, Ch10
 source_lines:

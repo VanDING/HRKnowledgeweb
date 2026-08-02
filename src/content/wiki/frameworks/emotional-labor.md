@@ -2,27 +2,23 @@
 type: framework
 title: 情绪劳动（Emotional Labor）
 aliases:
-- Emotion Work
-- Emotional Labour
+  - Emotion Work
+  - Emotional Labour
 description: 为满足工作期望而管理自身与他人情绪的过程——由 Arlie Hochschild（1983）提出，区分表层扮演与深层扮演两种调节策略，广泛应用于服务业、医疗和教育等高人际接触职业
 domains:
-- wellbeing
-- employee-relations
+  - wellbeing
+  - employee-relations
 tags:
-- emotional-regulation
-- surface-acting
-- deep-acting
-- burnout
-- gender-inequality
+  - burnout
 sources:
 - Wikipedia, Emotional labor
 related_concepts:
-- "[[wiki/concepts/burnout.md]]"
-- "[[wiki/concepts/emotional-exhaustion.md]]"
+  - "[[wiki/concepts/burnout.md]]"
+  - "[[wiki/concepts/emotional-exhaustion.md]]"
 related_frameworks:
-- "[[wiki/frameworks/job-demands-resources-model.md]]"
-- "[[wiki/frameworks/maslach-burnout-inventory.md]]"
-- "[[wiki/frameworks/affective-events-theory.md]]"
+  - "[[wiki/frameworks/job-demands-resources-model.md]]"
+  - "[[wiki/frameworks/maslach-burnout-inventory.md]]"
+  - "[[wiki/frameworks/affective-events-theory.md]]"
 status: draft
 created: 2026-07-08
 updated: 2026-07-08

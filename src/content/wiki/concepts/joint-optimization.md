@@ -5,8 +5,8 @@ aliases:
   - joint-optimization
 description: 联合优化（Joint Optimization）
 domains:
-  - "organization-development"
-  - "organizational-design"
+  - organization-development
+  - organizational-design
 sources:
   - "Trist & Bamforth (1951); Sociotechnical Systems Theory"
 related_concepts:

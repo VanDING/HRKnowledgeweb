@@ -12,10 +12,9 @@ domains:
   - hr-strategy
 tags:
   - RBV
-  - 资源
-  - 能力
-  - 竞争优势
-  - 战略
+  - competency
+  - competitive-advantage
+  - strategy
 sources:
   - "Armstrong, M. & Taylor, S. (2014). Armstrong's Handbook of Human Resource Management Practice (13e). Kogan Page, Chapter 7"
   - "Milkovich, G.T., Newman, J.M. & Gerhart, B. (2014). Compensation (11e). McGraw-Hill, Chapter 2"

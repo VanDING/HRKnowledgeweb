@@ -2,31 +2,29 @@
 type: concept
 title: 主观幸福感 (Subjective Well-Being)
 aliases:
-- Subjective Well-Being
-- SWB
-- 主观幸福感
+  - Subjective Well-Being
+  - SWB
+  - 主观幸福感
 description: 包含积极情感高, 消极情感低和对生活整体评价良好的综合心理状态
 domains:
-- psychology
-- wellbeing
+  - psychology
+  - wellbeing
 tags:
-- positive-psychology
-- happiness
-- SWB
-- Diener
+  - positive-psychology
+  - happiness
 sources:
-- 'Heine (2020): Ch10'
-- 'Peterson (2006): Chapter 4'
-- 'Burger (2008): Chapter 16'
+  - 'Heine (2020): Ch10'
+  - 'Peterson (2006): Chapter 4'
+  - 'Burger (2008): Chapter 16'
 status: draft
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:
-- [[wiki/concepts/positive-psychology-happiness.md]]
-- [[wiki/concepts/positive-emotions.md]]
-- [[wiki/concepts/optimistic-bias.md]]
-- [[wiki/concepts/happiness-set-point.md]]
-- [[wiki/concepts/eudaimonia.md]]
+  - [[wiki/concepts/positive-psychology-happiness.md]]
+  - [[wiki/concepts/positive-emotions.md]]
+  - [[wiki/concepts/optimistic-bias.md]]
+  - [[wiki/concepts/happiness-set-point.md]]
+  - [[wiki/concepts/eudaimonia.md]]
 related_frameworks: []
 ---
 # 主观幸福感 (Subjective Well-Being)

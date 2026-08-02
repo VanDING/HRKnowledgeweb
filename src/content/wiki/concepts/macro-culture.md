@@ -11,11 +11,7 @@ description: "Schein 对超越组织层面的宏观文化(国家, 民族, 职业
 domains:
   - culture-change
 tags:
-  - Schein
-  - 宏观文化
-  - 跨文化
-  - 全球化
-  - 民族志
+  - cross-cultural
 sources:
   - "Schein, E.H. with Schein, P. (2017). Organizational Culture and Leadership, 5th ed. Wiley, Ch6."
 source_lines: [2527, 3176]

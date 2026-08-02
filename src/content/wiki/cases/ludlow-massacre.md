@@ -10,11 +10,6 @@ domains:
 tags:
   - case-study
   - history
-  - Ludlow
-  - massacre
-  - mining
-  - coal
-  - Mother-Jones
 updated: 2026-07-07
 related_concepts:
   - "[[wiki/concepts/labor-problem.md]]"

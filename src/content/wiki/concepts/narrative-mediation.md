@@ -9,10 +9,9 @@ domains:
   - employee-relations
   - organization-development
 tags:
-  - 冲突
-  - 调解
-  - 叙事
-  - 对话
+  - conflict
+  - narrative
+  - dialogue
 sources:
   - "Gergen, An Invitation to Social Construction 4e, Ch5"
 source_lines: [5680, 5790]

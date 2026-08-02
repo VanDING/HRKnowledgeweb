@@ -13,10 +13,7 @@ domains:
   - performance
   - psychology
 tags:
-  - 归因
-  - 动机
-  - 成就
-  - 解释风格
+  - motivation
 sources:
   - "外部研究: Weiner, B. (1985). An Attributional Theory of Achievement Motivation and Emotion. Psychological Review, 92(4), 548-573."
   - "外部研究: Weiner, B. (1986). An Attributional Theory of Motivation and Emotion. Springer-Verlag."

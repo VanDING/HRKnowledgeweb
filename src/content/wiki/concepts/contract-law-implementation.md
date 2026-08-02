@@ -9,8 +9,8 @@ description: 对劳动合同法具体条款的实施细则和补充规定
 domains:
   - legal
 tags:
-  - 劳动合同
-  - 法律合规
+  - employment-contract
+  - compliance
 sources:
   - "国务院:中华人民共和国劳动合同法实施条例(2008)"
 source_lines: [5, 85]

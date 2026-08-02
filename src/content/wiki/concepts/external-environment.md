@@ -13,10 +13,7 @@ domains:
   - organization-development
   - planning
 tags:
-  - 战略
-  - 宏观环境
-  - PESTEL
-  - 环境扫描
+  - strategy
 sources:
   - "Barney, J.B. & Hesterly, W.S. (2012). Strategic Management and Competitive Advantage (4e), Ch2"
   - "Porter, M.E. (1980). Competitive Strategy, Ch1"

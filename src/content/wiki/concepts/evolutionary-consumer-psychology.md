@@ -11,10 +11,7 @@ domains:
   - culture
   - strategy
 tags:
-  - 消费
-  - 营销
-  - 进化
-  - Saad
+  - evolution
 sources:
   - "Saad (2016): Ch50"
 source_lines: [47842, 48500]

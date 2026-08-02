@@ -10,12 +10,6 @@ domains:
   - learning
   - training-development
   - performance
-tags:
-  - 专家发展
-  - 技能习得
-  - 训练
-  - 专长
-  - 刻意训练
 sources:
   - "Ericsson, Cambridge Handbook of Expertise and Expert Performance, 2006"
   - "Ericsson & Pool, Peak: Secrets from the New Science of Expertise, 2016"

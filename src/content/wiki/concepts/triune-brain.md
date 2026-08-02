@@ -10,10 +10,9 @@ description: "人类大脑的三层进化结构:本能脑(脑干), 情绪脑(边
 domains:
   - leadership-teams
 tags:
-  - 神经科学
-  - 大脑
-  - 认知
-  - 情绪
+  - neuroscience
+  - cognition
+  - emotion
 sources:
   - "Teboul & Damier (2023): Ch3"
 source_lines: [1109, 1501]

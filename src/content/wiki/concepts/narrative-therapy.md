@@ -9,10 +9,8 @@ description: 心理痛苦源于问题饱和的叙事,治疗通过外化问题并
 domains:
   - employee-relations
 tags:
-  - 治疗
-  - 叙事
-  - 建构主义
-  - 心理
+  - narrative
+  - constructivism
 sources:
   - Gergen, An Invitation to Social Construction 4e, Ch7
 source_lines:

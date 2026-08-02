@@ -4,7 +4,7 @@ title: "Hofstede's Cultural Dimensions"
 aliases: ["Hofstede framework", "cultural dimensions", "霍夫斯泰德文化维度"]
 description: "Hofstede's framework identifies five (later six) value dimensions of national culture that explain cross-cultural differences in work-related values: power distance, individualism/collectivism, masculinity/femininity, uncertainty avoidance, long-term orientation, and indulgence."
 domains: ["OB", "HR", "cross-cultural management"]
-tags: ["culture", "cross-cultural", "values", "global"]
+tags: ["culture"]
 sources:
   - "Robbins & Judge (2019): Chapter 4"
 source_lines: [8500, 8900]

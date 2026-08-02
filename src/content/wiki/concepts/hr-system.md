@@ -9,9 +9,8 @@ domains:
   - strategy
   - hr-analytics
 tags:
-  - 人力资源系统
-  - 整合
-  - 战略
+  - integration
+  - strategy
 sources:
   - "Dessler, G. (2020). Human Resource Management (16e). Pearson, Chapters 1-3"
 source_lines: [5499, 5528]

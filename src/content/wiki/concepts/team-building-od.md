@@ -10,10 +10,8 @@ domains:
   - organization-development
   - leadership
 tags:
-  - 团队建设
-  - OD
-  - 群体动力
-  - 干预
+  - organization-development
+  - group-dynamics
 sources:
   - Cummings & Worley, Organization Development & Change 9e, Ch12
 source_lines:

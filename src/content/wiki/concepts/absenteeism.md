@@ -14,10 +14,7 @@ domains:
   - workforce-management
   - costing
 tags:
-  - 缺勤
-  - 成本分析
-  - 出勤管理
-  - 福利
+  - benefits
 sources:
   - 'Cascio & Boudreau (2011): Chapter 3'
 source_lines:

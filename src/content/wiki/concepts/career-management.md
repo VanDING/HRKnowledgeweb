@@ -11,9 +11,8 @@ domains:
   - talent
   - culture
 tags:
-  - 职业
-  - 发展
-  - 保留
+  - development
+  - retention
 sources:
   - "Dessler, HRM 16e, Ch10"
   - "Armstrong, SHRM Handbook 8e, Ch13"

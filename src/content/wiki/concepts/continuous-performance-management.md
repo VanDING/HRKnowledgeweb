@@ -10,9 +10,8 @@ description: 通过持续对话, 反馈和认可取代传统年度绩效评估�
 domains:
   - performance
 tags:
-  - 绩效
-  - CFR
-  - 反馈
+  - performance
+  - feedback
   - OKR
 sources:
   - "Doerr, Measure What Matters 1e, Ch15"

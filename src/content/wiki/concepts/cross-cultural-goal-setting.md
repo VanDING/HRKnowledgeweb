@@ -11,12 +11,7 @@ domains:
   - motivation
   - cross-cultural
 tags:
-  - 跨文化
-  - 权力距离
-  - 集体主义
-  - 调节焦点
-  - 反馈寻求
-  - 参与式目标
+  - cross-cultural
 sources:
   - "Locke & Latham (2013): Chapter 31"
 source_lines: [8193, 8392]

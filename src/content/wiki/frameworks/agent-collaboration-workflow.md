@@ -9,11 +9,6 @@ domains:
   - technology-management
 tags:
   - AI
-  - 工作流
-  - 智能体协同
-  - 自动化
-  - 人机协作
-  - 流程编排
 sources:
   - "原创写作, AI人力资源转型模块 模块3：智能体与工作流矩阵"
 status: draft

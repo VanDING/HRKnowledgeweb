@@ -10,20 +10,20 @@ domains:
 tags:
 - hr
 sources:
-- Fisher, R. & Ury, W. (1981). Getting to Yes. Penguin
-- "[[wiki/concepts/conflict-negotiation.md]]"
-- "[[wiki/playbooks/collective-bargaining.md]]"
-- "[[wiki/concepts/conflict-resolution.md]]"
+  - Fisher, R. & Ury, W. (1981). Getting to Yes. Penguin
+  - "[[wiki/concepts/conflict-negotiation.md]]"
+  - "[[wiki/playbooks/collective-bargaining.md]]"
+  - "[[wiki/concepts/conflict-resolution.md]]"
 status: draft
 created: 2026-07-06
 updated: 2026-07-06
 has_misconceptions: true
 related_concepts:
-- "[[wiki/concepts/conflict-negotiation.md]]"
-- "[[wiki/concepts/conflict-resolution.md]]"
-- "[[wiki/concepts/active-listening.md]]"
-- "[[wiki/concepts/nonviolent-communication.md]]"
-- "[[wiki/concepts/communication-in-organizations.md]]"
+  - "[[wiki/concepts/conflict-negotiation.md]]"
+  - "[[wiki/concepts/conflict-resolution.md]]"
+  - "[[wiki/concepts/active-listening.md]]"
+  - "[[wiki/concepts/nonviolent-communication.md]]"
+  - "[[wiki/concepts/communication-in-organizations.md]]"
 related_frameworks:
 - "[[wiki/frameworks/conflict-resolution-framework.md]]"
 ---

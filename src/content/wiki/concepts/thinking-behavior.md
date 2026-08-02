@@ -10,10 +10,9 @@ domains:
   - training-development
   - performance
 tags:
-  - 行为主义
-  - 思维
-  - 认知
-  - 问题解决
+  - behaviorism
+  - cognition
+  - problem-solving
 sources:
   - 'Skinner, Science and Human Behavior (1953): Ch16'
 source_lines:

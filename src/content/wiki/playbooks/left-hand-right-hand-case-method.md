@@ -12,12 +12,7 @@ domains:
   - leadership-development
   - consultancy
 tags:
-  - Argyris
-  - 诊断工具
-  - 案例法
-  - 行动理论
   - Model I
-  - Model II
 sources:
   - 'Argyris, C. (2010): Chapter 2'
   - 'Argyris, C. (2010): Chapter 3'

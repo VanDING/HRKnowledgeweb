@@ -7,11 +7,7 @@ domains:
   - culture-change
   - leadership-teams
 tags:
-  - 格式塔
-  - 知觉
-  - 整体论
-  - Koffka
-  - Wertheimer
+  - perception
 sources:
   - "Koffka (1935): Ch1, Ch2, Ch3, Ch4, Ch15"
   - "Wertheimer (1945): Ch1"

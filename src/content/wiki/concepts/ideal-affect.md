@@ -10,9 +10,9 @@ description: "人们渴望体验的情绪类型——西方偏好高唤醒积极
 domains:
   - culture-change
 tags:
-  - 情绪
-  - 跨文化
-  - 幸福感
+  - emotion
+  - cross-cultural
+  - wellbeing
 sources:
   - "Heine (2020): Ch10"
 source_lines: [15257, 16660]

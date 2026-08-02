@@ -8,15 +8,10 @@ aliases:
   - root cause analysis
 description: 分清事件的近因(直接导致结果的事件)与根因(根本性的系统或结构性原因)是组织问题诊断的核心能力
 domains:
-  - OB
+  - organizational-behavior
   - hr-analytics
-  - OD
+  - organization-development
   - problem-solving
-tags:
-  - root-cause-analysis
-  - problem-solving
-  - hr-analytics
-  - organizational-diagnosis
 sources:
   - "Rooney, J. J., & Heuvel, L. N. V. (2004). Root cause analysis for beginners. Quality Progress"
   - "Senge, P. M. (1990). The Fifth Discipline"

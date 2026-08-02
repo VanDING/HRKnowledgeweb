@@ -7,12 +7,11 @@ aliases:
   - 绩效薪酬
 description: Variable-pay programs base a portion of employee compensation on individual or organizational performance measures, including piece-rate, merit pay, bonuses, profit-sharing, gainsharing, and employee stock ownership plans.
 domains:
-  - HR
-  - OB
+  - hr
+  - organizational-behavior
   - compensation
 tags:
   - compensation
-  - pay
   - rewards
   - motivation
 sources:
@@ -40,7 +39,18 @@ related_cases:
 has_evidence: true
 related_evidence:
   - "[[wiki/evidence/jenkins-1998-financial-incentives.md]]"
+  - source_lines: 
+  - [17047, 18730]
 ---
+
+## 书中定义(原文)
+
+> "Pay for performance, a core principle of strategic compensation, ties an individual's or a group's pay directly to their performance results, with the objective of motivating high performance, retaining top talent, and aligning employee efforts with organizational goals."
+>
+> — Milkovich, G.T., Newman, J.M. & Gerhart, B. (2014). Compensation, 11e, Ch10
+
+Card 的Milkovich (2014)定义
+
 # Pay for Performance and Variable Compensation
 ## 共识定义
 

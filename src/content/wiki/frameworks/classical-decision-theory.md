@@ -4,7 +4,7 @@ title: 古典决策理论 (Classical Decision Theory)
 aliases: ["expected utility theory", "rational choice theory", "SEU", "主观期望效用理论"]
 description: "假设决策者完全理性——完全知情, 极度敏感, 追求效用最大化的决策模型"
 domains: ["hr-analytics", "strategy"]
-tags: ["决策", "理性", "效用", "风险"]
+tags: ["decision-making"]
 sources:
   - "Sternberg & Sternberg (2016): Ch12"
 source_lines: [23046, 23110]

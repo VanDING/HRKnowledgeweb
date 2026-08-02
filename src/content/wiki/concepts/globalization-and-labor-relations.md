@@ -14,12 +14,6 @@ description: Budd 对全球化和金融化对劳动关系影响的系统分析�
 domains:
   - employee-relations
   - global
-tags:
-  - 全球化
-  - 金融化
-  - 劳工标准
-  - ILO
-  - 贸易
 sources:
   - 'Budd, Labor Relations: Striking a Balance 5e, Ch11'
 source_lines:

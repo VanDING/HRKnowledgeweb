@@ -4,15 +4,10 @@ title: 结构模型 (Structural Model)
 description: Freud 将人格分为本我(id)、自我(ego)和超我(superego)三个结构——它们的冲突与协调驱动人类行为
 domains:
   - psychology
-  - OB
+  - organizational-behavior
   - leadership
 tags:
-  - Freud
-  - 精神分析
-  - id
-  - ego
-  - superego
-  - 人格结构
+  - psychoanalysis
 sources:
   - "Burger, Personality 7e, Ch2"
 source_lines: [2275, 2365]

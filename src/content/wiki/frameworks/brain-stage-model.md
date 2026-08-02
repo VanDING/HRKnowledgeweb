@@ -8,13 +8,10 @@ aliases:
   - "Working Memory Stage"
 description: "将前额叶皮质比作小剧场——舞台(工作记忆)约容纳4个演员(信息),观众(基底核)存储习惯和记忆。"
 domains:
-  - "neuroscience"
-  - "cognitive-psychology"
-  - "performance"
+  - neuroscience
+  - cognitive-psychology
+  - performance
 tags:
-  - "working memory"
-  - "prefrontal cortex"
-  - "David Rock"
   - "attention"
 sources:
   - "Rock, Your Brain at Work, 2009, Act I (Scene 1-6)"

@@ -2,27 +2,24 @@
 type: framework
 title: 工作需求-资源模型（Job Demands-Resources Model, JD-R）
 aliases:
-- JD-R Model
-- Job Demands-Resources Theory
+  - JD-R Model
+  - Job Demands-Resources Theory
 description: 解释工作压力与投入的双路径模型——健康损耗路径与动机激发路径，核心假设是工作资源可缓冲高需求对倦怠的影响
 domains:
-- wellbeing
-- organization-dev
+  - wellbeing
+  - organization-development
 tags:
-- occupational-stress
-- burnout
-- work-engagement
-- employee-wellbeing
+  - burnout
 sources:
 - Wikipedia, Job demands-resources model
 has_failure_modes: true
 related_concepts:
-- "[[wiki/concepts/burnout.md]]"
-- "[[wiki/concepts/employee-wellbeing.md]]"
+  - "[[wiki/concepts/burnout.md]]"
+  - "[[wiki/concepts/employee-wellbeing.md]]"
 related_frameworks:
-- "[[wiki/frameworks/maslach-burnout-inventory.md]]"
-- "[[wiki/frameworks/job-strain.md]]"
-- "[[wiki/frameworks/employee-engagement.md]]"
+  - "[[wiki/frameworks/maslach-burnout-inventory.md]]"
+  - "[[wiki/frameworks/job-strain.md]]"
+  - "[[wiki/frameworks/employee-engagement.md]]"
 status: draft
 created: 2026-07-08
 updated: 2026-07-08

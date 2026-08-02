@@ -8,16 +8,13 @@ aliases:
   - 自我实现时刻
 description: 自我实现者在高度整合时刻体验到的强烈喜悦, 清晰, 完整感与意义充盈状态
 domains:
-  - OB
-  - HR
+  - organizational-behavior
+  - hr
   - leadership-teams
   - training-development
 tags:
   - self-actualization
-  - peak-experience
-  - Maslow
   - positive-psychology
-  - transcendence
 sources:
   - Maslow (1970). Motivation and Personality, 2nd ed, Ch11
 source_lines:

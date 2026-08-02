@@ -8,14 +8,9 @@ aliases:
   - 弹性工作安排
 description: Flexible work arrangements allow employees to vary when and where work is performed. Three primary forms—flextime, job sharing, and telecommuting—increase autonomy, work-life balance, and productivity while requiring coordination adjustments.
 domains:
-  - HR
-  - OB
+  - hr
+  - organizational-behavior
   - management
-tags:
-  - flexible-work
-  - work-life-balance
-  - autonomy
-  - remote-work
 sources:
   - 'Robbins & Judge (2019): Chapter 8'
 source_lines:

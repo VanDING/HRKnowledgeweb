@@ -15,12 +15,7 @@ domains:
   - organizational-behavior
   - leadership
 tags:
-  - Argyris
-  - 主管
-  - 一线管理者
-  - 角色冲突
-  - 组织层级
-  - 工会
+  - labor-union
 sources:
   - 'Argyris, C. (1957): Personality and Organization, Ch VI'
 source_lines:

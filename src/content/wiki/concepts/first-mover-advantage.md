@@ -12,10 +12,6 @@ domains:
   - industry-analysis
 tags:
   - strategy
-  - emerging-industry
-  - first-mover
-  - competitive-advantage
-  - Barney
 sources:
   - "Barney, J.B. & Hesterly, W.S. (2012). Strategic Management and Competitive Advantage (4e). Pearson. Ch2."
 source_lines: [3300, 3700]

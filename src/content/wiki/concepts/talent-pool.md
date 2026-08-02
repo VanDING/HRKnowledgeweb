@@ -11,10 +11,8 @@ domains:
   - talent-management
   - strategy
 tags:
-  - 人才管理
-  - 继任计划
-  - 高潜人才
-  - 人才梯队
+  - talent-management
+  - succession-planning
 sources:
   - "Armstrong, M. & Taylor, S. (2014). Armstrong's Handbook of Human Resource Management Practice (13e). Kogan Page, Chapter 22"
   - "Cascio, W.F. & Boudreau, J.W. (2011). Investing in People (2e). FT Press, Chapter 4"

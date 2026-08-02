@@ -11,10 +11,9 @@ domains:
   - culture
   - talent
 tags:
-  - 爱
-  - 承诺
-  - 进化
-  - 择偶
+  - commitment
+  - evolution
+  - mate-choice
 sources:
   - "Buss (Ed.), The Handbook of EP, 2e"
   - "Buss, Evolutionary Psychology 6e, Ch4"

@@ -10,10 +10,7 @@ description: Noe 对传统培训方法的系统分类——演示法, 实操法�
 domains:
   - training-development
 tags:
-  - 培训
-  - 教学方法
-  - OJT
-  - 行为建模
+  - training-development
 sources:
   - "Noe (2023): Chapter 7"
 source_lines: [14254, 15841]

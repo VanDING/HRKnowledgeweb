@@ -13,11 +13,9 @@ domains:
   - organizational-behavior
   - strategy
 tags:
-  - Senge
-  - 系统思考
-  - 学习型组织
-  - 组织变革
-  - metanoia
+  - systems-thinking
+  - learning-organization
+  - organizational-change
 sources:
   - "Senge, P.M. (1990): Chapter 1, Chapter 5"
 source_lines: [207, 332, 866, 1122]

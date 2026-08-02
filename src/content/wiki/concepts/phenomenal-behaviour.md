@@ -10,12 +10,11 @@ aliases:
   - "真实行为"
 description: "现象行为是行为者自身体验到的行为,显性行为是他人观察到的行为"
 domains:
-  - "hr-analytics"
+  - hr-analytics
 tags:
-  - "Koffka"
-  - "Gestalt"
-  - "方法论"
-  - "行为"
+  - Gestalt
+  - methodology
+  - behavior
 sources:
   - "Koffka (1935): Ch2"
 source_lines: [403, 407]

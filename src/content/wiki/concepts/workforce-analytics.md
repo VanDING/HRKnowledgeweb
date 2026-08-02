@@ -23,9 +23,6 @@ related_concepts:
 related_playbooks:
   - "[[wiki/playbooks/hr-planning-process.md]]"
   - "[[wiki/playbooks/people-analytics-project.md]]"
-has_evidence: true
-related_evidence:
-  - "[[wiki/evidence/cmap-database.md]]"
 ---
 # 劳动力分析 (Workforce Analytics)
 

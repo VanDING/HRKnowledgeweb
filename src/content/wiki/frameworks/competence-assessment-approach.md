@@ -4,7 +4,6 @@ title: "决策能力评估方法(Competence Assessment Approach)"
 aliases: ["competence assessment", "three-step policy analysis", "能力评估方法", "三步骤政策分析"]
 description: "评估依赖于公民决策能力的公共政策的系统性方法:规范建模→描述评估→差距分析,为政策设计提供科学基础"
 domains: ["psychology", "policy", "risk-management", "HR"]
-tags: ["competence", "policy", "decision-making", "assessment", "risk communication"]
 sources:
   - "Fischhoff (2012): Chapter 17"
 source_lines: [5479, 5821]
@@ -34,6 +33,10 @@ related_cases:
 ---
 # 决策能力评估方法(Competence Assessment Approach)
 ## 书中定义(原文)
+
+> "An approach to competency-based policy making has three steps: Step 1: Normative analysis. What would a competent decision look like in this situation? Step 2: Descriptive analysis. How do people actually perform? Step 3: Prescriptive analysis. What interventions can bridge the gap?"
+>
+> — Fischhoff (2012), Ch17
 
 决策能力评估方法是将 NDP 循环应用于公共政策的系统性框架：通过规范分析、描述评估和差距分析，为依赖于公民决策能力的政策提供科学的设计基础。
 

@@ -11,11 +11,6 @@ aliases:
 description: Edwards 等提出的HR场景下统计测试的系统性选择框架,涵盖数据类型分类, 测试选择矩阵, 统计显著性和效应量
 domains:
   - hr-analytics
-tags:
-  - 统计
-  - 数据
-  - 量化分析
-  - 测试选择
 sources:
   - "Edwards, Edwards & Jang, Predictive HR Analytics 3e, Ch3"
   - "Spector, I-O Psychology 7e, Ch2"

@@ -2,44 +2,44 @@
 type: concept
 title: 变革管理 (Change Management)
 aliases:
-- 变更管理
-- 组织变革管理
+  - 变更管理
+  - 组织变革管理
 description: The systematic approach to dealing with organizational transformation,
   including the processes, tools, and techniques for managing the people side of change
 domains:
-- ob
-- change-management
-- leadership
+  - organizational-behavior
+  - change-management
+  - leadership
 tags:
-- 变革管理
-- 组织变革
-- 变革推动者
+  - change-management
+  - organizational-change
 sources:
 - Robbins, S.P. & Judge, T.A. (2019). Organizational Behavior (18e). Pearson, Chapter
   17
 source_lines:
-- 1970
-- 2000
+  - 1970
+  - 2000
 status: draft
 has_misconceptions: true
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:
-- "[[wiki/concepts/organizational-change.md]]"
-- "[[wiki/concepts/resistance-to-change.md]]"
-- "[[wiki/concepts/change-vision-kotter.md]]"
-- "[[wiki/concepts/change-communication.md]]"
+  - "[[wiki/concepts/organizational-change.md]]"
+  - "[[wiki/concepts/resistance-to-change.md]]"
+  - "[[wiki/concepts/change-vision-kotter.md]]"
+  - "[[wiki/concepts/change-communication.md]]"
 related_frameworks:
-- "[[wiki/frameworks/kotter-8-step-change-model.md]]"
-- "[[wiki/frameworks/force-field-analysis.md]]"
+  - "[[wiki/frameworks/kotter-8-step-change-model.md]]"
+  - "[[wiki/frameworks/force-field-analysis.md]]"
 related_playbooks:
-- "[[wiki/playbooks/change-management-process.md]]"
-- "[[wiki/playbooks/hris-implementation.md]]"
+  - "[[wiki/playbooks/change-management-process.md]]"
+  - "[[wiki/playbooks/hris-implementation.md]]"
 related_templates:
 - "[[wiki/templates/change-readiness-assessment.md]]"
 has_evidence: true
 related_evidence:
   - "[[wiki/evidence/judge-thoresen-1999-change-coping.md]]"
+  - "[[wiki/evidence/aon-2026-human-capital-trends.md]]"
 ---
 # 变革管理 (Change Management)
 ## 书中定义(原文)

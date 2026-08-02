@@ -1,11 +1,54 @@
 ---
 type: framework
 title: 双因素理论 / 激励-保健理论 (Two-Factor Theory / Motivation-Hygiene)
+aliases:
+  - Two-Factor Theory
+  - Motivation-Hygiene Theory
+  - Herzberg's Theory
+  - 双因素理论
+  - 激励-保健理论
+  - Motivator-Hygiene Theory
+description: "Herzberg 的经典理论:工作满意度和不满意的来源是两组独立且不同的因素——激励因素(内在)和保健因素(外在)"
 domains:
+  - motivation
+  - work-design
+  - organization-development
+tags:
+  - work-design
 sources:
+  - "Herzberg, F., Mausner, B., & Snyderman, B.B. (1959). The Motivation to Work. Wiley, Ch11-12."
+  - "Herzberg, F. (1966). Work and the Nature of Man, Ch1."
+  - "Herzberg, F. (1968). One more time: How do you motivate employees? HBR, Jan-Feb."
+prerequisites:
+  - "work-attitude"
+  - "job-satisfaction"
+leads_to:
+  - "job-enrichment"
+  - "job-characteristics-model"
+  - "work-design"
 status: draft
 created: 2026-07-04
 updated: 2026-07-05
+related_concepts:
+  - "[[wiki/concepts/cross-cultural-replications.md]]" # 理论的跨文化验证"
+  - "[[wiki/concepts/effects-of-job-attitudes.md]]" # 理论的效应预测"
+  - "[[wiki/concepts/f-a-e-complex.md]]"
+  - "[[wiki/concepts/f-a-e-complex.md]]" # 理论的方法论基础"
+  - "[[wiki/concepts/hygiene-factors.md]]" # 保健因素的具体构成"
+  - "[[wiki/concepts/job-enrichment.md]]" # 理论的应用方法"
+  - "[[wiki/concepts/motivator-factors.md]]" # 激励因素的具体构成"
+  - "[[wiki/concepts/nomothetic-vs-idiographic.md]]" # 理论的方法论取向"
+  - "[[wiki/concepts/origin-two-factor-hypothesis.md]]" # 理论的三个源头"
+  - "[[wiki/concepts/satisfier-dissatisfier-paradox.md]]" # 双维度假设的前提"
+  - "[[wiki/concepts/sequence-of-events-methodology.md]]" # 发现理论的方法"
+related_frameworks:
+  - "[[wiki/frameworks/theory-y.md]]"  # 一致:激励因素与 Y 理论内在前提一致
+  - "[[wiki/frameworks/theory-x.md]]"  # 参照:保健因素对应 X 理论外部条件
+  - "[[wiki/frameworks/job-characteristics-model.md]]"  # 继承与发展:工作丰富化的系统化
+  - "[[wiki/frameworks/porter-lawler-expectancy-model.md]]"  # 修正:提供了更精确的因果路径
+  - "[[wiki/frameworks/social-cognitive-theory.md]]"  # 机制层面:内在奖励与自我激励一致
+  - "[[wiki/frameworks/hawthorne-experiments.md]]"  # 对照:人际关系理论作为保健因素背景
+  - "[[wiki/frameworks/principles-scientific-management.md]]"  # 对照:科学管理的物质激励视角
 ---
 # 双因素理论 (Motivation-Hygiene Theory)
 

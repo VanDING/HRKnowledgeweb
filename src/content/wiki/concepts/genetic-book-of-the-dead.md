@@ -10,10 +10,8 @@ description: 一个适应的生物体本身就是其进化环境的描述——�
 domains:
   - culture
 tags:
-  - 适应
-  - 环境
-  - 进化
-  - Dawkins
+  - adaptation
+  - evolution
 sources:
   - "Dawkins (2016): Afterword"
 source_lines: [53480, 53600]

@@ -9,9 +9,8 @@ description: 规范工会组织和活动的法律,保障职工依法参加和组
 domains:
   - legal
 tags:
-  - 基础法律
-  - 工会
-  - 员工关系
+  - labor-union
+  - employee-relations
 sources:
   - 全国人大常委会:中华人民共和国工会法(2021修正)
   - "[[wiki/concepts/labor-law.md]]"

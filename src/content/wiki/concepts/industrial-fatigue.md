@@ -10,10 +10,7 @@ domains:
   - hrm-foundation
   - organization-development
 tags:
-  - 核心概念
-  - 工作条件
-  - 生理学
-  - 管理思想史
+  - history
 sources:
   - "Mayo, E. (1933). The Human Problems of an Industrial Civilization, Ch1."
 source_lines: [118, 958]

@@ -9,10 +9,6 @@ domains:
   - organization-development
   - change-management
   - hr-analytics
-tags:
-  - od
-  - intervention-effectiveness
-  - change-management
 sources:
   - "Cummings & Worley, Organization Development & Change 9e"
 status: draft

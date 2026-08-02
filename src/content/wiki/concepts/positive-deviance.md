@@ -12,10 +12,9 @@ domains:
   - culture
   - strategy
 tags:
-  - 变革
-  - OD
-  - 组织发展
-  - 创新
+  - change
+  - organization-development
+  - innovation
 sources:
   - "Carter et al., The Change Champion's Field Guide 1e, Ch5"
 source_lines: [60, 89]

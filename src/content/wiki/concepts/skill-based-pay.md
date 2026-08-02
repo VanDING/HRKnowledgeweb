@@ -9,7 +9,6 @@ aliases:
   - 胜任力薪酬
 description: "基于人而非基于工作的薪酬结构——技能薪酬按掌握的技能付薪,胜任力薪酬按展现的胜任力付薪"
 domains: ["compensation", "talent-development"]
-tags: ["技能", "胜任力", "薪酬", "人本结构"]
 sources:
   - "Milkovich, Newman & Gerhart (2014): Chapter 6"
 source_lines: [269, 468]

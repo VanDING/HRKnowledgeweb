@@ -2,36 +2,33 @@
 type: concept
 title: 自我调节(Self-Regulation)
 aliases:
-- 自我调节机制
-- 自我导向改变
-- 内部标准调节
+  - 自我调节机制
+  - 自我导向改变
+  - 内部标准调节
 description: 通过自我观察, 判断和自我反应三个子功能调节自身行为的内部机制
 domains:
-- motivation
-- performance
-- learning
+  - motivation
+  - performance
+  - learning
 tags:
-- 自我调节
-- 内部标准
-- 自我评价
-- 自我监控
+  - self-regulation
 sources:
-- 'Bandura (1986): Chapter 8'
-- 'Burger (2008): Chapter 15'
+  - 'Bandura (1986): Chapter 8'
+  - 'Burger (2008): Chapter 15'
 status: draft
 created: 2026-07-05
 updated: 2026-07-09
 related_concepts:
-- "[[wiki/concepts/cognitive-regulators-subgoals.md]]"
-- "[[wiki/concepts/goals-self-regulation.md]]"
-- "[[wiki/concepts/human-agency.md]]"
-- "[[wiki/concepts/moral-disengagement.md]]"
-- "[[wiki/concepts/self-efficacy.md]]"
-- "[[wiki/concepts/self-determination-theory.md]]"
-- "[[wiki/concepts/private-speech.md]]"
+  - "[[wiki/concepts/cognitive-regulators-subgoals.md]]"
+  - "[[wiki/concepts/goals-self-regulation.md]]"
+  - "[[wiki/concepts/human-agency.md]]"
+  - "[[wiki/concepts/moral-disengagement.md]]"
+  - "[[wiki/concepts/self-efficacy.md]]"
+  - "[[wiki/concepts/self-determination-theory.md]]"
+  - "[[wiki/concepts/private-speech.md]]"
 related_frameworks:
-- "[[wiki/frameworks/goal-setting-theory.md]]"
-- "[[wiki/frameworks/social-cognitive-theory.md]]"
+  - "[[wiki/frameworks/goal-setting-theory.md]]"
+  - "[[wiki/frameworks/social-cognitive-theory.md]]"
 related_cases:
   - "[[wiki/cases/bandura-hemingway.md]]"
   - "[[wiki/cases/bandura-depressed-woman.md]]"

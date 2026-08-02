@@ -7,14 +7,13 @@ aliases:
   - ACR
 description: "对他人好消息的自发积极回应——热情肯定,提高关系质量和幸福感"
 domains:
-  - "psychology"
-  - "wellbeing"
-  - "culture"
+  - psychology
+  - wellbeing
+  - culture
 tags:
   - "positive-psychology"
   - "relationships"
   - "communication"
-  - "Gable"
 sources:
   - "Peterson (2006): Chapter 10"
 source_lines: [10920, 10940]

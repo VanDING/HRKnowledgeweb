@@ -7,7 +7,7 @@ aliases:
   - 确认偏误
 description: "人们倾向于寻找, 解释和记忆能够证实自身已有信念的信息,同时忽视或贬低与之矛盾的证据的系统性认知偏差"
 domains: ["OB", "decision-making", "HR"]
-tags: ["cognitive-bias", "decision-making", "perception", "hiring"]
+tags: ["cognitive-bias"]
 has_misconceptions: true
 sources:
   - "Nickerson, R. S. (1998). Confirmation bias: A ubiquitous phenomenon in many guises. Review of General Psychology, 2(2), 175-220."

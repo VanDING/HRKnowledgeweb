@@ -12,10 +12,7 @@ domains:
   - strategy
   - leadership-teams
 tags:
-  - 决策
-  - 风险
-  - 损失厌恶
-  - 框架效应
+  - decision-making
 sources:
   - 'Sternberg & Sternberg (2016): Ch12'
 source_lines:

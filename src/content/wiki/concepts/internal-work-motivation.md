@@ -13,11 +13,7 @@ domains:
   - motivation
   - hrm-foundation
 tags:
-  - 内部动机
-  - JCM
-  - 工作设计
-  - Hackman & Oldham
-  - 自我奖励
+  - work-design
 sources:
   - Hackman, J. R. & Oldham, G. R. (1980). Work Redesign. Addison-Wesley, Ch4.
 source_lines:

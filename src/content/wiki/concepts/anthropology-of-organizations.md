@@ -6,12 +6,10 @@ aliases:
   - Organizational Anthropology
 description: Applying anthropological perspectives and ethnographic methods to understand organizational culture, including symbols, rituals, norms, and subcultures.
 domains:
-  - ob
+  - organizational-behavior
   - communication
 tags:
-  - 组织文化
-  - 人类学
-  - 民族志
+  - organizational-culture
 sources:
   - "Dessler, G. (2020). Human Resource Management (16e). Pearson, Chapters 1, 14"
 source_lines: [561, 590]

@@ -10,12 +10,6 @@ description: "Dufrane & Peterson 提出的 HR 专业能力理念——通过了�
 domains:
   - strategy
   - leadership
-tags:
-  - HR专业能力
-  - 战略价值
-  - 客户导向
-  - 道德判断
-  - 持续发展
 sources:
   - "Nyberg, Ulrich et al., The Age of HR, 2026, Ch49"
 source_lines: [7758, 7903]

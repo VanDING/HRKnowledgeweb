@@ -11,9 +11,7 @@ domains:
   - legal
   - strategy
 tags:
-  - 人力资源政策
-  - 合规
-  - 制度
+  - compliance
 sources:
   - "Dessler, G. (2020). Human Resource Management (16e). Pearson, Chapters 1, 14"
 source_lines: [2634, 2663]

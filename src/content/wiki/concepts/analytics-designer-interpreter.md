@@ -2,40 +2,37 @@
 type: concept
 title: Analytics Designer and Interpreter (分析设计师与解读者)
 aliases:
-- Analytics Designer and Interpreter
-- 分析设计师与解读者
-- HR 分析胜任力
-- analytics designer
+  - Analytics Designer and Interpreter
+  - 分析设计师与解读者
+  - HR 分析胜任力
+  - analytics designer
 description: HR专业人员通过获取正确的数据和推动基于信息的决策来改善组织决策的胜任力——HRCS R7中三个基础赋能者之一,其价值存在于部门集体层面而非个体层面
 domains:
-- hr-analytics
-- strategy
+  - hr-analytics
+  - strategy
 tags:
-- 胜任力
-- 分析
-- 数据
-- 决策
-- 基础赋能者
+  - competency
+  - decision-making
 reference_books:
 - Ulrich, Victory Through Organization 1e, 2017
 - Edwards, Edwards & Jang, Predictive HR Analytics 3e, 2024
 sources:
-- Ulrich et al., Victory Through Organization, 2017, Ch2 (Tables 2.7-2.12)
-- Ulrich et al., Victory Through Organization, 2017, Ch10 (Analytics Designer and Interpreter section, Shell case)
-- Edwards, Edwards & Jang, Predictive HR Analytics 3e, 2024, Ch11
+  - Ulrich et al., Victory Through Organization, 2017, Ch2 (Tables 2.7-2.12)
+  - Ulrich et al., Victory Through Organization, 2017, Ch10 (Analytics Designer and Interpreter section, Shell case)
+  - Edwards, Edwards & Jang, Predictive HR Analytics 3e, 2024, Ch11
 status: draft
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:
-- "[[wiki/concepts/evidence-based-hr.md]]"
-- "[[wiki/concepts/hrm-and-performance.md]]"
-- "[[wiki/concepts/people-analytics.md]]"
-- "[[wiki/concepts/technology-proponent.md]]"
+  - "[[wiki/concepts/evidence-based-hr.md]]"
+  - "[[wiki/concepts/hrm-and-performance.md]]"
+  - "[[wiki/concepts/people-analytics.md]]"
+  - "[[wiki/concepts/technology-proponent.md]]"
 related_frameworks:
-- "[[wiki/frameworks/hrcs-competency-model.md]]"
-- "[[wiki/frameworks/hr-scorecard.md]]"
-- 1030
-- 9276
+  - "[[wiki/frameworks/hrcs-competency-model.md]]"
+  - "[[wiki/frameworks/hr-scorecard.md]]"
+  - 1030
+  - 9276
 related_playbooks:
 - "[[wiki/playbooks/people-analytics-project.md]]"
 related_cases:

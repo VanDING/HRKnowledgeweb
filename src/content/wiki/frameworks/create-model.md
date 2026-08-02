@@ -6,14 +6,9 @@ aliases:
   - "Current Reality → Explore Alternatives → Tap Energy"
 description: "将洞察转化为行动的思维进化三阶段模型"
 domains:
-  - "leadership"
-  - "coaching"
-  - "communication"
-tags:
-  - "思维"
-  - "洞察"
-  - "行动"
-  - "模型"
+  - leadership
+  - coaching
+  - communication
 sources:
   - "Rock, Quiet Leadership (2006), Step 5"
 source_lines: [6307, 7161]

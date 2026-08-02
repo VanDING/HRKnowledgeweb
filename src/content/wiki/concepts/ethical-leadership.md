@@ -10,10 +10,7 @@ domains:
   - leadership
   - ethics-values
 tags:
-  - 伦理
-  - 道德发展
-  - 伦理理论
-  - 领导力原则
+  - ethics
 sources:
   - Northouse, Leadership 8e, Ch13
 status: draft
@@ -22,6 +19,10 @@ updated: 2026-07-07
 source_lines:
   - 12153
   - 13363
+has_evidence: true
+related_evidence:
+  - "[[wiki/evidence/hoch-2018-ethical-servant-leadership.md]]"
+  - "[[wiki/evidence/legood-2020-trust-leadership.md]]"
 related_concepts:
   - "[[wiki/concepts/leadership-ethics.md]]"
   - "[[wiki/frameworks/authentic-leadership.md]]"

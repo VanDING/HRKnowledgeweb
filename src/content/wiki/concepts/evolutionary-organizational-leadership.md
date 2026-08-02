@@ -12,10 +12,8 @@ domains:
   - culture
   - organization-development
 tags:
-  - 领导力
-  - 组织
-  - 进化
-  - Nicholson
+  - leadership
+  - evolution
 sources:
   - "Nicholson (2016): Ch51"
 source_lines: [49548, 50200]

@@ -6,13 +6,10 @@ aliases:
   - 品味(积极心理学)
 description: 对愉悦的觉知及有意识延长的行为
 domains:
-  - "psychology"
-  - "wellbeing"
+  - psychology
+  - wellbeing
 tags:
   - "positive-psychology"
-  - "savoring"
-  - "pleasure"
-  - "Bryant"
 sources:
   - "Peterson (2006): Chapter 3"
 source_lines: [2950, 2960]

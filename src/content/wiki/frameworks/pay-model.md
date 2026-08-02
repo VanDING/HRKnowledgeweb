@@ -3,7 +3,7 @@ type: framework
 title: "Pay Model — 薪酬模型框架"
 description: "Milkovich 提出的薪酬管理系统框架——四类政策选择驱动三大目标,是全书统摄性工具"
 domains: ["compensation", "strategy"]
-tags: ["薪酬", "政策", "模型", "框架"]
+tags: ["compensation"]
 sources:
   - "Milkovich, Newman & Gerhart (2014): Chapter 1"
 source_lines: [1889, 1960]

@@ -7,14 +7,9 @@ aliases:
   - "Hypnotic Responsiveness"
 description: "催眠是意识状态改变,特征是高度暗示性和专注注意——催眠易感性是稳定的人格特质差异。"
 domains:
-  - "psychology"
-  - "clinical"
-  - "OB"
-tags:
-  - "hypnosis"
-  - "altered-states"
-  - "suggestibility"
-  - "absorption"
+  - psychology
+  - clinical
+  - organizational-behavior
 sources:
   - "Burger (2008): Chapter 4"
 source_lines: [139, 168]

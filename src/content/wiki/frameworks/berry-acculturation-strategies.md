@@ -7,9 +7,8 @@ domains:
   - culture-change
   - international-hrm
 tags:
-  - 跨文化
-  - 移民
-  - 适应
+  - cross-cultural
+  - adaptation
 sources:
   - "Heine (2020): Ch7"
   - "Berry (1997)"

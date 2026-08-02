@@ -12,11 +12,7 @@ domains:
   - leadership
   - strategy
 tags:
-  - CHRO
-  - 战略伙伴
-  - 领导力
-  - HR角色
-  - 高管关系
+  - leadership
 sources:
   - Nyberg, Ulrich et al., The Age of HR, 2026, Ch58
 source_lines:

@@ -11,10 +11,8 @@ domains:
   - performance-compensation
   - strategic-hrm
 tags:
-  - 战略
-  - 衡量
-  - KPI
-  - 绩效
+  - strategy
+  - performance
 sources:
   - "Kaplan & Norton, Strategy Maps, 2004, Ch1-Ch2"
   - "Kaplan & Norton, The Balanced Scorecard, 1996"

@@ -12,10 +12,7 @@ domains:
   - strategy
   - hr-analytics
 tags:
-  - 信息资本
-  - IT
-  - 准备度
-  - 数字化转型
+  - readiness
 sources:
   - Kaplan & Norton, Strategy Maps, 2004, Ch7
   - Kaplan & Norton, Strategy Maps, 2004, Ch9

@@ -11,15 +11,13 @@ aliases:
   - 道家客观性
 description: 以事物本身的方式感知而不被需求扭曲的纯粹认知模式——与'需求驱动的匮乏认知'相对
 domains:
-  - OB
-  - HR
+  - organizational-behavior
+  - hr
   - psychology
 tags:
   - cognition
   - perception
-  - Maslow
   - self-actualization
-  - transcendence
 sources:
   - Maslow (1970). Motivation and Personality, 2nd ed, Ch13
 source_lines:

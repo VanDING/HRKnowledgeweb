@@ -10,7 +10,6 @@ domains:
   - culture-change
 tags:
   - field-theory
-  - Lewin
   - conflict
   - motivation
 sources:

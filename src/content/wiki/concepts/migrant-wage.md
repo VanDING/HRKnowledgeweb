@@ -9,8 +9,8 @@ description: 专门保障农民工工资支付, 治理拖欠工资问题的行�
 domains:
   - legal
 tags:
-  - 工资工时
-  - 劳动保护
+  - work-hours
+  - labor-protection
 sources:
   - "国务院:保障农民工工资支付条例(2019)"
 source_lines: [6, 146]

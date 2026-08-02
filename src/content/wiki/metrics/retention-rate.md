@@ -9,13 +9,12 @@ aliases:
   - Survival Rate (Edwards)
 description: 特定时期内留在组织的员工比例——流失率的互补指标,衡量保留能力
 domains:
-  - hranalytics
+  - hr-analytics
   - talent
   - performance
 tags:
-  - 保留
-  - 留存
-  - 离职
+  - retention
+  - turnover
 sources:
   - "Edwards, Predictive HR Analytics 3e, Ch6"
   - "Armstrong, SHRM Handbook 8e, Ch41"

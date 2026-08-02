@@ -11,13 +11,9 @@ domains:
   - leadership
   - organization-development
 tags:
-  - 适应性
-  - Heifetz
-  - 技术性挑战
-  - 适应性挑战
-  - 学习
-  - 变革
-  - Northouse
+  - adaptability
+  - learning
+  - change
 sources:
   - 'Northouse (2019): Chapter 11'
 source_lines:

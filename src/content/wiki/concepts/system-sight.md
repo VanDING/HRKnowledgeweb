@@ -13,10 +13,9 @@ domains:
   - culture
   - leadership
 tags:
-  - 系统思考
-  - 组织行为
-  - 中层管理
-  - OD
+  - systems-thinking
+  - organizational-behavior
+  - organization-development
 sources:
   - "Carter et al., The Change Champion's Field Guide 1e, Ch8"
 source_lines: [104, 133]

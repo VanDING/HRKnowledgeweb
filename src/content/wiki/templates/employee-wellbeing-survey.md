@@ -9,11 +9,6 @@ description: 测量员工多维福祉水平的标准化调查工具——适用�
 domains:
   - wellbeing
   - hr-analytics
-tags:
-  - wellbeing-survey
-  - pulse-survey
-  - employee-voice
-  - health-survey
 sources:
   - "Armstrong, Armstrong's Handbook of Strategic HRM 8e, Ch27"
 status: draft

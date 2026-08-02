@@ -11,10 +11,9 @@ domains:
   - talent
   - culture
 tags:
-  - 进化
-  - 亲代投资
-  - 性别差异
-  - 信任
+  - evolution
+  - gender-differences
+  - trust
 sources:
   - "Buss (Ed.), The Handbook of EP, 2e"
   - "Buss, Evolutionary Psychology 6e, Ch5"

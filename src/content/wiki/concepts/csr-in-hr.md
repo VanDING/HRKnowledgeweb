@@ -8,14 +8,12 @@ aliases:
   - "HR and CSR"
 description: "The role of HR in enabling corporate social responsibility — actions that further social good beyond legal requirements — through ethical employment practices, stakeholder engagement, and alignment with organizational purpose"
 domains:
-  - "HR"
-  - "ethics"
-  - "strategy"
+  - hr
+  - ethics
+  - strategy
 tags:
   - "CSR"
-  - "corporate-social-responsibility"
   - "ethics"
-  - "stakeholder"
   - "sustainability"
 sources:
   - "Armstrong, SHRM Handbook 8e"
@@ -29,7 +27,18 @@ related_concepts:
 related_frameworks:
   - "[[wiki/frameworks/stakeholder-hr.md]]"
 related_cases: []
+source_lines: 
+- [7747, 8029]
 ---
+
+## 书中定义(原文)
+
+> "Corporate social responsibility (CSR) in HRM means adopting socially responsible and ethical policies and practices in the management of people, including treating employees fairly, promoting diversity and inclusion, and safeguarding human rights."
+>
+> — Armstrong, M. (2021). Armstrong's Handbook of Strategic HRM, 8e, Ch19
+
+Card 的Armstrong (2021)定义
+
 # CSR in HR
 
 ## 共识定义

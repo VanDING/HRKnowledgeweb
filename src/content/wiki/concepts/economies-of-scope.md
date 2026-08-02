@@ -10,11 +10,6 @@ domains:
   - strategy
   - corporate-strategy
   - diversification
-tags:
-  - corporate-strategy
-  - diversification
-  - economies-of-scope
-  - Barney
 sources:
   - "Barney, J.B. & Hesterly, W.S. (2012). Strategic Management and Competitive Advantage (4e). Pearson. Ch7."
 source_lines: [10705, 12000]

@@ -10,10 +10,8 @@ domains:
   - organization-development
   - global-hr
 tags:
-  - OD
-  - 全球
-  - 跨文化
-  - 国际
+  - organization-development
+  - cross-cultural
 sources:
   - "Cummings & Worley, Organization Development & Change 9e, Ch23"
 source_lines: [30262, 32390]

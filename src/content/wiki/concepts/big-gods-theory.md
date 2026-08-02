@@ -11,10 +11,7 @@ description: 相信有全知全能的道德神促进了大规模社会的合作,
 domains:
   - culture
 tags:
-  - 宗教
-  - 合作
-  - 文化进化
-  - Norenzayan
+  - cooperation
 sources:
   - "Norenzayan (2016): Ch35"
 source_lines: [21028, 21500]

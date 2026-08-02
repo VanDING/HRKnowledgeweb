@@ -11,11 +11,6 @@ domains:
   - psychology
   - motivation
   - social-psychology
-tags:
-  - 动机测量
-  - 投射测验
-  - 内隐动机
-  - 人格评估
 sources:
   - "Rheinberg & Vollmeyer, Motivation 9e, Ch3"
 related_concepts:

@@ -17,11 +17,7 @@ domains:
   - employee-relations
   - global
 tags:
-  - 比较
-  - 国际
-  - 劳动关系
-  - 德国模式
-  - 日本模式
+  - labor-relations
 sources:
   - "Budd, Labor Relations: Striking a Balance 5e, Ch12"
 source_lines: [22118, 22148]

@@ -2,39 +2,34 @@
 type: concept
 title: 文化形成模型 (Culture Formation Model)
 aliases:
-- 组织文化形成
-- 文化创建过程
-- 文化起源
+  - 组织文化形成
+  - 文化创建过程
+  - 文化起源
 description: A model explaining how organizational culture originates, develops, and
   is sustained through founder influence, learning, and socialization
 domains:
-- ob
-- culture
-- change-management
-tags:
-- 文化形成
-- 组织文化起源
-- 社会化
-- 创始人影响
+  - organizational-behavior
+  - culture
+  - change-management
 sources:
 - Robbins, S.P. & Judge, T.A. (2019). Organizational Behavior (18e). Pearson, Chapter
   15
 source_lines:
-- 106
-- 135
+  - 106
+  - 135
 status: draft
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:
-- "[[wiki/concepts/organizational-culture.md]]"
-- "[[wiki/concepts/culture-as-a-control-mechanism.md]]"
-- "[[wiki/concepts/culture-change.md]]"
-- "[[wiki/concepts/organizational-culture-ob.md]]"
+  - "[[wiki/concepts/organizational-culture.md]]"
+  - "[[wiki/concepts/culture-as-a-control-mechanism.md]]"
+  - "[[wiki/concepts/culture-change.md]]"
+  - "[[wiki/concepts/organizational-culture-ob.md]]"
 related_playbooks:
 - "[[wiki/playbooks/dialogic-qualitative-assessment.md]]"
 related_templates:
-- "[[wiki/frameworks/job-characteristics-model.md]]"
-- "[[wiki/templates/job-diagnostic-survey-instrument.md]]"
+  - "[[wiki/frameworks/job-characteristics-model.md]]"
+  - "[[wiki/templates/job-diagnostic-survey-instrument.md]]"
 related_frameworks:
 - "[[wiki/frameworks/culture-formation-model.md]]"
 ---

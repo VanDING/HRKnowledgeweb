@@ -8,12 +8,11 @@ aliases:
   - "内在-外在动机区分"
 description: 内在动机仅因活动本身而进行；外在动机因活动结果而进行。
 domains:
-  - "psychology"
-  - "motivation"
-  - "HR"
+  - psychology
+  - motivation
+  - hr
 tags:
-  - "核心概念"
-  - "激励"
+  - motivation
 sources:
   - "Rheinberg & Vollmeyer, Motivation 9e, Ch6"
 source_lines: [6600, 6800]

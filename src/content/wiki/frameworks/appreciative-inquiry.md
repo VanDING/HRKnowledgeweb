@@ -12,10 +12,9 @@ domains:
   - culture
   - strategy
 tags:
-  - OD
-  - 变革
-  - 组织发展
-  - 积极心理学
+  - organization-development
+  - change
+  - positive-psychology
 sources:
   - "Carter et al., The Change Champion's Field Guide 1e, Ch9"
   - "Carter et al., The Change Champion's Field Guide 1e, Ch39"

@@ -18,7 +18,8 @@ updated: 2026-07-08
 related_concepts:
   - "wiki/concepts/employee-discipline.md"
 related_templates:
-  - "wiki/templates/disciplinary-action-form.md"---
+  - "wiki/templates/disciplinary-action-form.md"
+---
 
 # Progressive Discipline（渐进式纪律处分）
 

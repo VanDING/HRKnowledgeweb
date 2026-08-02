@@ -8,13 +8,12 @@ aliases:
   - 员工选拔
 description: Employee selection matches individual characteristics with job requirements to identify top candidates. The process progresses from initial screening through substantive and contingent selection, using interviews, tests, and simulations.
 domains:
-  - HR
-  - OB
+  - hr
+  - organizational-behavior
   - management
 tags:
   - selection
   - hiring
-  - recruitment
   - assessment
 sources:
   - 'Cascio & Boudreau (2011): Chapter 8'
@@ -26,10 +25,12 @@ sources:
 has_misconceptions: true
 has_evidence: true
 related_evidence:
-
-
-- "[[wiki/evidence/manpower-2026-human-edge.md]]"
-- "[[wiki/evidence/schmidt-hunter-1998-selection.md]]"
+  - "[[wiki/evidence/manpower-2026-human-edge.md]]"
+  - "[[wiki/evidence/schmidt-hunter-1998-selection.md]]"
+  - "[[wiki/evidence/salgado-2015-forced-choice-personality.md]]"
+  - "[[wiki/evidence/lee-2019-honesty-humility-performance.md]]"
+  - "[[wiki/evidence/mcdaniel-2007-situational-judgment.md]]"
+  - "[[wiki/evidence/arthurs-day-2003-ac-dimensions.md]]"
 status: draft
 created: 2026-07-05
 updated: 2026-07-08

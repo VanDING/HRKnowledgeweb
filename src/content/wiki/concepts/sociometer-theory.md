@@ -12,10 +12,7 @@ domains:
   - culture
   - organization-development
 tags:
-  - 自尊
-  - 社会接纳
-  - 进化
-  - Leary
+  - evolution
 sources:
   - "Buss (Ed.), The Handbook of EP, 2e"
   - "Buss, Evolutionary Psychology 6e, Ch12"

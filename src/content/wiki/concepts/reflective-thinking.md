@@ -10,10 +10,6 @@ domains:
   - decision-making
   - psychology-foundation
   - learning
-tags:
-  - rationalism
-  - critical thinking
-  - metacognition
 sources:
   - "Sternberg, Cognitive Psychology 7e, Ch1"
 related_concepts:

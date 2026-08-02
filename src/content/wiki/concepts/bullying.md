@@ -7,7 +7,6 @@ aliases:
   - "欺凌/霸凌"
 description: "欺凌是一种反复的, 有意图的攻击行为,具有力量不平衡特征,包括肢体, 言语和关系性攻击。慢性受害者通常是被动, 退缩的儿童,但部分攻击者也同时是受害者。"
 domains: ["psychology", "developmental-psychology", "HR", "OB"]
-tags: ["bullying", "workplace-bullying", "victimization", "peer-relations", "aggression"]
 sources:
   - "Berk, Development Through the Lifespan 6e, Ch10"
 source_lines: [24574, 24625]

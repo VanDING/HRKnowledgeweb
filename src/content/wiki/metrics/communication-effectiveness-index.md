@@ -13,8 +13,6 @@ domains:
 tags:
   - communication
   - feedback
-  - meeting-effectiveness
-  - organizational-communication
 sources:
   - "Robbins & Judge, Organizational Behavior 18e, Ch12"
 status: draft

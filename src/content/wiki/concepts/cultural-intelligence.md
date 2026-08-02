@@ -12,12 +12,8 @@ description: Schein 框架中理解跨文化协作的核心能力——在多元
 domains:
   - culture-change
 tags:
-  - Schein
-  - 跨文化
-  - 宏观文化
-  - 多元文化团队
-  - 对话
-  - 文化岛屿
+  - cross-cultural
+  - dialogue
 sources:
   - Schein, E.H. with Schein, P. (2017). Organizational Culture and Leadership, 5th ed. Wiley, Ch7.
   - Ang, S., & Van Dyne, L. (2008). Handbook of Cultural Intelligence.

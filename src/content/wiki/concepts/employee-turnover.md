@@ -13,11 +13,6 @@ domains:
   - talent-management
   - hr-analytics
   - organizational-behavior
-tags:
-  - turnover
-  - retention
-  - attrition
-  - talent management
 sources:
   - Spector, I-O Psychology 7e, Ch10
 source_lines:

@@ -9,8 +9,8 @@ description: 保障因工作遭受事故伤害或患职业病的职工获得医�
 domains:
   - legal
 tags:
-  - 安全健康
-  - 社会保险
+  - occupational-health-safety
+  - social-insurance
 sources:
   - "国务院:工伤保险条例(2010修订)"
 source_lines: [18, 189]

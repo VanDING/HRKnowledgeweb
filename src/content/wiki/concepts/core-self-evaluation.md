@@ -6,7 +6,7 @@ aliases:
   - 核心自我评价
 description: Fundamental assessments individuals make about their capabilities and worth
 domains:
-  - ob
+  - organizational-behavior
 tags:
   - hr
 sources:

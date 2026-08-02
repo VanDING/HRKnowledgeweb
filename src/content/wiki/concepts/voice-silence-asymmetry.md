@@ -14,11 +14,9 @@ domains:
   - team
   - leadership
 tags:
-  - 心理安全
-  - 沉默
-  - 发声
-  - 沟通
-  - 权威
+  - psychological-safety
+  - communication
+  - authority
 sources:
   - Edmondson, The Fearless Organization, 2018, Ch2
   - Edmondson, The Fearless Organization, 2018, Ch4

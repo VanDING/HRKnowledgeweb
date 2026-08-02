@@ -2,27 +2,24 @@
 type: concept
 title: Employee Wellbeing
 aliases:
-- Employee Wellbeing
-- Workplace Wellbeing
-- Wellbeing Strategy
-- Quality of Working Life
+  - Employee Wellbeing
+  - Workplace Wellbeing
+  - Wellbeing Strategy
+  - Quality of Working Life
 description: The quality of the experience people have at work encompassing health, work environment, relationships, personal
   growth, and financial security — a multi-dimensional construct requiring strategic HR intervention
 domains:
-- HR
-- wellbeing
-- health-safety
+  - hr
+  - wellbeing
+  - health-safety
 tags:
-- wellbeing
-- health
-- work-life-balance
-- stress
-- financial-wellbeing
+  - wellbeing
+  - stress
 sources:
-- 'Armstrong (2021): Chapter 27'
-- Warr (1987)
-- Walton (1974)
-- Spector, I-O Psychology 7e, Ch11
+  - 'Armstrong (2021): Chapter 27'
+  - Warr (1987)
+  - Walton (1974)
+  - Spector, I-O Psychology 7e, Ch11
 status: draft
 created: 2026-07-05
 updated: 2026-07-08
@@ -33,36 +30,47 @@ related_evidence:
   - "[[wiki/evidence/lee-ashforth-1996-burnout.md]]"
   - "[[wiki/evidence/podsakoff-lepine-2007-stressors.md]]"
   - "[[wiki/evidence/ford-heinen-2007-work-family.md]]"
-
-
-
-
-
-
+  - "[[wiki/evidence/aon-2026-human-capital-trends.md]]"
+  - "[[wiki/evidence/hrci-2026-state-of-hr.md]]"  
+  - "[[wiki/evidence/gallup-2026-global-workplace.md]]"  
+  - "[[wiki/evidence/harvard-2026-global-leadership-study.md]]"  
+  - "[[wiki/evidence/mckinsey-2026-state-of-organizations.md]]"  
+  - "[[wiki/evidence/harvard-2025-leadership-development.md]]"  
+  - "[[wiki/evidence/cipd-2024-good-work-index.md]]"
 related_concepts:
-- "[[wiki/concepts/annual-leave-system.md]]"
-- "[[wiki/concepts/benefits.md]]"
-- "[[wiki/frameworks/employee-engagement.md]]"
-- "[[wiki/concepts/medical-period.md]]"
-- "[[wiki/concepts/occupational-disease.md]]"
-- "[[wiki/concepts/safety-and-health.md]]"
-- "[[wiki/concepts/occupational-mental-health.md]]"
-- "[[wiki/concepts/work-life-balance.md]]"
-- "[[wiki/concepts/employee-experience.md]]"
-- "[[wiki/playbooks/job-crafting.md]]"
-- "[[wiki/concepts/employee-assistance-program.md]]"
+  - "[[wiki/concepts/annual-leave-system.md]]"
+  - "[[wiki/concepts/benefits.md]]"
+  - "[[wiki/frameworks/employee-engagement.md]]"
+  - "[[wiki/concepts/medical-period.md]]"
+  - "[[wiki/concepts/occupational-disease.md]]"
+  - "[[wiki/concepts/safety-and-health.md]]"
+  - "[[wiki/concepts/occupational-mental-health.md]]"
+  - "[[wiki/concepts/work-life-balance.md]]"
+  - "[[wiki/concepts/employee-experience.md]]"
+  - "[[wiki/playbooks/job-crafting.md]]"
+  - "[[wiki/concepts/employee-assistance-program.md]]"
 related_frameworks:
-- "[[wiki/frameworks/job-demands-resources-model.md]]"
-- "[[wiki/frameworks/demand-control-model.md]]"
-- "[[wiki/frameworks/transactional-model-of-stress.md]]"
+  - "[[wiki/frameworks/job-demands-resources-model.md]]"
+  - "[[wiki/frameworks/demand-control-model.md]]"
+  - "[[wiki/frameworks/transactional-model-of-stress.md]]"
 related_playbooks:
-- "[[wiki/playbooks/data-privacy-hr.md]]"
-- "[[wiki/playbooks/hr-compliance-review.md]]"
-- "[[wiki/playbooks/layoff-implementation.md]]"
+  - "[[wiki/playbooks/data-privacy-hr.md]]"
+  - "[[wiki/playbooks/hr-compliance-review.md]]"
+  - "[[wiki/playbooks/layoff-implementation.md]]"
 related_cases:
-- 10291
-- 10076
+  - 10291
+  - 10076
+source_lines: 
+- [10076, 10291]
 ---
+## 书中定义(原文)
+
+> "Employee wellbeing is a strategic priority that involves promoting a positive state of physical, mental, and social health among employees. It requires a holistic approach that addresses work demands, work-life balance, and the creation of a supportive and inclusive organizational culture."
+>
+> — Armstrong, M. (2021). Armstrong's Handbook of Strategic HRM, 8e, Ch27
+
+Card 的Armstrong (2021)定义
+
 # Employee Wellbeing
 
 ## 共识定义

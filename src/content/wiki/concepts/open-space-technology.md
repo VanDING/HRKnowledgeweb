@@ -12,10 +12,8 @@ domains:
   - culture
   - leadership
 tags:
-  - 会议
-  - 参与
-  - OD
-  - 自组织
+  - engagement
+  - organization-development
 sources:
   - "Carter et al., The Change Champion's Field Guide 1e, Ch22"
   - "Carter et al., The Change Champion's Field Guide 1e, Ch43"

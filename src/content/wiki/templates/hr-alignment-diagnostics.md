@@ -11,10 +11,7 @@ domains:
   - hr-analytics
   - strategy
 tags:
-  - 对齐
-  - 诊断
-  - 模板
-  - HR Scorecard
+  - alignment
 sources:
   - "Becker, Huselid & Ulrich (2001): Chapter 6"
 source_lines: [879, 908]

@@ -11,10 +11,9 @@ domains:
   - hr-analytics
   - finance
 tags:
-  - 人力资本
-  - 指标
-  - 效率
-  - 投资回报
+  - human-capital
+  - metric
+  - efficiency
 sources:
   - "Cascio, W.F. & Boudreau, J.W. (2011). Investing in People (2e). FT Press, Chapter 2, 6"
   - "Armstrong, M. & Taylor, S. (2014). Armstrong's Handbook of Human Resource Management Practice (13e). Kogan Page, Chapter 17"

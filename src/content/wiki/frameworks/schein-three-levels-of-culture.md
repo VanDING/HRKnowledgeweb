@@ -10,12 +10,7 @@ description: "Schein 组织文化分析的三个层次——从可见的表征�
 domains:
   - culture-change
 tags:
-  - Schein
-  - 组织文化
-  - 分析框架
-  - 文化结构
-  - 人工制品
-  - 基本假设
+  - organizational-culture
 sources:
   - "Schein, E.H. with Schein, P. (2017). Organizational Culture and Leadership, 5th ed. Wiley, Ch2."
 source_lines: [968, 1343]

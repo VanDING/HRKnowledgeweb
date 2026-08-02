@@ -15,11 +15,9 @@ domains:
   - hr-analytics
   - global
 tags:
-  - 叙事
-  - 利益相关者
-  - 数据故事
-  - HR 沟通
-  - 度量
+  - narrative
+  - stakeholders
+  - measurement
 sources:
   - Nyberg, Ulrich et al., The Age of HR, 2026, Ch56
 source_lines:

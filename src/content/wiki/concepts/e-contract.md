@@ -9,8 +9,8 @@ description: 规范电子劳动合同的法律效力, 订立流程和数据安�
 domains:
   - legal
 tags:
-  - 劳动合同
-  - 数字化
+  - employment-contract
+  - digital-transformation
 sources:
   - "人力资源和社会保障部:电子劳动合同订立指引(2021)"
 source_lines: [15, 67]

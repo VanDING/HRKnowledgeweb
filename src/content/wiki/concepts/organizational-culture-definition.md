@@ -10,10 +10,7 @@ description: Schein 对组织文化的经典定义——群体在解决外部适
 domains:
   - culture-change
 tags:
-  - Schein
-  - 组织文化
-  - 定义
-  - 基本假设
+  - organizational-culture
 sources:
   - Schein, Organizational Culture and Leadership (2017), Ch1
   - McGregor, The Human Side of Enterprise (1960)

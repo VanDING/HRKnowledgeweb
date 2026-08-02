@@ -11,11 +11,9 @@ domains:
   - global
   - communication
 tags:
-  - 跨文化
-  - 适应
-  - 外派
-  - 国际化
-  - 文化差异
+  - cross-cultural
+  - adaptation
+  - expatriate
 sources:
   - "Heine, Cultural Psychology, 3e, Ch2"
 status: draft

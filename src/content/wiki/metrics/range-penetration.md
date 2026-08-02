@@ -4,7 +4,7 @@ title: "薪酬区间渗透率(Range Penetration)"
 aliases: ["Range Penetration", "Pay Range Penetration", "薪酬渗透率"]
 description: "衡量员工在薪酬等级区间内的相对位置——渗透率 = (实际薪资 - 区间最小值) / (区间最大值 - 区间最小值) × 100%"
 domains: ["compensation"]
-tags: ["薪酬", "指标", "薪资管理"]
+tags: ["compensation"]
 sources:
   - "Milkovich, Newman & Gerhart (2014): Chapter 8"
 source_lines: [327, 356]
@@ -18,6 +18,15 @@ related_frameworks:
 related_metrics:
   - "[[wiki/metrics/compa-ratio.md]]"
 ---
+
+## 书中定义(原文)
+
+> "Range penetration is a measure of where an employee's salary falls within the entire pay range, calculated as the employee's salary minus the range minimum, divided by the range maximum minus the range minimum."
+>
+> — Milkovich, G.T., Newman, J.M. & Gerhart, B. (2014). Compensation, 11e, Ch8
+
+Milkovich (2014)定义
+
 # 薪酬区间渗透率(Range Penetration)
 ## 指标定义
 

@@ -11,10 +11,8 @@ description: 仪式是社会约定的集体惯例,从因果逻辑角度看不透
 domains:
   - culture
 tags:
-  - 仪式
-  - 认知
-  - 群体
-  - Legare
+  - cognition
+  - group
 sources:
   - "Legare & Watson-Jones (2016): Ch34"
 source_lines: [19193, 19800]

@@ -10,10 +10,9 @@ formula: 目标完成率 = (已达标目标数 ÷ 总设定目标数) × 100%
 domains:
   - performance
 tags:
-  - 目标
+  - goal
   - OKR
-  - 目标设定
-  - 执行
+  - goal-setting
 sources:
   - Noe, Strategic HRM 2ce, Ch9
   - Armstrong, SHRM Handbook 8e, Ch16

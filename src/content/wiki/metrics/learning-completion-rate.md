@@ -13,9 +13,8 @@ domains:
   - hr-analytics
   - talent
 tags:
-  - 培训
-  - 学习
-  - 完成率
+  - training-development
+  - learning
   - L&D
 sources:
   - "Noe, Strategic HRM 2ce, Ch6"

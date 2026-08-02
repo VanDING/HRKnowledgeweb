@@ -15,11 +15,8 @@ domains:
   - recruitment
   - deib
 tags:
-  - 加拿大人权
-  - 雇佣法
-  - 就业公平
-  - 指定群体
-  - 多元化
+  - employment-law
+  - diversity
 sources:
   - Noe et al., Strategic HRM 2ce, Ch3
 source_lines:

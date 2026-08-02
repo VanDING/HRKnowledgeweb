@@ -10,11 +10,6 @@ description: Ulrich R7 提出的四大环境力量——STEPED, VUCA, 利益相�
 domains:
   - strategy
   - hr-function
-tags:
-  - 环境分析
-  - 战略定位
-  - 外部感知
-  - 趋势
 reference_books:
   - Ulrich, Victory Through Organization 1e, 2017
 sources:

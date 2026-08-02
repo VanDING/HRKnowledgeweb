@@ -2,33 +2,31 @@
 type: concept
 title: 循证人力资源管理 (Evidence-Based HR)
 aliases:
-- Evidence-Based HR
-- 循证HR
-- 数据驱动HR
+  - Evidence-Based HR
+  - 循证HR
+  - 数据驱动HR
 description: 运用数据, 事实, 分析, 科学严谨性, 批判性评估和经过批判性评估的研究/案例来支持HR管理提案, 决策, 实践和结论的管理方法
 domains:
-- hr-analytics
-- strategy
-- performance
+  - hr-analytics
+  - strategy
+  - performance
 tags:
-- 循证
-- 数据分析
-- HR度量
-- 决策
+  - data-analysis
+  - decision-making
 sources:
 - Dessler, G. (2020). Human Resource Management (16e). Pearson, Chapter 1 & Chapter
 source_lines:
-- 395
-- 2127
+  - 395
+  - 2127
 status: draft
 created: 2026-07-06
 updated: 2026-07-08
 has_misconceptions: true
 related_concepts:
-- "[[wiki/concepts/people-analytics.md]]"
-- "[[wiki/concepts/hr-metrics.md]]"
-- "[[wiki/concepts/analytics-designer-interpreter.md]]"
-- "[[wiki/concepts/predictive-modeling.md]]"
+  - "[[wiki/concepts/people-analytics.md]]"
+  - "[[wiki/concepts/hr-metrics.md]]"
+  - "[[wiki/concepts/analytics-designer-interpreter.md]]"
+  - "[[wiki/concepts/predictive-modeling.md]]"
 related_frameworks:
 - "[[wiki/frameworks/acai-model.md]]"
 related_playbooks:

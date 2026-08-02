@@ -8,13 +8,9 @@ aliases:
   - "格式塔知觉组织原则"
 description: "描述视觉场如何组织为整体, 图形和单位的知觉组织规律体系"
 domains:
-  - "culture-change"
+  - culture-change
 tags:
   - "Gestalt"
-  - "Wertheimer"
-  - "Koffka"
-  - "知觉组织"
-  - "视觉"
 sources:
   - "Koffka (1935): Ch4"
 source_lines: [868, 1566]

@@ -17,15 +17,8 @@ domains:
   - learning
   - organization-development
 tags:
-  - 隐性知识
-  - 显性知识
-  - 认识论
-  - 知识管理
-  - Polanyi
-  - Nonaka
-  - 日本管理
-  - 544
-  - 600
+  - epistemology
+  - knowledge-management
 sources:
   - Nonaka, The Knowledge-Creating Company
   - Simon, Administrative Behavior

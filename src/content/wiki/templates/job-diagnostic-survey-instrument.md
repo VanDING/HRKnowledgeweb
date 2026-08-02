@@ -12,11 +12,7 @@ domains:
   - talent
   - organization-development
 tags:
-  - 工作诊断
-  - JDS
-  - 问卷
-  - 工作设计
-  - Hackman & Oldham
+  - work-design
 sources:
   - "Hackman, J. R. & Oldham, G. R. (1980). Work Redesign. Addison-Wesley, Appendix A."
 source_lines: [3678, 3707]

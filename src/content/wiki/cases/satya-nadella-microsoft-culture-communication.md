@@ -14,9 +14,6 @@ related_concepts:
   - "[[wiki/concepts/growth-mindset.md]]"
 tags:
   - case-study
-  - culture-transformation
-  - microsoft
-  - leadership-communication
 status: draft
 created: 2026-07-09
 updated: 2026-07-09

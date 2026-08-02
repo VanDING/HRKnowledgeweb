@@ -9,11 +9,7 @@ aliases:
 description: 空缺职位由内部候选人填补的比例——衡量人才流动性和继任管道健康度的核心指标
 domains:
   - talent
-  - hranalytics
-tags:
-  - 内部流动
-  - 晋升
-  - 人才管道
+  - hr-analytics
 sources:
   - "Nyberg, Ulrich et al., The Age of HR, 2026, Ch56"
   - "Becker et al., The HR Scorecard, 2001"

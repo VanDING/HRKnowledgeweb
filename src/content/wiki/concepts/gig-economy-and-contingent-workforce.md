@@ -14,11 +14,6 @@ domains:
   - strategy
   - legal
   - deib
-tags:
-  - 零工经济
-  - 合约工
-  - 平台经济
-  - 灵活用工
 sources:
   - Dessler, HRM 16e, Ch7
   - Nyberg & Ulrich, The Age of HR

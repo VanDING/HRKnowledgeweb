@@ -2,37 +2,35 @@
 type: concept
 title: 焦虑 (Anxiety)
 aliases:
-- 焦虑感
-- Neurotic Anxiety
-- Moral Anxiety
-- 神经症焦虑
-- 道德焦虑
+  - 焦虑感
+  - Neurotic Anxiety
+  - Moral Anxiety
+  - 神经症焦虑
+  - 道德焦虑
 description: Freud理论中由无法接受的冲动威胁突破意识时引发的心理紧张状态
 domains:
-- psychology
-- OB
+  - psychology
+  - organizational-behavior
 tags:
-- 焦虑
-- Freud
-- 精神分析
-- 防御机制
-- 情绪
+  - anxiety
+  - psychoanalysis
+  - emotion
 sources:
-- Burger, Personality 7e, Ch2
-- Burger, Personality 7e, Ch12
+  - Burger, Personality 7e, Ch2
+  - Burger, Personality 7e, Ch12
 status: draft
 created: 2026-07-07
 updated: 2026-07-07
 related_concepts:
-- [[wiki/concepts/repression.md]]
-- [[wiki/frameworks/psychoanalysis.md]]
-- [[wiki/concepts/defense-mechanisms.md]]
-- [[wiki/concepts/unconscious.md]]
-- [[wiki/concepts/coping-strategies.md]]
-- [[wiki/concepts/social-anxiety.md]]
+  - [[wiki/concepts/repression.md]]
+  - [[wiki/frameworks/psychoanalysis.md]]
+  - [[wiki/concepts/defense-mechanisms.md]]
+  - [[wiki/concepts/unconscious.md]]
+  - [[wiki/concepts/coping-strategies.md]]
+  - [[wiki/concepts/social-anxiety.md]]
 related_frameworks:
-- [[wiki/frameworks/structural-model-idegosuperego.md]]
-- [[wiki/frameworks/structural-model.md]]
+  - [[wiki/frameworks/structural-model-idegosuperego.md]]
+  - [[wiki/frameworks/structural-model.md]]
 ---
 # 焦虑 (Anxiety)
 

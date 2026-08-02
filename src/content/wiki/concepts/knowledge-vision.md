@@ -11,13 +11,7 @@ domains:
   - strategy
   - organization-development
 tags:
-  - 知识管理
-  - 知识愿景
-  - 组织战略
-  - Nonaka
-  - 高层管理
-  - 9917
-  - 9975
+  - knowledge-management
 sources:
   - 'Nonaka, I. & Takeuchi, H. (1995): Chapter 8'
   - 'Nonaka, I. & Takeuchi, H. (1995): Chapter 5'

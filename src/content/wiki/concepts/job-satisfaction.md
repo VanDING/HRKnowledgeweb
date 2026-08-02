@@ -2,47 +2,44 @@
 type: concept
 title: 工作满意度(Job Satisfaction)
 aliases:
-- Job Satisfaction
-- 工作满意感
-- 员工满意度
-- 工作态度
+  - Job Satisfaction
+  - 工作满意感
+  - 员工满意度
+  - 工作态度
 description: 员工对其工作整体及工作各维度的感受和评价程度,是组织心理学中最核心的构念之一
 domains:
-- psychology
-- hr-analytics
-- employee-experience
+  - psychology
+  - hr-analytics
+  - employee-experience
 tags:
-- attitudes
-- job satisfaction
-- employee wellbeing
-- organizational behavior
+  - attitudes
 sources:
 - Spector, I-O Psychology 7e, Ch9
 source_lines:
-- 9685
-- 9790
+  - 9685
+  - 9790
 status: draft
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:
-- "[[wiki/frameworks/affective-events-theory.md]]"
-- "[[wiki/concepts/counterproductive-work-behavior.md]]"
-- "[[wiki/concepts/emotions-moods.md]]"
-- "[[wiki/concepts/motivation-theories.md]]"
-- "[[wiki/concepts/organizational-commitment.md]]"
-- "[[wiki/concepts/job-design.md]]"
-- "[[wiki/concepts/attitudes.md]]"
+  - "[[wiki/frameworks/affective-events-theory.md]]"
+  - "[[wiki/concepts/counterproductive-work-behavior.md]]"
+  - "[[wiki/concepts/emotions-moods.md]]"
+  - "[[wiki/concepts/motivation-theories.md]]"
+  - "[[wiki/concepts/organizational-commitment.md]]"
+  - "[[wiki/concepts/job-design.md]]"
+  - "[[wiki/concepts/attitudes.md]]"
 related_frameworks:
 - "[[wiki/frameworks/affective-events-theory.md]]"
 related_playbooks:
-- "[[wiki/playbooks/jd-writing-process.md]]"
-- "[[wiki/playbooks/job-analysis-process.md]]"
+  - "[[wiki/playbooks/jd-writing-process.md]]"
+  - "[[wiki/playbooks/job-analysis-process.md]]"
 related_metrics:
-- "[[wiki/metrics/engagement-score.md]]"
-- "[[wiki/metrics/hedonic-value.md]]"
+  - "[[wiki/metrics/engagement-score.md]]"
+  - "[[wiki/metrics/hedonic-value.md]]"
 related_templates:
-- "[[wiki/templates/job-analysis-questionnaire.md]]"
-- "[[wiki/templates/job-description-template.md]]"
+  - "[[wiki/templates/job-analysis-questionnaire.md]]"
+  - "[[wiki/templates/job-description-template.md]]"
 related_cases: []
 has_evidence: true
 related_evidence:

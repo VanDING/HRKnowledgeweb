@@ -12,11 +12,7 @@ domains:
   - conflict-resolution
   - employee-relations
 tags:
-  - mediation
-  - alternative-dispute-resolution
-  - conflict-resolution
   - negotiation
-  - third-party-intervention
 sources:
   - "Wikipedia, Mediation"
 related_concepts:

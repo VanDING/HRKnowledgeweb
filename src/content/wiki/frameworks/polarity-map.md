@@ -14,10 +14,9 @@ domains:
   - leadership
   - strategy
 tags:
-  - 系统思考
-  - 变革
-  - OD
-  - 复杂性问题
+  - systems-thinking
+  - change
+  - organization-development
 sources:
   - "Carter et al., The Change Champion's Field Guide 1e, Ch10"
   - "Carter et al., The Change Champion's Field Guide 1e, Ch45"

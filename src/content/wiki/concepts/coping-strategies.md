@@ -8,17 +8,13 @@ aliases:
   - "Emotion-Focused Coping"
 description: 个体在面对压力和焦虑时采取的认知和行为策略——问题导向应对(改变情境)和情绪导向应对(改变对情境的感受)。
 domains:
-  - "psychology"
-  - "OB"
-  - "stress"
-  - "wellbeing"
+  - psychology
+  - organizational-behavior
+  - stress
+  - wellbeing
 tags:
   - "coping"
-  - "anxiety"
   - "stress"
-  - "problem-focused"
-  - "emotion-focused"
-  - "defense"
 sources:
   - "Burger (2008): Chapter 6"
   - "Rock, Your Brain at Work, 2009, Scene 7-8"

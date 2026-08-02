@@ -6,9 +6,8 @@ domains:
   - talent
   - leadership-teams
 tags:
-  - 继任
-  - 人才盘点
-  - 流程
+  - succession-planning
+  - process-management
 sources:
   - "Noe et al., Strategic HRM 2ce, Ch10"
   - "Dessler, HRM 16e, Ch10"

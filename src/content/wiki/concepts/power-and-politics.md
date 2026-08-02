@@ -8,14 +8,11 @@ aliases:
   - 权力与政治
 description: Power is the capacity to influence others' behavior to act in accordance with one's wishes. Political behavior consists of activities not required by formal role that influence the distribution of advantages within the organization.
 domains:
-  - OB
+  - organizational-behavior
   - management
   - leadership
 tags:
-  - power
-  - politics
   - influence
-  - organizational-dynamics
 sources:
   - 'Robbins & Judge (2019): Chapter 11'
 source_lines:

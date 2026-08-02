@@ -7,9 +7,7 @@ domains:
   - employee-relations
   - talent
 tags:
-  - 劳务派遣
-  - 借调
-  - 合规
+  - compliance
 sources:
   - "劳动合同法第五章第二节"
   - "劳务派遣暂行规定"

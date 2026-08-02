@@ -9,12 +9,8 @@ description: 阿德勒认为人类行为的基本驱动力是追求优越——�
 domains:
   - psychology
   - leadership
-  - OB
+  - organizational-behavior
 tags:
-  - Adler
-  - inferiority
-  - superiority
-  - social-interest
   - compensation
 sources:
   - 'Burger (2008): Chapter 5'

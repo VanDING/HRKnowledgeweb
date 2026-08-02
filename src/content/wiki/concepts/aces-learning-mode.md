@@ -10,10 +10,10 @@ domains:
   - performance
   - leadership-teams
 tags:
-  - 学习
-  - 培训
-  - 神经科学
-  - 记忆
+  - learning
+  - training-development
+  - neuroscience
+  - memory
 sources:
   - 'Teboul & Damier (2023): Annex 8'
 source_lines:

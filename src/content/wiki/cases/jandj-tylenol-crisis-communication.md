@@ -13,12 +13,7 @@ domains:
   - legal-ethics
   - csr-esg
 tags:
-  - 危机沟通
-  - 危机管理
-  - 透明沟通
-  - 利益相关者
-  - 企业责任
-  - 品牌信任
+  - stakeholders
 book_source: "Robbins & Judge, OB 18e; Dessler, HRM 16e"
 related_concepts:
   - "[[wiki/concepts/communication-in-organizations.md]]"

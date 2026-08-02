@@ -14,12 +14,8 @@ domains:
   - culture
   - leadership
 tags:
-  - 社会认知理论
-  - 因果模型
-  - 交互决定
-  - 环境
-  - 行为
-  - 认知
+  - behavior
+  - cognition
 sources:
   - "Bandura (1986), Social Foundations of Thought and Action, Ch1"
 source_lines:

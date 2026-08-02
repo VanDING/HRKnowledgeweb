@@ -10,16 +10,12 @@ aliases:
 description: The historical shift from administrative personnel management to strategic HRM, marked by the Harvard and Michigan frameworks, the best fit vs best practice debate, and the emergence of multi-stakeholder thinking
 domains:
   - strategy
-  - HR
+  - hr
 tags:
-  - evolution
   - history
-  - Harvard
-  - Michigan
-  - SHRM
-  - personnel-management
 has_misconceptions: true
 sources:
+  - "Ulrich, D. (1997). Human Resource Champions"
   - 'Armstrong (2021): Chapter 2'
   - Beer et al (1984)
   - Fombrun et al (1984)
@@ -34,7 +30,19 @@ related_frameworks: []
 related_cases:
   - 1087
   - 832
+source_lines:
+    - [418, 831]
+    - [832, 1087]
 ---
+
+
+## 书中定义(原文)
+
+> "The evolution of HRM can be traced from a predominantly administrative and welfare-oriented personnel management function to a more strategic and integrated approach, reflecting the growing recognition that effective management of human resources is critical to achieving sustainable business success."
+>
+> — Armstrong, M. (2021). Armstrong's Handbook of Strategic HRM, 8e, Ch1, Ch2
+
+Card 的Armstrong (2021)定义
 
 # HRM Evolution (Evolution of SHRM)
 
@@ -61,6 +69,15 @@ The Michigan framework emphasizes strategic fit: HR practices should align with 
 A critical development was the recognition of the gap between intended and implemented HR practices. Khilji and Wang (2006) demonstrated this gap in Pakistani banks. Lengnick-Hall et al (2009) noted "a growing recognition that intended SHRM practices may be different from realized SHRM practices."
 
 ## 多书视角
+
+**Ulrich (1997, Human Resource Champions, Ch8) 的视角：HR 作为价值创造者**
+
+Ulrich（1997）没有使用"演进阶段"的框架，而是用 **What's So / So What / Now What** 三段论回应了"HR 是否重要"的根本质疑：
+- **What's So**：HR 实践创造组织能力，组织能力带来竞争力——HR 比以往任何时候都更重要
+- **So What**：既然 HR 如此重要，直线经理和 HR 专业人员都必须成为 **HR Champions**，掌握通过 HR 创造价值的技术
+- **Now What**：创建一个更广泛的 **HR Community**——包括 HR 专业人员、直线经理、其他职能团队和外部顾问——共同推动 HR 实践创造价值
+
+这个框架虽然不如后来的"四次浪潮"那么广为人知，但它奠定了 Ulrich 将 HR 讨论从"职能定位"转向"价值创造"的基调。Ch8 中提出的 "HR champions" 概念是 2012 年 HR Competency Model 中多重胜任力角色的直接前身。
 
 **Ulrich et al. (2012) 的视角**：Ulrich 将 HR 的演进重新框架化为四次浪潮（Four Waves of HR Evolution），而非传统的时间线性叙事。Wave 1 行政与事务管理（以更少资源做更多事）、Wave 2 职能专精与创新实践设计（交付最佳实践）、Wave 3 战略伙伴（连接 HR 与业务战略）、Wave 4 从外到内（以外部利益相关者价值为起点驱动 HR）。Ulrich 的关键洞见是：前三次浪潮的工作仍需做好，但面向未来的 HR 必须掌握第四次浪潮——从外部环境出发反向设计内部实践。这与 Armstrong 叙述的 Harvard/Michigan 框架演进形成互补：Armstrong 关注的是 SHRM 的概念演变（best fit vs. best practice），Ulrich 关注的是 HR 专业人员的角色和能力演变。
 

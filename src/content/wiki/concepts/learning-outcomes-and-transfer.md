@@ -10,10 +10,8 @@ description: Noe 对学习成果分类和培训迁移的系统理论——五种
 domains:
   - training-development
 tags:
-  - 学习
-  - 培训
-  - 迁移
-  - 设计
+  - learning
+  - training-development
 sources:
   - "Noe (2023): Chapter 4"
 source_lines: [7970, 9993]

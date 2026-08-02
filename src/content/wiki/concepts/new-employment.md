@@ -9,8 +9,7 @@ description: 规范平台经济新就业形态劳动者(外卖骑手, 网约车�
 domains:
   - legal
 tags:
-  - 就业用工
-  - 新就业形态
+  - employment
 sources:
   - "人社部/发改委/交通部等:关于维护新就业形态劳动者劳动保障权益的指导意见(2021)"
 source_lines: [3, 67]

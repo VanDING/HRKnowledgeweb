@@ -11,12 +11,10 @@ domains:
   - leadership
   - organizational-design
 tags:
-  - 决策
-  - 组织影响
-  - 权威
-  - 认同
-  - 培训
-  - 沟通
+  - decision-making
+  - authority
+  - training-development
+  - communication
 sources:
   - "Simon(1947/1997): Chapter I, Chapter VII, Chapter VIII, Chapter IX, Chapter X"
 source_lines: [251, 280]

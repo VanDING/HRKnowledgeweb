@@ -10,12 +10,6 @@ description: 目标设定理论应用于个人发展的框架——结合自我�
 domains:
   - motivation
   - personal-development
-tags:
-  - 个人发展
-  - 反思日记
-  - 自我诊断
-  - 目标交叉促进
-  - 学习目标
 sources:
   - 'Locke & Latham (2013): Chapter 36'
 source_lines:

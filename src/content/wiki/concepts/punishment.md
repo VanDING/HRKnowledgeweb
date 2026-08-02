@@ -12,10 +12,8 @@ domains:
   - organization-development
   - culture-change
 tags:
-  - 行为主义
-  - 惩罚
-  - 纪律
-  - 行为改变
+  - behaviorism
+  - behavior-change
 sources:
   - "Skinner, Science and Human Behavior (1953): Ch12"
 source_lines: [1157, 1240]

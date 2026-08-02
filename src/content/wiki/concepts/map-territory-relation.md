@@ -7,16 +7,13 @@ aliases:
   - the map is not the territory
 description: 模型(地图)是现实的抽象，但抽象永远不等于现实本身——混淆两者会导致系统性误判
 domains:
-  - OB
+  - organizational-behavior
   - strategy
   - decision-making
   - hr-analytics
 tags:
-  - epistemology
-  - mental-models
   - strategy
   - decision-making
-  - analytics
 sources:
   - "Korzybski, A. (1933). Science and Sanity"
   - "Bateson, G. (1972). Steps to an Ecology of Mind"

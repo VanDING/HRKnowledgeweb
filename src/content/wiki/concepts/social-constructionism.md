@@ -11,10 +11,9 @@ domains:
   - employee-relations
   - organization-development
 tags:
-  - 建构主义
-  - 话语
-  - 关系
-  - 认识论
+  - constructivism
+  - relationships
+  - epistemology
 sources:
   - Burr, Social Constructionism 4e, Ch1-Ch2
   - Gergen, An Invitation to Social Construction 4e, Ch1

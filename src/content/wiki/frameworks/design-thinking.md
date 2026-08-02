@@ -21,7 +21,8 @@ related_frameworks:
   - "wiki/frameworks/facilitation.md"
 status: draft
 created: 2026-07-08
-updated: 2026-07-08---
+updated: 2026-07-08
+---
 
 
 # 设计思维 (Design Thinking)

@@ -11,11 +11,10 @@ domains:
   - employee-relations
   - legal
 tags:
-  - 集体谈判
-  - 工会
-  - 雇佣条件
-  - 劳资关系
-  - 谈判
+  - collective-bargaining
+  - labor-union
+  - labor-relations
+  - negotiation
 sources:
   - "Wikipedia, Collective Bargaining"
 related_concepts:

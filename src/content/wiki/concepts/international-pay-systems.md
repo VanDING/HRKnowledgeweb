@@ -11,10 +11,7 @@ domains:
   - compensation
   - global-hr
 tags:
-  - 国际薪酬
-  - 外派
-  - 全球HR
-  - 薪酬比较
+  - expatriate
 sources:
   - Milkovich, Newman & Gerhart, Compensation 11e, Ch16
 source_lines:

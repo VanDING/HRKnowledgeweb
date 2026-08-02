@@ -16,9 +16,6 @@ domains:
   - competitive-advantage
 tags:
   - strategy
-  - competitive-advantage
-  - economic-value
-  - Barney
 sources:
   - Barney, J.B. & Hesterly, W.S. (2012). Strategic Management and Competitive Advantage (4e). Pearson. Ch1.
 source_lines:

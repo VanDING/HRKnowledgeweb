@@ -14,11 +14,7 @@ domains:
   - organization-development
   - performance-management
 tags:
-  - 组织变革
-  - 实施策略
-  - 参与式管理
-  - 自举原则
-  - Hackman & Oldham
+  - organizational-change
 sources:
   - "Hackman, J. R. & Oldham, G. R. (1980). Work Redesign. Addison-Wesley, Ch10, Ch11."
 source_lines: [9371, 11200]

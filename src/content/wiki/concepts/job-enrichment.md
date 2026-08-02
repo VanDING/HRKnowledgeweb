@@ -13,11 +13,7 @@ domains:
   - work-design
   - organization-development
 tags:
-  - Herzberg
-  - 工作设计
-  - 工作丰富化
-  - 工作动机
-  - 垂直加载
+  - work-design
 sources:
   - "Herzberg, F., Mausner, B., & Snyderman, B.B. (1959). The Motivation to Work. Wiley, Ch13."
   - "Herzberg, F. (1968). One more time: How do you motivate employees? Harvard Business Review."

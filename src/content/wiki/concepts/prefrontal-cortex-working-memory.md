@@ -10,14 +10,9 @@ aliases:
   - "工作记忆"
 description: "前额叶皮质是有意识互动的生物基础,工作记忆是前额叶保持当前意识内容的能力。"
 domains:
-  - "neuroscience"
-  - "cognitive-psychology"
-  - "performance"
-tags:
-  - "prefrontal cortex"
-  - "working memory"
-  - "executive function"
-  - "David Rock"
+  - neuroscience
+  - cognitive-psychology
+  - performance
 sources:
   - "Rock, Your Brain at Work, 2009, Scene 1-3"
 source_lines: [158, 545]

@@ -11,10 +11,7 @@ domains:
   - training-development
   - strategy
 tags:
-  - 未来
-  - 趋势
   - AI
-  - 技能
 sources:
   - "Noe (2023): Chapter 11"
 source_lines: [23000, 28164]

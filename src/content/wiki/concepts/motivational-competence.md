@@ -11,9 +11,7 @@ domains:
   - motivation
   - self-regulation
 tags:
-  - Rheinberg
-  - 自我调节
-  - 动机匹配
+  - self-regulation
 sources:
   - Rheinberg & Vollmeyer, Motivation 9e, Ch8
 source_lines:

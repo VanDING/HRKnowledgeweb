@@ -17,7 +17,8 @@ status: draft
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:
-  - "wiki/concepts/group-incentives.md"---
+  - "wiki/concepts/group-incentives.md"
+---
 # 利润分享 (Profit Sharing)
 
 A compensation plan where employees receive a share of company profits based on predetermined formulas.

@@ -9,10 +9,7 @@ description: Porter 提出的分析行业结构如何随着时间变化的方法
 domains:
   - strategy
 tags:
-  - 战略
-  - Porter
-  - 行业演化
-  - 产品生命周期
+  - strategy
 sources:
   - "Porter, Competitive Strategy (1980), Ch8"
 source_lines: [2348, 2737]

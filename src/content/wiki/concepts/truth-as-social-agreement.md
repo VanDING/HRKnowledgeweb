@@ -9,9 +9,8 @@ domains:
   - culture-change
   - employee-relations
 tags:
-  - 建构主义
-  - 认识论
-  - 话语
+  - constructivism
+  - epistemology
 sources:
   - Gergen, An Invitation to Social Construction 4e, Ch1
 source_lines:

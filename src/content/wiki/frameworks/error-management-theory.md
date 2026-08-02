@@ -12,10 +12,9 @@ domains:
   - culture
   - organization-development
 tags:
-  - 偏见
-  - 认知
-  - 决策
-  - Haselton
+  - bias
+  - cognition
+  - decision-making
 sources:
   - "Haselton, Nettle & Murray (2016): Ch41"
 source_lines: [32106, 32500]

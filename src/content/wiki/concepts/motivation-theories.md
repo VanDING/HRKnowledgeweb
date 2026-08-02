@@ -2,38 +2,37 @@
 type: concept
 title: 'Work Motivation: Core Theories'
 aliases:
-- motivation
-- motivation theories
-- 工作动机理论
+  - motivation
+  - motivation theories
+  - 工作动机理论
 description: Motivation is the processes that account for an individual's intensity, direction, and persistence of effort
   toward attaining a goal. Major theories include Maslow's hierarchy, Herzberg's two-factor, McClelland's needs, self-determination,
   goal-setting, expectancy, equity, and self-efficacy.
 domains:
-- OB
-- HR
-- management
+  - organizational-behavior
+  - hr
+  - management
 tags:
-- motivation
-- needs
-- goals
-- rewards
-- fairness
+  - motivation
+  - needs
+  - rewards
+  - fairness
 sources:
-- Maslow (1970). Motivation and Personality, 2nd ed, Ch3-Ch4
-- 'Robbins & Judge (2019): Chapter 7'
-- Spector, I-O Psychology 7e, Ch8
+  - Maslow (1970). Motivation and Personality, 2nd ed, Ch3-Ch4
+  - 'Robbins & Judge (2019): Chapter 7'
+  - Spector, I-O Psychology 7e, Ch8
 status: draft
 created: 2026-07-05
 updated: 2026-07-06
 related_concepts:
-- "[[wiki/concepts/job-attitudes.md]]"
-- "[[wiki/frameworks/employee-engagement.md]]"
-- "[[wiki/concepts/organizational-behavior.md]]"
-- "[[wiki/frameworks/pay-for-performance.md]]"
-- "[[wiki/concepts/self-determination-theory.md]]"
+  - "[[wiki/concepts/job-attitudes.md]]"
+  - "[[wiki/frameworks/employee-engagement.md]]"
+  - "[[wiki/concepts/organizational-behavior.md]]"
+  - "[[wiki/frameworks/pay-for-performance.md]]"
+  - "[[wiki/concepts/self-determination-theory.md]]"
 related_frameworks:
-- "[[wiki/frameworks/job-characteristics-model.md]]"
-- "[[wiki/frameworks/kapp-gamification-three-layers.md]]"
+  - "[[wiki/frameworks/job-characteristics-model.md]]"
+  - "[[wiki/frameworks/kapp-gamification-three-layers.md]]"
 related_metrics:
 - "[[wiki/metrics/hedonic-value.md]]"
 related_templates:

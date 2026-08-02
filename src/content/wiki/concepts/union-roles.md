@@ -13,23 +13,24 @@ domains:
   - strategy
   - deib
 tags:
-  - 劳动关系
-  - 工会
-  - 集体谈判
-  - 员工关系
+  - labor-relations
+  - labor-union
+  - collective-bargaining
+  - employee-relations
 sources:
   - "Budd, Labor Relations: Striking a Balance 5e, Ch1"
 related_frameworks:
-  - "wiki/frameworks/efficiency-equity-voice.md"
+  - "[[wiki/frameworks/efficiency-equity-voice.md]]"
+related_concepts:
+  - "[[wiki/concepts/trade-union-general.md]]"
+  - "[[wiki/concepts/labor-relations.md]]"  
+  - "[[wiki/concepts/union-organizing-process.md]]"
+  - "[[wiki/concepts/union-democracy.md]]"
+source_lines: [907, 917]
 status: draft
 created: 2026-07-09
-updated: 2026-07-09
-
-related_concepts:
-  - "wiki/concepts/trade-union-general.md"
-  - "wiki/concepts/labor-relations.md"
-  - "wiki/concepts/union-organizing-process.md"
-  - "wiki/concepts/union-democracy.md"---
+updated: 2026-07-18
+---
 
 # 工会角色 (Union Roles)
 
@@ -56,10 +57,10 @@ related_concepts:
 - 工会密度下降和"代表差距"（representation gap）是当代劳动关系的主要挑战
 - 无工会组织中，替代性发言权机制（如员工参与计划）的设计同样重要
 
-## 相关案例
+## 书中案例
 
 - 暂无
 
 ## 参考文献
 
-- Budd, J.W. (2016). Labor Relations: Striking a Balance (5th ed.). McGraw-Hill, Ch1.
+- Budd, J. W. (2016). *Labor Relations: Striking a Balance* (5th ed.). McGraw-Hill, Ch1.

@@ -13,9 +13,7 @@ domains:
   - employee-wellbeing
   - positive-psychology
 tags:
-  - 意义
-  - 工作意义
-  - 动机
+  - motivation
 sources:
   - "外部研究: Rosso, B. D., Dekas, K. H., & Wrzesniewski, A. (2010). On the Meaning of Work: A Theoretical Integration and Review. Research in Organizational Behavior, 30, 91-127."
   - "外部研究: Steger, M. F., Dik, B. J., & Duffy, R. D. (2012). Measuring Meaningful Work: The Work and Meaning Inventory (WAMI). Journal of Career Assessment, 20(3), 322-337."

@@ -15,13 +15,6 @@ domains:
   - cognitive-psychology
   - leadership
   - performance
-tags:
-  - mindfulness
-  - director
-  - metacognition
-  - David Rock
-  - self-awareness
-  - Norman Farb
 sources:
   - Rock, Your Brain at Work, 2009, Intermission
 source_lines:

@@ -12,12 +12,7 @@ aliases:
 description: 个体对自己能力、价值和掌控感的深层自我评价——影响工作满意度、绩效和动机
 domains:
   - psychology
-  - OB
-tags:
-  - 自我评价
-  - 核心自我评价
-  - 自尊
-  - 自我效能
+  - organizational-behavior
 sources:
   - "Judge & Bono, Core Self-Evaluations, 2001"
   - "Robbins & Judge, Organizational Behavior 18e, Ch4"

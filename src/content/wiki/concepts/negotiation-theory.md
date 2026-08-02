@@ -13,10 +13,6 @@ domains:
   - negotiation
 tags:
   - negotiation
-  - game-theory
-  - decision-analysis
-  - bargaining
-  - conflict-resolution
 sources:
   - "Wikipedia, Negotiation theory"
 related_concepts:

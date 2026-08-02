@@ -1,23 +1,31 @@
 ---
 type: evidence
-title: Talent Strategy Group (2026) — 绩效管理报告：设计选择与有效性
-source: The Talent Strategy Group
+title: "Talent Strategy (2026) — 绩效管理感知有效性调研"
+source: Talent Strategy
 report_type: 行业调查
 year: 2026
 key_findings:
-  - 90%以上组织已建立绩效管理流程，但感知有效性差异显著
-  - 单一企业级流程比多流程更有效——简化优于复杂，这一反直觉发现挑战了"定制化更优"的普遍假设
-  - 目标层叠、绩效分布校准、与薪酬明确挂钩——这些结构化设计与更强感知效果始终正相关
-  - 执行差距普遍存在：组织鼓励频繁反馈但实际反馈对话不足；员工设定的目标数量和时间超出组织指导的最佳范围
-  - 组织在能力建设上投入不足：目标设定、反馈和评审的强制性培训与更高有效性正相关，但很少实施
-  - AI在绩效管理中仍处于实验阶段——尚未广泛采用
-methodology: 组织调研，n=250+ 组织，覆盖多个行业、规模和地区
+  - 90%+组织已建立绩效管理流程，但感知有效性差异显著
+  - 单一企业级流程比多流程更有效——简化优于复杂
+  - 目标层叠、绩效分布校准、与薪酬挂钩等结构化设计与有效性正相关
+  - 执行差距：鼓励频繁反馈但实际反馈不足
+  - AI在绩效管理中仍处于实验阶段
+methodology: 组织调研，n=250+组织，覆盖多行业、多规模
 credibility_level: B
 applicability:
   industry: 全行业
   region: 全球
-  scale: 全规模
+  scale: 所有规模
 supported_concepts:
   - "[[wiki/concepts/performance-management.md]]"
   - "[[wiki/concepts/feedback.md]]"
-  - "[[wiki/concepts/goal-setting.md]]"
+  - "[[wiki/concepts/ai-in-hr.md]]"
+---
+
+## 调查方法与样本
+
+线上问卷，n=250+组织，多行业、多规模。
+
+## 实践启示
+
+简化优于复杂——单一企业级流程比多流程更有效。结构化设计（目标层叠、校准、薪酬挂钩）与有效性正相关。执行差距是普遍问题——不能仅停留在理念倡导，需通过培训、工具将反馈行为嵌入日常。AI在绩效管理中仍处实验阶段，建议小范围试点后逐步深化。

@@ -11,9 +11,8 @@ domains:
   - culture-change
   - international-hrm
 tags:
-  - 跨文化
-  - 身份
-  - 全球人才
+  - cross-cultural
+  - identity
 sources:
   - "Heine (2020): Ch7"
   - "Pollock & Van Reken (2009)"

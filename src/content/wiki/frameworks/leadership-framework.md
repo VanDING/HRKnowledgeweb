@@ -8,11 +8,6 @@ description: 从 Northouse 全书16种领导力理论中提炼的综合分析框
 domains:
   - leadership
   - hrm-foundation
-tags:
-  - 综合框架
-  - 理论分类
-  - 分析水平
-  - Northouse
 sources:
   - "Northouse, Leadership 8e, 全书综合"
   - "Yukl, Leadership in Organizations 9e, 2018, Ch1-Ch4"

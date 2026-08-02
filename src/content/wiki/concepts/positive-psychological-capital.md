@@ -10,9 +10,9 @@ domains:
   - organizational-behavior
   - leadership
 tags:
-  - 积极心理学
-  - 组织行为
-  - 领导力
+  - positive-psychology
+  - organizational-behavior
+  - leadership
 sources:
   - "Luthans, F., Youssef-Morgan, C. M. & Avolio, B. J. (2015). Psychological Capital and Beyond. Oxford University Press."
   - "Wikipedia, Authentic leadership"

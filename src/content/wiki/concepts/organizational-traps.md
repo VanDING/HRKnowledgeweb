@@ -12,12 +12,7 @@ domains:
   - organizational-behavior
   - leadership
 tags:
-  - Argyris
-  - 组织陷阱
-  - 防御推理
-  - 学习障碍
   - Model I
-  - 自我欺骗
 sources:
   - Argyris, Personality and Organization
   - Schein, Organizational Culture and Leadership

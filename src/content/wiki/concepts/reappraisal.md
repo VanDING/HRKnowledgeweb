@@ -16,12 +16,6 @@ domains:
   - stress-management
   - leadership
   - cognitive-psychology
-tags:
-  - reappraisal
-  - emotion regulation
-  - David Rock
-  - James Gross
-  - cognitive flexibility
 sources:
   - Rock, Your Brain at Work, 2009, Scene 8
 source_lines:

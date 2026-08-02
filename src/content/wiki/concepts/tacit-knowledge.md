@@ -10,10 +10,8 @@ domains:
   - learning-development
   - knowledge-management
 tags:
-  - 知识管理
-  - 隐性知识
-  - 组织学习
-  - 默会知识
+  - knowledge-management
+  - organizational-learning
 sources:
   - "Wikipedia, Tacit knowledge"
 related_concepts:

@@ -2,36 +2,34 @@
 type: concept
 title: 员工援助计划 (Employee Assistance Program - EAP)
 aliases:
-- Employee Assistance Program
-- EAP
-- 员工援助项目
-- 员工辅导计划
+  - Employee Assistance Program
+  - EAP
+  - 员工援助项目
+  - 员工辅导计划
 description: 雇主提供的咨询和咨询服务,为可能影响员工工作生活的个人问题提供法律服务, 收养援助, 心理健康咨询等支持
 domains:
-- benefits
-- employee-relations
-- wellbeing
+  - benefits
+  - employee-relations
+  - wellbeing
 tags:
-- 福利
-- 员工关怀
-- 心理健康
-- 咨询服务
+  - benefits
+  - mental-health
 sources:
-- Dessler, G. (2020). Human Resource Management (16e). Pearson, Chapter 13
-- Wikipedia, Employee Assistance Program
+  - Dessler, G. (2020). Human Resource Management (16e). Pearson, Chapter 13
+  - Wikipedia, Employee Assistance Program
 status: draft
 created: 2026-07-06
 updated: 2026-07-08
 related_playbooks:
-- "[[wiki/playbooks/data-privacy-hr.md]]"
-- "[[wiki/playbooks/employee-relations-incident.md]]"
-- "[[wiki/playbooks/hr-compliance-review.md]]"
-- "[[wiki/playbooks/layoff-implementation.md]]"
+  - "[[wiki/playbooks/data-privacy-hr.md]]"
+  - "[[wiki/playbooks/employee-relations-incident.md]]"
+  - "[[wiki/playbooks/hr-compliance-review.md]]"
+  - "[[wiki/playbooks/layoff-implementation.md]]"
 related_concepts:
-- "[[wiki/concepts/employee-wellbeing.md]]"
-- "[[wiki/concepts/health-promotion.md]]"
-- "[[wiki/concepts/burnout.md]]"
-- "[[wiki/concepts/psychological-safety.md]]"
+  - "[[wiki/concepts/employee-wellbeing.md]]"
+  - "[[wiki/concepts/health-promotion.md]]"
+  - "[[wiki/concepts/burnout.md]]"
+  - "[[wiki/concepts/psychological-safety.md]]"
 ---
 # 员工援助计划 (Employee Assistance Program - EAP)
 

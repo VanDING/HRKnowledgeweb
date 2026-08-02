@@ -12,11 +12,10 @@ domains:
   - talent-management
   - organization-design
 tags:
-  - 胜任力
-  - 创新
-  - 整合
-  - 人才管理
-  - 领导力品牌
+  - competency
+  - innovation
+  - integration
+  - talent-management
 sources:
   - "Ulrich et al., HR from the Outside In 1e, Ch2"
   - "Ulrich et al., Victory Through Organization, Ch2"

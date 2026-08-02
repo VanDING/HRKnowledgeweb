@@ -2,37 +2,35 @@
 type: concept
 title: Group Behavior and Dynamics
 aliases:
-- groups
-- group dynamics
-- 群体行为
+  - groups
+  - group dynamics
+  - 群体行为
 description: A group is two or more individuals interacting and interdependent to achieve objectives. Group behavior is shaped
   by roles, norms, status, size, cohesiveness, and diversity, with decision-making subject to groupthink and groupshift.
 domains:
-- OB
-- management
-- HR
+  - organizational-behavior
+  - management
+  - hr
 tags:
-- groups
-- teams
-- social-identity
-- decision-making
+  - teams
+  - decision-making
 sources:
-- 'Robbins & Judge (2019): Chapter 9'
-- Spector, I-O Psychology 7e, Ch12
+  - 'Robbins & Judge (2019): Chapter 9'
+  - Spector, I-O Psychology 7e, Ch12
 status: draft
 created: 2026-07-05
 updated: 2026-07-08
 related_concepts:
-- "[[wiki/concepts/leadership-theories.md]]"
-- "[[wiki/concepts/organizational-behavior.md]]"
-- "[[wiki/frameworks/team-effectiveness.md]]"
-- "[[wiki/playbooks/team-building.md]]"
-- "[[wiki/concepts/conformity.md]]"
+  - "[[wiki/concepts/leadership-theories.md]]"
+  - "[[wiki/concepts/organizational-behavior.md]]"
+  - "[[wiki/frameworks/team-effectiveness.md]]"
+  - "[[wiki/playbooks/team-building.md]]"
+  - "[[wiki/concepts/conformity.md]]"
 related_frameworks:
 - "[[wiki/frameworks/team-effectiveness-models.md]]"
 related_cases:
-- 20657
-- 18480
+  - 20657
+  - 18480
 ---
 # Group Behavior and Dynamics
 ## 共识定义

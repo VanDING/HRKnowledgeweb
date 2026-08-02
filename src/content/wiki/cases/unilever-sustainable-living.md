@@ -9,9 +9,6 @@ domains:
 tags:
   - case-study
   - sustainability
-  - csr
-  - hr-technology
-  - unilever
 sources:
   - Ulrich, D. et al. Victory Through Organization, Ch10
 status: draft

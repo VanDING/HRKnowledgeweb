@@ -12,9 +12,6 @@ domains:
   - culture
 tags:
   - positive-psychology
-  - attachment
-  - Bowlby
-  - Ainsworth
   - relationships
 sources:
   - 'Peterson (2006): Chapter 10'

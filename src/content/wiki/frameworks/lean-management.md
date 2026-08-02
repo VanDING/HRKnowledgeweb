@@ -10,7 +10,8 @@ domains:
   - organization-development
   - strategic-hrm
   - performance-compensation
-sources: ["Wikipedia, Lean management"]
+sources:
+  - "Wikipedia, Lean management"
   - "Wikipedia, Lean management"
 related_concepts:
   - "wiki/concepts/problem-solving.md"
@@ -22,7 +23,8 @@ related_frameworks:
   - "wiki/frameworks/facilitation.md"
 status: draft
 created: 2026-07-08
-updated: 2026-07-08---
+updated: 2026-07-08
+---
 
 
 # 精益管理 (Lean Management)

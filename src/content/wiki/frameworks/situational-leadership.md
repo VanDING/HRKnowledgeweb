@@ -4,7 +4,6 @@ title: "情境领导力(SLII)"
 aliases: ["Situational Leadership II", "SLII", "Hersey-Blanchard Situational Leadership", "情境领导模型"]
 description: "Northouse 对 Hersey & Blanchard 情境领导 SLII 的系统阐述——四种领导风格(指示/辅导/支持/授权)与追随者准备度的动态匹配,领导者必须适应追随者的发展水平而非期待单一风格在所有情境中有效"
 domains: ["leadership", "talent-development"]
-tags: ["情境", "准备度", "领导风格", "发展", "SLII", "Northouse"]
 sources:
   - "Northouse (2019): Chapter 5"
 source_lines: [3853, 4584]

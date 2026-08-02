@@ -11,9 +11,6 @@ domains:
   - leadership-teams
 tags:
   - field-theory
-  - Lewin
-  - topology
-  - direction
 sources:
   - "Lewin, K. (1951). Field Theory in Social Science. Harper & Brothers, Ch1, Ch2."
 source_lines:

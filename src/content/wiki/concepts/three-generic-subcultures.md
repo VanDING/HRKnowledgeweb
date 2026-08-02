@@ -13,11 +13,7 @@ description: "Schein 识别出的三种跨越组织的通用亚文化——操�
 domains:
   - culture-change
 tags:
-  - Schein
-  - 亚文化
-  - 组织分化
-  - 文化对齐
-  - 组织设计
+  - organizational-design
 sources:
   - "Schein, E.H. with Schein, P. (2017). Organizational Culture and Leadership, 5th ed. Wiley, Ch11."
 source_lines: [5918, 6590]

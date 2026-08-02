@@ -8,13 +8,11 @@ aliases:
   - 态度与认知失调
 description: Attitudes are evaluative statements about objects, people, or events, with cognitive, affective, and behavioral components. Cognitive dissonance is the discomfort from inconsistency between attitudes or between attitudes and behavior.
 domains:
-  - OB
-  - HR
+  - organizational-behavior
+  - hr
   - psychology
 tags:
   - attitudes
-  - job-satisfaction
-  - dissonance
   - individual-differences
 sources:
   - 'Robbins & Judge (2019): Chapter 3'

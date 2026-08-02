@@ -13,12 +13,8 @@ domains:
   - strategy
   - organization-development
 tags:
-  - 知识管理
-  - 中层管理者
-  - 中上下管理
-  - 知识工程师
-  - 组织设计
-  - Nonaka
+  - knowledge-management
+  - organizational-design
 sources:
   - 'Nonaka, I. & Takeuchi, H. (1995): Chapter 5'
 source_lines:

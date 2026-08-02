@@ -9,10 +9,8 @@ domains:
   - performance
   - leadership
 tags:
-  - 辅导
-  - 管理风格
-  - 领导力
-  - Aguinis
+  - coaching
+  - leadership
 sources:
   - "Aguinis, Performance Management 3e, Ch9"
 source_lines: [10300, 10400]

@@ -7,9 +7,7 @@ domains:
   - employee-relations
   - strategic-hr
 tags:
-  - 裁员
-  - 经济性裁员
-  - 合规
+  - compliance
 sources:
   - "Dessler, HRM 16e, Ch14"
   - "劳动合同法第41条"

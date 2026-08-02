@@ -8,7 +8,6 @@ aliases:
   - "Hostility Trait"
 description: "A 型行为模式是以竞争成就追求, 时间紧迫感, 愤怒敌意为核心的人格维度,与冠心病风险显著相关。"
 domains: ["psychology", "health", "OB", "stress-management"]
-tags: ["Type A", "health", "stress", "hostility", "achievement"]
 sources:
   - "Burger (2008): Chapter 8"
 source_lines: [8411, 8600]

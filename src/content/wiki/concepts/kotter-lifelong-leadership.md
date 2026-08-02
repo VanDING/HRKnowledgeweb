@@ -10,9 +10,7 @@ domains:
   - organization-development
   - learning
 tags:
-  - 领导力
-  - 终身学习
-  - 个人发展
+  - leadership
 sources:
   - Kotter, Leading Change (2012), Ch12
 source_lines:

@@ -13,10 +13,9 @@ domains:
   - organization-development
   - leadership
 tags:
-  - 地位
-  - 等级
-  - 进化
-  - 群体
+  - status
+  - evolution
+  - group
 sources:
   - "van Vugt & Tybur (2016): Ch32"
   - "Buss, Evolutionary Psychology 6e, Ch12"

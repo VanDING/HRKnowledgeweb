@@ -7,16 +7,13 @@ aliases:
   - Identity Rejection
 description: "个体自我认同的身份不被他人接受或认可的现象,多发生于移民、双文化个体和少数群体中"
 domains:
-  - OB
+  - organizational-behavior
   - psychology
-  - HR
+  - hr
   - deib
 tags:
-  - 身份
-  - 歧视
-  - 刻板印象
-  - 多元文化
-  - 归属
+  - identity
+  - discrimination
 sources:
   - "Robbins & Judge (2019): Chapter 2"
   - "Baron & Branscombe, Social Psychology 13e, Ch4"

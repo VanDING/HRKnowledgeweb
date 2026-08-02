@@ -2,32 +2,29 @@
 type: concept
 title: 标志性优势 (Signature Strengths)
 aliases:
-- Signature Strengths
-- 标志性优势
+  - Signature Strengths
+  - 标志性优势
 description: 个体拥有, 珍惜并经常使用的积极特质(通常2-5项)
 domains:
-- psychology
-- wellbeing
-- performance
+  - psychology
+  - wellbeing
+  - performance
 tags:
-- positive-psychology
-- VIA
-- signature-strengths
-- character
+  - positive-psychology
 sources:
 - 'Peterson (2006): Chapter 6'
 source_lines:
-- 5718
-- 5900
-- "[[wiki/concepts/via-classification.md]]"
-- "[[wiki/concepts/eudaimonia.md]]"
+  - 5718
+  - 5900
+  - "[[wiki/concepts/via-classification.md]]"
+  - "[[wiki/concepts/eudaimonia.md]]"
 status: draft
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:
-- "[[wiki/concepts/three-pillars-of-positive-psychology.md]]"
-- "[[wiki/concepts/via-classification.md]]"
-- "[[wiki/concepts/positive-psychology.md]]"
+  - "[[wiki/concepts/three-pillars-of-positive-psychology.md]]"
+  - "[[wiki/concepts/via-classification.md]]"
+  - "[[wiki/concepts/positive-psychology.md]]"
 ---
 # 标志性优势 (Signature Strengths)
 

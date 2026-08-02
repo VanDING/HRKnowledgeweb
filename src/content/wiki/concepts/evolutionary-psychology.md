@@ -7,13 +7,9 @@ aliases:
   - 演化心理学
 description: 将现代心理学与进化生物学原理相结合,研究人类心理机制如何通过自然选择解决适应问题的科学
 domains:
-  - OB
+  - organizational-behavior
   - leadership
   - culture
-tags:
-  - evolution
-  - psychology
-  - adaptation
 sources:
   - Buss, Evolutionary Psychology 6e, Ch1-2
 source_lines:

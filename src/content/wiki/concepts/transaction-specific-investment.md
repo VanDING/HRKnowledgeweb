@@ -11,11 +11,6 @@ domains:
   - strategy
   - transaction-cost-economics
   - vertical-integration
-tags:
-  - transaction-costs
-  - vertical-integration
-  - opportunism
-  - Barney
 sources:
   - "Barney, J.B. & Hesterly, W.S. (2012). Strategic Management and Competitive Advantage (4e). Pearson. Ch6."
 source_lines: [9395, 10000]

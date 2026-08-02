@@ -2,30 +2,22 @@
 type: framework
 title: Schein 文化模型(Schein's Three-Level Culture Model)
 aliases:
-- Schein's Three-Level Culture Model
-- Schein 文化三层次
-- Edgar Schein
-- 组织文化三层次
-- 文化诊断框架
+  - Schein's Three-Level Culture Model
+  - Schein 文化三层次
+  - Edgar Schein
+  - 组织文化三层次
+  - 文化诊断框架
 description: Edgar Schein 提出的组织文化三层次分析框架——从表层的人工品, 中层的价值观到底层的基本假设,为文化诊断和变革提供结构化的深度分析方法
 domains:
-- organizational-culture
-- organizational-diagnosis
-- change-management
-tags:
-- Schein
-- organizational culture
-- culture model
-- artifacts
-- espoused values
-- basic assumptions
-- culture diagnosis
+  - organizational-culture
+  - organizational-diagnosis
+  - change-management
 sources:
 - Robbins, S.P. & Judge, T.A. (2019). Organizational Behavior (18e). Pearson, Chapter
   15
 source_lines:
-- 33717
-- 33746
+  - 33717
+  - 33746
 has_failure_modes: true
 status: draft
 created: 2026-07-06
@@ -35,13 +27,13 @@ prerequisites:
 leads_to:
 - organizational-diagnosis
 related_concepts:
-- "[[wiki/concepts/ethics-and-corporate-culture.md]]"
-- "[[wiki/concepts/organizational-climate.md]]"
-- "[[wiki/concepts/organizational-culture-types.md]]"
-- "[[wiki/frameworks/organizational-diagnosis.md]]"
-- "[[wiki/frameworks/schein-culture-model.md]]"
-- "[[wiki/concepts/organizational-culture.md]]"
-- "[[wiki/concepts/cultural-web.md]]"
+  - "[[wiki/concepts/ethics-and-corporate-culture.md]]"
+  - "[[wiki/concepts/organizational-climate.md]]"
+  - "[[wiki/concepts/organizational-culture-types.md]]"
+  - "[[wiki/frameworks/organizational-diagnosis.md]]"
+  - "[[wiki/frameworks/schein-culture-model.md]]"
+  - "[[wiki/concepts/organizational-culture.md]]"
+  - "[[wiki/concepts/cultural-web.md]]"
 related_frameworks:
 - "[[wiki/frameworks/denison-culture-model.md]]"
 ---

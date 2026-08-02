@@ -9,10 +9,6 @@ description: A systematic three-level analysis at organizational, task, and indi
 domains:
   - training
   - performance
-tags:
-  - 培训需求评估
-  - 差距分析
-  - 组织分析
 sources:
   - "Dessler, G. (2020). Human Resource Management (16e). Pearson, Chapter 8"
 source_lines: [4298, 4328]

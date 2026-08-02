@@ -13,10 +13,6 @@ domains:
   - organizational-design
 tags:
   - strategy
-  - international
-  - organizational-structure
-  - transnational
-  - Barney
 sources:
   - "Barney, J.B. & Hesterly, W.S. (2012). Strategic Management and Competitive Advantage (4e). Pearson. Ch11."
 source_lines: [17195, 18911]

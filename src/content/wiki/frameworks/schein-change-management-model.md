@@ -2,24 +2,21 @@
 type: framework
 title: Schein 变革管理模型 (Change Management & Change Leader)
 aliases:
-- Schein Change Model
-- 变革管理模型
-- 变革领导力
-- 心理安全
-- 解冻-变革-再冻结
+  - Schein Change Model
+  - 变革管理模型
+  - 变革领导力
+  - 心理安全
+  - 解冻-变革-再冻结
 has_failure_modes: true
 description: Schein 的组织变革模型——在 Lewin 解冻-变革-再冻结框架基础上发展,包含心理安全的核心作用的变革流程
 domains:
 - culture-change
 tags:
-- Schein
-- 变革管理
-- 领导力
-- 组织变革
-- 文化变革
-- 心理安全
-- 解冻
-- 学习焦虑
+  - change-management
+  - leadership
+  - organizational-change
+  - culture-change
+  - psychological-safety
 sources:
 - Schein, E.H. with Schein, P. (2017). Organizational Culture and Leadership, 5th
   ed. Wiley, Ch16.
@@ -28,17 +25,17 @@ status: draft
 created: 2026-07-04
 updated: 2026-07-05
 related_concepts:
-- "[[wiki/concepts/cultural-paradigm.md]]"
-- "[[wiki/concepts/learning-culture.md]]"
-- "[[wiki/concepts/organizational-change-stress.md]]"
-- "[[wiki/concepts/organizational-culture-definition.md]]"
-- "[[wiki/concepts/psychological-safety.md]]"
+  - "[[wiki/concepts/cultural-paradigm.md]]"
+  - "[[wiki/concepts/learning-culture.md]]"
+  - "[[wiki/concepts/organizational-change-stress.md]]"
+  - "[[wiki/concepts/organizational-culture-definition.md]]"
+  - "[[wiki/concepts/psychological-safety.md]]"
 related_cases:
 - "[[wiki/cases/dec-digital-equipment.md]]"
 related_frameworks:
-- "[[wiki/frameworks/kotter-8-step-change-model.md]]"
-- "[[wiki/frameworks/force-field-analysis.md]]"
-- "[[wiki/frameworks/lewin-change-process.md]]"
+  - "[[wiki/frameworks/kotter-8-step-change-model.md]]"
+  - "[[wiki/frameworks/force-field-analysis.md]]"
+  - "[[wiki/frameworks/lewin-change-process.md]]"
 related_playbooks:
 - "[[wiki/playbooks/change-management-process.md]]"
 ---

@@ -11,7 +11,8 @@ domains:
   - organization-development
   - training-development
   - leadership
-sources: ["Wikipedia, Facilitation"]
+sources:
+  - "Wikipedia, Facilitation"
   - "Wikipedia, Facilitation (organisational)"
 related_concepts:
   - "wiki/concepts/dialogue.md"
@@ -25,7 +26,8 @@ related_frameworks:
   - "wiki/frameworks/lean-management.md"
 status: draft
 created: 2026-07-08
-updated: 2026-07-08---
+updated: 2026-07-08
+---
 
 
 # 引导技术 (Facilitation / Organizational)

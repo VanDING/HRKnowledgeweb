@@ -10,10 +10,9 @@ domains:
   - talent
   - culture
 tags:
-  - 择偶
-  - 嫉妒
-  - 进化
-  - 关系
+  - mate-choice
+  - evolution
+  - relationships
 sources:
   - "Buss (Ed.), The Handbook of EP, 2e"
   - "Buss, Evolutionary Psychology 6e, Ch11"

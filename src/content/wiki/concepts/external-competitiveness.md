@@ -8,7 +8,7 @@ aliases:
   - 薪酬水平政策
 description: "组织薪酬水平与竞争对手的比较——涉及两个决策:付多少(水平)和付什么形式(组合),决定吸引和保留人才的能力"
 domains: ["compensation", "strategy"]
-tags: ["薪酬", "竞争力", "市场", "薪资水平"]
+tags: ["compensation"]
 sources:
   - "Milkovich, Newman & Gerhart (2014): Chapter 7"
 source_lines: [259, 288]

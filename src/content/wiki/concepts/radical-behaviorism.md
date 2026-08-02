@@ -10,9 +10,7 @@ domains:
   - organization-development
   - culture-change
 tags:
-  - 行为主义
-  - 科学哲学
-  - 决定论
+  - behaviorism
 sources:
   - "Skinner, Science and Human Behavior (1953): Ch1-Ch2"
 source_lines: [113, 224]

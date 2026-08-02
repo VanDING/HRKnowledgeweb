@@ -5,8 +5,8 @@ aliases:
   - classical-measurement-theory
 description: 经典测量理论（Classical Test Theory）
 domains:
-  - "hr-analytics"
-  - "talent-acquisition"
+  - hr-analytics
+  - talent-acquisition
 sources:
   - "Spector, I-O Psychology 7e, Ch5"
   - "Wikipedia, Classical Test Theory"

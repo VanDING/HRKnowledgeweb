@@ -7,7 +7,6 @@ aliases:
   - 侵犯
 description: 以伤害另一个有回避动机的生物体为目标的行为
 domains: ["OB", "culture-change", "conflict"]
-tags: ["violence", "conflict", "emotion"]
 sources:
   - "Baron & Branscombe, Social Psychology 13e, Ch10"
   - "Burger (2008): Chapter 4, 6, 14"

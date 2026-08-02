@@ -2,36 +2,33 @@
 type: concept
 title: Private Speech / Self‑Directed Speech(自我中心语言/私有言语)
 aliases:
-- Vygotsky Private Speech
-- Self-Directed Speech
-- Inner Speech
-- 自我指导语言
+  - Vygotsky Private Speech
+  - Self-Directed Speech
+  - Inner Speech
+  - 自我指导语言
 description: Private speech 是儿童用来自我指导的言语——Vygotsky 认为其是所有高级认知过程(注意, 记忆, 计划, 问题解决)的基础,随年龄增长内化为无声的内部言语。
 domains:
-- psychology
-- developmental-psychology
-- HR
+  - psychology
+  - developmental-psychology
+  - hr
 tags:
-- Vygotsky
-- private-speech
-- self-regulation
-- cognitive-development
-- scaffolding
+  - self-regulation
+  - cognitive-development
 sources:
 - Berk, Development Through the Lifespan 6e, Ch7
 source_lines:
-- 16974
-- 17032
-- "[[wiki/concepts/scaffolding.md]]"
-- "[[wiki/concepts/self-regulation.md]]"
-- "[[wiki/frameworks/developmental-psychology.md]]"
+  - 16974
+  - 17032
+  - "[[wiki/concepts/scaffolding.md]]"
+  - "[[wiki/concepts/self-regulation.md]]"
+  - "[[wiki/frameworks/developmental-psychology.md]]"
 status: draft
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:
-- "[[wiki/concepts/scaffolding.md]]"
-- "[[wiki/concepts/zone-of-proximal-development.md]]"
-- "[[wiki/concepts/self-regulation.md]]"
+  - "[[wiki/concepts/scaffolding.md]]"
+  - "[[wiki/concepts/zone-of-proximal-development.md]]"
+  - "[[wiki/concepts/self-regulation.md]]"
 ---
 # Private Speech / Self‑Directed Speech(自我中心语言/私有言语)
 ## 书中定义（原文）

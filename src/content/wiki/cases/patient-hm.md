@@ -4,7 +4,7 @@ title: 病人HM (Patient HM / Henry Molaison)
 aliases: ["Henry Molaison", "patient HM", "海马损伤", "顺行性遗忘症"]
 description: "接受双侧海马切除手术后导致严重顺行性遗忘但保留程序性记忆和短时记忆的著名病例"
 domains: ["training-development"]
-tags: ["记忆", "神经科学", "海马", "遗忘症"]
+tags: ["memory"]
 sources:
   - "Sternberg & Sternberg (2016): Ch5"
 source_lines: [687, 716]

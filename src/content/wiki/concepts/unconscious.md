@@ -8,14 +8,8 @@ aliases:
 description: Freud 认为无意识是所有被压抑的思想, 记忆和冲动的巨大储存库,虽不在意识层面但持续影响行为。
 domains:
   - psychology
-  - OB
+  - organizational-behavior
   - decision-making
-tags:
-  - Freud
-  - psychoanalysis
-  - unconscious
-  - repression
-  - dreams
 sources:
   - 'Burger (2008): Chapter 3'
   - "[[wiki/concepts/defense-mechanisms.md]]"

@@ -12,10 +12,7 @@ domains:
   - hr-development
   - learning
 tags:
-  - Kolb
-  - 体验
-  - 反思
-  - 培训
+  - training-development
 sources:
   - "Armstrong, M. & Taylor, S. (2014). Armstrong's Handbook of Human Resource Management Practice (13e). Kogan Page, Chapter 23"
 source_lines: [5374, 5403]

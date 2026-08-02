@@ -7,13 +7,10 @@ aliases:
   - Westermarck effect
 description: "进化设计的行为机制,减少与近亲发生交配和受孕的概率,以规避近亲衰退的成本"
 domains:
-  - "psychology"
-  - "evolutionary-biology"
+  - psychology
+  - evolutionary-biology
 tags:
-  - "进化心理学"
-  - "乱伦回避"
-  - "亲缘选择"
-  - "Westermarck"
+  - evolutionary-psychology
 sources:
   - "Lieberman & Antfolk, The Handbook of EP, 2e, Ch16"
 source_lines: [22902, 23798]

@@ -3,33 +3,33 @@ type: concept
 id: affirmative-action
 title: 积极平权行动 (Affirmative Action)
 aliases:
-- 平权行动
-- 积极行动
-- Affirmative Action
-- 逆向歧视
+  - 平权行动
+  - 积极行动
+  - Affirmative Action
+  - 逆向歧视
 description: 要求联邦承包商采取积极措施确保曾受歧视群体的就业机会,包括分析用工状况, 设定目标和制定行动步骤
 domains:
-- legal
-- deib
+  - legal
+  - deib
 tags:
-- EEO
-- 法律合规
-- 多元化
+  - EEO
+  - compliance
+  - diversity
 sources:
-- Dessler, HRM 16e, Ch2
-- Noe et al., Strategic HRM 2ce, Ch3
+  - Dessler, HRM 16e, Ch2
+  - Noe et al., Strategic HRM 2ce, Ch3
 status: draft
 created: 2026-07-03
 updated: 2026-07-03
 related_concepts:
-- "[[wiki/concepts/canadian-legal-framework.md]]"
-- "[[wiki/concepts/employment-equity-act.md]]"
-- "[[wiki/concepts/equal-employment-opportunity.md]]"
-- "[[wiki/concepts/human-resource-management.md]]"
-- "[[wiki/concepts/managing-diversity.md]]"
-- "[[wiki/concepts/strategic-hrm.md]]"
-- "[[wiki/concepts/eeo-compliance.md]]"
-- "[[wiki/concepts/discrimination-law.md]]"
+  - "[[wiki/concepts/canadian-legal-framework.md]]"
+  - "[[wiki/concepts/employment-equity-act.md]]"
+  - "[[wiki/concepts/equal-employment-opportunity.md]]"
+  - "[[wiki/concepts/human-resource-management.md]]"
+  - "[[wiki/concepts/managing-diversity.md]]"
+  - "[[wiki/concepts/strategic-hrm.md]]"
+  - "[[wiki/concepts/eeo-compliance.md]]"
+  - "[[wiki/concepts/discrimination-law.md]]"
 ---
 # 积极平权行动 (Affirmative Action)
 

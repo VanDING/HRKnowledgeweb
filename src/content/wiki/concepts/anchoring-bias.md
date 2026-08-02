@@ -7,7 +7,7 @@ aliases:
   - 锚定启发
 description: "人们在做判断时过度依赖最初获得的信息(锚点), 后续调整总是偏离不足"
 domains:
-  - OB
+  - organizational-behavior
   - compensation
   - negotiation
   - performance-management

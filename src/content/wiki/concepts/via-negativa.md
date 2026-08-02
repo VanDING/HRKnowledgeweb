@@ -1,45 +1,34 @@
 ---
 type: concept
 title: 减法知识 (Via Negativa)
+aliases:
+  - via negativa
+  - 减法知识
+  - 减法之道
+description: 知道什么是不重要的, 应该移除的,比知道什么重要, 应该添加的更有价值——减法知识是处理不确定性的核心方法
+domains:
+  - organizational-behavior
+  - decision-making
+  - change-management
+  - strategy
+  - organization-development
+  - performance-management
+tags:
+  - decision-making
+sources:
+  - "Taleb, Antifragile"
 related_concepts:
   - "[[wiki/concepts/iatrogenics.md]]"
   - "[[wiki/concepts/occams-razor.md]]"
+  - "[[wiki/concepts/pareto-principle.md]]"
+related_frameworks:
+  - "[[wiki/frameworks/antifragility.md]]"
+status: draft
+updated: 2026-07-18
 ---
 
-aliases":
-- via negativa
-- 减法知识
-- 减法之道
-description": 知道什么是不重要的, 应该移除的,比知道什么重要, 应该添加的更有价值——减法知识是处理不确定性的核心方法
-domains":
-- OB
-- decision-making
-- change-management
-- strategy
-- OD
-tags":
-- epistemology
-- decision-making
-- antifragility
-- simplicity
-sources:
-- Taleb, N. N. (2012). Antifragile. Random House.
-provenance: mined
-source_kb: Abilityai/cornelius — Brain/Books
-confidence: plausible
-mining_date: 2026-07-05
-- wiki/frameworks/antifragility.md
-- wiki/concepts/iatrogenics.md
-- wiki/concepts/occams-razor.md
-- wiki/concepts/pareto-principle.md
-status: draft
-created: 2026-07-05
-updated: 2026-07-05
-domains:
-- change-management
-- performance-management
-
 # 减法知识 (Via Negativa)
+
 ## 书中定义(原文)
 
 > "Via negativa — the negative way — focuses on what to avoid, what not to do. It is the practice of removing, simplifying, and reducing. In complex systems, it is easier to identify what is harmful than what is beneficial, and removing the harmful is more reliable than adding the beneficial."
@@ -56,9 +45,26 @@ domains:
 
 ## 常见误区
 
-**误区：减法路径就是不做任何加法。**澄清：重在消除坏习惯但不排斥必要加法。
-**误区：减法路径效果小。**澄清：消除负面问题效果显著。
-**误区：只适用于个人。**澄清：也可用于组织和社会。
+### 误区一：减法路径就是不做任何加法
+
+- **表现**：认为 Via Negativa 要求完全不做任何加法，只减不加
+- **后果**：排斥必要的制度建设和能力投资，走向消极不作为
+- **避免方法**：减法重在消除已知的坏习惯和无效做法，但不排斥在必要时引入新工具
+- **来源**：Taleb, Antifragile (2012)
+
+### 误区二：减法路径效果小、不够积极
+
+- **表现**：认为"移除"不如"增加"有建设性，减法是被动的
+- **后果**：低估消除障碍的杠杆效应，持续增加复杂度
+- **避免方法**：在复杂系统中，消除有害因素的确定性远高于增加有益因素，这是杠杆最高的干预方式
+- **来源**：Taleb, Antifragile (2012)
+
+### 误区三：只适用于个人层面
+
+- **表现**：认为减法思维只是个人效率技巧，不适用于组织管理
+- **后果**：在组织变革中忽视"去复杂度"这个高杠杆路径
+- **避免方法**：组织变革中先问"我们可以移除什么？"而非"我们可以增加什么？"——减少审批、取消低效会议、去除过时指标，效果往往优于引入新方案
+- **来源**：Taleb, Antifragile (2012)
 
 ## 关联概念
 
@@ -66,4 +72,5 @@ domains:
 - [[wiki/concepts/occams-razor.md|Occam's Razor]] — 简约性与减法知识的认识论基础
 
 ## 参考文献
+
 - Taleb, N. N. (2012). Antifragile. Random House.

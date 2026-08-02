@@ -11,11 +11,8 @@ domains:
   - culture-change
   - talent-development
 tags:
-  - 人性假设
-  - 管理哲学
-  - 参与式管理
-  - 自我控制
-  - 整合
+  - management-philosophy
+  - integration
 sources:
   - "McGregor, The Human Side of Enterprise, 1960, Ch4"
 source_lines: [3359, 3894]

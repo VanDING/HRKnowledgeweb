@@ -11,10 +11,8 @@ domains:
   - performance
   - talent-development
 tags:
-  - 发展
-  - 职业发展
-  - PM
-  - 教练
+  - development
+  - coaching
 sources:
   - "Aguinis, Performance Management 3e, Ch8"
 source_lines: [8895, 9030]

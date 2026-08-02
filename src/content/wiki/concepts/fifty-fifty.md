@@ -12,14 +12,11 @@ description: 在概率判断任务中,受访者在不确定时倾向于使用 50
 domains:
   - psychology
   - decision-making
-  - HR-analytics
+  - hr-analytics
   - research-methods
 tags:
   - probability
-  - uncertainty
-  - calibration
   - measurement
-  - response bias
 sources:
   - 'Fischhoff (2012): Chapter 10'
 source_lines:

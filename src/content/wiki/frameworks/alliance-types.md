@@ -10,9 +10,6 @@ domains:
   - corporate-strategy
 tags:
   - strategy
-  - strategic-alliances
-  - governance
-  - Barney
 sources:
   - "Barney, J.B. & Hesterly, W.S. (2012). Strategic Management and Competitive Advantage (4e). Pearson. Ch9."
 source_lines: [13889, 15427]

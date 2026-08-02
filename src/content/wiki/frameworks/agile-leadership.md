@@ -4,7 +4,7 @@ title: 敏捷领导力（Agile Leadership）
 description: 一种以提升组织在高度动态和复杂商业环境中的适应能力为核心的领导力方法，起源于敏捷软件开发
 domains:
   - leadership
-  - organization-dev
+  - organization-development
 sources:
   - "Wikipedia, Agile leadership"
 related_frameworks:

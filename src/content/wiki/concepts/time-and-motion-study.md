@@ -13,10 +13,8 @@ description: 通过系统观察, 测量和分析确定每项工作任务的标�
 domains:
   - hrm-foundation
 tags:
-  - 核心概念
-  - 工作设计
-  - 方法论
-  - 工业工程
+  - work-design
+  - methodology
 sources:
   - "Taylor, F.W. (1911): Chapter I, Chapter II"
 source_lines: [1, 2888]

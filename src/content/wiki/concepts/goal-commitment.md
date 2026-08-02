@@ -9,11 +9,6 @@ aliases:
 description: 目标承诺是个体对达成目标的依附程度和决心——决定目标设定是否转化为实际行动的关键调节变量
 domains:
   - motivation
-tags:
-  - 目标承诺
-  - 承诺决定因素
-  - 目标强度
-  - Locke & Latham
 sources:
   - 'Locke, E. A. & Latham, G. P. (1990): Chapter 6-7'
 source_lines:

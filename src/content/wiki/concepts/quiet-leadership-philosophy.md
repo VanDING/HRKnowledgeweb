@@ -7,12 +7,11 @@ aliases:
   - "Path of Least Resistance"
 description: 通过改善他人思维而非告知答案来提升绩效的领导哲学
 domains:
-  - "leadership"
-  - "coaching"
+  - leadership
+  - coaching
 tags:
-  - "领导力"
-  - "辅导"
-  - "思维"
+  - leadership
+  - coaching
 sources:
   - "Rock, Quiet Leadership (2006), Introduction & About the Six Steps"
 source_lines: [257, 667]

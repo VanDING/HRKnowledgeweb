@@ -14,9 +14,7 @@ domains:
   - occupational-health
   - employee-experience
 tags:
-  - work-family
   - conflict
-  - occupational health
   - stress
 sources:
   - Spector, I-O Psychology 7e, Ch11

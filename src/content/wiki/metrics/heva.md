@@ -9,12 +9,11 @@ aliases:
 description: 在扣除人力资本成本后的剩余经济利润——衡量人力资本创造的真实经济价值
 domains:
   - strategy
-  - hranalytics
+  - hr-analytics
   - finance
 tags:
-  - 人力资本
-  - 经济利润
-  - 价值创造
+  - human-capital
+  - value-creation
 sources:
   - "Nyberg, Ulrich et al., The Age of HR, 2026, Ch56"
   - "Cascio, Investing in People 2e, Ch5"

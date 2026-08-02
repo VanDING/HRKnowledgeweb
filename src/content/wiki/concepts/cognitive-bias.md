@@ -2,38 +2,37 @@
 type: concept
 title: 认知偏差 (Cognitive Bias)
 aliases:
-- Cognitive Bias
-- 认知偏误
-- 判断偏差
-- 决策偏差
+  - Cognitive Bias
+  - 认知偏误
+  - 判断偏差
+  - 决策偏差
 description: 人类在判断和决策中系统性地偏离理性标准的倾向,源于启发式加工和认知局限
 domains:
-- decision-making
-- leadership
-- OB
+  - decision-making
+  - leadership
+  - organizational-behavior
 tags:
-- heuristics
-- decision-making
-- judgment
-- cognitive-psychology
+  - heuristics
+  - decision-making
 sources:
 - Sternberg & Sternberg, Cognitive Psychology 7e, Ch12
 has_misconceptions: true
 has_evidence: true
 related_evidence:
   - "[[wiki/evidence/decision-biases-hr-review.md]]"
+  - "[[wiki/evidence/burkhard-2022-ceo-overconfidence.md]]"
 source_lines:
-- 24388
-- 24406
+  - 24388
+  - 24406
 status: draft
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:
-- "[[wiki/concepts/anchoring-bias.md]]"
-- "[[wiki/concepts/availability-heuristic.md]]"
-- "[[wiki/concepts/confirmation-bias.md]]"
-- "[[wiki/concepts/heuristics.md]]"
-- "[[wiki/concepts/hindsight-bias.md]]"
+  - "[[wiki/concepts/anchoring-bias.md]]"
+  - "[[wiki/concepts/availability-heuristic.md]]"
+  - "[[wiki/concepts/confirmation-bias.md]]"
+  - "[[wiki/concepts/heuristics.md]]"
+  - "[[wiki/concepts/hindsight-bias.md]]"
 related_frameworks:
 - "[[wiki/frameworks/cognitive-psychology.md]]"
 ---

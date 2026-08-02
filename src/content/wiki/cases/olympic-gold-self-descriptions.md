@@ -6,9 +6,8 @@ description: "美国金牌得主强调个人努力与才能,日本金牌得主�
 domains:
   - culture-change
 tags:
-  - 自我
-  - 跨文化
-  - 归因
+  - self-concept
+  - cross-cultural
 sources:
   - "Heine (2020): Ch6"
 source_lines: [4299, 4498]

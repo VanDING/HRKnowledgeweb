@@ -6,11 +6,7 @@ domains:
   - wellbeing
   - employee-relations
 tags:
-  - 心理健康
-  - 急救
-  - 危机干预
-  - 员工支持
-  - EAP
+  - mental-health
 sources:
   - "Spector, I-O Psychology 7e, Ch11"
   - "Armstrong, Armstrong's Handbook of HRM 8e, Ch27"

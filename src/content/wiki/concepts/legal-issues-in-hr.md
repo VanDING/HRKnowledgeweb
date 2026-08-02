@@ -12,10 +12,8 @@ domains:
   - legal
   - employee-relations
 tags:
-  - 法律
-  - 合规
-  - 员工关系
-  - HR管理
+  - compliance
+  - employee-relations
 sources:
   - "Dessler, Human Resource Management 16e, Ch14"
   - "Dessler, Human Resource Management 16e, Ch2"
@@ -31,6 +29,9 @@ related_concepts:
 related_frameworks:
   - "[[wiki/frameworks/eeo-compliance-framework.md]]"
 has_misconceptions: true
+has_evidence: true
+related_evidence:
+  - "[[wiki/evidence/manpower-2025-employment-compliance.md]]"
 ---
 # HR法律问题
 

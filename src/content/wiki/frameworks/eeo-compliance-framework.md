@@ -2,28 +2,28 @@
 type: framework
 title: EEO合规框架 (EEO Compliance Framework)
 aliases:
-- EEO Compliance Framework
-- 平等就业机会合规框架
-- 就业公平合规
+  - EEO Compliance Framework
+  - 平等就业机会合规框架
+  - 就业公平合规
 domains:
-- hr-compliance
-- compliance
-- employment-law
-- hr-operations
-- deib
+  - hr-compliance
+  - compliance
+  - employment-law
+  - hr-operations
+  - deib
 sources:
 - Dessler, Human Resource Management 16e, Ch2
 status: draft
 created: 2026-07-07
 updated: 2026-07-07
 source_lines:
-- 2128
-- 4423
+  - 2128
+  - 4423
 related_concepts:
-- "[[wiki/concepts/eeo-compliance.md]]"
-- "[[wiki/concepts/employment-law.md]]"
-- "[[wiki/concepts/compliance-management.md]]"
-- "[[wiki/concepts/workplace-safety.md]]"
+  - "[[wiki/concepts/eeo-compliance.md]]"
+  - "[[wiki/concepts/employment-law.md]]"
+  - "[[wiki/concepts/compliance-management.md]]"
+  - "[[wiki/concepts/workplace-safety.md]]"
 related_frameworks:
 - "[[wiki/frameworks/legal-compliance-framework.md]]"
 ---

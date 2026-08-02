@@ -18,12 +18,8 @@ domains:
   - leadership
   - learning
 tags:
-  - Argyris
-  - 行动理论
   - Model I
-  - 防御推理
-  - 双环学习
-  - 组织陷阱
+  - double-loop-learning
 sources:
   - Argyris, Personality and Organization
   - Schein, Organizational Culture and Leadership

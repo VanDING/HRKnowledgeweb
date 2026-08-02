@@ -2,35 +2,32 @@
 type: concept
 title: Zone of Proximal Development(最近发展区)
 aliases:
-- ZPD
-- 最近发展区
-- 潜在发展区
-- scaffolding
-- 支架式教学
+  - ZPD
+  - 最近发展区
+  - 潜在发展区
+  - scaffolding
+  - 支架式教学
 description: Vygotsky 提出的概念,指儿童独立完成任务的现有水平与在更有能力者帮助下可达到的潜在水平之间的差距区域
 domains:
-- psychology
-- learning
-- talent
-- OD
+  - psychology
+  - learning
+  - talent
+  - organization-development
 tags:
-- Vygotsky
-- learning
-- scaffolding
-- instruction
-- development
+  - learning
+  - development
 sources:
 - Berk, Development Through the Lifespan 6e, Ch5
 source_lines:
-- 12480
-- 12520
+  - 12480
+  - 12520
 status: draft
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:
-- "[[wiki/concepts/self-efficacy.md]]"
-- "[[wiki/concepts/brain-plasticity.md]]"
-- "[[wiki/concepts/private-speech.md]]"
+  - "[[wiki/concepts/self-efficacy.md]]"
+  - "[[wiki/concepts/brain-plasticity.md]]"
+  - "[[wiki/concepts/private-speech.md]]"
 related_frameworks:
 - "[[wiki/frameworks/social-cognitive-theory.md]]"
 ---

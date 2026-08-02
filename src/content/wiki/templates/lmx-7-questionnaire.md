@@ -4,7 +4,7 @@ title: "LMX-7 问卷"
 aliases: ["Leader-Member Exchange 7", "LMX-7 Scale"]
 book_source: "Northouse (2019), Chapter 7"
 domains:
-  - OB
+  - organizational-behavior
   - leadership
   - decision-making
 sources:

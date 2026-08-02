@@ -6,14 +6,10 @@ aliases:
   - 冲突化解
 description: The methods and processes involved in facilitating the peaceful ending of organizational conflict and restoring productive working relationships
 domains:
-  - ob
+  - organizational-behavior
   - conflict
   - communication
   - leadership
-tags:
-  - 冲突解决
-  - 冲突管理
-  - 人际沟通
 sources:
   - "Robbins, S.P. & Judge, T.A. (2019). Organizational Behavior (18e). Pearson, Chapter 18"
   - "Wikipedia, Conflict resolution"

@@ -10,10 +10,9 @@ domains:
   - organization-development
   - hr-analytics
 tags:
-  - OD
-  - 评估
-  - 干预效果
-  - 测量
+  - organization-development
+  - assessment
+  - measurement
 sources:
   - Cummings & Worley, Organization Development & Change 9e, Ch11
 source_lines:

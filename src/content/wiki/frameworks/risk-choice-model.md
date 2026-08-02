@@ -11,10 +11,6 @@ domains:
   - psychology
   - motivation
   - decision-making
-tags:
-  - Atkinson
-  - 成就动机
-  - 风险决策
 sources:
   - Rheinberg & Vollmeyer, Motivation 9e, Ch4
 source_lines:

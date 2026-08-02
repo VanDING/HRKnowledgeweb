@@ -4,7 +4,7 @@ title: "金发姑娘法则 (Goldilocks Rule)"
 aliases: ["Goldilocks rule", "金发姑娘法则", "最优挑战区间", "flow zone"]
 description: "最佳的动机和参与度产生于任务难度与个人能力刚好匹配时——既不太难(焦虑区)也不太易(无聊区)"
 domains: ["OB", "motivation", "performance-management", "learning", "job-design"]
-tags: ["motivation", "flow", "engagement", "goal-setting", "learning"]
+tags: ["motivation"]
 sources:
   - "Csikszentmihalyi, M. (1990). Flow: The Psychology of Optimal Experience."
   - "Locke, E. A., & Latham, G. P. (2002). Building a practically useful theory of goal setting."

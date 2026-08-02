@@ -6,12 +6,10 @@ aliases:
   - homicide adaptations
 description: "谋杀是进化心理机制的设计输出,而非行为故障——杀死竞争对手代表竞争关系的绝对终结"
 domains:
-  - "psychology"
-  - "forensic"
+  - psychology
+  - forensic
 tags:
-  - "进化心理学"
-  - "攻击行为"
-  - "谋杀"
+  - evolutionary-psychology
 sources:
   - "Duntley, The Handbook of EP, 2e, Ch10"
 source_lines: [13806, 15201]

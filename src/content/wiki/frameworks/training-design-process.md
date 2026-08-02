@@ -10,11 +10,8 @@ description: Noe 提出的系统化培训开发七步骤流程——基于教学
 domains:
   - training-development
 tags:
-  - 教学设计
-  - ADDIE
-  - 培训设计
-  - 流程
-  - ISD
+  - instructional-design
+  - process-management
 sources:
   - "Noe (2023): Chapter 1"
 source_lines: [1015, 1110]

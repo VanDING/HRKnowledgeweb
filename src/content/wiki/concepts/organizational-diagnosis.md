@@ -9,16 +9,13 @@ aliases:
   - Organization Assessment
 description: 系统性地评估组织功能状态, 识别问题和机会的方法论——包括数据收集, 分析和反馈,是多层次干预的基础
 domains:
-  - organizational-development
+  - organization-development
   - organizational-behavior
   - strategy
 tags:
-  - 组织诊断
-  - 组织评估
-  - 行动研究
-  - 组织发展
-  - OD
-  - 数据分析
+  - organizational-diagnosis
+  - organization-development
+  - data-analysis
 sources:
   - Robbins, S.P. & Judge, T.A. (2019). Organizational Behavior (18e). Pearson, Chapters 1, 15, 17
 source_lines:

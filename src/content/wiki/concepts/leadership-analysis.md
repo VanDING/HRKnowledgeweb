@@ -11,10 +11,7 @@ domains:
   - leadership
   - organization-development
 tags:
-  - 领导力
-  - 情境领导
-  - 特质论批判
-  - 领导-成员关系
+  - leadership
 sources:
   - McGregor, The Human Side of Enterprise, 1960, Ch13
 source_lines:

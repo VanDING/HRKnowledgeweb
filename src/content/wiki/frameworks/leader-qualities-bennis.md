@@ -10,11 +10,8 @@ domains:
   - strategy
   - culture
 tags:
-  - 领导力
-  - Bennis
-  - 品质
-  - 愿景
-  - 未来
+  - leadership
+  - vision
 sources:
   - "Bennis (2009): Chapter 10"
 prerequisites:

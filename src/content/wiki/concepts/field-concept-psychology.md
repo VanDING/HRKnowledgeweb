@@ -9,13 +9,10 @@ aliases:
   - "心物场"
 description: 心理学中的场是一个决定行为的应力与张力系统
 domains:
-  - "culture-change"
-  - "hr-analytics"
+  - culture-change
+  - hr-analytics
 tags:
-  - "Koffka"
   - "Gestalt"
-  - "场论"
-  - "Field Theory"
 sources:
   - "Koffka (1935): Ch2"
 source_lines: [415, 560]

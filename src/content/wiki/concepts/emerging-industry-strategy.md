@@ -8,10 +8,7 @@ description: Porter 关于在新形成行业中的竞争战略——技术不确
 domains:
   - strategy
 tags:
-  - 战略
-  - Porter
-  - 新兴行业
-  - 先发优势
+  - strategy
 sources:
   - "Porter, Competitive Strategy (1980), Ch10"
 source_lines: [3058, 3317]

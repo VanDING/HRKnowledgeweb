@@ -10,15 +10,14 @@ aliases:
   - culture change
 description: HR专业人员通过将外部客户期望转化为内部文化认同, 并有效管理组织变更过程来驱动业务成果的胜任力——HRCS R7中个人有效性第三高(14.2%)的域
 domains:
-  - organizational-development
+  - organization-development
   - culture
   - change-management
 tags:
-  - 胜任力
-  - 文化变革
-  - 组织发展
-  - 战略赋能者
-  - 变革管理
+  - competency
+  - culture-change
+  - organization-development
+  - change-management
 reference_books:
   - Ulrich, Victory Through Organization 1e, 2017
 sources:

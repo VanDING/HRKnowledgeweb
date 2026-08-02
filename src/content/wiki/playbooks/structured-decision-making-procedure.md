@@ -11,11 +11,9 @@ domains:
   - hr-analytics
   - management
 tags:
-  - 决策
-  - 流程
-  - 结构化
-  - 方法论
-  - SOP
+  - decision-making
+  - process-management
+  - methodology
 sources:
   - "Robbins & Judge, OB 18e, Ch5"
   - "Simon, Administrative Behavior, 1947"

@@ -1,6 +1,6 @@
 ---
 type: evidence
-title: Webb & Sheeran (2006) — 行为意图改变能否带来行为改变？实验证据元分析
+title: Webb & Sheeran (2006) — 行为意图改变能否带来行为改变？实验证据的元分析
 source: Psychological Bulletin
 report_type: 学术论文
 year: 2006
@@ -18,3 +18,25 @@ applicability:
 supported_concepts:
   - "[[wiki/concepts/self-efficacy.md]]"
   - "[[wiki/concepts/motivation.md]]"
+---
+
+## 引用信息
+
+Webb, T. L., & Sheeran, P. (2006). Does changing behavioral intentions engender behavior change? A meta-analysis of the experimental evidence. *Psychological Bulletin*, *132*(2), 249–268. https://doi.org/10.1037/0033-2909.132.2.249
+
+## 效应量概览
+
+- **意图改变**：d = 0.66（中到大效果）
+- **行为改变**：d = 0.36（小到中等效果）
+- **意图-行为差距**：意图改变仅能解释行为变异的一小部分
+- **差距更大**：在习惯性行为（吸烟、饮食）和人际行为中更为明显
+- **实施意图效果**：显著缩小意图-行为差距，使转化接近完全实现
+
+## 理论基础与实践启示
+
+**理论基础**：揭示了"意图-行为差距"的实验证据——仅靠增强动机不足以确保行为改变。习惯性行为的自动化线索会削弱意识控制的效力。
+
+**实践启示**：
+1. **超越简单说服**——行为促进项目应辅以实施意图（如"如果-那么"计划）
+2. **设置具体的行动计划**：明确何时、何地、如何行动，将良好意图转化为稳定行动
+3. **在设计培训/变革项目时**不仅要"改变想法"，更要"对接行动"

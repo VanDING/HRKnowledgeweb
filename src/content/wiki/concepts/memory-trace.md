@@ -12,11 +12,9 @@ description: 记忆是生理痕迹的有机组织系统,痕迹遵循格式塔定
 domains:
   - hr-analytics
 tags:
-  - Koffka
   - Gestalt
-  - 记忆
-  - 痕迹
-  - 学习
+  - memory
+  - learning
 sources:
   - 'Koffka (1935): Ch10, Ch11'
 source_lines:

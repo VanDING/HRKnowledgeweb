@@ -12,12 +12,6 @@ domains:
   - strategy
   - organization-development
   - planning
-tags:
-  - 战略分析
-  - 宏观环境
-  - 外部环境
-  - 环境扫描
-  - 竞争分析
 sources:
   - "Barney, J.B. & Hesterly, W.S. (2012). Strategic Management and Competitive Advantage (4e), Ch2"
   - "Porter, M.E. (1980). Competitive Strategy, Ch1"

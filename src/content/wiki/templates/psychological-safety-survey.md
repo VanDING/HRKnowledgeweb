@@ -6,9 +6,9 @@ domains:
   - performance
   - organization-development
 tags:
-  - 心理安全
-  - 团队
-  - 调查
+  - psychological-safety
+  - teams
+  - survey
 sources:
   - "Edmondson, The Fearless Organization, 2019"
 source_lines: [1147, 1166]

@@ -11,11 +11,7 @@ domains:
   - motivation
   - performance-management
 tags:
-  - 目标难度
-  - 目标明确性
-  - 元分析
-  - 绩效
-  - Locke & Latham
+  - performance
 sources:
   - 'Locke, E. A. & Latham, G. P. (1990): Chapter 2'
 source_lines:

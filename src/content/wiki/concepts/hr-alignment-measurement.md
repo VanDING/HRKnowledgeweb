@@ -15,11 +15,8 @@ domains:
   - hr-analytics
   - strategy
 tags:
-  - 对齐
-  - 测量
-  - 系统思维
-  - Galileo
-  - HR Scorecard
+  - alignment
+  - measurement
 sources:
   - Becker, Huselid & Ulrich, The HR Scorecard, Ch6
   - Kaplan & Norton, Strategy Maps, 2004, Ch8

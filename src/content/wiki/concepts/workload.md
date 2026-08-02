@@ -5,9 +5,9 @@ aliases:
   - workload
 description: 工作量（Workload）
 domains:
-  - "work-design"
-  - "occupational-health"
-  - "performance"
+  - work-design
+  - occupational-health
+  - performance
 sources:
   - "Spector, I-O Psychology 7e, Ch11"
 related_concepts:

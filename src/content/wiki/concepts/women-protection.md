@@ -9,8 +9,7 @@ description: 针对女职工经期, 孕期, 产期, 哺乳期(四期)提供特�
 domains:
   - legal
 tags:
-  - 女职工保护
-  - 劳动保护
+  - labor-protection
 sources:
   - "国务院:女职工劳动保护特别规定(2012)"
 source_lines: [5, 60]

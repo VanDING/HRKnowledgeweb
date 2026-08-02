@@ -32,6 +32,7 @@ related_evidence:
   - "[[wiki/evidence/shrm-2024-engagement-retention.md]]"
   - "[[wiki/evidence/zimmerman-2008-turnover.md]]"
   - "[[wiki/evidence/harrison-2006-job-attitudes.md]]"
+  - "[[wiki/evidence/aon-2026-human-capital-trends.md]]"
 ---
 
   - "[[wiki/evidence/griffeth-hom-2000-turnover.md]]"

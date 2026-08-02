@@ -9,8 +9,7 @@ description: 规定全国法定节假日和纪念日的放假办法
 domains:
   - legal
 tags:
-  - 工资工时
-  - 员工福利
+  - work-hours
 sources:
   - "国务院:全国年节及纪念日放假办法(2024修订)"
 source_lines: [18, 34]

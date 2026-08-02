@@ -12,8 +12,6 @@ domains:
   - research-methodology
 tags:
   - behavioral-economics
-  - anomalies
-  - kuhn
   - methodology
   - evidence-based
 sources:

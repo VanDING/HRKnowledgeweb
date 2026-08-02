@@ -3,8 +3,8 @@ type: framework
 title: 差距分析（Gap Analysis）
 description: 通过定义现状、目标状态及其差距进行反向推理的规划工具
 domains:
-- strategic-hrm
-- decision-making
+  - strategic-hrm
+  - decision-making
 sources:
 - Cambridge IfM, Gap Analysis
 has_failure_modes: true
@@ -12,12 +12,12 @@ status: draft
 created: 2026-07-07
 updated: 2026-07-08
 related_frameworks:
-- "[[wiki/frameworks/force-field-analysis.md]]"
-- "[[wiki/frameworks/importance-performance-matrix.md]]"
+  - "[[wiki/frameworks/force-field-analysis.md]]"
+  - "[[wiki/frameworks/importance-performance-matrix.md]]"
 related_concepts:
-- "[[wiki/concepts/organization-development.md]]"
-- "[[wiki/concepts/diagnostic-models.md]]"
-- "[[wiki/concepts/intervention-types.md]]"
+  - "[[wiki/concepts/organization-development.md]]"
+  - "[[wiki/concepts/diagnostic-models.md]]"
+  - "[[wiki/concepts/intervention-types.md]]"
 ---
 # 差距分析（Gap Analysis）
 

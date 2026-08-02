@@ -11,12 +11,6 @@ description: 影响个体设定目标水平和内容的前因——个体差异(
 domains:
   - motivation
   - individual-differences
-tags:
-  - 核心自我评价
-  - 内隐理论
-  - 目标锚定
-  - 自我效能
-  - 增长思维
 sources:
   - 'Locke & Latham (2013): Chapter 9'
 source_lines:

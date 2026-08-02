@@ -13,11 +13,8 @@ domains:
   - talent-acquisition
   - hr-analytics
 tags:
-  - 心理测量
-  - 选拔
-  - 测试效度
-  - 测试信度
-  - 公平就业
+  - psychometrics
+  - selection
 sources:
   - "Dessler, HRM 16e, Ch6"
 related_concepts:

@@ -2,45 +2,41 @@
 type: concept
 title: 非暴力沟通 (Nonviolent Communication)
 aliases:
-- Nonviolent Communication
-- NVC
-- 非暴力沟通
-- 共情沟通
-- Compassionate Communication
+  - Nonviolent Communication
+  - NVC
+  - 非暴力沟通
+  - 共情沟通
+  - Compassionate Communication
 description: 以观察, 感受, 需要和请求四个步骤为核心的沟通方法——旨在减少沟通中的防御性和冲突升级,促进共情理解和协作式问题解决
 domains:
-- communication
-- conflict-resolution
-- leadership
+  - communication
+  - conflict-resolution
+  - leadership
 tags:
-- 非暴力沟通
-- 共情
-- 沟通技巧
-- 冲突解决
-- 反馈
+  - feedback
 sources:
-- Robbins, S.P. & Judge, T.A. (2019). Organizational Behavior (18e). Pearson, Chapters 12, 18
-- Wikipedia, Nonviolent Communication
+  - Robbins, S.P. & Judge, T.A. (2019). Organizational Behavior (18e). Pearson, Chapters 12, 18
+  - Wikipedia, Nonviolent Communication
 source_lines:
-- 101
-- 130
+  - 101
+  - 130
 has_misconceptions: true
 status: draft
 created: 2026-07-06
 updated: 2026-07-08
 related_concepts:
-- "[[wiki/concepts/emotional-alignment.md]]"
-- "[[wiki/concepts/groupthink.md]]"
-- "[[wiki/concepts/interpersonal-communication.md]]"
-- "[[wiki/frameworks/team-effectiveness.md]]"
-- "[[wiki/concepts/negotiation-theory.md]]"
-- "[[wiki/concepts/interest-based-relational-approach.md]]"
-- "[[wiki/concepts/dialogue-bohm.md]]"
-- "[[wiki/concepts/mediation.md]]"
-- "[[wiki/concepts/negotiation.md]]"
+  - "[[wiki/concepts/emotional-alignment.md]]"
+  - "[[wiki/concepts/groupthink.md]]"
+  - "[[wiki/concepts/interpersonal-communication.md]]"
+  - "[[wiki/frameworks/team-effectiveness.md]]"
+  - "[[wiki/concepts/negotiation-theory.md]]"
+  - "[[wiki/concepts/interest-based-relational-approach.md]]"
+  - "[[wiki/concepts/dialogue-bohm.md]]"
+  - "[[wiki/concepts/mediation.md]]"
+  - "[[wiki/concepts/negotiation.md]]"
 related_frameworks:
-- "[[wiki/frameworks/conflict-resolution-framework.md]]"
-- "[[wiki/frameworks/group-dynamics.md]]"
+  - "[[wiki/frameworks/conflict-resolution-framework.md]]"
+  - "[[wiki/frameworks/group-dynamics.md]]"
 ---
 # 非暴力沟通 (Nonviolent Communication)
 

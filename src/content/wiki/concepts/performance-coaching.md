@@ -12,10 +12,9 @@ domains:
   - leadership
   - talent-development
 tags:
-  - 辅导
-  - 反馈
-  - 管理技能
-  - 发展
+  - coaching
+  - feedback
+  - development
 sources:
   - Aguinis, Performance Management 3e, Ch9
 source_lines:

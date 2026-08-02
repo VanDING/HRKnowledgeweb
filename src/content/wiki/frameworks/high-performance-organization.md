@@ -3,7 +3,7 @@ type: framework
 title: 高绩效组织（High Performance Organization, HPO）
 description: 替代传统科层/泰勒制的组织概念框架，通过扁平结构、自导团队、持续学习和适应能力实现可持续的卓越绩效
 domains:
-  - organization-dev
+  - organization-development
   - performance
 sources:
   - "Wikipedia, High performance organization"

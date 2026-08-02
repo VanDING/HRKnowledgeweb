@@ -10,12 +10,10 @@ description: Heckelman 改编自 Connors & Smith 的文化变革模型——信�
 domains:
   - culture
   - leadership
-  - OD
+  - organization-development
 tags:
-  - 文化变革
-  - 信念
-  - 组织行为
-  - 大规模变革
+  - culture-change
+  - organizational-behavior
 sources:
   - Carter et al., The Change Champion's Field Guide 1e, Ch2
 source_lines:

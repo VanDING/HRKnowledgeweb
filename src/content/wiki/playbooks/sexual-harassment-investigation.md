@@ -8,9 +8,8 @@ domains:
   - culture-change
   - deib
 tags:
-  - 性骚扰
-  - 调查
-  - 合规
+  - survey
+  - compliance
 sources:
   - Dessler, HRM 16e, Ch14
   - EEOC Guidelines on Harassment

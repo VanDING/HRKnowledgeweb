@@ -8,13 +8,10 @@ aliases:
   - 心理幸福感六维模型
 description: "心理幸福感的六个独立维度:自主性, 环境掌控, 个人成长, 积极关系, 人生目标, 自我接纳"
 domains:
-  - "psychology"
-  - "wellbeing"
+  - psychology
+  - wellbeing
 tags:
   - "positive-psychology"
-  - "Ryff"
-  - "psychological-well-being"
-  - "wellness"
 sources:
   - "Peterson (2006): Chapter 9"
 source_lines: [9560, 9580]

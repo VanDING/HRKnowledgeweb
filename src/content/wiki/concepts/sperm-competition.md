@@ -9,10 +9,8 @@ domains:
   - talent
   - culture
 tags:
-  - 进化
-  - 择偶
-  - 繁殖
-  - 两性冲突
+  - evolution
+  - mate-choice
 sources:
   - "Buss (Ed.), The Handbook of EP, 2e"
   - "Buss, Evolutionary Psychology 6e, Ch6"

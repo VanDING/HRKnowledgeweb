@@ -6,9 +6,7 @@ domains:
   - training-development
   - talent
 tags:
-  - 发展
-  - 生命周期
-  - 认知发展
+  - development
 sources:
   - "Berk (2022). Development Through the Lifespan (7e)."
   - "Santrock (2021). Life-Span Development (15e)."

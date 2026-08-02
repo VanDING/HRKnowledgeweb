@@ -17,13 +17,10 @@ domains:
   - hrm-foundation
 tags:
   - AI
-  - 智能体
-  - 招聘
-  - 学习发展
-  - 绩效管理
-  - 员工关系
-  - 员工体验
-  - 数字员工
+  - recruitment
+  - performance-management
+  - employee-relations
+  - employee-experience
 sources:
   - 原创写作, AI人力资源转型模块 模块3：智能体与工作流矩阵
 status: draft

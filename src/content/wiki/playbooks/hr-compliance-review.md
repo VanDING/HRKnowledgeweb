@@ -7,9 +7,7 @@ domains:
   - employee-relations
   - hrm-foundation
 tags:
-  - 合规
-  - 审计
-  - 自查
+  - compliance
 sources:
   - Dessler, HRM 16e, Ch3
   - Armstrong, SHRM Handbook 8e, Ch41

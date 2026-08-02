@@ -13,9 +13,6 @@ domains:
 tags:
   - positive-psychology
   - happiness
-  - set-point
-  - heritability
-  - Lykken
 sources:
   - 'Peterson (2006): Chapter 4'
 source_lines:

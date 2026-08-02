@@ -2,23 +2,23 @@
 type: framework
 title: 工作要求-控制模型(Demand-Control Model)
 aliases:
-- Karasek Job Strain Model
-- Job Demand-Control Model
-- JD-C Model
+  - Karasek Job Strain Model
+  - Job Demand-Control Model
+  - JD-C Model
 description: Karasek 1979 年提出的工作压力模型,通过工作要求和决策控制两个维度预测工作压力与健康结果
 domains:
-- wellbeing
-- psychology-foundation
-- organization-development
+  - wellbeing
+  - psychology-foundation
+  - organization-development
 sources:
-- Karasek, R.A. (1979). Job Demands, Job Decision Latitude, and Mental Strain. Administrative Science Quarterly, 24(2), 285-308.
-- Spector, I-O Psychology 7e, Ch11
-- Wikipedia, Occupational Stress
+  - Karasek, R.A. (1979). Job Demands, Job Decision Latitude, and Mental Strain. Administrative Science Quarterly, 24(2), 285-308.
+  - Spector, I-O Psychology 7e, Ch11
+  - Wikipedia, Occupational Stress
 related_concepts:
-- [[wiki/concepts/job-stress.md]]
-- [[wiki/concepts/burnout.md]]
-- [[wiki/concepts/workload-management.md]]
-- [[wiki/concepts/employee-wellbeing.md]]
+  - [[wiki/concepts/job-stress.md]]
+  - [[wiki/concepts/burnout.md]]
+  - [[wiki/concepts/workload-management.md]]
+  - [[wiki/concepts/employee-wellbeing.md]]
 related_frameworks:
 - [[wiki/frameworks/job-demands-resources-model.md]]
 status: draft

@@ -13,10 +13,7 @@ domains:
   - diversity
   - deib
 tags:
-  - 加拿大人权
-  - 雇佣法
-  - 合理适应
-  - BFOR
+  - employment-law
 sources:
   - Noe et al., Strategic HRM 2ce, Ch3
 source_lines: [3402, 3431]

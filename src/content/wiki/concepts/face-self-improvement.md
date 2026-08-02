@@ -10,9 +10,8 @@ description: 东亚文化中基于面子维持和社会标准的自我提升导�
 domains:
   - culture-change
 tags:
-  - 动机
-  - 面子
-  - 自我
+  - motivation
+  - self-concept
 sources:
   - "Heine (2020): Ch8"
 source_lines: [11975, 13534]

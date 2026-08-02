@@ -12,9 +12,6 @@ domains:
 tags:
   - CSR
   - sustainability
-  - B Corp
-  - environmental-activism
-  - mission-driven
 sources:
   - "Chouinard, Yvon. Let My People Go Surfing, 2016"
   - "Wikipedia, Patagonia"

@@ -5,9 +5,8 @@ description: 基于绩效, 市场或晋升等场景的薪酬调整标准操作�
 domains:
   - performance-compensation
 tags:
-  - 薪酬
-  - 调整
-  - 流程
+  - compensation
+  - process-management
 sources:
   - "Dessler, HRM 16e, Ch11"
   - "Armstrong, SHRM Handbook 8e, Ch27"

@@ -12,10 +12,9 @@ domains:
   - employee-relations
   - legal
 tags:
-  - 工会
-  - 集体谈判
-  - 劳动关系
-  - 劳资关系
+  - labor-union
+  - collective-bargaining
+  - labor-relations
 sources:
   - "Budd, Labor Relations: Striking a Balance 5e, Ch1-Ch2"
   - "Dessler, Human Resource Management 16e, Ch15"

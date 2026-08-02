@@ -11,15 +11,9 @@ aliases:
   - "Sociotechnical Systems Theory"
 description: "解释组织结构与运作方式的三大经典理论——官僚制, X/Y理论和开放系统理论——各自从不同角度回答组织如何有效运作"
 domains:
-  - "psychology"
-  - "organizational-behavior"
-  - "hrm-foundation"
-tags:
-  - "organizational theory"
-  - "systems theory"
-  - "bureaucracy"
-  - "Theory X/Y"
-  - "sociotechnical"
+  - psychology
+  - organizational-behavior
+  - hrm-foundation
 sources:
   - "Spector, I-O Psychology 7e, Ch14"
 source_lines: [15730, 15980]

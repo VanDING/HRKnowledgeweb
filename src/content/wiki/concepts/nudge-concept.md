@@ -14,9 +14,6 @@ domains:
 tags:
   - behavioral-economics
   - nudge
-  - choice-architecture
-  - policy
-  - default-options
 sources:
   - 'Thaler, R. H. (2015). Misbehaving: The Making of Behavioral Economics. W. W. Norton, Ch31-Ch33'
   - 'Thaler, R. H., & Sunstein, C. R. (2008). Nudge: Improving Decisions About Health, Wealth, and Happiness'

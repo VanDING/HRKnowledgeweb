@@ -11,14 +11,10 @@ aliases:
   - "Nominal Group Technique"
 description: "群体在讨论和协商中做出决策的过程,受群体极化, 群体思维和头脑风暴等技术的影响"
 domains:
-  - "psychology"
-  - "organizational-behavior"
-  - "team-dynamics"
+  - psychology
+  - organizational-behavior
+  - team-dynamics
 tags:
-  - "group decision making"
-  - "groupthink"
-  - "brainstorming"
-  - "polarization"
   - "teams"
 sources:
   - "Spector, I-O Psychology 7e, Ch12"

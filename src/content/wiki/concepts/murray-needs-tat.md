@@ -7,17 +7,11 @@ aliases:
   - "Thematic Apperception Test"
 description: "默里提出人格由一系列心理需求和环境压力(press)的交互作用构成,通过 TAT 测量显性和隐性需求。"
 domains:
-  - "psychology"
-  - "assessment"
-  - "OB"
+  - psychology
+  - assessment
+  - organizational-behavior
 tags:
-  - "Murray"
   - "needs"
-  - "TAT"
-  - "achievement"
-  - "power"
-  - "affiliation"
-  - "projective"
 sources:
   - "Burger (2008): Chapter 7"
 source_lines: [182, 211]

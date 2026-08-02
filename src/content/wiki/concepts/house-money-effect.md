@@ -13,7 +13,6 @@ domains:
   - compensation
 tags:
   - behavioral-economics
-  - mental-accounting
   - risk
   - framing
 sources:

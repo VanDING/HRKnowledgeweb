@@ -7,7 +7,7 @@ aliases:
   - Merit Rating
 description: "绩效评估是对员工工作绩效的系统化评估——在薪酬管理中作为绩效加薪, 奖金和激励分配的核心决策依据"
 domains: ["compensation", "performance"]
-tags: ["绩效评估", "绩效管理", "薪酬", "评估误差"]
+tags: ["performance-appraisal"]
 sources:
   - "Milkovich, Newman & Gerhart (2014): Chapter 11"
 source_lines: [398, 597]

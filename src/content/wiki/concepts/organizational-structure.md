@@ -37,7 +37,8 @@ related_frameworks:
 
 has_evidence: true
 related_evidence:
-  - "[[wiki/evidence/mckinsey-2026-state-of-organizations.md]]"---
+  - "[[wiki/evidence/mckinsey-2026-state-of-organizations.md]]"
+---
 # 组织结构 (Organizational Structure)
 
 ## 书中定义(原文)

@@ -13,12 +13,8 @@ domains:
   - leadership
   - strategy
 tags:
-  - 组织
-  - 激励
-  - 诱因
-  - 贡献
-  - 参与
-  - 均衡
+  - motivation
+  - engagement
 sources:
   - "Simon, Administrative Behavior"
   - "McGregor, The Human Side of Enterprise"

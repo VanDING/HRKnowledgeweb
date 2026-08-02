@@ -7,16 +7,10 @@ aliases:
   - "Porter-Lawler NSQ"
 description: "15-item survey measuring managerial need fulfillment"
 domains:
-  - "HR"
-  - "motivation"
-  - "organizational-behavior"
-  - "research-methodology"
-tags:
-  - "need-satisfaction"
-  - "survey"
-  - "maslow"
-  - "questionnaire"
-  - "diagnostic"
+  - hr
+  - motivation
+  - organizational-behavior
+  - research-methodology
 sources:
   - "Porter & Lawler (1968): Appendix II"
 source_lines: [61, 90]

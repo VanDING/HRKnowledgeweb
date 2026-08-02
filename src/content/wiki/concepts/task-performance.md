@@ -7,7 +7,7 @@ aliases:
   - In-Role Performance
 domains:
   - performance-management
-  - ob
+  - organizational-behavior
 sources:
   - "Spector, Industrial-Organizational Psychology 7e, Ch4"
 source_lines:

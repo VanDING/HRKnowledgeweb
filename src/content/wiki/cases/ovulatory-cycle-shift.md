@@ -7,13 +7,12 @@ aliases:
   - Gangestad et al. 2005
 description: "一系列实验展示女性在受孕期对男性化特征和对称性的偏好增强,支持排卵期转换假说"
 domains:
-  - "psychology"
-  - "evolutionary-biology"
+  - psychology
+  - evolutionary-biology
 tags:
-  - "实验"
-  - "进化心理学"
-  - "择偶"
-  - "排卵周期"
+  - experiment
+  - evolutionary-psychology
+  - mate-choice
 sources:
   - "Gangestad, Thornhill & Garver-Apgar, The Handbook of EP, 2e, Ch14"
 source_lines: [7510, 7529]

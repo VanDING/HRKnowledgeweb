@@ -5,8 +5,7 @@ description: 用于系统化收集培训需求的标准化问卷——从组织,
 domains:
   - talent
 tags:
-  - 培训
-  - 需求
+  - training-development
   - L&D
 sources:
   - "Armstrong, SHRM Handbook 8e, Ch39"

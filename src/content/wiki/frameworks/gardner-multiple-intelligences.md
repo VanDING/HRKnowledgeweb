@@ -4,7 +4,7 @@ title: 加德纳多元智力理论 (Gardner's Multiple Intelligences)
 aliases: ["MI theory", "multiple intelligences", "多元智力", "Gardner多元智力"]
 description: "智力包含八种相对独立的模块——语言, 逻辑数学, 空间, 音乐, 身体动觉, 人际, 内省, 自然"
 domains: ["training-development", "talent-lifecycle", "hr-analytics"]
-tags: ["智力", "多元智力", "人才发展", "教育"]
+tags: ["intelligence"]
 sources:
   - "Sternberg & Sternberg (2016): Ch13"
 source_lines: [25800, 26000]

@@ -17,10 +17,9 @@ domains:
   - legal
   - employee-relations
 tags:
-  - 休假
-  - 福利
-  - 合规
-  - 员工关系
+  - benefits
+  - compliance
+  - employee-relations
 sources:
   - Dessler, HRM 16e, Ch13
   - Dessler, HRM 16e, Ch10

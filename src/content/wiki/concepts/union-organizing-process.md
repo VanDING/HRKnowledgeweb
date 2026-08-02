@@ -33,7 +33,8 @@ status: draft
 created: 2026-07-04
 updated: 2026-07-05
 related_concepts:
-  - "wiki/concepts/union-roles.md"---
+  - "wiki/concepts/union-roles.md"
+---
 # 工会组织过程
 
 ## 共识定义

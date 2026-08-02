@@ -12,9 +12,6 @@ domains:
   - public-health
 tags:
   - case-study
-  - adolescent-decision-making
-  - reproductive-health
-  - regulation
 sources:
   - Fischhoff (2012), Chapter 17
 created: 2026-07-07

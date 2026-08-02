@@ -12,10 +12,9 @@ domains:
   - learning
   - strategy
 tags:
-  - Senge
-  - 学习
-  - 组织发展
-  - 知识管理
+  - learning
+  - organization-development
+  - knowledge-management
 sources:
   - "Armstrong, M. & Taylor, S. (2014). Armstrong's Handbook of Human Resource Management Practice (13e). Kogan Page, Chapter 23"
 source_lines: [7573, 7602]

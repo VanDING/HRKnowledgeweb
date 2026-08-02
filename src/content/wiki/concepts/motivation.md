@@ -11,9 +11,9 @@ domains:
   - organizational-behavior
   - performance-management
 tags:
-  - 心理学
-  - 动机理论
-  - 组织行为
+  - psychology-foundation
+  - motivation-theory
+  - organizational-behavior
 sources:
   - "Murray, H. A. (1938). Explorations in Personality. Oxford University Press."
   - "Wikipedia, Goal setting"

@@ -9,13 +9,11 @@ aliases:
 description: "同质系列中的异类项目比同类项目更容易回忆,证明痕迹系统的组织原则"
 book_source: "Koffka (1935), Ch11"
 domains:
-  - "hranalytics"
+  - hr-analytics
 tags:
-  - "Koffka"
-  - "Gestalt"
-  - "von Restorff"
-  - "记忆"
-  - "实验"
+  - Gestalt
+  - memory
+  - experiment
 source_lines: [3875, 3905]
 status: draft
 created: 2026-07-06

@@ -11,12 +11,6 @@ domains:
   - wellbeing
   - compensation
   - employee-relations
-tags:
-  - financial-wellbeing
-  - financial-health
-  - total-rewards
-  - employee-benefits
-  - financial-stress
 sources:
   - "Armstrong, Armstrong's Handbook of Strategic HRM 8e, Ch27"
 source_lines: [10077, 10145]

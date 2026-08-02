@@ -11,11 +11,10 @@ domains:
   - performance
   - compensation
 tags:
-  - 薪酬
-  - 绩效
-  - 激励
-  - 奖励
-  - 公平
+  - compensation
+  - performance
+  - motivation
+  - fairness
 sources:
   - "Aguinis, Performance Management 3e, Ch10"
 source_lines: [11827, 14229]

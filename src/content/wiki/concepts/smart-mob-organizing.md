@@ -13,10 +13,8 @@ domains:
   - culture
   - strategy
 tags:
-  - 变革
-  - 社交网络
-  - 参与
-  - 自组织
+  - change
+  - engagement
 sources:
   - Carter et al., The Change Champion's Field Guide 1e, Ch15
 source_lines:

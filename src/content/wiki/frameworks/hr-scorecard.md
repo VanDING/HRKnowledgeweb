@@ -11,11 +11,9 @@ domains:
   - strategy
   - hr-analytics
 tags:
-  - 绩效
-  - 战略
-  - 度量
-  - 数据驱动
-  - 因果关系
+  - performance
+  - strategy
+  - measurement
 sources:
   - "Becker, Huselid & Ulrich, The HR Scorecard, Ch1"
   - "Becker, Huselid & Ulrich, The HR Scorecard, Ch2"

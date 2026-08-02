@@ -11,15 +11,12 @@ aliases:
   - Law of Effect
 description: Skinner 提出的学习过程——行为的未来概率取决于其后果的强化作用
 domains:
-  - OB
+  - organizational-behavior
   - training-development
   - psychology-foundation
   - hrm-foundation
 tags:
-  - Skinner
-  - conditioning
   - learning
-  - reinforcement
 sources:
   - "learning-theories.com, Operant Conditioning"
   - "Skinner, Science and Human Behavior, 1953, Ch5"

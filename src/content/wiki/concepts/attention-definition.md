@@ -7,7 +7,6 @@ aliases:
   - 分配性注意
 description: 主动选择和加工有限数量信息的过程
 domains: ["training-development", "leadership-teams"]
-tags: ["注意", "认知", "意识"]
 sources:
   - "Sternberg & Sternberg (2016): Ch4"
 source_lines: [6912, 6980]

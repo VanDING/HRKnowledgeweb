@@ -7,15 +7,13 @@ aliases:
   - 沉没成本偏差
 description: 人们对已投入(不可收回)的时间, 资金或精力持续投入资源的非理性倾向,即使继续投入已不再合理
 domains:
-  - OB
+  - organizational-behavior
   - decision-making
   - change-management
-  - HR
+  - hr
 tags:
   - cognitive-bias
   - decision-making
-  - change-management
-  - organizational-traps
 sources:
   - Arkes, H. R., & Blumer, C. (1985). The psychology of sunk cost. Organizational Behavior and Human Decision Processes, 35(1), 124-140.
   - 'Thaler, R. H. (2015). Misbehaving: The Making of Behavioral Economics. W. W. Norton, Ch8'
@@ -29,6 +27,9 @@ sources:
 status: draft
 created: 2026-07-05
 updated: 2026-07-05
+has_evidence: true
+related_evidence:
+  - "[[wiki/evidence/sleesman-2012-escalation-commitment.md]]"
 related_concepts:
   - "[[wiki/concepts/confirmation-bias.md]]"
   - "[[wiki/concepts/decision-making-biases.md]]"

@@ -9,15 +9,13 @@ description: 研究公平感知如何影响经济决策的两阶段博弈实验�
 domains:
   - decision-making
   - behavioral-economics
-  - OB
+  - organizational-behavior
   - labor-relations
   - negotiation
 tags:
   - behavioral-economics
   - fairness
-  - game-theory
   - negotiation
-  - self-interest
 sources:
   - 'Thaler, R. H. (2015). Misbehaving: The Making of Behavioral Economics. W. W. Norton, Ch15'
 source_lines:

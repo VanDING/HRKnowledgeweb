@@ -9,10 +9,8 @@ description: Porter 关于通过内部发展或收购进入新业务的分析框
 domains:
   - strategy
 tags:
-  - 战略
-  - Porter
-  - 进入战略
-  - 多元化
+  - strategy
+  - diversity
 sources:
   - "Porter, Competitive Strategy (1980), Ch16"
 source_lines: [4519, 4762]

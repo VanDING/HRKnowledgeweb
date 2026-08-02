@@ -7,15 +7,12 @@ aliases:
   - "AIM"
 description: 情绪强度是指个体体验情绪的典型强度差异——高情绪强度者对所有情绪（正面和负面）体验得更强烈、更深刻。
 domains:
-  - "psychology"
-  - "OB"
-  - "leadership"
-  - "emotions"
+  - psychology
+  - organizational-behavior
+  - leadership
+  - emotions
 tags:
-  - "Larsen"
-  - "affect-intensity"
   - "emotion"
-  - "emotional-reactivity"
 sources:
   - "Burger (2008): Chapter 8"
 source_lines: [208, 237]

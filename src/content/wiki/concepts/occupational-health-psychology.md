@@ -12,10 +12,8 @@ domains:
   - employee-experience
   - safety
 tags:
-  - occupational health
   - stress
   - wellbeing
-  - safety
 sources:
   - Spector, I-O Psychology 7e, Ch11
   - "Wikipedia, Occupational Health Psychology"

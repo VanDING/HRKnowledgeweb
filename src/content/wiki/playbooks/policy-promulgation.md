@@ -7,9 +7,8 @@ domains:
   - employee-relations
   - hrm-foundation
 tags:
-  - 规章制度
-  - 合规
-  - 流程
+  - compliance
+  - process-management
 sources:
   - "劳动合同法第4条"
   - "最高人民法院劳动争议司法解释"

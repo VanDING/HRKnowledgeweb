@@ -4,7 +4,7 @@ title: 人员运营（People Operations / People Ops）
 description: 对传统人力资源管理的整体性重塑——以人为先、主动性强、跨部门整合的现代人力资源运营模式
 domains:
   - hrm
-  - organization-dev
+  - organization-development
 sources:
   - "Wikipedia, People Operations"
 related_frameworks:

@@ -7,9 +7,8 @@ domains:
   - talent
   - leadership-teams
 tags:
-  - 进化
-  - 适应
-  - 心理模块
+  - evolution
+  - adaptation
 sources:
   - "Buss (2019). Evolutionary Psychology (6e)."
   - "Burger (2008): Chapter 9"

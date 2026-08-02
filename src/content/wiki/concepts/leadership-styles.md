@@ -11,10 +11,8 @@ domains:
   - leadership
   - organizational-behavior
 tags:
-  - 领导力
-  - 管理风格
-  - 组织行为
-  - 领导类型
+  - leadership
+  - organizational-behavior
 sources:
   - "Wikipedia, Leadership style"
 related_concepts:

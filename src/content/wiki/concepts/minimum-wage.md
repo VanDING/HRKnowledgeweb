@@ -9,8 +9,8 @@ description: 保障劳动者基本生活的最低工资标准的确定, 调整�
 domains:
   - legal
 tags:
-  - 工资工时
-  - 薪酬管理
+  - work-hours
+  - compensation
 sources:
   - "劳动和社会保障部:最低工资规定(2004)"
 source_lines: [9, 107]

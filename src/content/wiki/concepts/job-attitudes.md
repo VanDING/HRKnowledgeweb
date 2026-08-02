@@ -9,15 +9,12 @@ aliases:
   - 工作态度
 description: Job attitudes are evaluations of one's job expressing positive or negative feelings about various aspects of work, including satisfaction, involvement, commitment, perceived support, and engagement.
 domains:
-  - OB
-  - HR
+  - organizational-behavior
+  - hr
   - management
 tags:
   - attitudes
-  - job-satisfaction
-  - commitment
   - engagement
-  - retention
 sources:
   - 'Robbins & Judge (2019): Chapter 3'
   - 'Noe et al. (2016): Chapter 7'

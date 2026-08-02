@@ -8,13 +8,10 @@ aliases:
 description: Higgins 提出个体持有三种自我表征(实际自我, 理想自我, 应该自我),实际自我与后两者之间的差异导致特定的情绪后果。
 domains:
   - psychology
-  - HR
+  - hr
   - coaching
-  - OB
+  - organizational-behavior
 tags:
-  - Higgins
-  - self-concept
-  - cognitive
   - motivation
   - emotion
 sources:

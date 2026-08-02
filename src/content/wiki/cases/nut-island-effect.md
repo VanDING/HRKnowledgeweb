@@ -4,7 +4,7 @@ title: 坚果岛效应（Nut Island Effect）
 description: 一个关于高技能团队在管理层失联的情况下从高效自运转走向灾难性失败的经典组织行为案例
 domains:
   - leadership
-  - organization-dev
+  - organization-development
 sources:
   - "Levy, P.F., The Nut Island Effect: When Good Teams Go Wrong, Harvard Business Review, 2001"
   - "Wikipedia, Nut Island effect（条目综述）"

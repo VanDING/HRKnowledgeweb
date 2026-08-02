@@ -10,11 +10,8 @@ domains:
   - motivation
   - performance-management
 tags:
-  - 目标设定理论
-  - 动机
-  - 绩效
-  - 元分析
-  - 理论整合
+  - motivation
+  - performance
 sources:
   - 'Locke & Latham (2013): Chapter 1'
   - 'Locke & Latham (2013): Chapter 37'

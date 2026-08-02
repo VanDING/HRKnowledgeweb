@@ -8,10 +8,8 @@ description: Aguinis 提出的绩效测量方法选择框架——基于情境�
 domains:
   - performance
 tags:
-  - 绩效测量
-  - 评估
-  - 决策
-  - Aguinis
+  - assessment
+  - decision-making
 sources:
   - "Aguinis, Performance Management 3e, Ch4"
 source_lines: [4280, 4400]

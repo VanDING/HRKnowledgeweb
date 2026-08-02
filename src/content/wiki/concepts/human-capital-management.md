@@ -8,13 +8,9 @@ aliases:
 description: An approach to people management that treats employees as assets rather than costs, using metrics and analytics to guide strategic investment decisions and measure the value created by human capital
 domains:
   - strategy
-  - HR
+  - hr
   - analytics
 tags:
-  - human-capital
-  - HCM
-  - metrics
-  - analytics
   - evidence-based
   - ROI
 has_misconceptions: true
@@ -38,7 +34,18 @@ related_metrics:
 related_cases:
   - 7525
   - 7151
+source_lines: 
+- [7151, 7525]
 ---
+
+
+## 书中定义(原文)
+
+> "Human capital management (HCM) involves the strategic management of the knowledge, skills, and abilities of employees, which are viewed as a key source of competitive advantage, aiming to maximize the value of human capital investment."
+>
+> — Armstrong, M. (2021). Armstrong's Handbook of Strategic HRM, 8e, Ch17
+
+Card 的Armstrong (2021)定义
 
 # Human Capital Management (HCM)
 

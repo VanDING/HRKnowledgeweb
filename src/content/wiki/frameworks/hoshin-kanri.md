@@ -10,11 +10,6 @@ description: 源自日本战后时期的战略规划七步流程，通过自上�
 domains:
   - strategy
   - operations
-tags:
-  - 战略规划
-  - 目标部署
-  - PDCA
-  - 日本管理
 sources:
   - "Wikipedia, Hoshin Kanri"
 related_frameworks:

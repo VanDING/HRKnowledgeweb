@@ -12,13 +12,6 @@ domains:
   - communication
   - organization-development
   - leadership
-tags:
-  - dialogue
-  - Bohm
-  - group-communication
-  - suspension
-  - collective-thinking
-  - learning-organization
 sources:
   - "Wikipedia, Bohm Dialogue"
 related_concepts:

@@ -11,10 +11,8 @@ domains:
   - strategic-hrm
   - hrm-foundation
 tags:
-  - 规划
-  - 项目管理
-  - 目标设定
-  - 资源配置
+  - planning
+  - goal-setting
 sources:
   - "Cambridge IfM, Critical Path Analysis (CPA)"
 related_concepts:

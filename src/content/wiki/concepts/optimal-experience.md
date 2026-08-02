@@ -12,11 +12,8 @@ domains:
   - psychology-foundation
   - wellbeing
 tags:
-  - 心流
-  - 动机
-  - 投入
-  - 幸福感
-  - 最佳体验
+  - motivation
+  - wellbeing
 sources:
   - "learning-theories.com, Flow Theory"
   - "Csikszentmihalyi, Flow, 1990"

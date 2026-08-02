@@ -8,10 +8,7 @@ description: Porter 关于在无主导企业的零散型行业中竞争的战略
 domains:
   - strategy
 tags:
-  - 战略
-  - Porter
-  - 零散行业
-  - 行业分析
+  - strategy
 sources:
   - "Porter, Competitive Strategy (1980), Ch9"
 source_lines: [2738, 3057]

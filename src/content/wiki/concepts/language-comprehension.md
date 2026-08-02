@@ -8,7 +8,7 @@ aliases:
   - 词汇通达
 description: "感知, 识别和解释口头或书面语言的过程——包括词汇通达, 句法解析和语义整合"
 domains: ["training-development", "leadership-teams"]
-tags: ["语言", "理解", "阅读", "词汇"]
+tags: ["language"]
 sources:
   - "Sternberg & Sternberg (2016): Ch9"
 source_lines: [17861, 19109]

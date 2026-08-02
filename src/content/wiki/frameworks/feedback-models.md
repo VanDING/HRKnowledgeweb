@@ -14,9 +14,6 @@ domains:
   - training-development
 tags:
   - feedback
-  - performance-feedback
-  - coaching
-  - communication-skills
 sources:
   - "Robbins & Judge, Organizational Behavior 18e, Ch14"
   - "Center for Creative Leadership, SBI Feedback Model"

@@ -10,9 +10,8 @@ domains:
   - strategy
   - talent
 tags:
-  - 竞争优势
-  - 人力资本
-  - 战略HR
+  - competitive-advantage
+  - human-capital
 sources:
   - "Dessler, G. (2020). Human Resource Management (16e). Pearson, Chapter 3"
 source_lines: [13596, 13626]

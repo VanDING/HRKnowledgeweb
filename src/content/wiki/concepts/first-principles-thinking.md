@@ -13,11 +13,8 @@ domains:
   - innovation
   - cognition
 tags:
-  - 思维工具
-  - 创新
-  - 问题解决
-  - 理性思维
-  - 批判性思维
+  - innovation
+  - problem-solving
 sources:
   - Senge, P.M. (1990). The Fifth Discipline — Systems Thinking approach
   - Aristotle. Metaphysics (original concept)

@@ -10,10 +10,8 @@ description: 情绪是自我场中张力产生, 运作和释放的动态过程
 domains:
   - culture-change
 tags:
-  - Koffka
   - Gestalt
-  - 情绪
-  - 场论
+  - emotion
 sources:
   - 'Koffka (1935): Ch9'
 source_lines:

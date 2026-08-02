@@ -8,7 +8,6 @@ aliases:
   - 知识类型
 description: 陈述性知识(知道什么)与程序性知识(知道如何)——Anderson ACT-R认知架构的整合
 domains: ["training-development"]
-tags: ["知识表征", "技能习得", "ACT-R", "认知架构"]
 sources:
   - "Sternberg & Sternberg (2016): Ch8"
 source_lines: [16800, 17200]

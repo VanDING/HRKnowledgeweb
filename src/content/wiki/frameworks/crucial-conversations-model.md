@@ -13,12 +13,7 @@ domains:
   - organization-development
   - leadership
 tags:
-  - 关键对话
-  - 冲突解决
-  - 沟通
-  - 人类过程干预
-  - 第三方干预
-  - Cummings
+  - communication
 sources:
   - "Cummings, T.G. & Worley, C.G. (2014). Organization Development & Change (9e). Cengage, Ch12"
   - "Northouse, P.G. (2019). Leadership: Theory and Practice (8e). Sage, Ch13"

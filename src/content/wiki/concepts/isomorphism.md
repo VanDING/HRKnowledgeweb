@@ -9,10 +9,7 @@ description: 意识体验与潜在生理过程在摩尔层次上具有相同的�
 domains:
   - culture-change
 tags:
-  - Koffka
   - Gestalt
-  - Isomorphism
-  - 心身问题
 sources:
   - 'Koffka (1935): Ch1, Ch2'
 source_lines:

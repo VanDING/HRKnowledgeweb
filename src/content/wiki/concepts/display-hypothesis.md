@@ -13,10 +13,7 @@ domains:
   - talent
   - strategy
 tags:
-  - 文化
-  - 艺术
-  - 性选择
-  - Miller
+  - culture
 sources:
   - "Buss (Ed.), The Handbook of EP, 2e"
   - "Buss, Evolutionary Psychology 6e, Ch13"

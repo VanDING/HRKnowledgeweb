@@ -4,14 +4,8 @@ title: 霍桑访谈法 (Hawthorne Interview Method)
 description: 霍桑研究中发展的非指导性访谈技术——通过倾听员工的态度和感受来理解工作情境中的社会心理因素
 domains:
   - hrm-foundation
-  - OB
+  - organizational-behavior
   - organization-development
-tags:
-  - Hawthorne
-  - Mayo
-  - 访谈
-  - 倾听
-  - 监督
 sources:
   - "Mayo, The Human Problems of an Industrial Civilization, 1933, Ch4"
   - "Roethlisberger & Dickson, Management and the Worker, 1939"

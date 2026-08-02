@@ -2,23 +2,23 @@
 type: concept
 title: 社会认同 (Social Identity)
 aliases:
-- Social Identity
-- 社会身份
-- 社会认同感
+  - Social Identity
+  - 社会身份
+  - 社会认同感
 description: 个体通过其所属社会群体（家庭、同龄人、组织、文化）来定义自我概念的部分——社会认同的发展始于童年期并在整个生命周期中持续演化
 domains:
-- psychology
-- developmental-psychology
-- organizational-behavior
-- HR
+  - psychology
+  - developmental-psychology
+  - organizational-behavior
+  - hr
 sources:
 - Berk, L.E., Development Through the Lifespan 6e, Ch10
 related_concepts:
-- "[[wiki/concepts/peer-groups.md]]"
-- "[[wiki/frameworks/social-identity-theory.md]]"
-- "[[wiki/concepts/self-concept.md]]"
-- "[[wiki/concepts/social-cognition.md]]"
-- "[[wiki/concepts/social-comparison.md]]"
+  - "[[wiki/concepts/peer-groups.md]]"
+  - "[[wiki/frameworks/social-identity-theory.md]]"
+  - "[[wiki/concepts/self-concept.md]]"
+  - "[[wiki/concepts/social-cognition.md]]"
+  - "[[wiki/concepts/social-comparison.md]]"
 status: draft
 created: 2026-07-09
 updated: 2026-07-09

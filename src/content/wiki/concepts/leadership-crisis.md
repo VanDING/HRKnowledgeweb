@@ -10,9 +10,8 @@ domains:
   - strategy
   - culture
 tags:
-  - 领导力
-  - Bennis
-  - 组织诊断
+  - leadership
+  - organizational-diagnosis
 sources:
   - "Bennis (2009): Chapter 1"
 source_lines: [1365, 2679]

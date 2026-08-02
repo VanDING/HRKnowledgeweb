@@ -10,9 +10,8 @@ domains:
   - hrm-foundation
   - deib
 tags:
-  - 劳动关系
-  - 员工代表权
-  - 工会
+  - labor-relations
+  - labor-union
 sources:
   - "Budd, J. W. (2018). Labor Relations: Striking a Balance (5e). McGraw-Hill, Ch3."
 related_concepts:

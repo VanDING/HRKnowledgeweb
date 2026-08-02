@@ -10,9 +10,9 @@ domains:
   - strategy
   - hrm-foundation
 tags:
-  - 战略
-  - 规划
-  - 流程
+  - strategy
+  - planning
+  - process-management
 has_pitfalls: true
 sources:
   - "Dessler, HRM 16e, Ch3"

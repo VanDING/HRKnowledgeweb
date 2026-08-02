@@ -10,11 +10,6 @@ description: 约翰·霍兰德提出的六种人格类型——现实型、研�
 domains:
   - talent-acquisition
   - training-development
-tags:
-  - 职业测评
-  - 人格类型
-  - 人职匹配
-  - 自我指导搜索
 sources:
   - "Robbins & Judge, OB 18e, Ch4"
 related_concepts:

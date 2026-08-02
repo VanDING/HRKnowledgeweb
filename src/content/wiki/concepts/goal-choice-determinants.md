@@ -9,12 +9,6 @@ aliases:
 description: 个体的目标选择是'想要达到什么'与'判断能达到什么'的综合——由感知能力和感知合意性两大类因素共同决定
 domains:
   - motivation
-tags:
-  - 目标选择
-  - 抱负水平
-  - 感知能力
-  - 社会规范
-  - Locke & Latham
 sources:
   - 'Locke, E. A. & Latham, G. P. (1990): Chapter 5'
 source_lines:

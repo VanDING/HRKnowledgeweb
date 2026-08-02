@@ -6,10 +6,8 @@ domains:
   - culture-change
   - international-hrm
 tags:
-  - 文化
-  - 跨文化
-  - 多元性
-  - 认知风格
+  - culture
+  - cross-cultural
 sources:
   - "Heine (2020): Ch1-Ch15"
   - "Markus & Kitayama (1991)"

@@ -10,10 +10,7 @@ description: 学习者以小组形式共同解决问题、完成任务或创造�
 domains:
   - training-development
 tags:
-  - 教学设计
-  - 协作学习
-  - 合作学习
-  - 参与式教学
+  - instructional-design
 sources:
   - "Vygotsky, L. (1978). Mind in Society. Harvard UP, Ch4"
   - "Slavin, R.E. (1995). Cooperative Learning: Theory and Research. Allyn & Bacon, Ch1"

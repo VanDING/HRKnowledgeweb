@@ -74,7 +74,7 @@ status: draft
 |:-----|:-----|
 | [[wiki/concepts/motivation-theories.md\|动机理论]] | 动机的主要理论框架概览 |
 | [[wiki/frameworks/hierarchy-of-needs.md\|马斯洛需求层次]] | 需求层次理论——生理→安全→归属→尊重→自我实现 |
-| [[wiki/concepts/herzberg-motivation-hygiene-theory.md\|双因素理论]] | 保健因素与激励因素的区分 |
+| [[wiki/frameworks/herzberg-motivation-hygiene-theory.md\|双因素理论]] | 保健因素与激励因素的区分 |
 | [[wiki/frameworks/expectancy-theory.md\|期望理论]] | Vroom——E×I×V：努力→绩效→结果的预期 |
 | [[wiki/frameworks/equity-theory.md\|公平理论]] | Adams——投入产出比的公平感知驱动行为 |
 | [[wiki/frameworks/goal-setting-theory.md\|目标设定理论]] | Locke & Latham——具体而有挑战的目标驱动高绩效 |

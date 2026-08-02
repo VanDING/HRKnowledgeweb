@@ -4,7 +4,7 @@ title: 垃圾桶模型（Garbage Can Model）
 description: Cohen、March 和 Olsen（1972）提出的组织决策模型，描述"有组织无序"状态下的非理性决策过程
 domains:
   - decision-making
-  - organization-dev
+  - organization-development
 sources:
   - "Wikipedia, Garbage can model"
 related_frameworks:

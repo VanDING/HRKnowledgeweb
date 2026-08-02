@@ -8,9 +8,8 @@ description: 收集竞争对手或同类企业薪酬数据以确定市场工资�
 domains:
   - compensation
 tags:
-  - 薪酬
-  - 调查
-  - 竞争性
+  - compensation
+  - survey
 sources:
   - Dessler, HRM 16e, Ch11
   - Dessler, HRM 16e, Glossary

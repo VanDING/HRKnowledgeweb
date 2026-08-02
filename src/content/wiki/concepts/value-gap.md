@@ -10,10 +10,8 @@ description: 未来战略抱负与现实之间的差距——驱动组织变革�
 domains:
   - strategy
 tags:
-  - 战略规划
-  - 目标设定
-  - 变革
-  - 量化
+  - goal-setting
+  - change
 sources:
   - Kaplan & Norton, Strategy Maps, 2004, Ch12
 source_lines:

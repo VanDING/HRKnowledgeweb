@@ -7,16 +7,8 @@ aliases:
   - "Libidinal Stages"
 description: "Freud 的五阶段心理性欲发展模型:口腔/肛门/性器/潜伏/生殖期。"
 domains:
-  - "psychology"
-  - "developmental-psychology"
-tags:
-  - "Freud"
-  - "psychosexual"
-  - "oral"
-  - "anal"
-  - "phallic"
-  - "Oedipus"
-  - "fixation"
+  - psychology
+  - developmental-psychology
 sources:
   - "Burger (2008): Chapter 3"
 source_lines: [122, 151]

@@ -10,10 +10,7 @@ domains:
   - leadership
   - performance
 tags:
-  - 情境领导
-  - SLII
-  - 辅导
-  - 追随者准备度
+  - coaching
 sources:
   - Northouse, Leadership 8e, Ch5
 status: draft

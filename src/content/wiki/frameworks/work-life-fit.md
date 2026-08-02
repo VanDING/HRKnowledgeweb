@@ -10,11 +10,6 @@ domains:
   - work-life
   - talent-management
   - benefits
-tags:
-  - 工作生活平衡
-  - 弹性工作
-  - 儿童托管
-  - 人才保留
 sources:
   - "Cascio & Boudreau (2011): Chapter 7"
 source_lines: [6707, 6736]

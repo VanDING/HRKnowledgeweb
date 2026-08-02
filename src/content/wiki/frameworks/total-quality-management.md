@@ -10,10 +10,8 @@ domains:
   - quality
   - operations
 tags:
-  - 质量管理
-  - 持续改进
-  - 全员参与
-  - 客户导向
+  - quality-management
+  - continuous-improvement
 sources:
   - "Wikipedia, Total quality management"
 related_frameworks:

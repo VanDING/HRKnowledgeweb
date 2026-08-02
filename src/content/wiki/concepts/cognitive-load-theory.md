@@ -10,9 +10,7 @@ domains:
   - training-development
   - psychology-foundation
 tags:
-  - 学习理论
-  - 认知心理学
-  - 教学设计
+  - instructional-design
 sources:
   - 'Sweller, J. (1988). Cognitive Load During Problem Solving: Effects on Learning. Cognitive Science, 12(2), 257–285.'
   - 'learning-theories.com, Cognitive Load Theory'

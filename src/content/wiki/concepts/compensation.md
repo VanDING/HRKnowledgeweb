@@ -10,10 +10,9 @@ description: 组织为员工的劳动和服务提供的所有货币性和非货�
 domains:
   - compensation
 tags:
-  - 薪酬
-  - 激励
-  - 核心概念
-  - 总报酬
+  - compensation
+  - motivation
+  - total-rewards
 sources:
   - "Dessler, HRM 16e, Ch11-Ch13"
   - "Milkovich, Newman & Gerhart, Compensation 11e, Ch1-Ch2"
@@ -26,7 +25,10 @@ sources:
   - "Ulrich et al., HR from the Outside In 1e, Ch7"
 status: stable
 created: 2026-07-03
-updated: 2026-07-06
+updated: 2026-07-18
+has_evidence: true
+related_evidence:
+  - "[[wiki/evidence/aon-2026-human-capital-trends.md]]"
 related_concepts:
   - "[[wiki/frameworks/pay-for-performance.md]]"
   - "[[wiki/concepts/benefits.md]]"
@@ -59,7 +61,18 @@ related_metrics:
   - "[[wiki/metrics/range-penetration.md]]"
 related_templates:
   - "[[wiki/templates/pay-equity-analysis.md]]"
+source_lines: 
+- [1040, 2846]
 ---
+
+## 书中定义(原文)
+
+> "Compensation refers to all forms of financial returns and tangible services and benefits employees receive as part of an employment relationship, broadly categorized into base pay, variable pay, and benefits."
+>
+> — Milkovich, G.T., Newman, J.M. & Gerhart, B. (2014). Compensation, 11e, Ch1
+
+Card 的Milkovich (2014)定义
+
 # 薪酬与总报酬
 ## 共识定义
 

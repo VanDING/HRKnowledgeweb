@@ -13,11 +13,7 @@ domains:
   - culture-change
   - change-management
 tags:
-  - Schein
-  - 文化评估
-  - 对话
-  - 定性方法
-  - 文化诊断
+  - dialogue
 sources:
   - "Schein, E.H. with Schein, P. (2017). Organizational Culture and Leadership, 5th ed. Wiley, Ch15."
 source_lines: [8209, 8755]

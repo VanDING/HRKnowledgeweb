@@ -11,9 +11,8 @@ domains:
   - legal
   - communication
 tags:
-  - 伦理
-  - 诚信
-  - 公平
+  - ethics
+  - fairness
 sources:
   - "Dessler, G. (2020). Human Resource Management (16e). Pearson, Chapters 1, 14, 16"
 source_lines: [1137, 1166]
@@ -34,7 +33,10 @@ has_misconceptions: true
 
 has_evidence: true
 related_evidence:
-  - "[[wiki/evidence/deloitte-2026-hc-trends.md]]"---
+  - "[[wiki/evidence/deloitte-2026-hc-trends.md]]"
+  - "[[wiki/evidence/hoch-2018-ethical-servant-leadership.md]]"
+  - "[[wiki/evidence/legood-2020-trust-leadership.md]]"
+---
 # 人力资源管理伦理 (Ethics in HR)
 
 ## 书中定义(原文)

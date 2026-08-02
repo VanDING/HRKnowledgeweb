@@ -11,10 +11,7 @@ domains:
   - performance
   - hrm-foundation
 tags:
-  - 绩效评估
-  - 评估表
-  - 信息收集
-  - 多源反馈
+  - performance-appraisal
 sources:
   - Aguinis, Performance Management 3e, Ch6
 source_lines:

@@ -7,7 +7,7 @@ aliases:
   - 过度乐观
 description: "个体系统性地高估正面结果概率, 低估负面结果概率——'其他企业可能失败,但我不会'"
 domains: ["OB", "strategy", "entrepreneurship", "project-management", "planning"]
-tags: ["cognitive-bias", "optimism", "risk", "planning"]
+tags: ["cognitive-bias"]
 sources:
   - "Kahneman, D. (2011). Thinking, Fast and Slow."
   - "Burger (2008): Chapter 8"

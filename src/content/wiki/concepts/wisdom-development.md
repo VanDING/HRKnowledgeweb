@@ -12,13 +12,7 @@ domains:
   - psychology
   - talent
   - leadership
-  - OD
-tags:
-  - wisdom
-  - aging
-  - socioemotional
-  - late adulthood
-  - Carstensen
+  - organization-development
 sources:
   - "Berk, Development Through the Lifespan 6e, Ch18"
 source_lines: [42918, 43100]

@@ -6,12 +6,11 @@ aliases:
   - "FEELING Model"
 description: "洞察后跟进对话的六步骤流程:事实→情绪→鼓励→学习→启示→新目标"
 domains:
-  - "leadership"
-  - "coaching"
+  - leadership
+  - coaching
 tags:
-  - "跟进"
-  - "对话"
-  - "流程"
+  - dialogue
+  - process-management
 sources:
   - "Rock, Quiet Leadership (2006), Step 6"
 source_lines: [7161, 7558]

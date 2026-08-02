@@ -9,13 +9,10 @@ aliases:
   - "学习即组织"
 description: "学习是认知结构的组织与重组,而非机械联想或条件反射的积累"
 domains:
-  - "hr-analytics"
+  - hr-analytics
 tags:
-  - "Koffka"
-  - "Gestalt"
-  - "Köhler"
-  - "学习"
-  - "顿悟"
+  - Gestalt
+  - learning
 sources:
   - "Koffka (1935): Ch12, Ch13"
 source_lines: [4475, 5433]

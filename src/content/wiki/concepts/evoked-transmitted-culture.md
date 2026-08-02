@@ -8,9 +8,7 @@ description: "文化变异的两种路径——诱发文化由环境触发,传�
 domains:
   - culture-change
 tags:
-  - 文化起源
-  - 进化
-  - 变异
+  - evolution
 sources:
   - "Heine (2020): Ch3"
 source_lines: [766, 965]

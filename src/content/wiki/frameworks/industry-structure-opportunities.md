@@ -10,10 +10,6 @@ domains:
   - industry-analysis
 tags:
   - strategy
-  - industry-analysis
-  - emerging-industry
-  - declining-industry
-  - Barney
 sources:
   - "Barney, J.B. & Hesterly, W.S. (2012). Strategic Management and Competitive Advantage (4e). Pearson. Ch2."
 source_lines: [3100, 4190]

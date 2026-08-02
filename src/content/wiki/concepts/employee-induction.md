@@ -13,11 +13,9 @@ domains:
   - hrm
   - culture
 tags:
-  - 入职
-  - 新员工
-  - 社会化
-  - 培训
-  - 融入
+  - onboarding
+  - new-hire
+  - training-development
 sources:
   - "Dessler, HRM 16e, Ch8"
 status: draft

@@ -11,9 +11,6 @@ domains:
   - behavioral-economics
   - finance
 tags:
-  - behavioral-finance
-  - overreaction
-  - market-efficiency
   - behavioral-economics
 sources:
   - 'Thaler, R. H. (2015). Misbehaving: The Making of Behavioral Economics. W. W. Norton, Ch22'

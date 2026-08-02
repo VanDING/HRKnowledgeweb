@@ -10,11 +10,8 @@ description: Porter 关于承诺在竞争互动中的核心作用——通过明
 domains:
   - strategy
 tags:
-  - 战略
-  - Porter
-  - 承诺
-  - 威慑
-  - 博弈
+  - strategy
+  - commitment
 sources:
   - "Porter, Competitive Strategy (1980), Ch5"
 source_lines: [1548, 1775]

@@ -14,13 +14,8 @@ domains:
   - organization-development
   - learning
 tags:
-  - 知识管理
-  - SECI
-  - 隐性知识
-  - 显性知识
-  - 知识创造
-  - Nonaka
-  - 日本管理
+  - knowledge-management
+  - knowledge-creation
 sources:
   - "Nonaka, I. & Takeuchi, H. (1995): Chapter 3"
 source_lines: [994, 1193]

@@ -7,9 +7,8 @@ domains:
   - employee-relations
   - hr-analytics
 tags:
-  - 数据隐私
-  - 合规
-  - 个保法
+  - data-privacy
+  - compliance
 sources:
   - "中华人民共和国个人信息保护法"
 related_sources:

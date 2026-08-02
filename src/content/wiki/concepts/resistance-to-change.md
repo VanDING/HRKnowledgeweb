@@ -2,40 +2,38 @@
 type: concept
 title: 变革阻力
 aliases:
-- Resistance to Change
-- 变革抗拒
-- change resistance
+  - Resistance to Change
+  - 变革抗拒
+  - change resistance
 description: 群体标准创造维持现状的力场——个体改变需要超越群体标准的力
 domains:
-- culture-change
-- strategy
+  - culture-change
+  - strategy
 tags:
-- field-theory
-- Lewin
-- change
-- group-dynamics
+  - field-theory
+  - change
 sources:
-- Lewin, K. (1951). Field Theory in Social Science. Harper & Brothers, Ch9.
-- Lewin, K. (1947). Frontiers in Group Dynamics. Human Relations, 1, 2-38.
+  - Lewin, K. (1951). Field Theory in Social Science. Harper & Brothers, Ch9.
+  - Lewin, K. (1947). Frontiers in Group Dynamics. Human Relations, 1, 2-38.
 status: draft
 has_misconceptions: true
 created: 2026-07-04
 updated: 2026-07-05
 related_concepts:
-- "[[wiki/concepts/life-space.md]]"
-- "[[wiki/concepts/tension-system.md]]"
+  - "[[wiki/concepts/life-space.md]]"
+  - "[[wiki/concepts/tension-system.md]]"
 related_frameworks:
-- "[[wiki/frameworks/group-dynamics.md]]"
-- "[[wiki/frameworks/lewin-change-process.md]]"
-- "[[wiki/frameworks/lewin-field-theory.md]]"
-- "[[wiki/frameworks/force-field-analysis.md]]"
+  - "[[wiki/frameworks/group-dynamics.md]]"
+  - "[[wiki/frameworks/lewin-change-process.md]]"
+  - "[[wiki/frameworks/lewin-field-theory.md]]"
+  - "[[wiki/frameworks/force-field-analysis.md]]"
 related_playbooks:
 - "[[wiki/playbooks/change-management-process.md]]"
 related_templates:
 - "[[wiki/templates/change-readiness-assessment.md]]"
 related_cases:
-- "[[wiki/cases/lippitt-white-experiment.md]]"
-- "[[wiki/cases/bavelas-factory-experiment.md]]"
+  - "[[wiki/cases/lippitt-white-experiment.md]]"
+  - "[[wiki/cases/bavelas-factory-experiment.md]]"
 has_evidence: true
 related_evidence:
   - "[[wiki/evidence/oreg-2011-change-attitudes.md]]"

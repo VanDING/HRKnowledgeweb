@@ -11,12 +11,6 @@ description: "Alziari & Minbaeva 提出的 CHRO 作为业务领导者的角色�
 domains:
   - strategy
   - leadership
-tags:
-  - CHRO
-  - G3
-  - 高管团队
-  - 战略决策
-  - 治理结构
 sources:
   - "Nyberg, Ulrich et al., The Age of HR, 2026, Ch60"
 source_lines: [9911, 10082]

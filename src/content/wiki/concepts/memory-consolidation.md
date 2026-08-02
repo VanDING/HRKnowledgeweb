@@ -13,11 +13,9 @@ domains:
   - psychology-foundation
   - training-development
 tags:
-  - 记忆
-  - 学习
-  - 睡眠
-  - 海马体
-  - 神经科学
+  - memory
+  - learning
+  - neuroscience
 sources:
   - "Sternberg, Cognitive Psychology 7e, Ch5-Ch6"
 related_concepts:

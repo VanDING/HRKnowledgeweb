@@ -5,8 +5,8 @@ aliases:
   - organizational-design-principles
 description: 组织设计原则
 domains:
-  - "organizational-design"
-  - "organization-development"
+  - organizational-design
+  - organization-development
 sources:
   - "Cambridge IfM, Organizational Design"
 status: draft

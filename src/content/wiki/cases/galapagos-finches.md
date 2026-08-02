@@ -7,9 +7,6 @@ domains:
   - biology
 tags:
   - case-study
-  - evolution
-  - natural-selection
-  - darwin
 sources:
   - 'Buss, D.M. Evolutionary Psychology: The New Science of the Mind, 6e, Ch1'
 status: draft

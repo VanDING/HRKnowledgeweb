@@ -7,14 +7,12 @@ aliases:
   - 保留效应
 description: 一旦人们拥有了某物,对其估价显著高于拥有之前的愿意支付价格——'拥有的归我, 失去的才珍贵'
 domains:
-  - OB
+  - organizational-behavior
   - compensation
   - change-management
   - behavioral-economics
 tags:
   - behavioral-economics
-  - loss-aversion
-  - change-management
   - compensation
 sources:
   - Kahneman, D., Knetsch, J. L., & Thaler, R. H. (1990). Experimental tests of the endowment effect and the Coase theorem. Journal of Political Economy, 98(6), 1325-1348.

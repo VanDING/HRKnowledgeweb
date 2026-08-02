@@ -10,10 +10,7 @@ domains:
   - culture
   - talent
 tags:
-  - 进化
-  - 亲属
-  - 性
-  - Westermarck
+  - evolution
 sources:
   - "Buss (Ed.), The Handbook of EP, 2e"
   - "Buss, Evolutionary Psychology 6e, Ch8"

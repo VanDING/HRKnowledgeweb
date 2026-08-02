@@ -12,11 +12,7 @@ domains:
   - cross-cultural
   - work-design
 tags:
-  - Herzberg
-  - 跨文化
-  - 复制研究
-  - 工作动机
-  - 比较研究
+  - cross-cultural
 sources:
   - "Herzberg, F. (1993). Introduction to the Transaction Edition."
   - "Kobayashi, Y. & Igarishi, H. (1981). Tohuku Psychologica Folia, 40, 74-83."

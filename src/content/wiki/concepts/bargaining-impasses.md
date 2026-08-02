@@ -16,11 +16,9 @@ description: Budd 对劳资谈判僵局, 罢工/闭厂等经济武器以及第�
 domains:
   - employee-relations
 tags:
-  - 谈判
-  - 罢工
-  - 调解
-  - 仲裁
-  - 争议解决
+  - negotiation
+  - arbitration
+  - dispute-resolution
 sources:
   - 'Budd, Labor Relations: Striking a Balance 5e, Ch8'
   - "[[wiki/concepts/collective-bargaining-budd.md]]"

@@ -36,7 +36,8 @@ related_playbooks:
 
 has_evidence: true
 related_evidence:
-  - "[[wiki/evidence/mckinsey-2026-hr-monitor.md]]"---
+  - "[[wiki/evidence/mckinsey-2026-hr-monitor.md]]"
+---
 # 雇主品牌 (Employer Branding)
 
 ## 书中定义（原文）

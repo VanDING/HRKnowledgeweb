@@ -12,11 +12,8 @@ domains:
   - hr-compliance
   - hr-analytics
 tags:
-  - 数据治理
-  - 隐私
-  - 合规
-  - 伦理
-  - 数据质量
+  - compliance
+  - ethics
 sources:
   - "Dessler, HRM 16e, Ch3"
   - "Armstrong, SHRM Handbook 8e, Ch28"

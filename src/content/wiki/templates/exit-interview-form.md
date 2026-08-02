@@ -4,11 +4,10 @@ title: 离职面谈表
 description: 用于 HR 与离职员工进行面谈以了解离职原因和改进建议的标准化问卷
 domains:
   - talent
-  - hranalytics
+  - hr-analytics
 tags:
-  - 离职
-  - 面谈
-  - 保留
+  - turnover
+  - retention
 sources:
   - "Edwards, Predictive HR Analytics 3e, Ch6"
   - "Armstrong, SHRM Handbook 8e, Ch41"

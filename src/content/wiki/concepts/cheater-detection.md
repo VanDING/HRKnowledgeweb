@@ -12,10 +12,9 @@ domains:
   - organization-development
   - talent
 tags:
-  - 合作
-  - 推理
-  - 进化
-  - Cosmides
+  - cooperation
+  - reasoning
+  - evolution
 sources:
   - "Cosmides & Tooby (2016): Ch25"
   - "Buss, Evolutionary Psychology 6e, Ch9"

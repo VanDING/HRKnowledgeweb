@@ -8,66 +8,100 @@ aliases:
   - "HR Roles Framework"
 description: "A framework defining how HR professionals transition from administrative service providers to strategic business partners, operating at multiple organizational levels with both transactional and transformational responsibilities"
 domains:
-  - "HR"
-  - "strategy"
-tags:
-  - "Ulrich"
-  - "business-partner"
-  - "HR-roles"
-  - "strategic-HR"
-  - "HR-transformation"
+  - hr
+  - strategy
 sources:
+  - "Ulrich, D. (1997). Human Resource Champions, Ch2"
   - "Armstrong (2021): Chapter 12"
   - "Ulrich and Lake (1990)"
   - "Dyer and Holder (1988)"
+source_lines:
+  - [1309, 2397]
 status: draft
 created: 2026-07-05
-updated: 2026-07-05
+updated: 2026-07-21
 prerequisites:
   - "strategic-hrm"
-leads_to:
-  - "line-and-staff-hr"
 related_concepts:
   - "[[wiki/concepts/line-and-staff-hr.md]]"
   - "[[wiki/concepts/strategic-hrm.md]]"
-related_frameworks: []
-related_cases: []
+  - "[[wiki/concepts/hr-deliverables.md]]"
+  - "[[wiki/concepts/organization-capability.md]]"
+  - "[[wiki/concepts/victory-through-organization.md]]"
+related_frameworks:
+  - "[[wiki/frameworks/hrcs-competency-model.md]]"
+  - "[[wiki/frameworks/stakeholder-hr.md]]"
+related_cases:
+  - "[[wiki/cases/frontier-communications-transformation.md]]"
+  - "[[wiki/cases/ge-workout-change.md]]"
 ---
 # Ulrich HR Roles Model
 
 ## 框架定位
 
-The Ulrich HR Roles model defines how HR professionals transition from administrative service providers to strategic business partners who contribute to organizational goals through both transactional service delivery and transformational change leadership.
+The Ulrich HR Roles model (originally defined in Ulrich 1997, *Human Resource Champions*) provides a framework for HR professionals to transition from activity-focused "what I do" to deliverable-focused "what I deliver." It defines four distinct roles based on two axes: focus (Future/Strategic vs Day-to-Day/Operational) and activity (Process vs People). The four deliverables corresponding to these roles are: strategy execution, administrative efficiency, employee contribution, and capacity for change.
 
-## 框架全景
+## 书中定义(原文)
+
+> "The framework in Figure 2-1 describes—in terms of deliverables—four key roles that HR professionals must fulfill to make their business partnership a reality. These two axes represent the HR professional's focus and activities."
+>
+> — Ulrich (1997), Human Resource Champions, Ch2, p. 25
+
+| 角色 | 交付物 | 轴心维度 |
+|:-----|:-------|:---------|
+| 战略性 HR (Strategic Partner) | 战略执行 | 未来/战略 × 流程 |
+| 行政专家 (Admin Expert) | 行政效率 | 日常/运营 × 流程 |
+| 员工先锋 (Employee Champion) | 员工贡献 | 日常/运营 × 人员 |
+| 变革推动者 (Change Agent) | 变革能力 | 未来/战略 × 人员 |
+
+## Ulrich (1997) 原著核心框架
+
+Ulrich (1997) 在《Human Resource Champions》中提出了一个以**交付物（deliverables）**为核心的 HR 角色框架，区别于传统的以活动（activities）为导向的角色定义。框架建立在两个维度上：
+
+1. **焦点（Focus）**：未来/战略（Future/Strategic）vs 日常/运营（Day-to-Day/Operational）
+2. **活动（Activity）**：流程（Process）vs 人员（People）
+
+这两个维度构成四个象限，每个象限代表一个 HR 角色及对应的关键交付物：
+
+| 角色 | 焦点 | 交付物 | 比喻 |
+|:-----|:-----|:-------|:-----|
+| **Strategic Partner**（战略伙伴） | 未来/战略 × 流程 | 战略执行（Strategy Execution） | 帮助战略落地 |
+| **Administrative Expert**（行政专家） | 日常/运营 × 流程 | 行政效率（Administrative Efficiency） | 确保组织运作高效 |
+| **Employee Champion**（员工先锋） | 日常/运营 × 人员 | 员工贡献（Employee Contribution） | 关注员工需求与承诺 |
+| **Change Agent**（变革推动者） | 未来/战略 × 人员 | 变革能力（Capacity for Change） | 驱动组织转型与变革 |
+
+> "The two axes represent the HR professional's focus and activities. Focus ranges from long-term/strategic to short-term/operational. Activities range from managing processes (HR tools and systems) to managing people (employee needs). Together, these axes define four primary roles that HR professionals must fulfill to make their business partnership a reality."
+>
+> — Ulrich (1997), Human Resource Champions, Ch2
+
+### 核心原则：聚焦交付物而非活动
+
+> "HR professionals must focus more on the deliverables of their work than on doing their work better. They must articulate their role in terms of value created."
+>
+> — Ulrich (1997), Human Resource Champions, Ch1
+
+Ulrich 的核心论点是：HR 必须从"我做的是什么"（activities/doables）转向"我产出了什么"（deliverables）。四个角色不是 HR 要做的事，而是 HR 必须交付的价值。
+
+### 框架全景
 
 ```mermaid
-flowchart TD
-    subgraph Strategic Level
-        HRD["HR Director: Promote organizational goals, develop integrated HR strategies, consider ethical dimension"]
+graph TD
+    subgraph FUTURE_STRATEGIC["FUTURE / STRATEGIC FOCUS"]
+        SP["Strategic Partner<br/>交付物：战略执行"]
+        CA["Change Agent<br/>交付物：变革能力"]
     end
-    subgraph Functional Level
-        HRH["Head of HR: Same strategic role as Director but for their function"]
+    subgraph DAY_TO_DAY["DAY-TO-DAY / OPERATIONAL FOCUS"]
+        AE["Administrative Expert<br/>交付物：行政效率"]
+        EC["Employee Champion<br/>交付物：员工贡献"]
     end
-    subgraph Business Unit Level
-        HRBP["HR Business Partner: Embedded in business units, promote operational goals"]
+    subgraph PROCESS["PROCESS"]
+        SP
+        AE
     end
-    subgraph Service Level
-        HRA["HR Assistant/Adviser: Deliver effective HRM services, may contribute within speciality"]
+    subgraph PEOPLE["PEOPLE"]
+        CA
+        EC
     end
-    subgraph Activity Types
-        TR["Transactional: Recruitment, training, legal compliance, record keeping"]
-        TF["Transformational: OD, facilitating change, forward-looking strategies"]
-    end
-    HRD --> HRH --> HRBP --> HRA
-    TR -.-> TF
-```
-
-## 核心构成要素
-
-**Strategic Business Partner**: Initiated by Dyer and Holder (1988), the concept positions HR executives as equals to CFOs and other top executives. Ulrich and Lake (1990) specified criteria: spend time with customers diagnosing needs, actively participate in business planning meetings, understand business conditions, and demonstrate competence in business knowledge.
-
-**Hierarchy of Roles**: HR Directors promote achievement of organizational goals through integrated HR strategies; Heads of HR functions fulfill the same strategic role for their function; HR Business Partners are embedded in business units, promoting operational goals; HR Assistants/Advisers deliver effective services and may contribute to strategy within their speciality.
 
 **Transactional vs Transformational Activities**: Transactional activities include recruitment, training, dealing with people issues, legal compliance, record keeping, and employee services. Transformational activities involve organizational development, facilitating change, and developing forward-looking HR strategies.
 
@@ -120,6 +154,7 @@ General Electric under Jack Welch operationalized the HR business partner model:
 在角色实践中，HR应兼顾"伙伴"与"专家"的平衡：一方面与业务负责人定期高层对话，另一方面确保人事事务高效运转（如薪酬发放、招聘流程）。为强化伙伴角色，HR部门可组建跨职能团队，将HRBP嵌入业务单元，并建立以成果为导向的绩效文化。在领导力发展上，Ulrich模型强调HR应当培养一线管理者的"人才经理"能力，帮助其承担责任。通过这一分工，HR能够提升组织的执行力和战略敏捷性，同时确保员工体验得到关注。
 
 ## 参考文献
-- Armstrong (2021): Chapter 12
-- Ulrich and Lake (1990)
-- Dyer and Holder (1988)
+- Ulrich, D. (1997). *Human Resource Champions: The Next Agenda for Adding Value and Delivering Results*. Harvard Business School Press, Ch2.
+- Armstrong, M. (2021). *Armstrong's Handbook of Strategic Human Resource Management* (8th ed.). Kogan Page, Ch12.
+- Ulrich, D. & Lake, D. (1990). *Organizational Capability: Competing from the Inside Out*. Wiley.
+- Dyer, L. & Holder, G.W. (1988). "A Strategic Perspective of Human Resource Management." In *Human Resource Management: Evolving Roles and Responsibilities*, ed. L. Dyer. ASPA/BNA.

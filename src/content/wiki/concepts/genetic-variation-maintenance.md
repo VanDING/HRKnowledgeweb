@@ -11,12 +11,6 @@ aliases:
 description: 进化心理学需要与行为遗传学整合——个体差异的遗传变异通过各种选择压力维持
 domains:
   - culture
-tags:
-  - 遗传
-  - 变异
-  - 选择
-  - 基因
-  - Arslan
 sources:
   - "Arslan & Penke (2016): Ch45"
 source_lines: [39257, 40200]

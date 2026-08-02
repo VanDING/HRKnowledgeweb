@@ -6,9 +6,9 @@ domains:
   - performance-compensation
   - talent
 tags:
-  - 绩效
-  - 评估
-  - 流程
+  - performance
+  - assessment
+  - process-management
 sources:
   - "Dessler, HRM 16e, Ch9"
   - "Noe et al., Strategic HRM 2ce, Ch7"

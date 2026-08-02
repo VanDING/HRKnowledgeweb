@@ -12,11 +12,9 @@ description: Schein 的理想型文化——一种能够将持续学习稳定化
 domains:
   - culture-change
 tags:
-  - Schein
-  - 学习文化
-  - 领导力
-  - 组织变革
-  - 适应性
+  - leadership
+  - organizational-change
+  - adaptability
 sources:
   - Schein, Organizational Culture and Leadership (2017), Ch17
   - Senge, The Fifth Discipline (1990)
@@ -40,7 +38,9 @@ related_playbooks:
 
 has_evidence: true
 related_evidence:
-  - "[[wiki/evidence/deloitte-2026-hc-trends.md]]"---
+  - "[[wiki/evidence/deloitte-2026-hc-trends.md]]"
+  - "[[wiki/evidence/aon-2026-human-capital-trends.md]]"
+---
 
 # 学习文化 (Learning Culture)
 

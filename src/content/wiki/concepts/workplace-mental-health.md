@@ -12,11 +12,8 @@ domains:
   - wellbeing
   - employee-relations
 tags:
-  - 心理健康
-  - 心理支持
-  - EAP
-  - 压力管理
-  - 心理安全
+  - mental-health
+  - psychological-safety
 sources:
   - "Spector, I-O Psychology 7e, Ch11"
   - "Armstrong, Armstrong's Handbook of HRM 8e, Ch27"

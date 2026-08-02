@@ -9,10 +9,8 @@ description: 由罗伯特·加涅（Robert M. Gagné）于1965年提出的系统
 domains:
   - training-development
 tags:
-  - 教学设计
-  - 培训
-  - 认知主义
-  - 加涅
+  - instructional-design
+  - training-development
 sources:
   - "Gagné, R.M. (1985). The Conditions of Learning and Theory of Instruction 4e, Ch2-Ch3（学习结果分类与教学事件）"
   - "Gagné, R.M., Briggs, L.J. & Wager, W.W. (1992). Principles of Instructional Design 4e, Ch4-Ch7（教学设计原理：九大事件的操作化）"

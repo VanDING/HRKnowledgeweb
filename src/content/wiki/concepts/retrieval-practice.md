@@ -21,6 +21,8 @@ related_concepts:
   - "[[wiki/concepts/spaced-repetition.md]]"
 related_frameworks:
 
+  - "[[wiki/frameworks/forgetting-curve.md]]"
+  - "[[wiki/frameworks/forgetting-curve.md]]"
 related_metrics:
   - "[[wiki/metrics/economic-value-added.md]]"
 ---

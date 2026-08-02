@@ -12,10 +12,9 @@ domains:
   - culture-change
   - strategy
 tags:
-  - 持续变革
-  - 组织学习
-  - OD
-  - 适应
+  - organizational-learning
+  - organization-development
+  - adaptation
 sources:
   - "Cummings & Worley, Organization Development & Change 9e, Ch21"
 source_lines: [27355, 28770]

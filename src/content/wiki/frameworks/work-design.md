@@ -4,7 +4,7 @@ title: 工作设计（Work Design）
 description: 关于工作任务、活动、关系和责任的内容与组织方式的研究与实践框架，超越传统岗位设计，涵盖涌现性、社会性和自发性工作行为
 domains:
   - job-design
-  - organization-dev
+  - organization-development
 sources:
   - "Wikipedia, Work design"
 related_frameworks:

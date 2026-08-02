@@ -7,14 +7,9 @@ aliases:
   - 双因素理论
 description: Frederick Herzberg's theory proposing that job satisfaction and dissatisfaction are caused by different factors — intrinsic motivators and extrinsic hygiene factors
 domains:
-  - ob
+  - organizational-behavior
   - motivation
   - performance
-tags:
-  - 双因素理论
-  - 赫兹伯格
-  - 工作激励
-  - 保健因素
 sources:
   - "Robbins, S.P. & Judge, T.A. (2019). Organizational Behavior (18e). Pearson, Chapter 7"
 source_lines: [15125, 15155]

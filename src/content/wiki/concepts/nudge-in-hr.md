@@ -7,12 +7,10 @@ aliases:
   - 行为助推
 description: Applying behavioral economics and nudge theory to HR through subtle interventions that influence employee behavior without restricting freedom of choice.
 domains:
-  - ob
+  - organizational-behavior
   - communication
 tags:
-  - 行为经济学
-  - 助推
-  - 员工行为
+  - behavioral-economics
 sources:
   - "Dessler, G. (2020). Human Resource Management (16e). Pearson, Chapters 3, 14"
 source_lines: [10276, 10305]

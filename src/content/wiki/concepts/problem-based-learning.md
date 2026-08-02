@@ -10,10 +10,7 @@ description: 以真实问题为学习起点，通过学生自主探究和协作�
 domains:
   - training-development
 tags:
-  - 教学方法
-  - 建构主义
-  - 主动学习
-  - 探究式学习
+  - constructivism
 sources:
   - "Dewey, J. (1938). Experience and Education. Collier, Ch1-Ch4"
   - "Piaget, J. (1970). Science of Education and the Psychology of the Child. Viking, Ch2"

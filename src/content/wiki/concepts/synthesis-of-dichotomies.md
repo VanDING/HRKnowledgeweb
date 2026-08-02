@@ -12,12 +12,9 @@ domains:
   - strategy
   - organization-development
 tags:
-  - 认识论
-  - 方法论
-  - 知识创造
-  - Nonaka
-  - 辩证
-  - 范式转移
+  - epistemology
+  - methodology
+  - knowledge-creation
 sources:
   - 'Nonaka, I. & Takeuchi, H. (1995): Chapter 8'
 source_lines:

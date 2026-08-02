@@ -16,11 +16,6 @@ domains:
   - negotiation
 tags:
   - negotiation
-  - conflict-resolution
-  - Fisher-Ury
-  - principled-negotiation
-  - interest-based
-  - getting-to-yes
 sources:
   - "Wikipedia, Getting to Yes"
 related_concepts:

@@ -9,10 +9,8 @@ domains:
   - leadership-teams
   - strategy
 tags:
-  - 领导力
-  - 框架
-  - 创意
-  - 协作
+  - leadership
+  - collaboration
 sources:
   - "Teboul & Damier (2023): Ch1"
   - "Teboul & Damier (2023): Ch6"

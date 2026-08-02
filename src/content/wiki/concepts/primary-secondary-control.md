@@ -8,9 +8,8 @@ description: 首要控制通过改变环境实现目标,次要控制通过调整
 domains:
   - culture-change
 tags:
-  - 动机
-  - 控制
-  - 适应
+  - motivation
+  - adaptation
 sources:
   - 'Heine (2020): Ch8'
   - Rothbaum, Weisz & Snyder (1982)

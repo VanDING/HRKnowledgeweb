@@ -8,10 +8,6 @@ aliases:
 description: Training delivered at the workplace where employees learn by performing actual job tasks under supervision, including coaching, job rotation, and apprenticeships.
 domains:
   - training
-tags:
-  - 在职培训
-  - OJT
-  - 岗位技能
 sources:
   - Dessler, G. (2020). Human Resource Management (16e). Pearson, Chapter 8
   - "[[wiki/concepts/training-evaluation.md]]"

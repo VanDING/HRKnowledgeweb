@@ -10,10 +10,8 @@ domains:
   - culture-change
   - strategy
 tags:
-  - 行为主义
-  - 环境
-  - 控制
-  - 伦理
+  - behaviorism
+  - ethics
 sources:
   - 'Skinner, Science and Human Behavior (1953): Ch8'
 source_lines:

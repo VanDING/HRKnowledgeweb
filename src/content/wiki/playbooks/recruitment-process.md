@@ -5,9 +5,9 @@ description: 从招聘需求确认到录用通知的完整招聘操作流程
 domains:
   - talent
 tags:
-  - 招聘
-  - 流程
-  - 人才获取
+  - recruitment
+  - process-management
+  - talent-acquisition
 sources:
   - "Dessler, HRM 16e, Ch5"
   - "Noe et al., Strategic HRM 2ce, Ch5"

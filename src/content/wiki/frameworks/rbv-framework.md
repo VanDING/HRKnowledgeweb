@@ -9,15 +9,10 @@ aliases:
   - "Resource-Based View of the Firm"
 description: "A firm's sustained competitive advantage derives from resources that are Valuable, Rare, Inimitable, and Non-substitutable (VRIN), with human capital as a strategic asset"
 domains:
-  - "strategy"
-  - "HR"
+  - strategy
+  - hr
 tags:
   - "RBV"
-  - "VRIN"
-  - "competitive-advantage"
-  - "human-capital"
-  - "core-competencies"
-  - "dynamic-capabilities"
 sources:
   - "Armstrong (2021): Chapter 7"
   - "Barney (1991)"
@@ -41,7 +36,18 @@ related_frameworks:
   - "[[wiki/frameworks/capabilities-and-competences.md]]"
 related_cases:
   - "[[wiki/cases/southwest-airlines-vrio.md]]"
+source_lines: 
+- [2297, 2683]
 ---
+
+## 书中定义(原文)
+
+> "The resource-based view (RBV) of the firm asserts that sustainable competitive advantage derives from resources that are valuable, rare, inimitable, and non-substitutable (VRIN). Human capital, with its unique and complex nature, can form the basis of such a durable advantage."
+>
+> — Armstrong, M. (2021). Armstrong's Handbook of Strategic HRM, 8e, Ch7
+
+Armstrong (2021)框架定位
+
 # Resource-Based View (RBV / VRIN Framework)
 
 ## 框架定位

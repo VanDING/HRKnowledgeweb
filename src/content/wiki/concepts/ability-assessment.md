@@ -9,8 +9,8 @@ description: 规范工伤职工劳动能力鉴定的申请, 评定和管理的�
 domains:
   - legal
 tags:
-  - 安全健康
-  - 社会保险
+  - occupational-health-safety
+  - social-insurance
 sources:
   - "人力资源和社会保障部:劳动能力鉴定管理办法(2025)"
 source_lines: [15, 53]

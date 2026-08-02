@@ -4,7 +4,7 @@ title: 归纳推理 (Inductive Reasoning)
 aliases: ["empirical reasoning", "generalization", "causal inference", "归纳推理"]
 description: "从具体观察推导出可能结论的过程——经验方法的基础,无法得出逻辑确定结论"
 domains: ["hr-analytics", "strategy"]
-tags: ["推理", "归纳", "因果推断", "类比"]
+tags: ["reasoning"]
 sources:
   - "Sternberg & Sternberg (2016): Ch12"
 source_lines: [23900, 24924]

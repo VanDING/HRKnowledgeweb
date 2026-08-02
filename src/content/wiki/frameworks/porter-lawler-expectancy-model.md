@@ -6,11 +6,10 @@ aliases:
   - "Expectancy Model of Motivation"
 description: "9-variable model linking effort to performance and rewards"
 domains:
-  - "motivation"
-  - "organizational-behavior"
-  - "performance-management"
+  - motivation
+  - organizational-behavior
+  - performance-management
 tags:
-  - "expectancy-theory"
   - "motivation"
   - "performance"
   - "rewards"

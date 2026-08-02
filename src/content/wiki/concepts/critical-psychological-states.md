@@ -15,11 +15,7 @@ domains:
   - motivation
   - hrm-foundation
 tags:
-  - JCM
-  - 心理状态
-  - 内部动机
-  - 工作设计
-  - Hackman & Oldham
+  - work-design
 sources:
   - Hackman, J. R. & Oldham, G. R. (1980). Work Redesign. Addison-Wesley, Ch4.
 source_lines:

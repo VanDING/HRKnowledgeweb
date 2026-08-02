@@ -11,12 +11,8 @@ domains:
   - motivation
   - self-management
 tags:
-  - 自我调节
-  - 目标追求
-  - 规划
-  - 目标修正
-  - 目标脱离
-  - 自我契合
+  - self-regulation
+  - planning
 sources:
   - 'Locke & Latham (2013): Chapter 11'
   - Rheinberg & Vollmeyer, Motivation 9e, Ch7, Ch8

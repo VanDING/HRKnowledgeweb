@@ -9,10 +9,7 @@ description: 任何通过让学习者参与有意义的学习活动并反思其�
 domains:
   - training-development
 tags:
-  - 教学设计
-  - 参与式教学
-  - 协作学习
-  - 培训方法
+  - instructional-design
 sources:
   - "Vygotsky, L. (1978). Mind in Society. Harvard UP, Ch4"
   - "Slavin, R.E. (1995). Cooperative Learning: Theory and Research. Allyn & Bacon, Ch1"

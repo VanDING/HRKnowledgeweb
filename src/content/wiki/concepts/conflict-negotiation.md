@@ -7,14 +7,12 @@ aliases:
   - 冲突与谈判
 description: Conflict is a process beginning when one party perceives another has negatively affected something they care about. Negotiation is a process where parties exchange goods or services and attempt to agree on exchange rates.
 domains:
-  - OB
+  - organizational-behavior
   - management
-  - HR
+  - hr
 tags:
   - conflict
   - negotiation
-  - bargaining
-  - dispute-resolution
 sources:
   - 'Robbins & Judge (2019): Chapter 18'
 source_lines:

@@ -10,11 +10,9 @@ domains:
   - strategy
   - culture
 tags:
-  - 领导力
-  - Bennis
-  - 自我认知
-  - 发展
-  - 诚信
+  - leadership
+  - self-awareness
+  - development
 sources:
   - 'Bennis (2009): Chapter 2'
   - 'Bennis (2009): Chapter 3'

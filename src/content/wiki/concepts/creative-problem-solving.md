@@ -7,15 +7,14 @@ aliases:
   - CPS
 description: The process of generating novel and useful solutions to organizational challenges through creativity, innovation, and structured problem-solving techniques
 domains:
-  - ob
+  - organizational-behavior
   - decision-making
   - innovation
   - creativity
 tags:
-  - 创造性问题解决
-  - 创新
-  - 创造力
-  - 决策
+  - innovation
+  - creativity
+  - decision-making
 sources:
   - "Robbins, S.P. & Judge, T.A. (2019). Organizational Behavior (18e). Pearson, Chapter 5"
 source_lines: [32400, 32429]

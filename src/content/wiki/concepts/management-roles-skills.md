@@ -8,12 +8,9 @@ aliases:
   - 管理角色与技能
 description: Managers perform ten interrelated roles across interpersonal, informational, and decisional categories, requiring technical, human, and conceptual skills whose relative importance shifts with organizational level.
 domains:
-  - OB
+  - organizational-behavior
   - management
 tags:
-  - management
-  - roles
-  - skills
   - leadership
 sources:
   - 'Robbins & Judge (2019): Chapter 1'

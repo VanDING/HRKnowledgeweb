@@ -9,8 +9,7 @@ description: 弗雷德里克·泰勒提出的以科学替代经验法则的四�
 domains:
   - hrm-foundation
 tags:
-  - 核心框架
-  - 管理思想史
+  - history
 sources:
   - "Taylor, F.W. (1911): Chapter II"
 source_lines: [513, 2888]

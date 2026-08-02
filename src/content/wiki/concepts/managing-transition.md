@@ -12,10 +12,8 @@ domains:
   - culture-change
   - leadership
 tags:
-  - 过渡管理
-  - 变革
-  - OD
-  - 实施
+  - change
+  - organization-development
 sources:
   - Cummings & Worley, Organization Development & Change 9e, Ch10
 source_lines:

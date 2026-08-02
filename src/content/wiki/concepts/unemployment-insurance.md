@@ -9,8 +9,7 @@ description: 规范失业保险基金的筹集, 管理和失业人员基本生�
 domains:
   - legal
 tags:
-  - 基础法律
-  - 社会保险
+  - social-insurance
 sources:
   - "国务院:失业保险条例(1999)"
 source_lines: [18, 91]

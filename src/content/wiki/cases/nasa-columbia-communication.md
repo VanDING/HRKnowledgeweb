@@ -12,12 +12,8 @@ domains:
   - organizational-culture
   - change-management
 tags:
-  - 沟通
-  - 组织层级
-  - 告密
-  - 组织学习
-  - 安全文化
-  - NASA
+  - communication
+  - organizational-learning
 book_source: "Robbins & Judge, OB 18e"
 related_concepts:
   - "[[wiki/concepts/communication-in-organizations.md]]"

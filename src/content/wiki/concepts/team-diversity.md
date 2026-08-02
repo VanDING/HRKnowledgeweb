@@ -6,13 +6,11 @@ aliases:
   - Workforce Diversity
 description: Differences in demographic, cognitive, and experiential characteristics among team members, and their impact on team performance, innovation, and organizational outcomes.
 domains:
-  - ob
+  - organizational-behavior
   - talent
   - deib
 tags:
-  - 多样性
-  - 团队协作
-  - 包容性
+  - inclusion
 sources:
   - "Dessler, G. (2020). Human Resource Management (16e). Pearson, Chapters 2, 9, 12"
 source_lines: [176, 205]

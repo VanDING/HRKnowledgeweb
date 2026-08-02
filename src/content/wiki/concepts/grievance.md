@@ -12,10 +12,10 @@ domains:
   - employee-relations
   - legal-ethics-compliance
 tags:
-  - 劳资关系
-  - 员工关系
-  - 集体谈判
-  - 仲裁
+  - labor-relations
+  - employee-relations
+  - collective-bargaining
+  - arbitration
 sources:
   - "Dessler, HRM 16e, Ch15"
 related_concepts:

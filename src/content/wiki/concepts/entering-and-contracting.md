@@ -9,10 +9,7 @@ description: OD 过程的第一个阶段——界定相关客户, 选择 OD 从�
 domains:
   - organization-development
 tags:
-  - OD
-  - 签约
-  - 客户关系
-  - 变革启动
+  - organization-development
 sources:
   - Cummings & Worley, Organization Development & Change 9e, Ch4
 source_lines:

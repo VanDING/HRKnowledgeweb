@@ -6,9 +6,7 @@ domains:
   - hrm-foundation
   - talent
 tags:
-  - 职位说明书
-  - 流程
-  - 基础
+  - process-management
 sources:
   - "Dessler, HRM 16e, Ch4"
 source_lines: [6082, 7892]

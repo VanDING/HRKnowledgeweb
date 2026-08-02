@@ -11,10 +11,7 @@ domains:
   - hr-analytics
   - strategic-hrm
 tags:
-  - Porter
-  - 价值链
-  - 战略分析
-  - 竞争优势
+  - competitive-advantage
 sources:
   - "Armstrong, M. & Taylor, S. (2014). Armstrong's Handbook of Human Resource Management Practice (13e). Kogan Page, Ch21"
   - "Cambridge IfM, Porter's Value Chain"

@@ -9,17 +9,13 @@ aliases:
   - HRMS
 description: The use of digital technologies — web-based applications, HR information systems, AI, chatbots, social media, and smartphones — to facilitate HRM processes and support strategic people management
 domains:
-  - HR
+  - hr
   - technology
   - analytics
   - technology-management
 tags:
-  - digital
-  - HRIS
   - AI
   - technology
-  - e-HRM
-  - automation
 sources:
   - 'Armstrong (2021): Chapter 28'
 source_lines:

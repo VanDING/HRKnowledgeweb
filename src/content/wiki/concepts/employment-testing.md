@@ -11,9 +11,9 @@ domains:
   - talent-acquisition
   - assessment
 tags:
-  - 人才获取
-  - 评估
-  - 选拔
+  - talent-acquisition
+  - assessment
+  - selection
 sources:
   - "Wikipedia, Wonderlic test"
   - "Wikipedia, Situational judgement test"

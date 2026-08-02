@@ -5,8 +5,8 @@ aliases:
   - improshare
 description: Improshare（改良生产效率分享计划）
 domains:
-  - "compensation"
-  - "performance"
+  - compensation
+  - performance
 sources:
   - "Wikipedia, Improshare"
 related_concepts:

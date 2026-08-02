@@ -18,9 +18,6 @@ keywords: "民事 平等就业权 就业歧视 地域歧视"
 legal_provisions:
   - "《中华人民共和国就业促进法》第3条"
 source_pdf: "[[raw/canonical/law/cases/指导案例185号：闫佳琳诉浙江喜来登度假村有限公司平等就业权纠纷案.pdf]]"
-tags:
-  - 法律案例
-  - 指导性案例
 status: draft
 created: 2026-07-09
 updated: 2026-07-09

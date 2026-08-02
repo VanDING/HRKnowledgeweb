@@ -6,9 +6,9 @@ domains:
   - performance-compensation
   - employee-relations
 tags:
-  - 公平
-  - 动机
-  - 薪酬
+  - fairness
+  - motivation
+  - compensation
 has_failure_modes: true
 sources:
   - "Adams (1965). Inequity in social exchange."

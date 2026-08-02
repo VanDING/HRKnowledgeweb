@@ -4,7 +4,6 @@ title: "HR战略联结层次 (HR Strategic Linkage Levels)"
 aliases: ["HR战略连接层次", "HR-SM整合度"]
 description: "描述HR部门与组织战略规划之间由低至高的四种整合程度"
 domains: ["hrm", "strategy"]
-tags: ["战略联结", "HR角色", "Noe"]
 sources:
   - "Noe et al. (2016): Chapter 2"
 source_lines: [2293, 2325]

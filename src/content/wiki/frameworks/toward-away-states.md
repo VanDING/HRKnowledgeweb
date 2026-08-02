@@ -8,16 +8,10 @@ aliases:
   - "Approach-Avoid System"
 description: "大脑以分类世界为'危险'或'奖励'作为组织原则,驱动朝向(趋近)和远离(回避)两种基本状态。"
 domains:
-  - "neuroscience"
-  - "emotion"
-  - "stress-management"
-  - "leadership"
-tags:
-  - "threat and reward"
-  - "limbic system"
-  - "David Rock"
-  - "Evian Gordon"
-  - "emotional regulation"
+  - neuroscience
+  - emotion
+  - stress-management
+  - leadership
 sources:
   - "Rock, Your Brain at Work, 2009, Act II (Scene 7-9)"
   - "Rock, Quiet Leadership, 2006, Step 2"

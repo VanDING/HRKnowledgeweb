@@ -12,9 +12,8 @@ domains:
   - strategy
   - organization-development
 tags:
-  - 进化
-  - 文化
-  - 基因
+  - evolution
+  - culture
 sources:
   - "Buss (Ed.), The Handbook of EP, 2e"
   - "Buss, Evolutionary Psychology 6e, Ch13"

@@ -4,14 +4,11 @@ title: "精细加工可能性模型 (ELM)"
 aliases: ["Elaboration-Likelihood Model", "双路径说服模型", "central-peripheral routes"]
 description: "Petty & Cacioppo 提出,说服可通过中心路径或外围路径发生的双加工模型"
 domains:
-  - "culture-change"
-  - "leadership-teams"
-  - "HR"
+  - culture-change
+  - leadership-teams
+  - hr
 tags:
-  - "说服"
-  - "态度改变"
-  - "沟通"
-  - "双加工"
+  - communication
 sources:
   - "Baron & Branscombe, Social Psychology 13e, Ch5"
   - "Petty & Cacioppo (1986). Communication and Persuasion."

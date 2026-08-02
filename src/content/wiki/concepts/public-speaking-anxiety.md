@@ -12,11 +12,8 @@ domains:
   - communication
   - training-development
 tags:
-  - 焦虑
-  - 沟通
-  - 社交焦虑
-  - 演讲
-  - 表现焦虑
+  - anxiety
+  - communication
 sources:
   - "Gilovich, T., Medvec, V.H., & Savitsky, K. (2000). The Spotlight Effect in Social Judgment. Journal of Personality and Social Psychology, 78(2), 211-222."
 related_concepts:

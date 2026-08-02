@@ -12,11 +12,8 @@ domains:
   - hr-analytics
   - strategy
 tags:
-  - 分析
   - ROI
-  - 效用
-  - 成本效益
-  - 决策
+  - decision-making
 sources:
   - "Cascio, W.F. & Boudreau, J.W. (2011). Investing in People (2e). FT Press, Chapter 2, 7"
   - "Milkovich, G.T., Newman, J.M. & Gerhart, B. (2014). Compensation (11e). McGraw-Hill, Chapter 7-A"

@@ -12,10 +12,8 @@ description: 实验室决策任务面临的双重风险:被试从最小线索中
 domains:
   - psychology
   - research-methods
-  - HR-analytics
+  - hr-analytics
 tags:
-  - experimental design
-  - validity
   - decision-making
   - methodology
 sources:

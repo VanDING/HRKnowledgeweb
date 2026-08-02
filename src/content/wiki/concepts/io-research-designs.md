@@ -7,12 +7,11 @@ aliases:
   - "组织研究设计"
 description: "I-O 心理学中用于研究组织现象的系统性研究方法,涵盖实验设计, 调查设计, 观察设计和定性研究的完整工具箱"
 domains:
-  - "hr-analytics"
-  - "psychology"
+  - hr-analytics
+  - psychology
 tags:
-  - "研究方法"
-  - "研究设计"
-  - "元科学"
+  - research-methods
+  - research-design
 sources:
   - "Spector, I-O Psychology 7e, Ch2"
 source_lines: [1700, 2100]

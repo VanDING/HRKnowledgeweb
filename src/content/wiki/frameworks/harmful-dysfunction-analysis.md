@@ -9,11 +9,6 @@ aliases:
 description: Wakefield 提出判断精神障碍需同时满足"有害性"和"功能障碍"两个条件
 domains:
   - culture
-tags:
-  - 精神病理
-  - 诊断
-  - 功能
-  - Wakefield
 sources:
   - "Wakefield (2016): Ch42"
 source_lines: [33849, 34500]

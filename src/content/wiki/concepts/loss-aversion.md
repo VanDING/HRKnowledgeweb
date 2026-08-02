@@ -6,7 +6,7 @@ aliases:
   - 损失厌恶
 description: 人们对损失比对等量收益更敏感的倾向——损失的心理权重约为收益的2倍
 domains: ["decision-making", "behavioral-economics", "compensation", "change-management"]
-tags: ["behavioral-economics", "loss-aversion", "prospect-theory", "framing"]
+tags: ["behavioral-economics"]
 sources:
   - "Kahneman, D., & Tversky, A. (1979). Prospect theory. Econometrica."
   - "Thaler, R. H. (2015). Misbehaving: The Making of Behavioral Economics. W. W. Norton, Ch2, Ch4"

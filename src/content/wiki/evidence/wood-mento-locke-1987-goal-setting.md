@@ -1,6 +1,6 @@
 ---
 type: evidence
-title: Wood, Mento & Locke (1987) — 任务复杂性对目标设定效应调节作用的元分析
+title: Wood, Mento & Locke (1987) — 任务复杂性对目标设定效应的调节元分析
 source: Journal of Applied Psychology
 report_type: 学术论文
 year: 1987
@@ -17,3 +17,23 @@ applicability:
   scale: 所有规模
 supported_concepts:
   - "[[wiki/concepts/motivation.md]]"
+---
+
+## 引用信息
+
+Wood, R. E., Mento, A. J., & Locke, E. A. (1987). Task complexity as a moderator of goal effects: A meta-analysis. *Journal of Applied Psychology*, *72*(3), 416–425. https://doi.org/10.1037/0021-9010.72.3.416
+
+## 效应量概览
+
+- **简单任务**：d = 0.76，具体困难目标效应最大
+- **中等复杂任务**：d = 0.58，效应量有所下降
+- **复杂任务**：d = 0.43，效应量最小但仍为正
+- **调节变量**：目标承诺越强、任务知识越丰富，目标设定效果越显著
+
+## 理论基础与实践启示
+
+**理论基础**：目标设定理论——具体困难目标通过引导注意力、增强努力和促进策略发展来改进绩效；任务复杂性是重要边界条件。
+
+**实践启示**：
+1. **简单任务**：大胆设置高难度具体目标以充分激发绩效
+2. **复杂任务**：配合策略培训、知识辅导及目标承诺提升措施，以弥补复杂性的削弱作用

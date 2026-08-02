@@ -10,10 +10,10 @@ domains:
   - talent
   - culture
 tags:
-  - 择偶
-  - 性别差异
-  - 进化
-  - 跨文化
+  - mate-choice
+  - gender-differences
+  - evolution
+  - cross-cultural
 sources:
   - "Buss (Ed.), The Handbook of EP, 2e"
   - "Buss, Evolutionary Psychology 6e, Ch4"

@@ -14,10 +14,7 @@ domains:
   - self-regulation
   - psychology
 tags:
-  - 目标
-  - 计划
-  - 意志
-  - 行动执行
+  - goal
 sources:
   - "外部研究: Gollwitzer, P. M. (1999). Implementation Intentions: Strong Effects of Simple Plans. American Psychologist, 54(7), 493-503."
   - "外部研究: Gollwitzer, P. M., & Sheeran, P. (2006). Implementation Intentions and Goal Achievement: A Meta-Analysis of Effects and Processes. Advances in Experimental Social Psychology, 38, 69-119."

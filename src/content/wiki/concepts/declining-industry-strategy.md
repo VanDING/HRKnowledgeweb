@@ -9,10 +9,7 @@ description: Porter 关于在绝对销售量持续下降的行业中的四种战
 domains:
   - strategy
 tags:
-  - 战略
-  - Porter
-  - 衰退行业
-  - 终局战略
+  - strategy
 sources:
   - "Porter, Competitive Strategy (1980), Ch12"
 source_lines: [3502, 3784]

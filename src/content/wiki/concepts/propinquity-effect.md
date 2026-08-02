@@ -13,12 +13,7 @@ aliases:
 description: 物理接近是人际吸引的最强预测因子之一——我们更可能喜欢经常接触的人
 domains:
   - psychology
-  - OB
-tags:
-  - 人际吸引
-  - 接近
-  - 社会心理学
-  - 曝光
+  - organizational-behavior
 sources:
   - "Baron & Branscombe, Social Psychology 13e, Ch7"
 source_lines: [13119, 13134]

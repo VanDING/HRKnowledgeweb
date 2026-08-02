@@ -7,16 +7,13 @@ aliases:
   - 小样本谬误
 description: 人们高估小样本的代表性——小样本极端结果的概率远高于直觉,但大脑为这些极端结果编织因果故事
 domains:
-  - OB
-  - HR-analytics
+  - organizational-behavior
+  - hr-analytics
   - performance-management
   - selection
   - L&D
 tags:
-  - statistics
   - bias
-  - sampling
-  - HR-analytics
 sources:
   - Tversky, A., & Kahneman, D. (1971). Belief in the law of small numbers. Psychological Bulletin, 76(2), 105-110.
 status: draft

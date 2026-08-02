@@ -11,9 +11,6 @@ domains:
   - leadership
   - employee-relations
 tags:
-  - difficult-conversations
-  - crucial-conversations
-  - conflict-resolution
   - feedback
 sources:
   - "Patterson et al., Crucial Conversations, 2012"

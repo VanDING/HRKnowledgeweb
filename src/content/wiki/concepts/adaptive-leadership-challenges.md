@@ -10,10 +10,9 @@ description: Heifetz 提出的关键区分——技术性挑战有已知解决�
 domains:
   - leadership
 tags:
-  - 适应性
-  - 变革
-  - 技术性
-  - 学习
+  - adaptability
+  - change
+  - learning
 sources:
   - Northouse, Leadership 8e, Ch11
   - Heifetz, Leadership Without Easy Answers, 1994

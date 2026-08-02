@@ -12,11 +12,9 @@ domains:
   - talent
   - metrics
 tags:
-  - 工作设计
-  - JCM
-  - 测量
-  - 激励
-  - Hackman & Oldham
+  - work-design
+  - measurement
+  - motivation
 sources:
   - "Hackman, J. R. & Oldham, G. R. (1980). Work Redesign. Addison-Wesley, Ch4, Appendix C."
 source_lines: [3395, 3410]

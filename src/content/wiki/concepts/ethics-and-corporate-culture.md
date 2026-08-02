@@ -2,47 +2,44 @@
 type: concept
 title: 伦理与企业文化 (Ethics & Corporate Culture)
 aliases:
-- Ethics & Corporate Culture
-- 伦理文化
-- 道德文化
-- Ethical Culture
-- 企业伦理
-- 商业道德
+  - Ethics & Corporate Culture
+  - 伦理文化
+  - 道德文化
+  - Ethical Culture
+  - 企业伦理
+  - 商业道德
 description: 组织通过共享价值观, 规范和制度系统塑造成员伦理行为的文化机制——包含伦理气候类型, CSR 整合和伦理文化建设路径
 domains:
-- organizational-culture
-- ethics
-- governance
-- strategy
+  - organizational-culture
+  - ethics
+  - governance
+  - strategy
 tags:
-- 伦理
-- 企业文化
-- 伦理气候
-- CSR
-- 合规
-- 道德决策
+  - ethics
+  - CSR
+  - compliance
 sources:
 - Robbins, S.P. & Judge, T.A. (2019). Organizational Behavior (18e). Pearson, Chapters 5, 15
 source_lines:
-- 284
-- 313
+  - 284
+  - 313
 status: draft
 created: 2026-07-06
 updated: 2026-07-08
 related_concepts:
-- "[[wiki/concepts/decision-making.md]]"
-- "[[wiki/concepts/organizational-climate.md]]"
-- "[[wiki/concepts/organizational-culture-types.md]]"
-- "[[wiki/concepts/organizational-identity.md]]"
-- "[[wiki/concepts/business-ethics.md]]"
-- "[[wiki/concepts/code-of-conduct.md]]"
-- "[[wiki/concepts/ethical-decision-making.md]]"
-- "[[wiki/concepts/ai-ethics.md]]"
-- "[[wiki/concepts/conflict-of-interest.md]]"
+  - "[[wiki/concepts/decision-making.md]]"
+  - "[[wiki/concepts/organizational-climate.md]]"
+  - "[[wiki/concepts/organizational-culture-types.md]]"
+  - "[[wiki/concepts/organizational-identity.md]]"
+  - "[[wiki/concepts/business-ethics.md]]"
+  - "[[wiki/concepts/code-of-conduct.md]]"
+  - "[[wiki/concepts/ethical-decision-making.md]]"
+  - "[[wiki/concepts/ai-ethics.md]]"
+  - "[[wiki/concepts/conflict-of-interest.md]]"
 related_frameworks:
-- "[[wiki/frameworks/ethics-decision-making-framework.md]]"
-- "[[wiki/frameworks/compliance-program.md]]"
-- "[[wiki/frameworks/organizational-ethics.md]]"
+  - "[[wiki/frameworks/ethics-decision-making-framework.md]]"
+  - "[[wiki/frameworks/compliance-program.md]]"
+  - "[[wiki/frameworks/organizational-ethics.md]]"
 related_playbooks:
 - "[[wiki/playbooks/dialogic-qualitative-assessment.md]]"
 ---

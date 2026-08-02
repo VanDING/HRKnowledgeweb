@@ -9,11 +9,11 @@ domains:
   - culture
   - leadership-teams
 tags:
-  - 组织文化
-  - 协作
-  - 学习
-  - 心理安全
-  - 信任
+  - organizational-culture
+  - collaboration
+  - learning
+  - psychological-safety
+  - trust
 sources:
   - 'Teboul & Damier (2023): Ch9'
 source_lines:

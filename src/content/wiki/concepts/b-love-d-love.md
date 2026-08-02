@@ -10,13 +10,11 @@ aliases:
   - selfish love
 description: Maslow 区分了基于匮乏的'需要之爱'(D-Love)与基于欣赏的'存在之爱'(B-Love)
 domains:
-  - OB
-  - HR
+  - organizational-behavior
+  - hr
   - leadership-teams
 tags:
-  - love
   - self-actualization
-  - Maslow
   - relationships
 sources:
   - Maslow (1970). Motivation and Personality, 2nd ed, Ch12

@@ -5,7 +5,7 @@ aliases:
   - Bureaucracy
 description: An organizational structure characterized by hierarchical authority, formal rules, and specialized roles
 domains:
-  - ob
+  - organizational-behavior
 tags:
   - hr
 sources:

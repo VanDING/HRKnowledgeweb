@@ -13,11 +13,7 @@ domains:
   - research-methodology
   - measurement
 tags:
-  - Herzberg
-  - 工作态度
-  - 满意度测量
-  - 研究设计
-  - 测量方法论
+  - research-design
 sources:
   - "Herzberg, The Motivation to Work"
   - "McGregor, The Human Side of Enterprise"

@@ -5,9 +5,8 @@ description: 管理层与工会代表围绕集体合同内容进行协商的标�
 domains:
   - employee-relations
 tags:
-  - 劳动关系
-  - 工会
-  - 集体合同
+  - labor-relations
+  - labor-union
 sources:
   - "Dessler, HRM 16e, Ch15"
 related_sources:

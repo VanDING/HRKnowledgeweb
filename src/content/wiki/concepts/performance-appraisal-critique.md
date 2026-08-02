@@ -12,11 +12,8 @@ domains:
   - hrm-foundation
   - leadership
 tags:
-  - 绩效管理
-  - 角色冲突
-  - 评估
-  - Theory Y
-  - 自我评估
+  - performance-management
+  - assessment
 sources:
   - McGregor, The Human Side of Enterprise, 1960, Ch6
 source_lines:

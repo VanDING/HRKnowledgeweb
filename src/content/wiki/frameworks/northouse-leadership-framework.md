@@ -4,7 +4,6 @@ title: "Northouse 领导力理论体系"
 aliases: ["Northouse Leadership Framework", "Northouse 16 Theories", "领导力理论统一框架"]
 description: "Northouse 对 16 种领导力理论的系统分类与统一框架——从个人层面的特质/技能/风格到组织层面的变革/真实/服务/适应性领导,每条路径均有统一的定义-研究-应用-批判-案例-问卷六段结构"
 domains: ["leadership", "hrm-foundation"]
-tags: ["综合", "16理论", "分类", "分析水平", "Northouse"]
 sources:
   - "Northouse (2019): Chapter 1"
 source_lines: [802, 1426]

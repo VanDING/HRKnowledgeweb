@@ -11,10 +11,7 @@ domains:
   - training-development
   - hr-analytics
 tags:
-  - 培训
-  - 效果评估
-  - Kirkpatrick
-  - 复合指标
+  - training-development
   - ROI
 sources:
   - "Kirkpatrick, Kirkpatrick Model (四级评估)"

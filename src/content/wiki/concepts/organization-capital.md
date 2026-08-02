@@ -11,11 +11,10 @@ domains:
   - strategy
   - organization
 tags:
-  - 组织资本
-  - 文化
-  - 领导力
-  - 对齐
-  - 团队
+  - culture
+  - leadership
+  - alignment
+  - teams
 sources:
   - Kaplan & Norton, Strategy Maps, 2004, Ch10
 source_lines:

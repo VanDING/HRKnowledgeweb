@@ -11,11 +11,10 @@ description: 人类决策的三种系统性局限——有限理性, 有限意�
 domains:
   - decision-making
   - behavioral-economics
-  - OB
+  - organizational-behavior
   - change-management
 tags:
   - behavioral-economics
-  - bounded-rationality
   - self-control
   - fairness
 sources:

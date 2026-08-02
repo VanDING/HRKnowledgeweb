@@ -5,8 +5,8 @@ aliases:
   - flat-organization
 description: 扁平化组织
 domains:
-  - "organizational-design"
-  - "organization-development"
+  - organizational-design
+  - organization-development
 sources:
   - "Wikipedia, Flat Organization"
 status: draft

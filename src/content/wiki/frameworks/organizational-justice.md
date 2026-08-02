@@ -1,11 +1,48 @@
 ---
 type: framework
 title: 组织公平框架
+aliases:
+  - Organizational Justice
+  - 组织正义
+  - 分配公平
+  - 程序公平
+  - 互动公平
+description: 系统分析员工对工作中公平感知的理论框架——分配, 程序与互动公平三个维度各自影响不同的组织结果
 domains:
+  - psychology
+  - hrm-foundation
+tags:
+  - fairness
+  - motivation
+  - attitudes
 sources:
+  - Spector, I-O Psychology 7e, Ch8
+  - Spector, I-O Psychology 7e, Ch9
+  - Adams, Inequity in Social Exchange, 1965
+  - 'Colquitt et al., Justice at the Millennium: A Meta-Analytic Review, 2001'
+  - Greenberg, Employee Theft as a Reaction to Underpayment Inequity, 1990
+  - 9186
+  - 9355
 status: draft
 created: 2026-07-05
 updated: 2026-07-05
+prerequisites:
+  - equity-theory
+  - motivation-theories
+leads_to:
+  - organizational-commitment
+  - counterproductive-work-behavior
+related_concepts:
+  - "[[wiki/concepts/justice-perceptions.md]]"
+  - "[[wiki/concepts/counterproductive-work-behavior.md]]"
+  - "[[wiki/concepts/job-satisfaction.md]]"
+  - "[[wiki/concepts/motivation-theories.md]]"
+  - "[[wiki/concepts/organizational-commitment.md]]"
+  - "[[wiki/concepts/goal-setting-theory-core.md]]"
+  - "[[wiki/concepts/justice.md]]"
+related_frameworks:
+- "[[wiki/frameworks/equity-theory.md]]"
+related_cases: []
 ---
 # 组织公平框架
 

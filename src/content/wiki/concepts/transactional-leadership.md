@@ -9,12 +9,6 @@ aliases:
 description: "Northouse 对交易型领导理论的阐述——Burns 提出的以交换关系为核心的领导类型,关注领导者与追随者之间的任务交换, 目标承诺和规则遵守,构成全谱领导力的基础维度"
 domains:
   - leadership
-tags:
-  - 交易型领导
-  - 交换
-  - 权变奖励
-  - 例外管理
-  - Northouse
 sources:
   - "Northouse, P.G. (2019). Leadership: Theory and Practice (8e). Sage, Ch8"
 source_lines: [6222, 6250]

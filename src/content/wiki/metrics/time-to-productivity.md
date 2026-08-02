@@ -11,14 +11,13 @@ aliases:
 description: 新员工从入职到达到完全生产力水平所需的平均时间——衡量入职和培训流程有效性
 formula: 达产周期 = 新员工达到完全生产力水平(绩效达标)的平均天数
 domains:
-  - hranalytics
+  - hr-analytics
   - talent
   - recruitment
   - training-development
 tags:
-  - 入职
-  - 生产力
-  - 新员工
+  - onboarding
+  - new-hire
 sources:
   - "Cascio, Investing in People 2e, Ch5"
   - "Armstrong, SHRM Handbook 8e, Ch41"

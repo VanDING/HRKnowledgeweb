@@ -14,9 +14,8 @@ domains:
   - hrm-foundation
   - leadership
 tags:
-  - 管理技能
-  - 领导力
-  - 管理思想史
+  - leadership
+  - history
 sources:
   - Mayo, E. (1933). The Human Problems of an Industrial Civilization, Ch8.
 source_lines:

@@ -12,9 +12,6 @@ domains:
   - performance-management
 tags:
   - feedback
-  - coaching
-  - performance-conversation
-  - communication-skills
 sources:
   - "Robbins & Judge, Organizational Behavior 18e, Ch14"
   - "Center for Creative Leadership, SBI Feedback Model"

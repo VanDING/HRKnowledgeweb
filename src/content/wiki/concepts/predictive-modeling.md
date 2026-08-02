@@ -2,41 +2,38 @@
 type: concept
 title: 预测建模 (Predictive Modeling)
 aliases:
-- Predictive Modeling
-- 预测模型
-- Predictive Validity
-- 预测效度
+  - Predictive Modeling
+  - 预测模型
+  - Predictive Validity
+  - 预测效度
 description: Cummings 对 OD 干预评估中预测有效性的阐述——通过测量变量对未来结果的准确预测能力来验证干预效果的方法论基础
 domains:
-- organization-development
-- analytics
-- research-methods
+  - organization-development
+  - analytics
+  - research-methods
 tags:
-- 预测效度
-- 评估
-- OD干预
-- 研究设计
-- Cummings
+  - assessment
+  - research-design
 sources:
 - Cummings, T.G. & Worley, C.G. (2014). Organization Development & Change (9e). Cengage, Ch11
 source_lines:
-- 11111
-- 11140
+  - 11111
+  - 11140
 status: draft
 created: 2026-07-06
 updated: 2026-07-08
 has_misconceptions: true
 related_concepts:
-- "[[wiki/concepts/diagnostic-models.md]]"
-- "[[wiki/concepts/intervention-types.md]]"
-- "[[wiki/concepts/io-research-designs.md]]"
-- "[[wiki/concepts/ml-in-hr.md]]"
-- "[[wiki/concepts/evidence-based-hr.md]]"
+  - "[[wiki/concepts/diagnostic-models.md]]"
+  - "[[wiki/concepts/intervention-types.md]]"
+  - "[[wiki/concepts/io-research-designs.md]]"
+  - "[[wiki/concepts/ml-in-hr.md]]"
+  - "[[wiki/concepts/evidence-based-hr.md]]"
 related_frameworks:
 - "[[wiki/frameworks/kirkpatrick-model.md]]"
 related_templates:
-- "[[wiki/frameworks/job-characteristics-model.md]]"
-- "[[wiki/templates/job-diagnostic-survey-instrument.md]]"
+  - "[[wiki/frameworks/job-characteristics-model.md]]"
+  - "[[wiki/templates/job-diagnostic-survey-instrument.md]]"
 ---
 # 预测建模 (Predictive Modeling)
 

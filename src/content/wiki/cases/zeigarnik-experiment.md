@@ -9,8 +9,6 @@ domains:
   - employee-relations
 tags:
   - case-study
-  - psychology
-  - experiment
 sources:
   - "Lewin, K. (1951). Field Theory in Social Science, Ch1"
 source_lines: [232, 261]

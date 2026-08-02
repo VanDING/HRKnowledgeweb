@@ -9,10 +9,7 @@ description: 人际冲突的深层根源在于各方——尤其是配偶间—�
 domains:
   - culture
 tags:
-  - 冲突
-  - 生殖
-  - 配偶
-  - Daly
+  - conflict
 sources:
   - "Daly (2016): Ch26"
 source_lines: [4350, 4500]

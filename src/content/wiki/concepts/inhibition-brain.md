@@ -15,10 +15,6 @@ domains:
   - cognitive-psychology
   - self-regulation
 tags:
-  - inhibition
-  - VLPFC
-  - executive function
-  - David Rock
   - self-control
 sources:
   - Rock, Your Brain at Work, 2009, Scene 4

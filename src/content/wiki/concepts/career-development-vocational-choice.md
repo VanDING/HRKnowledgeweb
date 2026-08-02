@@ -8,7 +8,6 @@ aliases:
   - "职业选择"
 description: "职业发展是一个从童年幻想经过青少年探索到成年早期现实抉择的渐进过程,受人格类型, 家庭背景, 性别刻板和经济社会因素的综合影响。"
 domains: ["psychology", "developmental-psychology", "HR"]
-tags: ["vocational-development", "career-choice", "Holland", "personality-types", "career"]
 sources:
   - "Berk, Development Through the Lifespan 6e, Ch13"
 source_lines: [32640, 32930]

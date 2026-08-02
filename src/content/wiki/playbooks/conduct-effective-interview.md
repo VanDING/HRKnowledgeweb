@@ -5,9 +5,7 @@ description: Dessler 书中所述的结构化情境面试设计五步骤
 domains:
   - talent
 tags:
-  - 面试
-  - 甄选
-  - 流程
+  - process-management
 sources:
   - "Dessler, HRM 16e, Ch7"
 source_lines: [12082, 13697]

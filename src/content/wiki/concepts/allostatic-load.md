@@ -13,10 +13,6 @@ domains:
   - occupational-health
   - stress-management
 tags:
-  - allostatic load
-  - cortisol
-  - chronic stress
-  - David Rock
   - burnout
 sources:
   - Rock, Your Brain at Work, 2009, Scene 7

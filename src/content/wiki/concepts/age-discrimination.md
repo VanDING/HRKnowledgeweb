@@ -12,7 +12,7 @@ domains:
   - deib
 tags:
   - EEO
-  - 法律合规
+  - compliance
 sources:
   - Dessler, HRM 16e, Ch2
 source_lines: [2214, 2243]

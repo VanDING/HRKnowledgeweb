@@ -13,10 +13,7 @@ domains:
   - culture
   - organization-development
 tags:
-  - 发展
-  - 童年
-  - 可塑性
-  - Bjorklund
+  - development
 sources:
   - 'Bjorklund, Hernández Blasi & Ellis (2016): Ch38'
 source_lines:

@@ -11,11 +11,9 @@ description: 组织通过招聘、选拔和安置将合格人员配置到工作�
 domains:
   - talent
 tags:
-  - 招聘
-  - 选拔
-  - 配置
-  - 人力资源
-  - 人才
+  - recruitment
+  - selection
+  - human-resources
 sources:
   - "Dessler, Human Resource Management 16e, Ch4-Ch7"
   - "Budd, Labor Relations: Striking a Balance 5e, Ch5"

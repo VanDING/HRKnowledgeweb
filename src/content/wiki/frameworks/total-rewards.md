@@ -7,15 +7,10 @@ aliases:
   - "Total Compensation"
 description: "An integrated model combining all financial and non-financial rewards available to employees as a coherent whole, encompassing base pay, contingent pay, benefits, and intrinsic rewards from work"
 domains:
-  - "compensation"
-  - "strategy"
+  - compensation
+  - strategy
 tags:
-  - "total-rewards"
   - "compensation"
-  - "benefits"
-  - "non-financial-rewards"
-  - "intrinsic-rewards"
-  - "reward-strategy"
 sources:
   - "Armstrong (2021): Chapter 24"
 source_lines: [16024, 16050]

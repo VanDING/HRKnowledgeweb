@@ -13,11 +13,10 @@ domains:
   - strategy
   - culture
 tags:
-  - 人才资源
-  - 文化
-  - 胜任力
-  - 敬业度
-  - 组织能力
+  - culture
+  - competency
+  - engagement
+  - organizational-capability
 sources:
   - "Nyberg, Ulrich et al., The Age of HR, 2026, Ch24"
   - "Ulrich & Ulrich, The Why of Work, 2010, Ch3-Ch4"

@@ -9,12 +9,9 @@ description: Erikson 提出人格发展贯穿整个生命周期,共经历八个�
 domains:
   - psychology
   - developmental-psychology
-  - HR
+  - hr
   - leadership
 tags:
-  - Erikson
-  - lifecycle
-  - identity
   - development
 sources:
   - Berk, Development Through the Lifespan 6e, Ch1, Ch6, Ch8, Ch10, Ch12, Ch14, Ch16, Ch18

@@ -32,7 +32,8 @@ related_concepts:
 
 has_evidence: true
 related_evidence:
-  - "[[wiki/evidence/mckinsey-2026-state-of-organizations.md]]"---
+  - "[[wiki/evidence/mckinsey-2026-state-of-organizations.md]]"
+---
 # 组织敏捷性
 
 ## 共识定义

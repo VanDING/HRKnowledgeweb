@@ -7,7 +7,7 @@ aliases:
   - 人际吸引力
 domains:
   - social-psychology
-  - ob
+  - organizational-behavior
 sources:
   - "Baron, Social Psychology 13e, Ch7"
 source_lines:

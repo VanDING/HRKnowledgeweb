@@ -9,7 +9,6 @@ domains:
   - culture-change
 tags:
   - field-theory
-  - Lewin
   - cognition
   - learning
 sources:

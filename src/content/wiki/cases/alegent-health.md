@@ -5,10 +5,7 @@ book_source: "Cummings & Worley, Organization Development & Change 9e, Ch4, Ch7,
 aliases:
   - "AH贯穿案例"
 tags:
-  - OD
-  - 案例
-  - 医疗
-  - 贯穿案例
+  - organization-development
 source_lines: [212, 241]
 status: draft
 created: 2026-07-05

@@ -8,18 +8,20 @@ aliases:
   - "AC"
 description: 通过多种工作模拟练习评估管理潜力的标准化多方法技术
 domains:
-  - "talent-management"
-  - "selection"
+  - talent-management
+  - selection
 tags:
   - "assessment"
   - "selection"
-  - "management development"
 sources:
   - "Spector, I-O Psychology 7e, Ch5"
 source_lines: [5700, 5760]
 status: draft
 created: 2026-07-05
 updated: 2026-07-05
+has_evidence: true
+related_evidence:
+  - "[[wiki/evidence/arthurs-day-2003-ac-dimensions.md]]"
 related_concepts:
   - "[[wiki/concepts/job-analysis.md]]"
   - "[[wiki/concepts/psychological-testing-selection.md]]"

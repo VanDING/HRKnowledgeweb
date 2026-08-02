@@ -7,12 +7,10 @@ aliases:
   - food selection adaptations
 description: "人类先天对甜味接受, 对苦味/酸味厌恶的味觉偏好,由自然选择塑造"
 domains:
-  - "psychology"
-  - "nutrition"
+  - psychology
+  - nutrition
 tags:
-  - "进化心理学"
-  - "食物"
-  - "味觉"
+  - evolutionary-psychology
 sources:
   - "Rozin & Todd, The Handbook of EP, 2e, Ch6"
 source_lines: [9781, 10200]

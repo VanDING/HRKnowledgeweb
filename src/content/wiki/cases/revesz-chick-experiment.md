@@ -8,14 +8,11 @@ aliases:
 description: "小鸡在Jastrow错觉中选择看起来更小的图形,证明行为环境调控动物行为"
 book_source: "Koffka (1935), Ch2"
 domains:
-  - "hranalytics"
+  - hr-analytics
 tags:
-  - "Koffka"
-  - "Gestalt"
-  - "案例"
-  - "实验"
-  - "行为环境"
-  - "知觉"
+  - Gestalt
+  - experiment
+  - perception
 source_lines: [3019, 3049]
 status: draft
 created: 2026-07-06

@@ -12,12 +12,6 @@ domains:
   - motivation
   - organization-development
   - team-effectiveness
-tags:
-  - 自管理团队
-  - 团队设计
-  - 工作组
-  - 团队效能
-  - Hackman & Oldham
 sources:
   - Hackman, J. R. & Oldham, G. R. (1980). Work Redesign. Addison-Wesley, Ch8.
 source_lines:

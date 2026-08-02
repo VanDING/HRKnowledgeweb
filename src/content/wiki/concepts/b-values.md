@@ -10,15 +10,13 @@ aliases:
   - 存在价值
 description: 自我实现者追求的超越性价值——真, 善, 美, 完整, 活力等 14+ 种不可化约的内在价值
 domains:
-  - OB
-  - HR
+  - organizational-behavior
+  - hr
   - psychology
   - leadership-teams
 tags:
   - values
-  - Maslow
   - self-actualization
-  - transcendence
   - ethics
 sources:
   - Maslow (1970). Motivation and Personality, 2nd ed, Ch16, Appendix A

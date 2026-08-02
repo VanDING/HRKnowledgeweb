@@ -9,8 +9,8 @@ description: 加强高温作业及高温天气作业劳动保护的部门规章
 domains:
   - legal
 tags:
-  - 安全健康
-  - 劳动保护
+  - occupational-health-safety
+  - labor-protection
 sources:
   - "安监总局/人社部/全国总工会/卫生部:防暑降温措施管理办法(2012)"
 source_lines: [15, 61]

@@ -7,13 +7,12 @@ aliases:
   - blank slate model
 description: "传统社会科学的基本假设框架:心智是白板,内容来自外部世界"
 domains:
-  - "psychology"
-  - "social-science"
-  - "philosophy"
+  - psychology
+  - social-science
+  - philosophy
 tags:
-  - "进化心理学"
-  - "范式"
-  - "认识论"
+  - evolutionary-psychology
+  - epistemology
 sources:
   - "Tooby & Cosmides, The Handbook of EP, 2e, Ch1"
 source_lines: [961, 5310]

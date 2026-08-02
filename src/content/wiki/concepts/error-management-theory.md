@@ -11,10 +11,9 @@ domains:
   - culture
   - hr-analytics
 tags:
-  - 认知偏差
-  - 决策
-  - 进化
-  - 感知
+  - cognitive-bias
+  - decision-making
+  - evolution
 sources:
   - "Buss (Ed.), The Handbook of EP, 2e"
   - "Buss, Evolutionary Psychology 6e, Ch3/Ch11"

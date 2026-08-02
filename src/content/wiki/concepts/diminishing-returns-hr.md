@@ -8,16 +8,14 @@ aliases:
   - 边际效用递减
 description: 在某一投入水平上,每增加一单位投入所带来的额外产出(边际收益)会逐渐减少
 domains:
-  - OB
+  - organizational-behavior
   - compensation
   - performance-management
-  - HR-analytics
+  - hr-analytics
 tags:
-  - economics
   - motivation
   - compensation
   - productivity
-  - HR-analytics
 sources:
   - Samuelson, P. A., & Nordhaus, W. D. (2010). Economics (19th ed.).
 status: draft

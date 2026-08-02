@@ -6,12 +6,11 @@ aliases:
   - cycle shift hypothesis
 description: "正常排卵女性在受孕期对男性性魅力的评判会发生变化,偏好更具男性化特征和对称性的短择对象"
 domains:
-  - "psychology"
-  - "evolutionary-biology"
+  - psychology
+  - evolutionary-biology
 tags:
-  - "进化心理学"
-  - "择偶"
-  - "排卵周期"
+  - evolutionary-psychology
+  - mate-choice
 sources:
   - "Gangestad, Thornhill & Garver-Apgar, The Handbook of EP, 2e, Ch14"
 source_lines: [20882, 22038]

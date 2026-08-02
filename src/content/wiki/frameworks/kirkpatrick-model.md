@@ -12,9 +12,8 @@ domains:
   - hr-analytics
   - talent-acquisition
 tags:
-  - 培训
-  - 评估
-  - 模型
+  - training-development
+  - assessment
 sources:
   - "Kirkpatrick (1959)"
   - "Dessler, HRM 16e, Ch8"

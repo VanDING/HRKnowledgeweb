@@ -5,11 +5,6 @@ description: 员工申请各类休假的标准化表单——含休假类型, �
 domains:
   - employee-relations
   - operations
-tags:
-  - 休假
-  - 请假
-  - 表单
-  - 考勤
 sources:
   - "Dessler, HRM 16e, Ch13"
   - "Dessler, HRM 16e, Ch10"

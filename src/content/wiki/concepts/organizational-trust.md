@@ -10,14 +10,14 @@ aliases:
   - Climate of Trust
 description: 组织成员对组织整体及其管理系统的信心和信赖——相信组织会公平、可靠地行事
 domains:
-  - OB
+  - organizational-behavior
   - organization-development
   - hrm-foundation
 tags:
-  - 信任
-  - 组织文化
-  - 心理安全
-  - 领导力
+  - trust
+  - organizational-culture
+  - psychological-safety
+  - leadership
 sources:
   - "Robbins & Judge, Organizational Behavior 18e, Ch13"
   - "Robbins & Judge, Organizational Behavior 18e, Ch10"

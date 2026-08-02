@@ -12,10 +12,6 @@ domains:
   - emotion
   - leadership
   - communication
-tags:
-  - 非语言沟通
-  - 情绪表达
-  - 面部表情
 sources:
   - "外部研究: Ekman, P., & Friesen, W. V. (1982). Felt, False, and Miserable Smiles. Journal of Nonverbal Behavior, 6(4), 238-252."
   - "外部研究: Duchenne de Boulogne, G. B. (1862/1990). The Mechanism of Human Facial Expression. Cambridge University Press."

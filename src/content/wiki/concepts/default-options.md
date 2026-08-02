@@ -15,10 +15,7 @@ domains:
   - change-management
 tags:
   - behavioral-economics
-  - default-options
   - nudge
-  - choice-architecture
-  - inertia
 sources:
   - 'Thaler, R. H. (2015). Misbehaving: The Making of Behavioral Economics. W. W. Norton, Ch31'
 source_lines:

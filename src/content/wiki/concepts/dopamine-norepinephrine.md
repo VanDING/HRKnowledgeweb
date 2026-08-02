@@ -13,11 +13,6 @@ domains:
   - cognitive-psychology
   - performance
 tags:
-  - dopamine
-  - norepinephrine
-  - neurotransmitter
-  - David Rock
-  - arousal
   - motivation
 sources:
   - Rock, Your Brain at Work, 2009, Scene 5, Scene 9

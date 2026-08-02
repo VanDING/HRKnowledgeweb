@@ -2,38 +2,37 @@
 type: concept
 title: 心流体验(Flow-Erleben)
 aliases:
-- Flow
-- Flow Experience
-- 心流
-- Csikszentmihalyi Flow
+  - Flow
+  - Flow Experience
+  - 心流
+  - Csikszentmihalyi Flow
 description: 全身心投入流畅活动, 失去自我反思, 体验掌控感的动机状态。
 domains:
-- psychology
-- positive-psychology
-- motivation
+  - psychology
+  - positive-psychology
+  - motivation
 tags:
-- 内在动机
-- Csikszentmihalyi
+  - intrinsic-motivation
 sources:
-- Rheinberg & Vollmeyer, Motivation 9e, Ch6
-- Rock, Your Brain at Work, 2009, Scene 5
-- 6400
-- 6600
-- "[[wiki/concepts/intrinsic-extrinsic-motivation.md]]"
-- "[[wiki/concepts/sensation-seeking.md]]"
-- "[[wiki/frameworks/extended-cognitive-motivation-model.md]]"
-- "[[wiki/concepts/flow-experience.md]]"
+  - Rheinberg & Vollmeyer, Motivation 9e, Ch6
+  - Rock, Your Brain at Work, 2009, Scene 5
+  - 6400
+  - 6600
+  - "[[wiki/concepts/intrinsic-extrinsic-motivation.md]]"
+  - "[[wiki/concepts/sensation-seeking.md]]"
+  - "[[wiki/frameworks/extended-cognitive-motivation-model.md]]"
+  - "[[wiki/concepts/flow-experience.md]]"
 status: draft
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:
-- "[[wiki/concepts/intrinsic-extrinsic-motivation.md]]"
-- "[[wiki/concepts/motivational-competence.md]]"
-- "[[wiki/concepts/sensation-seeking.md]]"
-- "[[wiki/concepts/flow.md]]"
+  - "[[wiki/concepts/intrinsic-extrinsic-motivation.md]]"
+  - "[[wiki/concepts/motivational-competence.md]]"
+  - "[[wiki/concepts/sensation-seeking.md]]"
+  - "[[wiki/concepts/flow.md]]"
 related_frameworks:
-- "[[wiki/frameworks/flow-components-framework.md]]"
-- "[[wiki/frameworks/flow-components-framework.md]]"
+  - "[[wiki/frameworks/flow-components-framework.md]]"
+  - "[[wiki/frameworks/flow-components-framework.md]]"
 ---
 # 心流体验（Flow-Erleben）
 

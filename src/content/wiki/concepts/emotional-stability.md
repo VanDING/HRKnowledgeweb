@@ -8,7 +8,7 @@ aliases:
   - 神经质
 domains:
   - personality
-  - ob
+  - organizational-behavior
 sources:
   - "Burger, Personality 7e, Ch8"
   - "Robbins, Organizational Behavior 18e, Ch5"

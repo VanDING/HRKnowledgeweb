@@ -11,10 +11,8 @@ domains:
   - hr-development
   - learning
 tags:
-  - 自主学习
-  - 学习
-  - 发展
-  - 成人学习
+  - learning
+  - development
 sources:
   - "Armstrong, M. & Taylor, S. (2014). Armstrong's Handbook of Human Resource Management Practice (13e). Kogan Page, Chapter 23"
 source_lines: [9348, 9377]

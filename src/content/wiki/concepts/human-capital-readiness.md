@@ -11,10 +11,8 @@ domains:
   - strategy
   - talent
 tags:
-  - 人力资本
-  - 战略岗位
-  - 能力缺口
-  - 准备度
+  - human-capital
+  - readiness
 sources:
   - Kaplan & Norton, Strategy Maps, 2004, Ch8
 source_lines:

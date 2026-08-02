@@ -15,12 +15,7 @@ domains:
   - cognitive-psychology
   - performance
 tags:
-  - cognitive load
-  - dual-task
   - attention
-  - David Rock
-  - Linda Stone
-  - multitasking
 sources:
   - Rock, Your Brain at Work, 2009, Scene 3
 source_lines:

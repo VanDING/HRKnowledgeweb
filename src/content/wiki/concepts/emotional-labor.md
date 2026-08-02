@@ -13,11 +13,8 @@ domains:
   - organizational-behavior
   - employee-wellbeing
 tags:
-  - emotions
-  - emotional-labor
   - burnout
-  - customer-service
-  - well-being
+  - wellbeing
 sources:
   - Spector, I-O Psychology 7e, Ch9
 source_lines:

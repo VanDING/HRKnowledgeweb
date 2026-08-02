@@ -13,11 +13,13 @@ domains:
   - strategy
   - hr-analytics
 tags:
-  - HR衡量
-  - 战略执行
-  - HR Scorecard
-  - 因果关系
+  - strategy-implementation
 sources:
+  - "Ulrich, D. (1997). Human Resource Champions, Ch1"
+  - "Ulrich, D. (1997). Human Resource Champions, Ch2"
+source_lines:
+  - [370, 1309]
+  - [1309, 2397]
   - "Becker, Huselid & Ulrich, The HR Scorecard, Ch1"
   - "Becker, Huselid & Ulrich, The HR Scorecard, Ch2"
   - "Becker, Huselid & Ulrich, The HR Scorecard, Ch3"
@@ -25,21 +27,31 @@ sources:
   - "Kaplan, R.S. & Norton, D.P. (1996). The Balanced Scorecard. Harvard Business School Press, Ch2."
 status: draft
 created: 2026-07-03
-updated: 2026-07-05
+updated: 2026-07-21
 related_concepts:
   - "[[wiki/frameworks/high-performance-work-systems.md]]"
   - "[[wiki/concepts/hrm-and-performance.md]]"
   - "[[wiki/concepts/people-analytics.md]]"
   - "[[wiki/concepts/strategic-hrm.md]]"
+  - "[[wiki/concepts/victory-through-organization.md]]"
+  - "[[wiki/concepts/outside-in-hr.md]]"
 related_frameworks:
   - "[[wiki/frameworks/hr-scorecard.md]]"
   - "[[wiki/frameworks/hrm-value-chain.md]]"
 ---
 # HR 交付物 (HR Deliverables)
 
-## 共识定义
+## 书中定义（原文）
 
-HR 交付物是 HR 架构产生的、直接服务于公司战略执行的中间产出，区别于以效率和活动计数为焦点的传统 HR 可做事（doables）。
+> "To create value and deliver results, HR professionals must begin not by focusing on the activities or work of HR but by defining the deliverables of that work. Deliverables guarantee outcomes of HR work. With deliverables defined, the roles and activities of business partners may be stipulated."
+>
+> — Ulrich (1997), Human Resource Champions, Ch2, p. 25
+
+> "Chapter 2 lays out a framework that defines four generic deliverables of effective use of HR: strategy execution, administrative efficiency, employee contribution, and capacity for change. These deliverables represent capabilities of competitive companies and must be championed by both line managers and HR professionals."
+>
+> — Ulrich (1997), Human Resource Champions, Ch1, p. 21
+
+Ulrich（1997）在《Human Resource Champions》中提出 HR deliverables 概念，作为 HR 从"what I do"（活动导向）转向"what I deliver"（价值导向）的核心概念。Becker, Huselid & Ulrich（2001）在《The HR Scorecard》中将其进一步系统化为 HR 架构与战略执行系统之间的交汇点——区别于以效率和活动计数为焦点的传统 HR 可做事（doables）。
 
 ## 完整定义
 

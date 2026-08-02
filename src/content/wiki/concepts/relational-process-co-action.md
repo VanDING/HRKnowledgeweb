@@ -12,10 +12,9 @@ domains:
   - employee-relations
   - organization-development
 tags:
-  - 关系过程
-  - 建构主义
-  - 自我
-  - 协调
+  - constructivism
+  - self-concept
+  - coordination
 sources:
   - Gergen, An Invitation to Social Construction 4e, Ch4
 source_lines:

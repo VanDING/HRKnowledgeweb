@@ -9,10 +9,7 @@ domains:
   - operations
   - quality
 tags:
-  - 流程改进
-  - 质量管理
-  - 统计分析
-  - DMAIC
+  - quality-management
 sources:
   - "Wikipedia, Six Sigma"
 related_frameworks:

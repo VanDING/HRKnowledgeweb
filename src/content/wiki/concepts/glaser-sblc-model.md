@@ -8,10 +8,6 @@ aliases:
 description: 描述从陈述性知识到程序性技能的渐进转化过程，强调练习与反馈在学习链中关键作用的学习模型
 domains:
   - training-development
-tags:
-  - 技能获取
-  - 精熟学习
-  - 知识转化
 sources:
   - "learning-theories.com, Skill-Based Learning Chain"
 related_concepts:

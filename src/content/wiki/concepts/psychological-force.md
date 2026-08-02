@@ -11,9 +11,6 @@ domains:
   - leadership-teams
 tags:
   - field-theory
-  - Lewin
-  - force
-  - vector
   - motivation
 sources:
   - "Lewin, K. (1951). Field Theory in Social Science. Harper & Brothers, Ch2, Ch10."

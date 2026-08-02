@@ -11,10 +11,8 @@ domains:
   - talent-management
   - strategy
 tags:
-  - 招聘
-  - 人才获取
-  - 渠道
-  - 供给
+  - recruitment
+  - talent-acquisition
 sources:
   - "Armstrong, M. & Taylor, S. (2014). Armstrong's Handbook of Human Resource Management Practice (13e). Kogan Page, Chapter 21"
 source_lines: [287, 316]
@@ -28,9 +26,6 @@ related_concepts:
   - "[[wiki/concepts/employer-branding.md]]"
 related_templates:
   - "[[wiki/templates/strategy-map-canvas.md]]"
-has_evidence: true
-related_evidence:
-  - "[[wiki/evidence/cmap-database.md]]"
 ---
 # 人才获取策略 (Sourcing Strategy)
 

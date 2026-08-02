@@ -11,10 +11,10 @@ domains:
   - talent-management
   - hr-operations
 tags:
-  - 招聘
-  - 选拔
-  - 人才获取
-  - 入职
+  - recruitment
+  - selection
+  - talent-acquisition
+  - onboarding
 sources:
   - "Armstrong, M. & Taylor, S. (2014). Armstrong's Handbook of Human Resource Management Practice (13e). Kogan Page, Chapter 21"
 source_lines: [5181, 5210]
@@ -36,6 +36,10 @@ related_frameworks:
 has_evidence: true
 related_evidence:
   - "[[wiki/evidence/mercer-2025-talent-trends.md]]"
+  - "[[wiki/evidence/salgado-2015-forced-choice-personality.md]]"
+  - "[[wiki/evidence/lee-2019-honesty-humility-performance.md]]"
+  - "[[wiki/evidence/mcdaniel-2007-situational-judgment.md]]"
+  - "[[wiki/evidence/arthurs-day-2003-ac-dimensions.md]]"
 ---
 # 人才获取 (Talent Acquisition)
 

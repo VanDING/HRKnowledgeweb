@@ -8,7 +8,6 @@ aliases:
   - 延长的青春期
 description: "A distinct developmental period between adolescence and young adulthood (roughly ages 18-25), characterized by identity exploration, instability, self-focus, feeling in-between, and possibilities—shaped by cultural and economic factors in industrialized societies."
 domains: ["psychology", "OB", "HR", "culture"]
-tags: ["emerging-adulthood", "Arnett", "career-development", "identity", "young-adults"]
 sources:
   - "Berk, Development Through the Lifespan 6e, Ch14"
 source_lines: [33287, 33320]

@@ -10,9 +10,9 @@ domains:
   - performance
   - strategy
 tags:
-  - 指标
-  - 绩效
-  - 度量
+  - metric
+  - performance
+  - measurement
 sources:
   - "Dessler, HRM 16e, Ch9"
   - "Armstrong, M. & Taylor, S. (2014). Armstrong's Handbook of Human Resource Management Practice (13e). Kogan Page, Chapter 16"

@@ -15,14 +15,14 @@ created: 2026-07-06
 updated: 2026-07-08
 has_misconceptions: true
 related_concepts:
-- "[[wiki/concepts/employee-assistance-program.md]]"
-- "[[wiki/concepts/employee-wellbeing.md]]"
-- "[[wiki/concepts/occupational-health-and-safety.md]]"
+  - "[[wiki/concepts/employee-assistance-program.md]]"
+  - "[[wiki/concepts/employee-wellbeing.md]]"
+  - "[[wiki/concepts/occupational-health-and-safety.md]]"
 related_playbooks:
 - "[[wiki/playbooks/safety-incident-response.md]]"
 related_metrics:
-- "[[wiki/metrics/internal-fill-rate.md]]"
-- "[[wiki/metrics/promotion-rate.md]]"
+  - "[[wiki/metrics/internal-fill-rate.md]]"
+  - "[[wiki/metrics/promotion-rate.md]]"
 ---
 # 健康促进 (Health Promotion)
 

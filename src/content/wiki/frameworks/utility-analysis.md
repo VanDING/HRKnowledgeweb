@@ -16,11 +16,7 @@ domains:
   - measurement
   - staffing
 tags:
-  - 效用分析
   - ROI
-  - 选拔效用
-  - 财务影响
-  - HR度量
 sources:
   - "Cascio & Boudreau (2011): Chapter 8"
   - "Cascio & Boudreau (2011): Chapter 9"

@@ -11,9 +11,6 @@ domains:
   - cognitive-psychology
 tags:
   - case-study
-  - overconfidence
-  - calibration
-  - gambling-experiment
 sources:
   - Fischhoff (2012), Chapter 7
 created: 2026-07-07

@@ -8,7 +8,7 @@ aliases:
   - 状态依存记忆
 description: 记忆提取效果取决于编码上下文与提取上下文匹配程度的原理
 domains: ["training-development"]
-tags: ["记忆", "编码", "提取", "情境"]
+tags: ["memory"]
 sources:
   - "Sternberg & Sternberg (2016): Ch6"
 source_lines: [12900, 13049]

@@ -10,10 +10,8 @@ description: 通过系统化学习活动提升员工当前工作所需能力(培
 domains:
   - talent
 tags:
-  - 培训
-  - 发展
-  - 核心概念
-  - 学习生态
+  - training-development
+  - development
 sources:
   - "Dessler, HRM 16e, Ch8"
   - "Armstrong, SHRM Handbook 8e, Ch23"
@@ -28,6 +26,9 @@ has_misconceptions: true
 status: stable
 created: 2026-07-03
 updated: 2026-07-08
+has_evidence: true
+related_evidence:
+  - "[[wiki/evidence/collins-2004-leadership-development.md]]"
 related_concepts:
   - "[[wiki/concepts/performance-management.md]]"
   - "[[wiki/concepts/rater-training.md]]"

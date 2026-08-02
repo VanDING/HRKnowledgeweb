@@ -11,10 +11,7 @@ description: 战略地图中的核心构建块——代表战略的某一维度,
 domains:
   - strategy
 tags:
-  - 战略
-  - 主题
-  - 因果链
-  - 时间线
+  - strategy
 sources:
   - Kaplan & Norton, Strategy Maps, 2004, Ch2
   - Kaplan & Norton, Strategy Maps, 2004, Ch12

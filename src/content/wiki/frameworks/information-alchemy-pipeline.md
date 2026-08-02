@@ -9,11 +9,6 @@ domains:
   - technology-management
 tags:
   - AI
-  - 信息炼金
-  - 情报加工
-  - 数据流水线
-  - 洞察生成
-  - 信号处理
 sources:
   - "原创写作, AI人力资源转型模块 模块5：AI信息雷达"
 status: draft

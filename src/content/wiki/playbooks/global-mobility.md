@@ -6,9 +6,8 @@ domains:
   - talent
   - strategic-hr
 tags:
-  - 外派
-  - 国际
-  - 流程
+  - expatriate
+  - process-management
 sources:
   - "Dessler, HRM 16e, Ch17"
   - "Noe et al., Strategic HRM 2ce, Ch8"

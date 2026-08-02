@@ -5,8 +5,8 @@ aliases:
   - organizational-chart
 description: 组织架构图
 domains:
-  - "organizational-design"
-  - "organization-development"
+  - organizational-design
+  - organization-development
 sources:
   - "Cambridge IfM, Organizational Chart"
 status: draft

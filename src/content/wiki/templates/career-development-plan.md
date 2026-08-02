@@ -5,9 +5,7 @@ description: 用于员工与管理者共同制定个人职业发展目标和行�
 domains:
   - talent
 tags:
-  - 职业发展
-  - 规划
-  - 成长
+  - planning
 sources:
   - "Armstrong, SHRM Handbook 8e, Ch42"
 source_lines: [2080, 2099]

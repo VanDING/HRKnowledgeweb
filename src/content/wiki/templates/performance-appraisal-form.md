@@ -5,9 +5,8 @@ description: 用于管理者进行周期性绩效评估的标准化表单,含目
 domains:
   - performance
 tags:
-  - 绩效
-  - 评估
-  - 面谈
+  - performance
+  - assessment
 sources:
   - "Dessler, HRM 16e, Ch10"
 source_lines: [18031, 18060]

@@ -13,10 +13,9 @@ domains:
   - hr-analytics
   - deib
 tags:
-  - 歧视
+  - discrimination
   - EEO
-  - 法律合规
-  - 人员分析
+  - compliance
 sources:
   - "Dessler, HRM 16e, Ch2"
   - "Noe et al., Strategic HRM 2ce, Ch3"

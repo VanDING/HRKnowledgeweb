@@ -10,11 +10,6 @@ domains:
   - wellbeing
   - compensation
   - hr-analytics
-tags:
-  - healthcare-cost
-  - benefits-cost
-  - health-metrics
-  - cost-management
 sources:
   - "Armstrong, Armstrong's Handbook of Strategic HRM 8e, Ch27"
 status: draft

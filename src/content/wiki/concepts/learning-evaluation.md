@@ -10,11 +10,6 @@ aliases:
 description: 系统收集和分析数据以判断培训项目是否达到了预期学习目标的过程，涵盖反应、学习、行为和结果等层次的评估
 domains:
   - training-development
-tags:
-  - 培训评估
-  - 学习效果
-  - 柯克帕特里克
-  - 投资回报率
 sources:
   - "Noe, Employee Training, Ch6"
 related_concepts:

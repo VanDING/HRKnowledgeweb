@@ -10,12 +10,6 @@ description: Northouse 和 Padilla 等人提出的破坏性领导理论——毒
 domains:
   - leadership
   - ethics-values
-tags:
-  - 黑暗面
-  - 毒性领导
-  - 破坏性
-  - 伪变革型
-  - 权力滥用
 sources:
   - Northouse, Leadership 8e, Ch8
   - Northouse, Leadership 8e, Ch13

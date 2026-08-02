@@ -10,12 +10,10 @@ aliases:
 description: 衡量非标准雇用(合约工, 临时工, 平台工作者)占总劳动力的比率
 formula: 合约工比率 = 合约工总量(FTE折算) ÷ (员工总量 + 合约工总量(FTE)) × 100%
 domains:
-  - hranalytics
+  - hr-analytics
   - talent
 tags:
-  - 指标
-  - 零工经济
-  - 劳动力规划
+  - metric
 sources:
   - "Dessler, HRM 16e, Ch18"
   - "Cascio & Boudreau, Investing in People 2e, Ch3"

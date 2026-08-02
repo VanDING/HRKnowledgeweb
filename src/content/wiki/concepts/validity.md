@@ -12,9 +12,6 @@ domains:
   - talent-acquisition
 tags:
   - measurement
-  - psychometrics
-  - construct validity
-  - criterion validity
 sources:
   - "Spector, I-O Psychology 7e, Ch2"
 related_concepts:

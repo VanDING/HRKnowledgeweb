@@ -9,9 +9,8 @@ description: French & Raven 提出的五种领导权力基础及其在领导力�
 domains:
   - leadership
 tags:
-  - 权力
-  - 影响
-  - 权威
+  - power
+  - authority
 sources:
   - "Northouse, Leadership 8e, Ch1"
   - "French & Raven, The Bases of Social Power, 1959"

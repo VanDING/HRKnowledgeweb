@@ -14,12 +14,9 @@ domains:
   - culture-change
   - leadership
 tags:
-  - Argyris
-  - 组织文化
-  - 文化变革
-  - 组织陷阱
+  - organizational-culture
+  - culture-change
   - Model I
-  - Model II
 sources:
   - 'Argyris, C. (2010): Chapter 5'
   - 'Argyris, C. (2010): Chapter 4'

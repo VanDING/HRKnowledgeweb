@@ -14,10 +14,7 @@ domains:
   - change-management
   - performance-management
 tags:
-  - problem-solving
-  - uncertainty
   - decision-making
-  - classification
 sources:
   - "Kay, J. & King, M. (2020). Radical Uncertainty. W. W. Norton."
   - "Rittel, H. & Webber, M. (1973). Dilemmas in a general theory of planning. Policy Sciences, 4(2), 155-169."

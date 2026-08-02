@@ -8,9 +8,7 @@ description: 儿童甚至复制与任务无关的行为，确保文化信息的�
 domains:
   - culture-change
 tags:
-  - 学习
-  - 模仿
-  - 儿童发育
+  - learning
 sources:
   - "Heine (2020): Ch2"
   - "Whiten, McGuigan & Marshall-Pescini (2009)"

@@ -8,7 +8,7 @@ position_in_chain: 战略层 — HR 专业能力标准
 prerequisites: ["outside-in-hr", "strategic-hrm"]
 leads_to: ["strategic-positioner", "credible-activist", "hr-capability-builder", "hr-change-champion", "hr-innovator-integrator", "technology-proponent"]
 aliases: ["HRCS 6 Domain Model", "Ulrich 6 Competencies", "HR Competency Model 2012", "Ulrich HR Competency Model"]
-tags: [competency, hr-profession, HRCS, 6-domain, development]
+tags: ["development"]
 dimensions: 6
 measurement: "360度评估(HR参与者和HR/非HR协评者),139项胜任力指标,5分制"
 description: 基于HRCS第6轮(2012)的HR胜任力模型,包含6个胜任力域和20个子因素,覆盖25年, 55,000+参与者的全球数据

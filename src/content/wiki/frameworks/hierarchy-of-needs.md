@@ -7,15 +7,14 @@ aliases:
   - "Motivation Theory"
 description: "人类基本需求按优势层级排列的五层结构,低阶需求满足后高阶需求才涌现"
 domains:
-  - "OB"
-  - "HR"
-  - "leadership-teams"
-  - "performance-compensation"
+  - organizational-behavior
+  - hr
+  - leadership-teams
+  - performance-compensation
 tags:
   - "motivation"
   - "needs"
   - "self-actualization"
-  - "Maslow"
 sources:
   - "Maslow (1970). Motivation and Personality, 2nd ed, Ch3-Ch4"
   - "Robbins & Judge (2019): Chapter 7"

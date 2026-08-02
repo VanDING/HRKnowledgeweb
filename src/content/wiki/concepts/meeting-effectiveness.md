@@ -11,12 +11,6 @@ domains:
   - communication
   - leadership
   - organization-development
-tags:
-  - meeting-effectiveness
-  - meeting-management
-  - collaboration
-  - time-management
-  - team-productivity
 sources:
   - "Robbins & Judge, Organizational Behavior 18e, Ch12"
   - "Robbins & Judge, Organizational Behavior 18e, Ch14"

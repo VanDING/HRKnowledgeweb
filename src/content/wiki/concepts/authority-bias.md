@@ -7,14 +7,12 @@ aliases:
   - 服从权威
 description: 人们倾向于服从权威人物的意见和指示,即使这些意见可能与自身判断或事实证据相悖
 domains:
-  - OB
+  - organizational-behavior
   - leadership
   - ethics
   - culture
 tags:
   - cognitive-bias
-  - authority
-  - obedience
   - culture
 sources:
   - Milgram, S. (1963). Behavioral study of obedience. Journal of Abnormal and Social Psychology, 67(4), 371-378.

@@ -15,11 +15,10 @@ domains:
   - legal-ethics-compliance
   - employee-relations
 tags:
-  - 劳动关系
-  - 争议解决
-  - 罢工
-  - 仲裁
-  - 集体谈判
+  - labor-relations
+  - dispute-resolution
+  - arbitration
+  - collective-bargaining
 sources:
   - "Budd, Labor Relations, Ch8"
 related_concepts:

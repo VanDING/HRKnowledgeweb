@@ -10,10 +10,9 @@ domains:
   - leadership
   - decision-making
 tags:
-  - 复杂性
-  - 决策
-  - 知识管理
-  - 领导力
+  - decision-making
+  - knowledge-management
+  - leadership
 sources:
   - "Wikipedia, Cynefin framework"
 related_frameworks:

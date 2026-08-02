@@ -12,9 +12,9 @@ domains:
   - organization-development
   - job-design
 tags:
-  - 工作设计
-  - 心理学
-  - 管理思想史
+  - work-design
+  - psychology-foundation
+  - history
 sources:
   - "Mayo, E. (1933). The Human Problems of an Industrial Civilization, Ch2."
 source_lines: [959, 1953]

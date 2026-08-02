@@ -7,7 +7,6 @@ aliases:
   - mental chronometry
 description: 心理旋转的心理图像是一种模拟变换——旋转时间与角度差呈线性关系
 domains: ["training-development"]
-tags: ["心理旋转", "意象", "认知", "心理测量"]
 sources:
   - "Sternberg & Sternberg (2016): Ch7"
 source_lines: [13700, 13850]

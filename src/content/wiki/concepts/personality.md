@@ -8,11 +8,10 @@ aliases:
 description: 源自个体内部的一致行为模式和内在过程
 domains:
   - psychology
-  - OB
+  - organizational-behavior
 tags:
-  - 人格
+  - personality
   - individual-differences
-  - trait
 sources:
   - "Burger, Personality 7e, Ch1"
 source_lines: [1123, 1125]

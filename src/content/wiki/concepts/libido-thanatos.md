@@ -8,15 +8,8 @@ aliases:
   - "libido"
 description: "Freud 提出的两种基本本能:生本能(Eros/Libido)指向生存, 创造和性满足的驱力；死本能(Thanatos)指向毁灭, 攻击和自我毁灭的驱力。"
 domains:
-  - "psychology"
-  - "psychoanalysis"
-tags:
-  - "Freud"
-  - "libido"
-  - "thanatos"
-  - "eros"
-  - "instinct"
-  - "psychoanalysis"
+  - psychology
+  - psychoanalysis
 sources:
   - "Burger (2008): Chapter 3"
 source_lines: [121, 150]

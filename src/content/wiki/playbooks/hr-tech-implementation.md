@@ -7,10 +7,8 @@ domains:
   - change-management
   - hrm-foundation
 tags:
-  - HR技术
-  - 系统实施
-  - 变革管理
-  - 数字化
+  - change-management
+  - digital-transformation
 sources:
   - "Dessler, HRM 16e, Ch3"
   - "Armstrong, SHRM Handbook 8e, Ch28"

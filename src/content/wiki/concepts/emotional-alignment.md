@@ -13,11 +13,11 @@ domains:
   - leadership
   - performance
 tags:
-  - 情绪
-  - 压力
-  - 绩效
-  - 健康
-  - 领导力
+  - emotion
+  - stress
+  - performance
+  - health
+  - leadership
 sources:
   - Carter et al., The Change Champion's Field Guide 1e, Ch35
 source_lines:

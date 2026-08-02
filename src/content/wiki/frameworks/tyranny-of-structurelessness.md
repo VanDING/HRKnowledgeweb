@@ -3,7 +3,7 @@ type: framework
 title: 无结构之暴政（The Tyranny of Structurelessness）
 description: Jo Freeman（1972）的经典论文——论证"无领导"群体中的非正式权力结构比正式结构更具压迫性
 domains:
-  - organization-dev
+  - organization-development
   - leadership
 sources:
   - "Wikipedia, The Tyranny of Structurelessness"

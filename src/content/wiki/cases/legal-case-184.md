@@ -16,9 +16,6 @@ keywords: "民事 竞业限制 期限 约定无效"
 legal_provisions:
   - "《中华人民共和国劳动合同法》第23条"
 source_pdf: "[[raw/canonical/law/cases/指导案例184号：马筱楠诉北京搜狐新动力信息技术有限公司竞业限制纠纷案.pdf]]"
-tags:
-  - 法律案例
-  - 指导性案例
 status: draft
 created: 2026-07-09
 updated: 2026-07-09

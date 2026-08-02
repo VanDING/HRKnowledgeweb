@@ -9,15 +9,9 @@ aliases:
 description: 图式是组织特定概念知识的心理框架；自我图式是关于自我的认知表征,影响信息加工和行为一致性。
 domains:
   - psychology
-  - OB
+  - organizational-behavior
   - cognitive-psychology
-  - HR
-tags:
-  - schema
-  - self-schema
-  - cognitive
-  - information-processing
-  - Markus
+  - hr
 sources:
   - 'Burger (2008): Chapter 15'
 source_lines:

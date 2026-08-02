@@ -48,7 +48,8 @@ related_templates:
 
 has_evidence: true
 related_evidence:
-  - "[[wiki/evidence/mckinsey-2026-hr-monitor.md]]"---
+  - "[[wiki/evidence/mckinsey-2026-hr-monitor.md]]"
+---
 
 # 招聘 (Recruiting)
 

@@ -8,10 +8,7 @@ description: 阻止企业在战略群体间移动的因素,是进入壁垒概念
 domains:
   - strategy
 tags:
-  - 战略
-  - Porter
-  - 战略群体
-  - 行业结构
+  - strategy
 sources:
   - Porter, Competitive Strategy (1980), Ch7
 source_lines:

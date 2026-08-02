@@ -10,11 +10,9 @@ domains:
   - talent
   - strategy
 tags:
-  - 继任计划
-  - 指标
-  - 仪表盘
-  - 人才管道
-  - 领导力
+  - succession-planning
+  - metric
+  - leadership
 sources:
   - "Nyberg, Ulrich et al., The Age of HR, 2026, Ch28"
 source_lines: [15, 44]

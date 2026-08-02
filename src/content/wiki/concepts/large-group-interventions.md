@@ -11,10 +11,9 @@ domains:
   - organization-development
   - culture-change
 tags:
-  - 大规模干预
-  - OD
-  - 参与
-  - 变革
+  - organization-development
+  - engagement
+  - change
 sources:
   - Cummings & Worley, Organization Development & Change 9e, Ch13
 source_lines:

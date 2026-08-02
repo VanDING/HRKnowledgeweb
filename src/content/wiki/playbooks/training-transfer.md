@@ -5,9 +5,7 @@ description: 确保培训所学知识技能有效迁移到工作场景中的操�
 domains:
   - training-development
 tags:
-  - 培训迁移
-  - 效果
-  - 流程
+  - process-management
 sources:
   - "Noe et al., Strategic HRM 2ce, Ch8"
   - "Dessler, HRM 16e, Ch8"

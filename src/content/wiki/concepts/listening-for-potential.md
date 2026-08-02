@@ -6,13 +6,11 @@ aliases:
   - "Step 2"
 description: 以对方拥有全部解决能力的信念来倾听的领导方式
 domains:
-  - "leadership"
-  - "coaching"
-  - "communication"
+  - leadership
+  - coaching
+  - communication
 tags:
-  - "倾听"
-  - "潜能"
-  - "领导力"
+  - leadership
 sources:
   - "Rock, Quiet Leadership (2006), Step 2"
 source_lines: [3226, 3710]

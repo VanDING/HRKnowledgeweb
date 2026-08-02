@@ -14,15 +14,11 @@ domains:
   - organizational-behavior
   - leadership
   - learning
-  - organizational-development
+  - organization-development
 tags:
-  - Argyris
-  - Schön
-  - 双环学习
-  - 组织学习
-  - 改进行动
+  - double-loop-learning
+  - organizational-learning
   - Model I
-  - Model II
 sources:
   - 'Argyris, C. (2010): Chapter 3'
   - 'Argyris, C. (2010): Chapter 6'

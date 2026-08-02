@@ -11,10 +11,6 @@ domains:
   - training-development
   - communication
   - decision-making
-tags:
-  - needs assessment
-  - root cause analysis
-  - inquiry
 sources:
   - "Noe, Employee Training and Development 9e, Ch3"
 related_concepts:

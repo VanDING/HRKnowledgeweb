@@ -7,17 +7,16 @@ aliases:
   - 扩展-建构理论
 description: "积极情绪不仅感觉不同,功能也不同——它们扩展认知和行为并建构持久资源"
 domains:
-  - "psychology"
-  - "wellbeing"
-  - "performance"
+  - psychology
+  - wellbeing
+  - performance
 tags:
   - "positive-psychology"
-  - "positive-emotions"
-  - "Fredrickson"
-  - "broaden-and-build"
 sources:
   - "Peterson (2006): Chapter 3"
-source_lines: [2470, 2500]
+source_lines:
+  - 2470
+  - 2500
 status: draft
 created: 2026-07-05
 updated: 2026-07-05

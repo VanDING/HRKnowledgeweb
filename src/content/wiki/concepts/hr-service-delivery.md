@@ -9,9 +9,7 @@ domains:
   - hr-analytics
   - strategy
 tags:
-  - 人力资源服务
-  - 交付模式
-  - 组织设计
+  - organizational-design
 sources:
   - "Dessler, G. (2020). Human Resource Management (16e). Pearson, Chapter 1"
 source_lines: [1990, 2020]

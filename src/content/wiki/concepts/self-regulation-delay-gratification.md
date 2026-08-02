@@ -8,7 +8,7 @@ aliases:
   - impulse control
 description: "The ability to regulate one's own emotions, attention, and behavior, including the capacity to delay immediate gratification for long-term goals—a foundational skill for social competence, academic achievement, and workplace success."
 domains: ["psychology", "OB", "HR", "learning"]
-tags: ["self-regulation", "delay-of-gratification", "effortful-control", "emotional-development", "executive-function"]
+tags: ["self-regulation"]
 sources:
   - "Berk, Development Through the Lifespan 6e, Ch6"
   - "Berk, Development Through the Lifespan 6e, Ch8"

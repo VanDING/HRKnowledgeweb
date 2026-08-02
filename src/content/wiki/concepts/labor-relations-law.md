@@ -9,9 +9,7 @@ description: The legal framework governing union-management relations, including
 domains:
   - legal
 tags:
-  - 劳动法
-  - 工会法
-  - NLRB
+  - labor-law
 sources:
   - "Dessler, G. (2020). Human Resource Management (16e). Pearson, Chapters 2, 15"
 source_lines: [21210, 21239]

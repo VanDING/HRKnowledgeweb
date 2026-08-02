@@ -7,9 +7,6 @@ domains:
   - performance-management
 tags:
   - case-study
-  - performance-management
-  - system-design
-  - sales
 sources:
   - Aguinis, H. Performance Management, 4e
 status: draft

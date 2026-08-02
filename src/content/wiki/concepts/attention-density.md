@@ -14,11 +14,6 @@ domains:
   - learning
   - change-management
 tags:
-  - attention density
-  - neuroplasticity
-  - Jeffrey Schwartz
-  - David Rock
-  - habit formation
   - change
 sources:
   - Rock, Your Brain at Work, 2009, Scene 13-14

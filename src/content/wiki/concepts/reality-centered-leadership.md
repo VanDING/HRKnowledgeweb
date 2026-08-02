@@ -12,12 +12,7 @@ domains:
   - organizational-behavior
   - leadership
 tags:
-  - Argyris
-  - 领导力
-  - 现实诊断
-  - 融合过程
-  - 情境领导
-  - 自我实现
+  - leadership
 sources:
   - "Argyris, C. (1957): Personality and Organization, Ch VII"
   - "Argyris, C. (1957): Personality and Organization, Ch VIII"

@@ -11,11 +11,10 @@ domains:
   - motivation
   - performance-management
 tags:
-  - 目标设定
-  - 动机
-  - 绩效
-  - 学习目标
-  - 潜意识
+  - goal-setting
+  - motivation
+  - performance
+  - unconscious
 has_failure_modes: true
 sources:
   - "Locke & Latham (1990): A Theory of Goal Setting and Task Performance"

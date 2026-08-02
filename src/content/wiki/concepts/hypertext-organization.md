@@ -13,11 +13,8 @@ domains:
   - strategy
   - organization-development
 tags:
-  - 组织设计
-  - 知识管理
-  - 超文本组织
-  - 组织结构
-  - Nonaka
+  - organizational-design
+  - knowledge-management
 sources:
   - 'Nonaka, I. & Takeuchi, H. (1995): Chapter 6'
 source_lines:

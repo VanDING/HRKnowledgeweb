@@ -11,10 +11,6 @@ domains:
   - psychology
   - motivation
   - clinical-psychology
-tags:
-  - Seligman
-  - 归因
-  - 动机缺陷
 has_misconceptions: true
 sources:
   - Rheinberg & Vollmeyer, Motivation 9e, Ch4

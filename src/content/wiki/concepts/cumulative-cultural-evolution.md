@@ -11,11 +11,8 @@ domains:
   - culture-change
   - culture
 tags:
-  - 进化
-  - 文化传递
-  - 社会学习
-  - 文化
-  - Henrich
+  - evolution
+  - culture
 sources:
   - "Heine (2020): Ch2"
   - "Tennie, Call & Tomasello (2009)"

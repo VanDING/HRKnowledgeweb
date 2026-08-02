@@ -7,7 +7,7 @@ aliases:
   - 集体谈判与薪酬
 description: "工会通过集体谈判影响工资水平, 结构, 福利和薪酬政策——产生约10-20%的工会工资溢价和更高的福利占比"
 domains: ["compensation", "labor-relations"]
-tags: ["工会", "集体谈判", "薪酬", "工资溢价"]
+tags: ["labor-union"]
 sources:
   - "Milkovich, Newman & Gerhart (2014): Chapter 15"
 source_lines: [546, 745]

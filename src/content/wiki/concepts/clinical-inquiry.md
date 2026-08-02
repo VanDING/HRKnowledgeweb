@@ -12,11 +12,7 @@ description: "Schein 提出的文化解读方法——以帮助者和咨询者�
 domains:
   - culture-change
 tags:
-  - Schein
-  - 方法论
-  - 文化评估
-  - 临床探究
-  - 行动研究
+  - methodology
 sources:
   - "Schein, E.H. with Schein, P. (2017). Organizational Culture and Leadership, 5th ed. Wiley, Ch13."
 source_lines: [7134, 7529]

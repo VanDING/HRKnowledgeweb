@@ -13,11 +13,10 @@ domains:
   - leadership
   - organizational-design
 tags:
-  - 权威
-  - 权力
-  - 组织设计
-  - 协调
-  - 服从
+  - authority
+  - power
+  - organizational-design
+  - coordination
 sources:
   - "Simon, Administrative Behavior"
   - "McGregor, The Human Side of Enterprise"

@@ -8,13 +8,15 @@ aliases:
   - ALQ
 description: "Northouse 对真实型领导理论的系统阐述——领导者了解并忠于自己的价值观和信念,通过自我意识, 内化道德观, 平衡处理和关系透明四个成分真诚地引导追随者"
 domains: ["leadership", "ethics-values"]
-tags: ["真实型", "Authentic", "自我意识", "道德", "透明", "积极心理学", "Northouse"]
 sources:
   - "Northouse, Leadership 8e, Ch9"
   - "Bennis, On Becoming a Leader"
 status: stable
 created: 2026-07-04
 updated: 2026-07-06
+has_evidence: true
+related_evidence:
+  - "[[wiki/evidence/hoch-2018-ethical-servant-leadership.md]]"
 related_concepts:
   - [[wiki/concepts/leadership-ethics.md]]
   - [[wiki/concepts/self-knowledge-bennis.md]]

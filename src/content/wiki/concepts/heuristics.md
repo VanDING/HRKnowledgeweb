@@ -2,38 +2,36 @@
 type: concept
 title: 启发式判断 (Heuristics)
 aliases:
-- judgmental heuristics
-- mental shortcuts
-- 认知启发式
+  - judgmental heuristics
+  - mental shortcuts
+  - 认知启发式
 description: 简化复杂决策的快速心智捷径,以最小认知努力做出合理判断
 domains:
-- OB
-- leadership
-- decision-making
+  - organizational-behavior
+  - leadership
+  - decision-making
 tags:
-- cognitive
-- decision-making
-- bias
-- social-cognition
+  - decision-making
+  - bias
 sources:
 - Baron & Branscombe, Social Psychology 13e, Ch2
 has_misconceptions: true
 source_lines:
-- 2886
-- 3020
+  - 2886
+  - 3020
 status: draft
 created: 2026-07-05
 updated: 2026-07-05
 related_frameworks:
-- "[[wiki/frameworks/attribution-theory.md]]"
-- "[[wiki/frameworks/cognitive-bias-codex.md]]"
+  - "[[wiki/frameworks/attribution-theory.md]]"
+  - "[[wiki/frameworks/cognitive-bias-codex.md]]"
 related_concepts:
-- "[[wiki/concepts/cognitive-bias.md]]"
-- "[[wiki/concepts/anchoring-bias.md]]"
-- "[[wiki/concepts/availability-heuristic.md]]"
-- "[[wiki/concepts/affect-heuristic.md]]"
-- "[[wiki/concepts/representativeness.md]]"
-- "[[wiki/concepts/decision-making-biases.md]]"
+  - "[[wiki/concepts/cognitive-bias.md]]"
+  - "[[wiki/concepts/anchoring-bias.md]]"
+  - "[[wiki/concepts/availability-heuristic.md]]"
+  - "[[wiki/concepts/affect-heuristic.md]]"
+  - "[[wiki/concepts/representativeness.md]]"
+  - "[[wiki/concepts/decision-making-biases.md]]"
 ---
 # 启发式判断 (Heuristics)
 

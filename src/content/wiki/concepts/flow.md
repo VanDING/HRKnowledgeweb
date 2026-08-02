@@ -2,32 +2,30 @@
 type: concept
 title: 心流 (Flow)
 aliases:
-- Flow
-- Optimal Experience
-- 最优体验
+  - Flow
+  - Optimal Experience
+  - 最优体验
 description: 完全投入于高度吸引人的活动时的心理状态,伴随时间流逝和自我意识丧失
 domains:
-- psychology
-- wellbeing
-- performance
+  - psychology
+  - wellbeing
+  - performance
 tags:
-- positive-psychology
-- flow
-- Csikszentmihalyi
-- engagement
+  - positive-psychology
+  - engagement
 sources:
 - 'Peterson (2006): Chapter 3'
 source_lines:
-- 2780
-- 2870
+  - 2780
+  - 2870
 status: draft
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:
-- "[[wiki/concepts/flow-experience.md]]"
-- "[[wiki/concepts/intrinsic-motivation.md]]"
-- "[[wiki/concepts/employee-engagement.md]]"
-- "[[wiki/concepts/positive-psychology-happiness.md]]"
+  - "[[wiki/concepts/flow-experience.md]]"
+  - "[[wiki/concepts/intrinsic-motivation.md]]"
+  - "[[wiki/concepts/employee-engagement.md]]"
+  - "[[wiki/concepts/positive-psychology-happiness.md]]"
 ---
 # 心流 (Flow)
 

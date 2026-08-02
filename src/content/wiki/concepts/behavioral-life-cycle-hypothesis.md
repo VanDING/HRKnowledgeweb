@@ -7,7 +7,7 @@ aliases:
   - BLCH
 description: 考虑心理账户和自我控制的消费储蓄理论——不同财富类别有不同的边际消费倾向
 domains: ["decision-making", "behavioral-economics", "benefits"]
-tags: ["behavioral-economics", "savings", "mental-accounting", "life-cycle"]
+tags: ["behavioral-economics"]
 sources:
   - "Thaler, R. H. (2015). Misbehaving: The Making of Behavioral Economics. W. W. Norton, Ch11"
 source_lines: [12044, 12073]

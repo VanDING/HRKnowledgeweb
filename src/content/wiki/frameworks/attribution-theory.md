@@ -3,24 +3,23 @@ type: framework
 title: 归因理论 (Attribution Theory)
 description: 研究个体如何解释行为和事件原因的理论,由 Heider 奠基,Kelley 和 Weiner 发展
 domains:
-- leadership-teams
-- culture-change
+  - leadership-teams
+  - culture-change
 tags:
-- 归因
-- 认知
-- 偏见
+  - cognition
+  - bias
 sources:
-- Heider (1958). The Psychology of Interpersonal Relations.
-- Kelley (1967). Attribution theory in social psychology.
-- Weiner (1986). An Attributional Theory of Motivation and Emotion.
-- Baron & Branscombe, Social Psychology 13e, Ch3
+  - Heider (1958). The Psychology of Interpersonal Relations.
+  - Kelley (1967). Attribution theory in social psychology.
+  - Weiner (1986). An Attributional Theory of Motivation and Emotion.
+  - Baron & Branscombe, Social Psychology 13e, Ch3
 status: draft
 created: 2026-07-03
 updated: 2026-07-05
 related_concepts:
-- "[[wiki/concepts/fundamental-attribution-error.md]]"
-- "[[wiki/concepts/self-serving-bias.md]]"
-- "[[wiki/concepts/perception-and-attribution.md]]"
+  - "[[wiki/concepts/fundamental-attribution-error.md]]"
+  - "[[wiki/concepts/self-serving-bias.md]]"
+  - "[[wiki/concepts/perception-and-attribution.md]]"
 related_frameworks:
 - "[[wiki/frameworks/social-identity-theory.md]]"
 ---

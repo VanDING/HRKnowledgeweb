@@ -12,11 +12,8 @@ domains:
   - hrm-foundation
   - leadership
 tags:
-  - 目标管理
-  - 自我控制
-  - Theory Y
-  - 整合
-  - 绩效管理
+  - integration
+  - performance-management
 sources:
   - "McGregor, The Human Side of Enterprise, 1960, Ch5"
 source_lines: [3966, 4651]

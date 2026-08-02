@@ -2,21 +2,21 @@
 type: concept
 title: 情感启发 (Affect Heuristic)
 aliases:
-- affect heuristic
-- 情感启发
-- 情感替代
+  - affect heuristic
+  - 情感启发
+  - 情感替代
 description: 人在做判断时,情感(喜欢/不喜欢)先于认知——对结果的情感反应决定了判断,理性思考只是事后为情感找理由
 domains:
-- OB
-- decision-making
-- leadership
-- culture
-- communication
+  - organizational-behavior
+  - decision-making
+  - leadership
+  - culture
+  - communication
 tags:
-- heuristics
-- emotion
-- decision-making
-- cognition
+  - heuristics
+  - emotion
+  - decision-making
+  - cognition
 sources:
 - Slovic, P., Finucane, M. L., Peters, E., & MacGregor, D. G. (2002). The affect heuristic. In T. Gilovich, D. Griffin, &
   D. Kahneman (Eds.), Heuristics and Biases.
@@ -31,10 +31,10 @@ status: draft
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:
-- [[wiki/concepts/availability-heuristic.md]]
-- [[wiki/concepts/dual-process-theory.md]]
-- [[wiki/concepts/halo-effect.md]]
-- [[wiki/concepts/heuristics.md]]
+  - [[wiki/concepts/availability-heuristic.md]]
+  - [[wiki/concepts/dual-process-theory.md]]
+  - [[wiki/concepts/halo-effect.md]]
+  - [[wiki/concepts/heuristics.md]]
 ---
 # 情感启发 (Affect Heuristic)
 ## 共识定义

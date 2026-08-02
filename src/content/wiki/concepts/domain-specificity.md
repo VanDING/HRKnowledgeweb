@@ -10,9 +10,7 @@ domains:
   - psychology
   - cognitive-science
 tags:
-  - 进化心理学
-  - 认知架构
-  - 模块性
+  - evolutionary-psychology
 sources:
   - Tooby & Cosmides, The Handbook of EP, 2e, Ch1
   - Boyer & Barrett, The Handbook of EP, 2e, Ch5

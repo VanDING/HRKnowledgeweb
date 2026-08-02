@@ -8,14 +8,12 @@ aliases:
   - 系统研究
 description: Systematic study is the scientific approach to understanding organizational behavior—looking at relationships, attributing causes and effects, and basing conclusions on evidence gathered under controlled conditions.
 domains:
-  - OB
-  - HR
+  - organizational-behavior
+  - hr
   - management
 tags:
   - methodology
   - evidence-based
-  - data-driven
-  - ob-foundation
 sources:
   - 'Robbins & Judge (2019): Chapter 1'
 source_lines:

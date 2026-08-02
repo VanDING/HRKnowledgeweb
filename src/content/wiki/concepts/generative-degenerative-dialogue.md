@@ -13,10 +13,10 @@ domains:
   - employee-relations
   - organization-development
 tags:
-  - 对话
-  - 冲突
-  - 关系
-  - 沟通
+  - dialogue
+  - conflict
+  - relationships
+  - communication
 sources:
   - Gergen, An Invitation to Social Construction 4e, Ch5
 source_lines:

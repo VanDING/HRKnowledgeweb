@@ -8,10 +8,6 @@ description: Dessler 全书隐含的逻辑主线——将战略规划转化为�
 domains:
   - hrm-foundation
   - strategy
-tags:
-  - 价值链
-  - 核心框架
-  - 逻辑链条
 sources:
   - "Dessler, HRM 16e, 全书"
   - "Becker, Huselid & Ulrich, The HR Scorecard, Ch1"

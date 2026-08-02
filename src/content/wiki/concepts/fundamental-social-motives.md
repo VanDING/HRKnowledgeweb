@@ -11,10 +11,8 @@ domains:
   - culture
   - organization-development
 tags:
-  - 社会
-  - 动机
-  - 进化
-  - Kenrick
+  - motivation
+  - evolution
 sources:
   - "Kenrick, Maner & Li (2016): Ch39"
 source_lines: [27998, 28400]

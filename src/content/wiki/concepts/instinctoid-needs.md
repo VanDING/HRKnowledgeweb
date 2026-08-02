@@ -7,15 +7,11 @@ aliases:
   - basic needs as instinctoid
 description: 基本需求具有类似本能的先天基础,但不同于动物完整本能——它们是弱的, 中性的, 可被文化压制的
 domains:
-  - OB
-  - HR
+  - organizational-behavior
+  - hr
   - psychology
 tags:
   - needs
-  - instinct
-  - Maslow
-  - biology
-  - human-nature
 sources:
   - Maslow (1970). Motivation and Personality, 2nd ed, Ch6
 source_lines:

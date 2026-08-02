@@ -2,43 +2,39 @@
 type: concept
 title: 诊断模型 (Diagnostic Models)
 aliases:
-- Diagnostic Models
-- 组织诊断模型
-- OD Diagnostic Models
-- Open Systems Model
-- 开放系统模型
+  - Diagnostic Models
+  - 组织诊断模型
+  - OD Diagnostic Models
+  - Open Systems Model
+  - 开放系统模型
 description: Cummings 对 OD 诊断模型的系统阐述——基于开放系统理论的组织诊断框架,从输入, 转化, 输出三个层面分析组织, 群体和个体三个层次的有效性
 domains:
-- organization-development
-- diagnosis
-- assessment
+  - organization-development
+  - diagnosis
+  - assessment
 tags:
-- 诊断
-- 开放系统
-- 组织设计
-- 系统理论
-- Cummings
+  - organizational-design
 sources:
 - Cummings, T.G. & Worley, C.G. (2014). Organization Development & Change (9e). Cengage,
   Ch5
 source_lines:
-- 5552
-- 5581
+  - 5552
+  - 5581
 has_misconceptions: true
 status: draft
 created: 2026-07-06
 updated: 2026-07-08
 related_concepts:
-- "[[wiki/concepts/intervention-types.md]]"
-- "[[wiki/concepts/predictive-modeling.md]]"
+  - "[[wiki/concepts/intervention-types.md]]"
+  - "[[wiki/concepts/predictive-modeling.md]]"
 related_frameworks:
-- "[[wiki/frameworks/acai-model.md]]"
-- "[[wiki/frameworks/gap-analysis.md]]"
+  - "[[wiki/frameworks/acai-model.md]]"
+  - "[[wiki/frameworks/gap-analysis.md]]"
 related_playbooks:
 - "[[wiki/playbooks/crepid-method.md]]"
 related_templates:
-- "[[wiki/frameworks/job-characteristics-model.md]]"
-- "[[wiki/templates/job-diagnostic-survey-instrument.md]]"
+  - "[[wiki/frameworks/job-characteristics-model.md]]"
+  - "[[wiki/templates/job-diagnostic-survey-instrument.md]]"
 ---
 # 诊断模型 (Diagnostic Models)
 

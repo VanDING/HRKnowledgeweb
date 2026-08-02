@@ -12,11 +12,10 @@ domains:
   - leadership
   - organization-development
 tags:
-  - 参与
-  - Theory Y
-  - 授权
-  - 决策
-  - 自我管理
+  - engagement
+  - empowerment
+  - decision-making
+  - self-management
 sources:
   - McGregor, The Human Side of Enterprise, 1960, Ch9
 source_lines:

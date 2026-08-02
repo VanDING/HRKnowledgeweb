@@ -6,13 +6,12 @@ aliases:
   - 个人主义
 description: 个人主义是一种文化取向，强调个人目标、独立性和自主性优先于群体归属，是跨文化心理学中最核心的维度之一。
 domains:
-  - OB
+  - organizational-behavior
   - cross-cultural
   - leadership
 tags:
-  - 跨文化
-  - 文化维度
-  - 组织行为
+  - cross-cultural
+  - organizational-behavior
 sources:
   - "Heine, S. J. (2015). Cultural Psychology (4e). W. W. Norton, Ch6."
 related_concepts:

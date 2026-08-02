@@ -4,13 +4,11 @@ title: "社会比较理论 (Social Comparison Theory)"
 aliases: ["Festinger social comparison"]
 description: "Festinger 提出,缺乏客观标准时,人们通过与他人比较来评估自己的观点和能力"
 domains:
-  - "OB"
-  - "performance-management"
-  - "talent"
+  - organizational-behavior
+  - performance-management
+  - talent
 tags:
-  - "比较"
-  - "自我评价"
-  - "公平"
+  - fairness
 sources:
   - "Baron & Branscombe, Social Psychology 13e, Ch4"
   - "Festinger (1954). A theory of social comparison processes."

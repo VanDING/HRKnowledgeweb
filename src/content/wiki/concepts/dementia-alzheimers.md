@@ -8,7 +8,6 @@ aliases:
   - "阿尔茨海默病"
 description: "痴呆症是一类导致脑功能进行性退化的疾病,其中阿尔茨海默病是最常见的原因(约占60-80%),以进行性记忆丧失和认知功能衰退为特征。"
 domains: ["psychology", "developmental-psychology"]
-tags: ["dementia", "Alzheimer's", "cognitive-decline", "aging", "brain-health"]
 sources:
   - "Berk, Development Through the Lifespan 6e, Ch17"
 source_lines: [41221, 41620]

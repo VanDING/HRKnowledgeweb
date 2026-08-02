@@ -2,27 +2,26 @@
 type: concept
 title: HR 度量 (HR Metrics)
 aliases:
-- HR Metrics
-- 人力资源度量
-- HR Measurement
-- HR衡量
-- 人力资本度量
+  - HR Metrics
+  - 人力资源度量
+  - HR Measurement
+  - HR衡量
+  - 人力资本度量
 description: 用于衡量人力资源管理活动和结果的可量化指标系统,涵盖效率, 效果, 战略对齐等多个维度
 domains:
-- hr-analytics
-- strategy
-- performance
+  - hr-analytics
+  - strategy
+  - performance
 tags:
-- 指标
-- 度量
-- 数据分析
-- 基准比较
-- 人力资源
+  - metric
+  - measurement
+  - data-analysis
+  - human-resources
 sources:
 - Dessler, G. (2020). Human Resource Management (16e). Pearson, Chapter 3
 source_lines:
-- 1706
-- 1735
+  - 1706
+  - 1735
 status: draft
 created: 2026-07-06
 updated: 2026-07-08
@@ -30,20 +29,20 @@ has_misconceptions: true
 has_evidence: true
 related_evidence:
 
-
-- "[[wiki/evidence/mckinsey-2026-hr-monitor.md]]"
-- "[[wiki/evidence/combs-2006-hrm-performance.md]]"
+  - "[[wiki/evidence/mckinsey-2026-hr-monitor.md]]"  
+  - "[[wiki/evidence/combs-2006-hrm-performance.md]]"
+  - "[[wiki/evidence/aon-2026-human-capital-trends.md]]"
 related_concepts:
-- "[[wiki/concepts/evidence-based-hr.md]]"
-- "[[wiki/concepts/strategic-hrm.md]]"
-- "[[wiki/concepts/hr-alignment-measurement.md]]"
+  - "[[wiki/concepts/evidence-based-hr.md]]"
+  - "[[wiki/concepts/strategic-hrm.md]]"
+  - "[[wiki/concepts/hr-alignment-measurement.md]]"
 related_metrics:
-- "[[wiki/metrics/employee-turnover-rate.md]]"
-- "[[wiki/metrics/hr-metrics-overview.md]]"
-- "[[wiki/metrics/hr-roi.md]]"
-- "[[wiki/metrics/labor-cost-per-fte.md]]"
-- "[[wiki/metrics/revenue-per-employee.md]]"
-- "[[wiki/metrics/selection-ratio.md]]"
+  - "[[wiki/metrics/employee-turnover-rate.md]]"
+  - "[[wiki/metrics/hr-metrics-overview.md]]"
+  - "[[wiki/metrics/hr-roi.md]]"
+  - "[[wiki/metrics/labor-cost-per-fte.md]]"
+  - "[[wiki/metrics/revenue-per-employee.md]]"
+  - "[[wiki/metrics/selection-ratio.md]]"
 related_templates:
 - "[[wiki/templates/succession-metrics-dashboard.md]]"
 ---

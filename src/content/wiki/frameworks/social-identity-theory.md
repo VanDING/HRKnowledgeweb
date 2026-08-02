@@ -8,9 +8,7 @@ domains:
   - leadership-teams
   - talent
 tags:
-  - 认同
-  - 群体
-  - 多样性
+  - group
 sources:
   - "Tajfel (Ed., 1978). Differentiation between Social Groups."
   - "Tajfel & Turner (1986). The Social Identity Theory of Intergroup Behavior."

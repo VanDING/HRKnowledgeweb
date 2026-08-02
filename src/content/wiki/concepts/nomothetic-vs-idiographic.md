@@ -11,11 +11,8 @@ domains:
   - research-methodology
   - motivation
 tags:
-  - Herzberg
-  - 方法论
-  - 研究设计
-  - 定性研究
-  - 定量研究
+  - methodology
+  - research-design
 sources:
   - "Herzberg, F., Mausner, B., & Snyderman, B.B. (1959). The Motivation to Work. Wiley, Ch1."
   - "Herzberg, F. (1966). Work and the Nature of Man."

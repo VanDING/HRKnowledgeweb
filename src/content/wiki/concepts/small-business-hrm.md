@@ -10,10 +10,6 @@ description: 中小型企业在资源有限条件下开展HR管理的特点, 挑
 domains:
   - hrm-foundation
   - strategy
-tags:
-  - 中小企业
-  - 创业
-  - 实践
 sources:
   - Dessler, HRM 16e, Ch18
   - Carter et al., The Change Champion's Field Guide 1e, Ch21

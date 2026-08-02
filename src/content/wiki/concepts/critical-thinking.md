@@ -9,11 +9,9 @@ description: 对信息、观点和论证进行主动、持续和细致的评估�
 domains:
   - training-development
 tags:
-  - 思维能力
-  - 高阶思维
-  - 决策
-  - 问题解决
-  - 元认知
+  - decision-making
+  - problem-solving
+  - metacognition
 sources:
   - "Dewey, J. (1938). Experience and Education. Collier, Ch1-Ch4"
   - "Piaget, J. (1970). Science of Education and the Psychology of the Child. Viking, Ch2"

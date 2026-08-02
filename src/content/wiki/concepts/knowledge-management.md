@@ -7,15 +7,9 @@ aliases:
   - "Organizational Knowledge"
 description: "The process of creating, acquiring, capturing, sharing, and using knowledge to enhance organizational learning and performance — encompassing both explicit (codified) and tacit (experiential) knowledge"
 domains:
-  - "HR"
-  - "strategy"
-  - "learning"
-tags:
-  - "knowledge-management"
-  - "tacit-knowledge"
-  - "explicit-knowledge"
-  - "intellectual-capital"
-  - "communities-of-practice"
+  - hr
+  - strategy
+  - learning
 sources:
   - "Armstrong, SHRM Handbook 8e"
   - "Nonaka, The Knowledge-Creating Company"
@@ -29,7 +23,18 @@ related_frameworks:
   - "[[wiki/frameworks/organizational-knowledge-creation-framework.md]]"
   - "[[wiki/frameworks/five-phase-knowledge-creation-process.md]]"
 related_cases: []
+source_lines: 
+- [7526, 7746]
 ---
+
+## 书中定义(原文)
+
+> "Knowledge management is the process through which organizations generate value from their intellectual and knowledge-based assets. It involves the systematic creation, capture, sharing, and application of knowledge."
+>
+> — Armstrong, M. (2021). Armstrong's Handbook of Strategic HRM, 8e, Ch18
+
+Card 的Armstrong (2021)定义
+
 # Knowledge Management
 
 ## 共识定义

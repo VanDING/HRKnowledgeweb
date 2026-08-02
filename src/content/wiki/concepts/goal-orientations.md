@@ -11,11 +11,7 @@ domains:
   - motivation
   - learning
 tags:
-  - 目标导向
-  - 掌握导向
-  - 绩效导向
-  - 策略中介
-  - 自我调节
+  - self-regulation
 sources:
   - 'Locke & Latham (2013): Chapter 7'
 source_lines:

@@ -8,11 +8,6 @@ aliases:
 description: 个人/团队层面的福祉改善行动规划工具——将福祉调查的发现转化为具体的、可追踪的改善行动
 domains:
   - wellbeing
-tags:
-  - wellbeing-plan
-  - action-plan
-  - health-improvement
-  - follow-up
 sources:
   - "Armstrong, Armstrong's Handbook of Strategic HRM 8e, Ch27"
 status: draft

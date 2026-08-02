@@ -9,9 +9,8 @@ domains:
   - culture-change
   - international-hrm
 tags:
-  - 双文化
-  - 认知
-  - 跨文化
+  - cognition
+  - cross-cultural
 sources:
   - "Heine (2020): Ch7"
   - "Hong, Morris, Chiu & Benet-Martínez (2000)"

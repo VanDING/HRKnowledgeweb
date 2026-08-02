@@ -11,11 +11,6 @@ domains:
   - talent-management
   - workforce-planning
   - strategy
-tags:
-  - 关键人才
-  - 人才细分
-  - 战略劳动力规划
-  - 离职成本
 sources:
   - "Cascio & Boudreau (2011): Chapter 4"
   - "Cascio & Boudreau (2011): Chapter 12"

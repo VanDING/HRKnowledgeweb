@@ -10,10 +10,9 @@ domains:
   - leadership
   - ethics-values
 tags:
-  - 变革型领导
-  - 黑暗面
-  - 伦理
-  - 权力
+  - transformational-leadership
+  - ethics
+  - power
 sources:
   - Northouse, Leadership 8e, Ch8
   - Bass & Steidlmeier, Ethics, Character, and Authentic Transformational Leadership, 1999

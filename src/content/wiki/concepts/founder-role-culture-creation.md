@@ -10,11 +10,7 @@ description: Schein 对创始人在组织文化形成中的决定性角色的分
 domains:
   - culture-change
 tags:
-  - Schein
-  - 创始人
-  - 领导力
-  - 文化形成
-  - 创业
+  - leadership
 sources:
   - Schein, Organizational Culture and Leadership
   - McGregor, The Human Side of Enterprise

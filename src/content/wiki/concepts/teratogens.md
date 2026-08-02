@@ -7,7 +7,6 @@ aliases:
   - "致畸原"
 description: "Teratogens 是在产前时期造成损害的任何环境因子,其影响取决于剂量, 遗传, 与其他负面因素叠加以及暴露时的敏感期。"
 domains: ["psychology", "developmental-psychology"]
-tags: ["prenatal", "teratogen", "developmental-psychology"]
 sources:
   - "Berk, Development Through the Lifespan 6e, Ch3"
 source_lines: [7046, 7140]

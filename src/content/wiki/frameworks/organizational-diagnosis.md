@@ -10,16 +10,15 @@ domains:
   - organization-development
   - hr-analytics
 tags:
-  - 诊断
-  - OD
-  - 开放系统
-  - 组织有效性
+  - organization-development
 sources:
+  - "Ulrich, D. (1997). Human Resource Champions, Ch3"
   - "Cummings & Worley, Organization Development & Change 9e, Ch5-Ch6"
-source_lines: [5544, 7371]
+source_lines:
+  - [2397, 3506]
 status: draft
 created: 2026-07-04
-updated: 2026-07-05
+updated: 2026-07-21
 prerequisites:
   - planned-change-model
 leads_to:
@@ -30,16 +29,30 @@ related_concepts:
   - "[[wiki/concepts/organization-structure.md]]"
   - "[[wiki/concepts/organizational-culture-ob.md]]"
   - "[[wiki/concepts/people-analytics.md]]"
+  - "[[wiki/concepts/strategic-hrm.md]]"
+  - "[[wiki/concepts/victory-through-organization.md]]"
+  - "[[wiki/concepts/outside-in-hr.md]]"
 related_frameworks:
   - "[[wiki/frameworks/planned-change-model.md]]"
   - "[[wiki/frameworks/intervention-design.md]]"
   - "[[wiki/frameworks/job-characteristics-model.md]]"
+  - "[[wiki/frameworks/ulrich-hr-roles.md]]"
 ---
 # 组织诊断框架
 
 ## 书中定义(原文)
 
-Cummings & Worley基于开放系统理论构建的三层面诊断模型——从环境输入到组织设计要素再到有效性输出，强调诊断必须是协作性的、多维度的，且诊断本身已经开始变革。
+Ulrich（1997, Ch3）在 Strategic Partner 角色下提出的组织诊断框架，是 HR 将战略转化为行动的核心机制：
+
+> "The key to moving from strategy to action is organizational diagnosis, that is, the systematic process of identifying the strengths and weaknesses of the organization's current functioning and identifying what changes are needed to accomplish the strategy."
+>
+> — Ulrich (1997), Human Resource Champions, Ch3, p. 67
+
+> "More strategies are written than acted upon. More visions are created than realized. More missions are espoused than executed. More goals are stated than accomplished. Without creating a disciplined, rigorous, and thorough mechanism for translating aspirations into actions, strategies remain Strategic Plans on Top Shelf (SPOTS)."
+>
+> — Ulrich (1997), Human Resource Champions, Ch3, p. 57 — SPOTS 框架
+
+Ulrich 的 SPOTS 框架（Strategic Plans on Top Shelf）诊断了战略无法落地的最常见原因：缺乏将战略转化为组织行动的严格机制。诊断本身是一个系统性的过程——识别组织当前运作的优势和劣势，确定战略执行所需要的变革。
 
 ## 框架全景
 
@@ -166,5 +179,42 @@ graph TB
 
 在诊断基础上，HR 应输出"一致性矩阵"呈现各设计要素之间的匹配程度，识别出关键张力点。例如，若组织战略转向创新，但岗位设计仍然强调标准化流程，则产生不一致。HR 需据此设计多层面干预——可能同时涉及组织结构扁平化（组织层）、跨职能团队重组（群体层）、以及工作轮换与扩大化（个体层）。同时，诊断需定期重复，以跟踪干预效果与环境变化，保持组织在动态中持续对齐。
 
+## Ulrich (1997) 补充视角：战略诊断与 SPOTS
+
+### 战略诊断的核心问题
+
+Ulrich（1997）从 HR 作为 Strategic Partner 的角度，提出了一个不同于开放系统模型的组织诊断出发点：诊断的目的是回答**"如何创建一个组织来实现业务目标"**。诊断的起点不是系统理论，而是**战略执行差距**——已制定的战略与未实现的行动之间的鸿沟。
+
+> "HR professionals acted as strategic partners. They were given the task of answering the question a strategic partner must answer: How do we create an organization to accomplish business objectives?"
+>
+> — Ulrich (1997), Human Resource Champions, Ch3
+
+### SPOTS 框架：避免"顶层搁置战略"
+
+Ulrich 提出了 SPOTS（Strategic Plans On Top Shelf）概念——指那些经过精心制定但从未实施、最终"葬在书架上"的战略。
+
+> "More strategies are written than acted upon. More visions are created than realized. More missions are espoused than executed. More goals are stated than accomplished. Without creating a disciplined, rigorous, and thorough mechanism for translating aspirations into actions, strategies remain Strategic Plans on Top Shelf (SPOTS)."
+>
+> — Ulrich (1997), Human Resource Champions, Ch3
+
+**SPOTS 的典型症状**：高管团队参加"战略务虚会"，深入讨论竞争策略和资源分配，制定雄心的愿景和使命声明，但这些声明未能涉及组织执行所需的所有流程——最终沦为架子上的文件。
+
+**破解 SPOTS 的方法**：HR 专业人员必须在战略决策之前就将组织议题纳入讨论。诊断不是战略制定后的"对齐检查"，而是战略制定过程中的关键输入。
+
+### 对组织诊断的启示
+
+Ulrich 的战略诊断视角与 Cummings & Worley 的开放系统模型形成互补：
+
+| 维度 | Cummings & Worley | Ulrich (1997) |
+|:-----|:------------------|:---------------|
+| **诊断起点** | 呈现问题 → 输入-设计-输出 | 战略执行差距 → 组织障碍 |
+| **核心问题** | 组织如何运作？ | 如何创建组织实现战略？ |
+| **诊断主体** | OD 专业人员主导 | HR + 直线经理**共同**诊断 |
+| **聚焦** | 一致性（alignment） | 执行差距（execution gap） |
+| **输出** | 干预方案设计 | 组织行动与战略对齐 |
+
+**共同诊断原则**：Ulrich 强调战略伙伴角色要求 HR 与直线经理联合进行组织诊断——不是 HR 独立完成诊断然后将报告提交给业务部门，而是双方从各自角度共同识别组织中阻碍战略执行的障碍。
+
 ## 参考文献
+- Ulrich, D. (1997). *Human Resource Champions*, Ch3.
 - Cummings & Worley, Organization Development & Change 9e, Ch5-Ch6

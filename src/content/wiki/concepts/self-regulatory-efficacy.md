@@ -10,11 +10,6 @@ description: "个体对自己能有效规划, 组织, 坚持并管理目标追�
 domains:
   - motivation
   - self-management
-tags:
-  - 自我调节效能
-  - 自我效能
-  - 主动差异产生
-  - 目标追求
 sources:
   - "Locke & Latham (2013): Chapter 10"
 source_lines: [2445, 2644]

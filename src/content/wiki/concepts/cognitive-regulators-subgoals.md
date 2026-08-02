@@ -12,11 +12,9 @@ domains:
   - performance
   - learning
 tags:
-  - 目标设定
-  - 认知
-  - 自我调节
-  - 子目标
-  - 近端目标
+  - goal-setting
+  - cognition
+  - self-regulation
 sources:
   - "Bandura (1986): Chapter 10"
 source_lines: [32039, 34067]

@@ -11,13 +11,13 @@ description: "个体用来组织和加工自我相关信息的认知结构，包
 domains:
   - psychology
   - DEI
-  - OB
+  - organizational-behavior
   - leadership
 tags:
-  - 自我
-  - 认知
-  - 身份
-  - 人格
+  - self-concept
+  - cognition
+  - identity
+  - personality
 sources:
   - "Burger, Personality 7e, Ch15"
 source_lines: [18011, 18070]

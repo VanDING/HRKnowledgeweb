@@ -12,10 +12,7 @@ domains:
   - performance
   - learning
 tags:
-  - 目标设定
-  - 预期
-  - 因果信念
-  - 前瞻
+  - goal-setting
 sources:
   - 'Bandura (1986): Chapter 5'
 source_lines:

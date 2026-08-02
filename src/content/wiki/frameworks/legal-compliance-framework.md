@@ -3,38 +3,39 @@ type: framework
 title: 法律合规框架 (Legal Compliance Framework)
 description: 企业 HR 合规管理的基础框架——涵盖中国劳动法律体系中的基本法律(Labor Law, Contract Law, Social Insurance Law)及专项法规(安全, 假期, 薪酬, 争议)
 domains:
-- hr-compliance
-- legal
-- compliance
-- labor-relations
-- hris
+  - hr-compliance
+  - legal
+  - compliance
+  - labor-relations
+  - hris
 tags:
-- 法律合规
-- 劳动法
-- 劳动合同法
-- 社会保险
-- 用工管理
-- 员工关系
+  - compliance
+  - labor-law
+  - social-insurance
+  - employee-relations
 sources:
-- 全国人民代表大会常务委员会. (2018). 中华人民共和国劳动法.
-- 全国人民代表大会常务委员会. (2012). 中华人民共和国劳动合同法.
-- 全国人民代表大会常务委员会. (2018). 中华人民共和国社会保险法.
-- Dessler, G. (2020). Human Resource Management (16e). Pearson. Ch16.
+  - 全国人民代表大会常务委员会. (2018). 中华人民共和国劳动法.
+  - 全国人民代表大会常务委员会. (2012). 中华人民共和国劳动合同法.
+  - 全国人民代表大会常务委员会. (2018). 中华人民共和国社会保险法.
+  - Dessler, G. (2020). Human Resource Management (16e). Pearson. Ch16.
 status: draft
 created: 2026-07-06
 updated: 2026-07-08
 related_concepts:
-- "[[wiki/concepts/labor-law-general.md]]"
-- "[[wiki/concepts/whistleblowing.md]]"
-- "[[wiki/concepts/labor-law.md]]"
-- "[[wiki/concepts/employee-relations.md]]"
-- "[[wiki/frameworks/employment-contract.md]]"
-- "[[wiki/concepts/social-insurance.md]]"
+  - "[[wiki/concepts/labor-law-general.md]]"
+  - "[[wiki/concepts/whistleblowing.md]]"
+  - "[[wiki/concepts/labor-law.md]]"
+  - "[[wiki/concepts/employee-relations.md]]"
+  - "[[wiki/frameworks/employment-contract.md]]"
+  - "[[wiki/concepts/social-insurance.md]]"
 related_frameworks:
-- "[[wiki/frameworks/employee-relations-framework.md]]"
-- "[[wiki/frameworks/compliance-program.md]]"
-- "[[wiki/frameworks/eeo-compliance-framework.md]]"
+  - "[[wiki/frameworks/employee-relations-framework.md]]"
+  - "[[wiki/frameworks/compliance-program.md]]"
+  - "[[wiki/frameworks/eeo-compliance-framework.md]]"
 has_failure_modes: true
+has_evidence: true
+related_evidence:
+  - "[[wiki/evidence/manpower-2025-employment-compliance.md]]"
 ---
 # 法律合规框架 (Legal Compliance Framework)
 

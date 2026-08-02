@@ -10,12 +10,7 @@ domains:
   - motivation
   - performance-management
 tags:
-  - 自我效能
-  - 目标设定
-  - 期望理论
-  - 个人目标
-  - Locke & Latham
-  - Bandura
+  - goal-setting
 sources:
   - 'Locke, E. A. & Latham, G. P. (1990): Chapter 3'
 source_lines:

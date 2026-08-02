@@ -11,9 +11,8 @@ domains:
   - hrm-foundation
   - organization-development
 tags:
-  - 核心理论
-  - 管理思想史
-  - 组织行为
+  - history
+  - organizational-behavior
 sources:
   - "Mayo, E. (1933). The Human Problems of an Industrial Civilization. Macmillan, Ch3-Ch4."
   - "raw/canonical/classics/mayo-human-problems-1933/mayo-human-problems.md"

@@ -1,25 +1,32 @@
 ---
 type: evidence
-title: Work Institute (2026) — 第10版员工保留报告：离职原因洞察与趋势
+title: "Work Institute (2026) — 保留力报告：离职真实原因分析（第10版）"
 source: Work Institute
 report_type: 行业调查
 year: 2026
 key_findings:
-  - 离职率降至疫情前水平，但"稳定≠信心"——员工不急于离职但也未真正满意，正在观望组织的应对方式
-  - 事业路径（Career）连续多年保持#1离职原因——缺乏结构化的职业发展机会是员工离开的首要驱动因素
-  - 工作安全感担忧翻倍——AI和自动化加剧了员工对成长、相关性和稳定性的长期焦虑
-  - 管理者的影响力超过任何政策制度——管理者行为对离职决策的影响大于薪酬、福利等制度性因素
-  - 离职风险在可见之前就已悄然积累——离职决定在实际行动前很久就已形成，组织需要提前识别风险信号
-  - 工作与生活平衡问题持续未解决；薪酬压力因通胀降温而缓解；代际和性别差异在离职原因中显著存在
-methodology: 基于实际离职面谈数据，第10版年度报告，结合更广泛的劳动力研究分析；独特方法在于使用真实的离职原因而非在职员工的意向调查
+  - 离职率降至疫情前水平，但"稳定≠信心"
+  - 事业路径连续多年保持#1离职原因
+  - 工作安全感担忧翻倍——AI和自动化加剧焦虑
+  - 管理者影响力超过任何政策制度
+  - 离职决定在实际行动前就已形成
+methodology: 基于实际离职面谈数据，第10版年度报告；使用真实离职原因数据
 credibility_level: B
 applicability:
   industry: 全行业
-  region: 美国为主
-  scale: 全规模
+  region: 美国
+  scale: 所有规模
 supported_concepts:
   - "[[wiki/concepts/employee-retention.md]]"
-  - "[[wiki/concepts/turnover.md]]"
+  - "[[wiki/concepts/talent-acquisition.md]]"
   - "[[wiki/concepts/career-development.md]]"
-  - "[[wiki/concepts/employee-engagement.md]]"
-  - "[[wiki/concepts/work-life-balance.md]]"
+  - "[[wiki/concepts/leadership.md]]"
+---
+
+## 调查方法与样本
+
+基于大规模真实离职面谈数据的系统分析。覆盖多行业、多规模企业。通过结构化编码与量化统计对离职原因深度归因。
+
+## 实践启示
+
+离职率回落但"稳定≠信心"——企业需警惕隐性流失。事业路径连续多年#1离职原因——需设计多元化成长机会。AI导致工作安全感翻倍——主动沟通技术布局并配套再培训。管理者影响力超过任何制度——赋能一线管理者是核心抓手。离职决策数月前已形成——需建立持续倾听与反馈机制，将干预前置。

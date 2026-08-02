@@ -12,10 +12,8 @@ domains:
   - strategy
   - organizational-behavior
 tags:
-  - Senge
-  - 愿景
-  - 使命
-  - 价值观
+  - vision
+  - values
 sources:
   - 'Senge, P.M. (1990): Chapter 10'
 source_lines:

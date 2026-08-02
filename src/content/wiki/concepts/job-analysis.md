@@ -8,7 +8,7 @@ aliases:
   - 岗位描述
 description: 系统化收集工作信息以识别岗位间异同的流程——是建立内部薪酬结构的基础步骤
 domains: ["compensation", "hrm-foundation"]
-tags: ["工作分析", "岗位描述", "薪酬结构", "岗位规范"]
+tags: ["job-analysis"]
 has_misconceptions: true
 sources:
   - "Milkovich, Newman & Gerhart (2014): Chapter 4"
@@ -31,7 +31,18 @@ related_playbooks:
 related_templates:
   - "[[wiki/templates/job-analysis-questionnaire.md]]"
   - "[[wiki/templates/job-description-template.md]]"
+source_lines: 
+- [5788, 7456]
 ---
+
+
+## 书中定义(原文)
+
+> "Job analysis is the systematic process of collecting information about the duties, responsibilities, necessary skills, outcomes, and work environment of a particular job. It provides the foundation for job descriptions, job evaluation, and many other HR functions."
+>
+> — Milkovich, G.T., Newman, J.M. & Gerhart, B. (2014). Compensation, 11e, Ch4
+
+Card 的Milkovich (2014)定义
 
 # 工作分析(Job Analysis)
 

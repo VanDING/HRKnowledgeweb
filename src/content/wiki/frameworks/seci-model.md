@@ -10,10 +10,9 @@ domains:
   - learning-development
   - knowledge-management
 tags:
-  - 知识管理
-  - 组织学习
-  - 隐性知识
-  - 知识创造
+  - knowledge-management
+  - organizational-learning
+  - knowledge-creation
 sources:
   - "Wikipedia, SECI model of knowledge dimensions"
 related_frameworks:

@@ -12,11 +12,9 @@ domains:
   - talent-management
   - selection
 tags:
-  - 心理测评
-  - 选拔
-  - 招聘
-  - KSAO
-  - 评估
+  - selection
+  - recruitment
+  - assessment
 sources:
   - "Spector, P.E. (2017). Industrial and Organizational Psychology: Research and Practice (7th ed.). Wiley, Ch5"
 related_concepts:

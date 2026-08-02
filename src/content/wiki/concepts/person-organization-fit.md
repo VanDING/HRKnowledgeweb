@@ -13,11 +13,8 @@ domains:
   - talent-acquisition
   - organizational-behavior
 tags:
-  - 匹配
-  - 价值观
-  - 组织文化
-  - 人员选拔
-  - 员工保留
+  - values
+  - organizational-culture
 sources:
   - "Robbins & Judge, OB 18e, Ch4"
 related_concepts:

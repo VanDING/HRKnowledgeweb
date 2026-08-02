@@ -13,9 +13,8 @@ domains:
   - hrm-foundation
   - organization-development
 tags:
-  - 心理学
-  - 管理思想史
-  - 工作条件
+  - psychology-foundation
+  - history
 sources:
   - Mayo, E. (1933). The Human Problems of an Industrial Civilization, Ch2.
 source_lines:

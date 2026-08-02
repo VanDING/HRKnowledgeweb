@@ -12,10 +12,9 @@ domains:
   - strategy
   - performance
 tags:
-  - 薪酬
-  - 战略
-  - 激励
-  - 全面薪酬
+  - compensation
+  - strategy
+  - motivation
 sources:
   - "Dessler, G. (2020). Human Resource Management (16e). Pearson, Chapter 11"
   - "[[wiki/concepts/pay-for-performance.md]]"

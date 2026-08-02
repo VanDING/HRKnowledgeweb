@@ -10,8 +10,6 @@ domains:
   - performance
   - talent-management
 tags:
-  - core-concept
-  - appraisal
   - feedback
 sources:
   - "Dessler, HRM 16e, Ch9"

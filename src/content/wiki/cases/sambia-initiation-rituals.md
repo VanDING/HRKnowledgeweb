@@ -6,9 +6,7 @@ description: "巴布亚新几内亚 Sambia 部落通过男性成人礼仪式将�
 domains:
   - culture-change
 tags:
-  - 文化
-  - 性
-  - 人类学
+  - culture
 sources:
   - "Heine (2020): Ch1"
   - "Herdt (1981)"

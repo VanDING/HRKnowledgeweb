@@ -14,8 +14,6 @@ domains:
 tags:
   - assessment
   - selection
-  - biodata
-  - personnel selection
 sources:
   - Spector, I-O Psychology 7e, Ch5
 source_lines:

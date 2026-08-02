@@ -8,10 +8,6 @@ domains:
   - staffing
 tags:
   - case-study
-  - talent
-  - competencies
-  - recruitment
-  - westinghouse
 sources:
   - Ulrich, D. et al. Victory Through Organization, Ch9
 status: draft

@@ -10,12 +10,6 @@ description: "Herzberg 双因素理论形成的三个源头——Dachau 集中�
 domains:
   - motivation
   - theory-history
-tags:
-  - Herzberg
-  - 双因素理论
-  - 理论起源
-  - Dachau
-  - 积极健康
 sources:
   - "Herzberg, F. (1993). Introduction to the Transaction Edition. In Herzberg, Mausner, & Snyderman, The Motivation to Work."
   - "Herzberg, F., Mausner, B., & Snyderman, B.B. (1959). The Motivation to Work. Wiley, Ch1."

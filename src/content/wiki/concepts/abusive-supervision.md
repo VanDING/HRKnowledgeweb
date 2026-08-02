@@ -13,10 +13,7 @@ domains:
   - organizational-behavior
   - occupational-health
 tags:
-  - abusive supervision
   - leadership
-  - toxic leadership
-  - workplace mistreatment
 sources:
   - Spector, I-O Psychology 7e, Ch13
 source_lines:

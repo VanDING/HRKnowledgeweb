@@ -7,14 +7,8 @@ aliases:
   - "Behavioral Genetics"
 description: "通过双生子研究估计 Big Five 人格特质的遗传率约 40-50%,共享环境效应极小,非共享环境占 50%。"
 domains:
-  - "psychology"
-  - "OB"
-tags:
-  - "heritability"
-  - "twin"
-  - "genetics"
-  - "Big Five"
-  - "behavioral-genetics"
+  - psychology
+  - organizational-behavior
 sources:
   - "Burger (2008): Chapter 9"
 source_lines: [236, 265]

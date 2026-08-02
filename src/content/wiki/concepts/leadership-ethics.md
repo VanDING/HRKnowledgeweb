@@ -11,13 +11,7 @@ domains:
   - leadership
   - ethics-values
 tags:
-  - 伦理
-  - 道德
-  - 尊重
-  - 正义
-  - 诚信
-  - 伦理理论
-  - Northouse
+  - ethics
 sources:
   - 'Northouse (2019): Chapter 13'
 source_lines:

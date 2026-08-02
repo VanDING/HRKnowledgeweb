@@ -11,10 +11,8 @@ domains:
   - culture-change
   - strategy
 tags:
-  - 转型
-  - OD
-  - 战略变革
-  - 文化变革
+  - organization-development
+  - culture-change
 sources:
   - "Cummings & Worley, Organization Development & Change 9e, Ch20"
   - "Kotter, Leading Change, 2012, Ch1-Ch2"

@@ -10,11 +10,6 @@ description: 由托马斯·吉尔伯特(Thomas F. Gilbert)于1978年提出的人
 domains:
   - training-development
   - performance-compensation
-tags:
-  - 绩效改进
-  - HPT
-  - 环境分析
-  - 诊断
 sources:
   - "Gilbert, T.F. (1978). Human Competence: Engineering Worthy Performance. McGraw-Hill, Ch1-Ch3"
   - "Rummler, G.A. & Brache, A.P. (1995). Improving Performance 2e, Ch2-Ch4"

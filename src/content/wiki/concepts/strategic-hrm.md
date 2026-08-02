@@ -11,25 +11,20 @@ domains:
   - strategy
   - hrm-foundation
 tags:
-  - 战略
-  - HRM
-  - 核心概念
+  - strategy
 has_misconceptions: true
 has_evidence: true
 related_evidence:
-
-
-
-
-
-
-- "[[wiki/evidence/mercer-2025-skills-survey.md]]"
-- "[[wiki/evidence/harvard-2026-global-leadership-study.md]]"
-- "[[wiki/evidence/mckinsey-2026-state-of-organizations.md]]"
-- "[[wiki/evidence/deloitte-2026-hc-trends.md]]"
-- "[[wiki/evidence/mckinsey-2026-hr-monitor.md]]"
-- "[[wiki/evidence/combs-2006-hrm-performance.md]]"
+  - "[[wiki/evidence/mercer-2025-skills-survey.md]]"  
+  - "[[wiki/evidence/harvard-2026-global-leadership-study.md]]"  
+  - "[[wiki/evidence/mckinsey-2026-state-of-organizations.md]]"  
+  - "[[wiki/evidence/deloitte-2026-hc-trends.md]]"  
+  - "[[wiki/evidence/mckinsey-2026-hr-monitor.md]]"  
+  - "[[wiki/evidence/combs-2006-hrm-performance.md]]"
 sources:
+  - "Ulrich, D. (1997). Human Resource Champions, Ch3"
+source_lines:
+  - [2397, 3506]
   - "Dessler, HRM 16e, Ch3"
   - "Armstrong, SHRM Handbook 8e, Ch1, Ch5"
   - "Noe et al., Strategic HRM 2ce, Ch2"
@@ -42,7 +37,7 @@ sources:
   - "Doerr, Measure What Matters 1e, Ch1, Ch4"
 status: stable
 created: 2026-07-03
-updated: 2026-07-08
+updated: 2026-07-21
 related_concepts:
   - "[[wiki/concepts/human-resource-management.md]]"
   - "[[wiki/concepts/hrm-and-performance.md]]"
@@ -53,6 +48,7 @@ related_concepts:
   - "[[wiki/concepts/strategic-alignment.md]]"
   - "[[wiki/concepts/outside-in-hr.md]]"
   - "[[wiki/concepts/hr-strategy-foundation.md]]"
+  - "[[wiki/concepts/victory-through-organization.md]]"
 related_frameworks:
   - "[[wiki/frameworks/hr-scorecard.md]]"
   - "[[wiki/frameworks/hrm-value-chain.md]]"
@@ -67,6 +63,16 @@ related_templates:
 ---
 
 # 战略人力资源管理 (Strategic HRM)
+
+## 书中定义(原文)
+
+> "The key to moving from strategy to action is organizational diagnosis, that is, the systematic process of identifying the strengths and weaknesses of the organization's current functioning and identifying what changes are needed to accomplish the strategy."
+>
+> — Ulrich (1997), Human Resource Champions, Ch3, p. 67
+
+> "More strategies are written than acted upon. More visions are created than realized. More missions are espoused than executed. More goals are stated than accomplished. Without creating a disciplined, rigorous, and thorough mechanism for translating aspirations into actions, strategies remain Strategic Plans on Top Shelf (SPOTS)."
+>
+> — Ulrich (1997), Human Resource Champions, Ch3, p. 57
 
 ## 共识定义
 
@@ -108,6 +114,28 @@ Armstrong 综合 Wright & McMahan（1992）、Schuler（1992）、Kaufman（2015
 - 差异化 → 广泛岗位定义、高水平培训、创造性激励
 
 **有意策略 vs 涌现策略**：Noe 通过星巴克 Frappuccino（员工发明，年收入 $10 亿）和本田 50cc 摩托车案例说明——人才是涌现策略的原材料。
+
+### 📘 Ulrich（1997, Human Resource Champions, Ch3）—— Strategic Partner 起源
+
+> "HR professionals acted as strategic partners. They were given the task of answering the question a strategic partner must answer: How do we create an organization to accomplish business objectives?"
+>
+> — Ulrich (1997), Human Resource Champions, Ch3
+
+Ulrich 在 1997 年首次系统定义了 HR 作为 **Strategic Partner** 的具体含义。核心不是 HR 在战略制定中有多少发言权，而是 HR 能否回答这个问题：**"我们如何创建一个组织来实现业务目标？"** 无论战略以何种形式表述（财务目标、平衡计分卡、愿景、意图、使命），都必须通过组织能力来落地。Strategic Partner 的本质是**将战略转化为组织行动**。
+
+**成为 Strategic Partner 的五项挑战（SPOTS 框架）**：
+
+1. **避免顶层战略（SPOTS）**：Strategic Plans on Top Shelf——写入文档但从未执行的战略。HR 必须在战略决策之前就将组织议题纳入讨论。
+2. **创建平衡计分卡**：HR 需要同时为财务、客户和员工三个维度负责，而不仅仅是员工维度。
+3. **HR 计划对齐业务计划**：HR 活动必须直接链接到业务目标。
+4. **警惕速效方案**：拒绝"快速修复"式的 HR 项目，聚焦系统性变革。
+5. **建立组织能力焦点**：从关注个体绩效转向关注组织整体的速度、响应力、关系、敏捷性和学习能力。
+
+> "More strategies are written than acted upon. More visions are created than realized. More missions are espoused than executed. More goals are stated than accomplished. Without creating a disciplined, rigorous, and thorough mechanism for translating aspirations into actions, strategies remain Strategic Plans on Top Shelf (SPOTS)."
+>
+> — Ulrich (1997), Human Resource Champions, Ch3
+
+**与后来 Outside-In 的区别**：1997 年的 Strategic Partner 立足于"已明确的业务战略→HR 对齐"（更接近 Inside-Out 传统），而 2012 年的 Strategic Positioner（Outside-In）扩展为"外部环境→组织能力→HR 实践"。前者是后者的基础——没有战略执行能力，就没有战略定位能力。
 
 ### 📘 Ulrich（Outside-In / Victory Through Organization）—— 组织能力视角
 
@@ -228,6 +256,7 @@ graph LR
 
 ## 参考文献
 
+- Ulrich, D. (1997). *Human Resource Champions: The Next Agenda for Adding Value and Delivering Results*. Harvard Business School Press, Ch3.
 - Dessler, G. (2020). *Human Resource Management* (16e). Pearson, Ch3.
 - Armstrong, M. (2021). *SHRM Handbook of HR Management* (8e). Kogan Page, Ch1, Ch5.
 - Noe, R. A. et al. (2016). *Strategic Human Resource Management* (2nd Canadian Ed.). McGraw-Hill Ryerson, Ch2.

@@ -16,9 +16,6 @@ domains:
 tags:
   - behavioral-economics
   - nudge
-  - RCT
-  - policy
-  - behavioural-insights
 sources:
   - 'Thaler, R. H. (2015). Misbehaving: The Making of Behavioral Economics. W. W. Norton, Ch33'
 source_lines:

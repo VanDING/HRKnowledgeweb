@@ -8,15 +8,13 @@ aliases:
   - measurement theory
 description: 当一个指标成为目标时,它就不再是一个好的指标——指标在压力下会失真
 domains:
-  - HR-analytics
+  - hr-analytics
   - performance-management
   - compensation
   - strategy
 tags:
   - measurement
   - performance
-  - indicator-design
-  - behavioral
 sources:
   - 'Goodhart, C. A. E. (1975). Problems of monetary management: The UK experience.'
   - 'Strathern, M. (1997). ''Improving ratings'': Audit in the British University system.'

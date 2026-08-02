@@ -9,7 +9,7 @@ aliases:
   - correspondence bias
 description: 人们在解释他人行为时过度强调内部特质而低估外部情境因素的系统性倾向
 domains: ["OB", "performance-management", "leadership", "conflict"]
-tags: ["attribution", "performance", "perception", "conflict"]
+tags: ["attribution"]
 sources:
   - "Ross, L. (1977). The intuitive psychologist and his shortcomings. Advances in Experimental Social Psychology, 10, 173-220."
   - "Jones, E. E., & Harris, V. A. (1967). The attribution of attitudes. Journal of Experimental Social Psychology, 3(1), 1-24."

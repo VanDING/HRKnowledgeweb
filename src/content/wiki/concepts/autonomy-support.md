@@ -13,11 +13,9 @@ domains:
   - employee-wellbeing
   - leadership
 tags:
-  - 自主性
-  - 自我决定
-  - 内在动机
-  - 领导力
-  - 支持性环境
+  - autonomy
+  - intrinsic-motivation
+  - leadership
 sources:
   - "外部研究: Ryan, R. M., & Deci, E. L. (2000). Self-Determination Theory and the Facilitation of Intrinsic Motivation, Social Development, and Well-Being. American Psychologist, 55(1), 68-78."
   - "外部研究: Deci, E. L., & Ryan, R. M. (1985). Intrinsic Motivation and Self-Determination in Human Behavior. Plenum Press."

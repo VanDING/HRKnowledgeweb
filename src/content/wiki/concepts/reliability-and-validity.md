@@ -7,12 +7,9 @@ aliases:
   - Selection Testing Standards
 description: Core psychometric standards ensuring selection tests produce consistent scores and measure what they claim to predict job performance.
 domains:
-  - HR
+  - hr
   - talent-management
   - selection
-tags:
-  - core-concept
-  - psychometrics
 sources:
   - 'Burger (2008): Chapter 2'
   - 'Dessler (2020): Chapter 6'

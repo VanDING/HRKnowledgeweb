@@ -11,10 +11,10 @@ domains:
   - strategy
   - performance
 tags:
-  - 目标
+  - goal
   - OKR
-  - 绩效
-  - 战略执行
+  - performance
+  - strategy-implementation
 sources:
   - "Armstrong, M. & Taylor, S. (2014). Armstrong's Handbook of Human Resource Management Practice (13e). Kogan Page, Chapter 16"
 source_lines: [6020, 6219]

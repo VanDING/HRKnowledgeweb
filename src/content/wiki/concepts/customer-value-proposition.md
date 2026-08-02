@@ -9,11 +9,6 @@ aliases:
 description: 公司通过产品, 价格, 服务, 关系和形象的独特组合向目标客户群体提供的差异化价值描述
 domains:
   - strategy
-tags:
-  - 客户
-  - 价值
-  - 差异化
-  - 战略定位
 sources:
   - Kaplan & Norton, Strategy Maps, 2004, Ch2
   - Kaplan & Norton, Strategy Maps, 2004, Ch11

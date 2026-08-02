@@ -11,11 +11,8 @@ domains:
   - psychology
   - nutrition
 tags:
-  - 进化心理学
-  - 情绪
-  - 食物
-  - 回避
-  - 行为免疫系统
+  - evolutionary-psychology
+  - emotion
 sources:
   - "Rozin & Todd, The Handbook of EP, 2e, Ch6"
 source_lines: [10448, 10472]

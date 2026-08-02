@@ -8,12 +8,9 @@ aliases:
   - "行为方程"
 description: "行为是人与环境交互作用的函数,动机心理学的基础范式。"
 domains:
-  - "psychology"
-  - "motivation"
-  - "social-psychology"
-tags:
-  - "经典理论"
-  - "动机范式"
+  - psychology
+  - motivation
+  - social-psychology
 sources:
   - "Rheinberg & Vollmeyer, Motivation 9e, Ch3"
 source_lines: [1370, 1560]

@@ -15,7 +15,6 @@ tags:
   - behavioral-economics
   - evidence-based
   - methodology
-  - data-driven
 sources:
   - 'Thaler, R. H. (2015). Misbehaving: The Making of Behavioral Economics. W. W. Norton, Conclusion'
 source_lines:

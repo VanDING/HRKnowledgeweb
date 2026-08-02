@@ -7,7 +7,6 @@ aliases:
   - "西雅图纵向研究"
 description: "Schaie 的西雅图纵向研究(1956年起,超过60年追踪5000名参与者)是成人认知发展最权威的纵向研究之一,揭示了中年期认知能力仍在增长的革命性发现。"
 domains: ["psychology", "developmental-psychology", "HR"]
-tags: ["longitudinal", "cognitive-development", "midlife", "aging", "research-methods"]
 sources:
   - "Berk, Development Through the Lifespan 6e, Ch15"
 source_lines: [36955, 36984]

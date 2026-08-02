@@ -2,42 +2,41 @@
 type: concept
 title: 倦怠(Burnout)
 aliases:
-- Burnout
-- 职业倦怠
-- 工作倦怠
-- 职业枯竭
-- Emotional Exhaustion
-- Depersonalization
+  - Burnout
+  - 职业倦怠
+  - 工作倦怠
+  - 职业枯竭
+  - Emotional Exhaustion
+  - Depersonalization
 description: 员工经历长期工作压力后产生的心理耗竭状态,表现为情绪耗竭, 去人格化和个人成就感降低三个维度
 domains:
-- psychology
-- occupational-health
-- employee-experience
+  - psychology
+  - occupational-health
+  - employee-experience
 tags:
-- burnout
-- occupational health
-- stress
-- wellbeing
+  - burnout
+  - stress
+  - wellbeing
 sources:
-- Spector, I-O Psychology 7e, Ch11
-- Rock, Your Brain at Work, 2009, Scene 7
+  - Spector, I-O Psychology 7e, Ch11
+  - Rock, Your Brain at Work, 2009, Scene 7
 status: draft
 created: 2026-07-05
 updated: 2026-07-08
 has_misconceptions: true
 related_concepts:
-- "[[wiki/concepts/counterproductive-work-behavior.md]]"
-- "[[wiki/concepts/employee-wellbeing.md]]"
-- "[[wiki/concepts/job-stress.md]]"
-- "[[wiki/concepts/occupational-health-psychology.md]]"
-- "[[wiki/concepts/work-family-conflict.md]]"
-- "[[wiki/concepts/employee-assistance-program.md]]"
+  - "[[wiki/concepts/counterproductive-work-behavior.md]]"
+  - "[[wiki/concepts/employee-wellbeing.md]]"
+  - "[[wiki/concepts/job-stress.md]]"
+  - "[[wiki/concepts/occupational-health-psychology.md]]"
+  - "[[wiki/concepts/work-family-conflict.md]]"
+  - "[[wiki/concepts/employee-assistance-program.md]]"
 related_frameworks:
-- "[[wiki/frameworks/maslach-burnout-inventory.md]]"
-- "[[wiki/frameworks/job-demands-resources-model.md]]"
+  - "[[wiki/frameworks/maslach-burnout-inventory.md]]"
+  - "[[wiki/frameworks/job-demands-resources-model.md]]"
 related_cases:
-- 12509
-- 12492
+  - 12509
+  - 12492
 has_evidence: true
 related_evidence:
   - "[[wiki/evidence/lee-ashforth-1996-burnout.md]]"

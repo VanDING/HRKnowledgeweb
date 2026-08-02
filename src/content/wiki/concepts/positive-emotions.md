@@ -6,14 +6,11 @@ aliases:
   - 积极情绪分类
 description: "从愉悦感到情感, 情绪的一系列积极感受,扩展认知-行为资源并建构持久心理资源"
 domains:
-  - "psychology"
-  - "wellbeing"
-  - "performance"
+  - psychology
+  - wellbeing
+  - performance
 tags:
   - "positive-psychology"
-  - "emotions"
-  - "Fredrickson"
-  - "broaden-and-build"
 sources:
   - "Peterson (2006): Chapter 3"
 source_lines: [2380, 2500]

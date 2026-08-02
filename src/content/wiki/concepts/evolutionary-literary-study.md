@@ -11,11 +11,7 @@ description: 文学是适应心智的产物——故事通过想象中的虚拟�
 domains:
   - culture
 tags:
-  - 文学
-  - 叙事
-  - 艺术
-  - 人性
-  - Carroll
+  - narrative
 sources:
   - 'Carroll (2016): Ch48'
 source_lines:

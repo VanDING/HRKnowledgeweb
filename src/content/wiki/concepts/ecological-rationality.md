@@ -11,10 +11,9 @@ domains:
   - culture
   - organization-development
 tags:
-  - 决策
-  - 进化
-  - 理性
-  - 启发式
+  - decision-making
+  - evolution
+  - rationality
 sources:
   - "Todd, Hertwig & Hoffrage (2016): Ch37"
   - "Buss, Evolutionary Psychology 6e, Ch13"

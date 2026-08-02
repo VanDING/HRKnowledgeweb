@@ -4,28 +4,26 @@ id: social-exchange-theory
 title: 社会交换理论 (Social Exchange Theory)
 description: 认为社会互动本质上是一个成本-收益分析的交换过程,通过互惠规范维持社会关系
 domains:
-- employee-relations
-- leadership-teams
+  - employee-relations
+  - leadership-teams
 tags:
-- 交换
-- 互惠
-- 关系
+  - relationships
 sources:
-- Blau (1964). Exchange and Power in Social Life.
-- 'Homans (1961). Social Behavior: Its Elementary Forms.'
+  - Blau (1964). Exchange and Power in Social Life.
+  - 'Homans (1961). Social Behavior: Its Elementary Forms.'
 status: draft
 created: 2026-07-03
 updated: 2026-07-03
 related_concepts:
-- "[[wiki/frameworks/employee-engagement.md]]"
-- "[[wiki/concepts/employee-relations.md]]"
-- "[[wiki/concepts/organizational-commitment.md]]"
-- "[[wiki/frameworks/psychological-contract.md]]"
-- "[[wiki/concepts/organizational-citizenship-behavior.md]]"
-- "[[wiki/concepts/trust.md]]"
+  - "[[wiki/frameworks/employee-engagement.md]]"
+  - "[[wiki/concepts/employee-relations.md]]"
+  - "[[wiki/concepts/organizational-commitment.md]]"
+  - "[[wiki/frameworks/psychological-contract.md]]"
+  - "[[wiki/concepts/organizational-citizenship-behavior.md]]"
+  - "[[wiki/concepts/trust.md]]"
 related_frameworks:
-- "[[wiki/frameworks/equity-theory.md]]"
-- "[[wiki/frameworks/social-identity-theory.md]]"
+  - "[[wiki/frameworks/equity-theory.md]]"
+  - "[[wiki/frameworks/social-identity-theory.md]]"
 ---
 # 社会交换理论 (Social Exchange Theory)
 

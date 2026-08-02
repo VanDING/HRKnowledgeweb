@@ -8,15 +8,8 @@ aliases:
 description: Allport 将人格定义为个体内部决定其独特环境适应的心理物理系统的动态组织,提出了三级特质(核心倾向, 中心倾向, 次要倾向)和具体性研究法。
 domains:
   - psychology
-  - OB
-  - HR
-tags:
-  - Allport
-  - trait
-  - idiographic
-  - cardinal
-  - central
-  - secondary
+  - organizational-behavior
+  - hr
 sources:
   - 'Burger (2008): Chapter 7'
 source_lines:

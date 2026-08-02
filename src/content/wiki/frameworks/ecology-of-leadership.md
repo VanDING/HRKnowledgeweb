@@ -10,10 +10,9 @@ domains:
   - leadership
   - organizational-behavior
 tags:
-  - Senge
-  - 领导力
-  - 学习型组织
-  - 系统思考
+  - leadership
+  - learning-organization
+  - systems-thinking
 sources:
   - "Senge, P.M. (1990): Chapter 15"
 source_lines: [3199, 3422]

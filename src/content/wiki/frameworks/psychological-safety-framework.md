@@ -7,13 +7,12 @@ aliases:
   - 心理安全感
 description: The belief that one can speak up and take interpersonal risks without fear of negative consequences.
 domains:
-  - ob
+  - organizational-behavior
   - wellbeing
   - communication
 tags:
-  - 心理安全
-  - 员工参与
-  - 团队绩效
+  - psychological-safety
+  - employee-engagement
 sources:
   - "Dessler, G. (2020). Human Resource Management (16e). Pearson, Chapter 9"
 source_lines: [967, 997]

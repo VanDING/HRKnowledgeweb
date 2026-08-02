@@ -2,42 +2,43 @@
 type: concept
 title: 信任 (Trust)
 aliases:
-- 信任感
-- 信任倾向
-- Trust Propensity
-- 人际信任
-- 组织信任
+  - 信任感
+  - 信任倾向
+  - Trust Propensity
+  - 人际信任
+  - 组织信任
 description: 基于对他人积极期望而自愿暴露脆弱性的心理状态
 domains:
-- OB
-- leadership
-- organization-development
+  - organizational-behavior
+  - leadership
+  - organization-development
 tags:
-- 信任
-- 领导力
-- 团队
-- 心理安全
+  - trust
+  - leadership
+  - teams
+  - psychological-safety
 sources:
 - Robbins & Judge, Organizational Behavior 18e, Ch13
 source_lines:
-- 28376
-- 28440
+  - 28376
+  - 28440
 status: draft
 created: 2026-07-07
 updated: 2026-07-07
 related_concepts:
-- "[[wiki/concepts/organizational-trust.md]]"
-- "[[wiki/concepts/psychological-safety.md]]"
-- "[[wiki/concepts/leadership-theories.md]]"
-- "[[wiki/frameworks/team-effectiveness.md]]"
-- "[[wiki/concepts/communication.md]]"
-- "[[wiki/frameworks/employee-engagement.md]]"
+  - "[[wiki/concepts/organizational-trust.md]]"
+  - "[[wiki/concepts/psychological-safety.md]]"
+  - "[[wiki/concepts/leadership-theories.md]]"
+  - "[[wiki/frameworks/team-effectiveness.md]]"
+  - "[[wiki/concepts/communication.md]]"
+  - "[[wiki/frameworks/employee-engagement.md]]"
 related_frameworks:
 - "[[wiki/frameworks/social-exchange-theory.md]]"
 
 has_evidence: true
 related_evidence:
-  - "[[wiki/evidence/colquitt-2007-trust-meta.md]]"---
+  - "[[wiki/evidence/colquitt-2007-trust-meta.md]]"
+---
 # 信任 (Trust)
 
 ## 书中定义(原文)

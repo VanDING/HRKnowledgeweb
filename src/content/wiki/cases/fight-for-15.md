@@ -8,9 +8,6 @@ domains:
   - public-policy
 tags:
   - case-study
-  - minimum-wage
-  - labor-movement
-  - fast-food
 sources:
   - 'Budd, J. Labor Relations: Striking a Balance, 5e'
 status: draft

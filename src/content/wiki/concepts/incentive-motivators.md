@@ -11,10 +11,7 @@ domains:
   - performance
   - compensation
 tags:
-  - 激励
-  - 奖励
-  - 结果期望
-  - 动机
+  - motivation
 sources:
   - 'Bandura (1986): Chapter 6'
 source_lines:

@@ -13,10 +13,8 @@ domains:
   - performance
   - training-development
 tags:
-  - 绩效评估
-  - 培训
-  - 评估偏差
-  - 评估者
+  - performance-appraisal
+  - training-development
 sources:
   - Aguinis, Performance Management 3e, Ch7
 source_lines:

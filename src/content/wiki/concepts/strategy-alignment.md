@@ -12,11 +12,8 @@ domains:
   - hrm
   - performance
 tags:
-  - 战略地图
-  - 平衡计分卡
-  - 无形资产
-  - 战略执行
-  - 对齐
+  - strategy-implementation
+  - alignment
 sources:
   - "Kaplan & Norton, Strategy Maps, 2004, Ch7"
   - "Kaplan & Norton, Strategy Maps, 2004, Ch1"

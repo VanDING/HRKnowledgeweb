@@ -12,10 +12,7 @@ domains:
   - talent
   - training
 tags:
-  - 领导力发展
-  - 领导力培训
-  - 发展计划
-  - Northouse
+  - leadership-development
 sources:
   - "Northouse, P.G. (2019). Leadership: Theory and Practice (8e). Sage, Ch1"
 source_lines: [555, 564]
@@ -39,7 +36,10 @@ related_templates:
 
 has_evidence: true
 related_evidence:
-  - "[[wiki/evidence/harvard-2025-leadership-development.md]]"---
+  - "[[wiki/evidence/harvard-2025-leadership-development.md]]"
+  - "[[wiki/evidence/collins-2004-leadership-development.md]]"
+  - "[[wiki/evidence/lee-2019-servant-leadership.md]]"
+---
 # 领导力发展 (Leadership Development)
 
 ## 书中定义(原文)

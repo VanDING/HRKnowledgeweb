@@ -12,12 +12,7 @@ domains:
   - performance
   - hrm
 tags:
-  - 动机
-  - 期望
-  - 效价
-  - 工具性
-  - 激励
-  - Vroom
+  - motivation
 sources:
   - "Vroom, Work and Motivation, 1964"
   - "Porter & Lawler, Managerial Attitudes and Performance, 1968"

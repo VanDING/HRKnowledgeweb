@@ -11,10 +11,8 @@ description: 学习者在同伴的工作成果上提供建设性反馈，通过�
 domains:
   - training-development
 tags:
-  - 评估
-  - 反馈
-  - 协作学习
-  - 教学策略
+  - assessment
+  - feedback
 sources:
   - "Vygotsky, L. (1978). Mind in Society. Harvard UP, Ch4"
   - "Slavin, R.E. (1995). Cooperative Learning: Theory and Research. Allyn & Bacon, Ch1"

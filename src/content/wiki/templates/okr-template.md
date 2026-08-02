@@ -7,8 +7,7 @@ domains:
   - strategy
 tags:
   - OKR
-  - 目标
-  - 关键结果
+  - goal
 sources:
   - "Doerr, Measure What Matters, 2018"
 source_lines: [1230, 1259]

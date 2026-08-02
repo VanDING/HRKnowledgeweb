@@ -11,8 +11,6 @@ domains:
   - social-psychology
 tags:
   - case-study
-  - value-elicitation
-  - survey-design
   - happiness
 sources:
   - Fischhoff (2012), Chapter 12

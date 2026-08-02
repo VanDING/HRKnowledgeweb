@@ -9,8 +9,8 @@ description: 规范劳动合同订立, 履行, 变更, 解除和终止的专门�
 domains:
   - legal
 tags:
-  - 劳动合同
-  - 法律合规
+  - employment-contract
+  - compliance
 sources:
   - 全国人大常委会:中华人民共和国劳动合同法(2012修正)
   - "[[wiki/concepts/labor-law.md]]"

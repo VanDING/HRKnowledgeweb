@@ -14,14 +14,10 @@ domains:
   - ethics
   - compliance
 tags:
-  - AI伦理
-  - 道德
-  - 治理
-  - 合规
-  - 隐私
-  - 公平
-  - 透明
-  - 问责
+  - ethics
+  - governance
+  - compliance
+  - fairness
 sources:
   - 原创写作, AI人力资源转型模块 模块8：AI安全与伦理委员会
 created: 2026-07-07

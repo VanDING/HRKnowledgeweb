@@ -9,10 +9,7 @@ description: Porter 关于行业从快速增长向成熟过渡时的竞争变化
 domains:
   - strategy
 tags:
-  - 战略
-  - Porter
-  - 成熟期
-  - 行业演化
+  - strategy
 sources:
   - "Porter, Competitive Strategy (1980), Ch11"
 source_lines: [3318, 3501]

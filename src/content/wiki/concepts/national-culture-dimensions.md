@@ -13,13 +13,6 @@ domains:
   - global-management
   - organizational-culture
   - cross-cultural
-tags:
-  - 国家文化
-  - Hofstede
-  - GLOBE
-  - 跨文化管理
-  - 文化差异
-  - 全球领导力
 sources:
   - Robbins, S.P. & Judge, T.A. (2019). Organizational Behavior (18e). Pearson, Chapter 4
 source_lines:

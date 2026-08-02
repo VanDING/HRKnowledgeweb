@@ -10,10 +10,8 @@ domains:
   - strategy
   - performance
 tags:
-  - 战略
-  - KPI
-  - 衡量
-  - 绩效
+  - strategy
+  - performance
 sources:
   - "Kaplan, R.S. & Norton, D.P. (1996). The Balanced Scorecard. Harvard Business School Press"
   - "Milkovich, G.T., Newman, J.M. & Gerhart, B. (2014). Compensation (11e). McGraw-Hill, Chapter 11"

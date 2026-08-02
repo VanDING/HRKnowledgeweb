@@ -10,14 +10,11 @@ aliases:
   - "阿波罗式控制"
 description: "Maslow 区分了有目的, 受动机驱动的应对行为与无动机, 表达内部状态的表达性行为"
 domains:
-  - "OB"
-  - "HR"
-  - "psychology"
+  - organizational-behavior
+  - hr
+  - psychology
 tags:
-  - "behavior"
-  - "expression"
   - "coping"
-  - "Maslow"
   - "personality"
 sources:
   - "Maslow (1970). Motivation and Personality, 2nd ed, Ch10"

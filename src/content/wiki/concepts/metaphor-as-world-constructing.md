@@ -10,10 +10,8 @@ domains:
   - culture-change
   - strategy
 tags:
-  - 语言
-  - 隐喻
-  - 建构
-  - 认知
+  - language
+  - cognition
 sources:
   - Gergen, An Invitation to Social Construction 4e, Ch2
 source_lines:

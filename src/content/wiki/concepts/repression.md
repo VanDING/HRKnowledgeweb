@@ -9,12 +9,10 @@ aliases:
 description: 自我将威胁性材料主动推出意识或阻止其进入意识的防御机制
 domains:
   - psychology
-  - OB
+  - organizational-behavior
 tags:
-  - Freud
-  - 精神分析
-  - 防御机制
-  - 潜意识
+  - psychoanalysis
+  - unconscious
 sources:
   - "Burger, Personality 7e, Ch2"
   - "Burger, Personality 7e, Ch12"

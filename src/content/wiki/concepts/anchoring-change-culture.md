@@ -11,9 +11,8 @@ domains:
   - culture
   - leadership
 tags:
-  - 变革管理
-  - 组织文化
-  - 制度化
+  - change-management
+  - organizational-culture
 sources:
   - Kotter, Leading Change (2012), Ch10
 source_lines:

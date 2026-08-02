@@ -13,10 +13,9 @@ domains:
   - psychology
   - learning
 tags:
-  - 行为
-  - 适应
-  - 调节
-  - 自我管理
+  - behavior
+  - adaptation
+  - self-management
 sources:
   - "外部研究: Carver, C. S., & Scheier, M. F. (1998). On the Self-Regulation of Behavior. Cambridge University Press."
   - "外部研究: Kanfer, R. (1990). Motivation Theory and Industrial and Organizational Psychology. In M. D. Dunnette & L. M. Hough (Eds.), Handbook of Industrial and Organizational Psychology (2nd ed., Vol. 1, pp. 75-170). Consulting Psychologists Press."

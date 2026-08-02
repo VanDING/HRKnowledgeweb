@@ -10,10 +10,7 @@ domains:
   - employee-relations
   - legal
 tags:
-  - 劳工
-  - 劳动关系
-  - 历史
-  - 剥削
+  - labor-relations
 sources:
   - "Budd, Labor Relations: Striking a Balance 5e, Ch2"
 source_lines: [2595, 2670]

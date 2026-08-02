@@ -6,15 +6,10 @@ aliases:
   - 应对压力
 description: Individual and organizational approaches to managing workplace stress, including identifying sources and consequences of stress
 domains:
-  - ob
+  - organizational-behavior
   - stress
   - wellbeing
   - hrm
-tags:
-  - 压力管理
-  - 工作压力
-  - 员工福祉
-  - 压力源
 sources:
   - "Robbins, S.P. & Judge, T.A. (2019). Organizational Behavior (18e). Pearson, Chapter 17"
 source_lines: [2064, 2094]

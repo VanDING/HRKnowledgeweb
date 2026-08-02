@@ -9,15 +9,12 @@ aliases:
   - "Four-Fifths Rule"
 description: "选拔程序对受保护群体成员造成不成比例的不利结果的法律认定标准,以五分之四规则为操作化判断依据"
 domains:
-  - "hrm-foundation"
-  - "legal-compliance"
-  - "talent-management"
+  - hrm-foundation
+  - legal-compliance
+  - talent-management
   - deib
 tags:
-  - "equal employment opportunity"
   - "selection"
-  - "legal"
-  - "discrimination"
 sources:
   - "Spector, I-O Psychology 7e, Ch6"
 source_lines: [7000, 7030]

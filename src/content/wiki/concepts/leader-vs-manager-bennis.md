@@ -10,9 +10,7 @@ domains:
   - strategy
   - culture
 tags:
-  - 领导力
-  - Bennis
-  - 管理
+  - leadership
 sources:
   - 'Bennis (2009): Chapter 1'
   - 'Bennis (2009): Chapter 2'

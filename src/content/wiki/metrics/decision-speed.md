@@ -14,11 +14,8 @@ domains:
   - hr-analytics
   - leadership
 tags:
-  - 决策
-  - 速度
-  - 效率
-  - 敏捷性
-  - 周期
+  - decision-making
+  - efficiency
 sources:
   - "Robbins & Judge, OB 18e, Ch5"
   - "Simon, Administrative Behavior, 1947"

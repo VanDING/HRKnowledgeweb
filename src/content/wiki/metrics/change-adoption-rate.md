@@ -13,11 +13,8 @@ domains:
   - hr-analytics
   - organization-development
 tags:
-  - 变革
-  - 采纳率
-  - 采用
-  - 渗透
-  - 行为改变
+  - change
+  - behavior-change
 sources:
   - "Cummings & Worley, OD & Change 9e, Ch2"
   - "Kotter, Leading Change, 1996"

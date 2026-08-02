@@ -9,14 +9,12 @@ aliases:
   - Human Capital Return on Investment
 description: 衡量组织对员工投资的财务回报——每投入一元人力资本所产生的调整后利润
 domains:
-  - hranalytics
+  - hr-analytics
   - strategy
   - finance
 tags:
   - ROI
-  - 人力资本
-  - 投资回报
-  - 财务指标
+  - human-capital
 sources:
   - "Cascio, Investing in People 2e, Ch5"
   - "Becker et al., The HR Scorecard, 2001"

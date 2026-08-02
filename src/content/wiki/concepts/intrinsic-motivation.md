@@ -2,23 +2,23 @@
 type: concept
 title: 内在动机 (Intrinsic Motivation)
 aliases:
-- Intrinsic Motivation
-- 内在激励
+  - Intrinsic Motivation
+  - 内在激励
 description: 仅为活动本身而非活动结果而进行的动机——源自活动过程的愉悦感、兴趣或挑战性
 domains:
-- psychology-foundation
-- training-development
-- performance-compensation
-- wellbeing
+  - psychology-foundation
+  - training-development
+  - performance-compensation
+  - wellbeing
 sources:
 - Rheinberg & Vollmeyer, Motivation 9e, Ch6
 related_concepts:
-- [[wiki/concepts/intrinsic-extrinsic-motivation.md]]
-- [[wiki/concepts/flow-theory.md]]
-- [[wiki/frameworks/self-determination-theory.md]]
-- [[wiki/concepts/activity-incentives.md]]
-- [[wiki/concepts/self-determination-theory.md]]
-- [[wiki/concepts/flow.md]]
+  - [[wiki/concepts/intrinsic-extrinsic-motivation.md]]
+  - [[wiki/concepts/flow-theory.md]]
+  - [[wiki/frameworks/self-determination-theory.md]]
+  - [[wiki/concepts/activity-incentives.md]]
+  - [[wiki/concepts/self-determination-theory.md]]
+  - [[wiki/concepts/flow.md]]
 has_evidence: true
 related_evidence:
   - "[[wiki/evidence/cerasoli-2014-intrinsic-motivation.md]]"

@@ -10,10 +10,8 @@ domains:
   - leadership
   - organizational-behavior
 tags:
-  - 领导力
-  - 变革型领导
-  - 交易型领导
-  - MLQ
+  - leadership
+  - transformational-leadership
 sources:
   - "Wikipedia, Full range leadership model"
 related_frameworks:

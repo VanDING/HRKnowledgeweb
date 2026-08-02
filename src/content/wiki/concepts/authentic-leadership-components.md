@@ -9,11 +9,7 @@ description: Northouse 阐述的真实型领导四大核心成分——自我意
 domains:
   - leadership
 tags:
-  - 真实型
-  - 自我意识
-  - 道德
-  - 透明
-  - 真实
+  - ethics
 sources:
   - Northouse, Leadership 8e, Ch9
   - Walumbwa et al., Authentic Leadership Questionnaire, 2008

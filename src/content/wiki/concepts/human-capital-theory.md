@@ -11,10 +11,8 @@ domains:
   - strategy
   - organization-development
 tags:
-  - 人力资本
-  - 知识管理
-  - 投资回报
-  - 野中郁次郎
+  - human-capital
+  - knowledge-management
 sources:
   - "Nonaka & Takeuchi, 1995. The Knowledge-Creating Company. Oxford University Press."
   - "Maslow, 1954/1970. Motivation and Personality. Harper & Row."

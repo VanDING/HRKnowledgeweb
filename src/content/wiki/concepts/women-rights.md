@@ -9,9 +9,6 @@ description: 保障妇女合法权益, 促进男女平等的基本法律
 domains:
   - legal
   - deib
-tags:
-  - 女职工保护
-  - 就业平等
 sources:
   - "全国人大常委会:中华人民共和国妇女权益保障法(2022修订)"
 source_lines: [6, 212]

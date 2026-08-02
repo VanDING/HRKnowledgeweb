@@ -10,10 +10,7 @@ domains:
 tags:
   - case-study
   - history
-  - PATCO
-  - Reagan
   - strike
-  - air-traffic-controllers
 updated: 2026-07-07
 related_concepts:
   - "[[wiki/concepts/bargaining-impasses.md]]"

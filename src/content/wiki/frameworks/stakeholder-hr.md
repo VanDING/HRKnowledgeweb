@@ -15,11 +15,8 @@ domains:
   - hr-analytics
   - leadership
 tags:
-  - 利益相关者
-  - HR演化
-  - 能力框架
-  - 价值创造
-  - AI+HI
+  - stakeholders
+  - value-creation
 sources:
   - "Nyberg, Ulrich et al., The Age of HR, 2026, Ch1"
   - "Nyberg, Ulrich et al., The Age of HR, 2026, Ch44"

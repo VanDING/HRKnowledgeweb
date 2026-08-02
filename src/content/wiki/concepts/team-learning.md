@@ -9,10 +9,9 @@ domains:
   - organizational-behavior
   - leadership
 tags:
-  - Senge
-  - 团队
-  - 学习型组织
-  - 对话
+  - teams
+  - learning-organization
+  - dialogue
 sources:
   - "Senge, P.M. (1990): Chapter 11"
 source_lines: [2350, 2712]

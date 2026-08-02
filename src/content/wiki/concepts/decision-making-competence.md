@@ -9,17 +9,19 @@ aliases:
 description: 衡量个体在认知决策任务中表现水平的个体差异构念,通过七项实验任务评估
 domains:
   - psychology
-  - HR-analytics
+  - hr-analytics
   - talent-management
   - learning
 tags:
   - decision-making
-  - competence
   - assessment
   - individual-differences
 sources:
   - 'Fischhoff (2012): Chapter 1'
   - 'Fischhoff (2012): Chapter 16'
+source_lines:
+  - [427, 785]
+  - [5147, 5479]
 status: draft
 created: 2026-07-05
 updated: 2026-07-05
@@ -38,6 +40,13 @@ related_cases:
   - 663
 ---
 # 决策能力(Decision-Making Competence)
+## 书中定义(原文)
+
+> "The study of judgment and decision making entails three interrelated forms of research: (1) normative analysis, identifying the be..."
+>
+> — Fischhoff (2012), Ch1, Ch16
+
+Fischhoff 将决策能力（Decision-Making Competence）置于 NDP（规范-描述-干预）循环的框架中加以定义，强调决策能力不仅涉及理性规范标准，还涉及对现实约束的适应。
 ## 共识定义
 
 决策能力（DMC）是通过七项实验任务测量的个体认知决策技能构念，预测现实世界中的关键生活结果。

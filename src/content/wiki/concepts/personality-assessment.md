@@ -13,11 +13,8 @@ domains:
   - talent-acquisition
   - psychology-foundation
 tags:
-  - 人格
-  - 测评
-  - 大五人格
-  - MBTI
-  - 选拔
+  - personality
+  - selection
 sources:
   - "Robbins & Judge, OB 18e, Ch4"
   - "Dessler, HRM 16e, Ch6"

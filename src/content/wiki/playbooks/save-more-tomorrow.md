@@ -4,7 +4,6 @@ title: "Save More Tomorrow (SMarT) 计划"
 aliases: ["Save More Tomorrow", "SMarT", "未来储蓄计划", "自动升级储蓄"]
 description: "利用惯性, 损失厌恶和现时偏向的心理机制,将退休储蓄率自动提升到目标水平的承诺策略"
 domains: ["behavioral-economics", "benefits", "compensation"]
-tags: ["savings", "retirement", "behavioral-economics", "self-control", "default-options"]
 sources:
   - "Thaler, R. H. (2015). Misbehaving: The Making of Behavioral Economics. W. W. Norton, Ch31"
 source_lines: [10153, 10653]

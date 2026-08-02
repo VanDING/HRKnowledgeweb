@@ -16,10 +16,7 @@ domains:
   - employee-relations
   - hrm-foundation
 tags:
-  - 劳动关系
-  - 思想学派
-  - 多元主义
-  - 理论
+  - labor-relations
 sources:
   - 'Budd, Labor Relations: Striking a Balance 5e, Ch2'
   - "[[wiki/concepts/labor-relations.md]]"

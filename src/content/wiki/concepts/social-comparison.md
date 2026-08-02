@@ -2,35 +2,32 @@
 type: concept
 title: Social Comparison(社会比较)
 aliases:
-- Peer Comparison
-- 社会比较
+  - Peer Comparison
+  - 社会比较
 description: 社会比较是儿童通过将自己与同伴比较来评估自身能力, 特质和表现的过程,在儿童中期(学龄期)变得尤为重要,也是自我概念和自我评价的主要信息来源。
 domains:
-- psychology
-- developmental-psychology
-- OB
-- HR
+  - psychology
+  - developmental-psychology
+  - organizational-behavior
+  - hr
 tags:
-- social-comparison
-- self-esteem
-- peer-relations
-- performance
+  - performance
 sources:
 - Berk, Development Through the Lifespan 6e, Ch10
 source_lines:
-- 23768
-- 23800
-- "[[wiki/concepts/self-esteem-burger.md]]"
-- "[[wiki/concepts/self-concept.md]]"
-- "[[wiki/frameworks/social-comparison-theory.md]]"
+  - 23768
+  - 23800
+  - "[[wiki/concepts/self-esteem-burger.md]]"
+  - "[[wiki/concepts/self-concept.md]]"
+  - "[[wiki/frameworks/social-comparison-theory.md]]"
 status: draft
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:
-- "[[wiki/concepts/equity-theory.md]]"
-- "[[wiki/concepts/social-identity.md]]"
-- "[[wiki/concepts/social-influence.md]]"
-- "[[wiki/concepts/justice.md]]"
+  - "[[wiki/concepts/equity-theory.md]]"
+  - "[[wiki/concepts/social-identity.md]]"
+  - "[[wiki/concepts/social-influence.md]]"
+  - "[[wiki/concepts/justice.md]]"
 ---
 # Social Comparison(社会比较)
 ## 书中定义（原文）

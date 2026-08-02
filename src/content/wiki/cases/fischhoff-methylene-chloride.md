@@ -12,9 +12,6 @@ domains:
   - risk-communication
 tags:
   - case-study
-  - consumer-safety
-  - product-label
-  - regulation
 sources:
   - Fischhoff (2012), Chapter 17
 created: 2026-07-07

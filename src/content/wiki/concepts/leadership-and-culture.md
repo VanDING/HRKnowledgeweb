@@ -12,11 +12,10 @@ domains:
   - organizational-culture
   - strategy
 tags:
-  - 领导力
-  - 组织文化
-  - 变革型领导
-  - 文化变革
-  - 价值观领导
+  - leadership
+  - organizational-culture
+  - transformational-leadership
+  - culture-change
 sources:
   - Robbins, S.P. & Judge, T.A. (2019). Organizational Behavior (18e). Pearson, Chapters 13, 15
 source_lines:

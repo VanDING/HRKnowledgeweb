@@ -13,7 +13,8 @@ updated: 2026-07-08
 
 has_evidence: true
 related_evidence:
-  - "[[wiki/evidence/mercer-2025-skills-survey.md]]"---
+  - "[[wiki/evidence/mercer-2025-skills-survey.md]]"
+---
 
 # Skills Management Framework（技能管理框架）
 

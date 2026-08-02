@@ -7,13 +7,11 @@ aliases:
   - "方法论设计"
 description: "Research design rationale: correlational vs experimental"
 domains:
-  - "research-methodology"
-  - "organizational-behavior"
+  - research-methodology
+  - organizational-behavior
 tags:
   - "methodology"
-  - "research"
   - "performance"
-  - "correlational"
 sources:
   - "Porter & Lawler (1968): Chapter 3"
 source_lines: [1476, 1946]

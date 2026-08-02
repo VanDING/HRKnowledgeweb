@@ -11,10 +11,9 @@ domains:
   - training-development
   - psychology-foundation
 tags:
-  - 动机
-  - 学习
-  - 培训
-  - 员工发展
+  - motivation
+  - learning
+  - training-development
 sources:
   - "Noe, Employee Training, Ch3"
 related_concepts:

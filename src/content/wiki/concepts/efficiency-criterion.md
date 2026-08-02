@@ -12,13 +12,8 @@ domains:
   - hr-analytics
   - strategy
 tags:
-  - 效率
-  - 决策
-  - 行政
-  - 资源分配
-  - 效益
-  - 2821
-  - 3104
+  - efficiency
+  - decision-making
 sources:
   - Simon, Administrative Behavior
   - McGregor, The Human Side of Enterprise

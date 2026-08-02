@@ -11,13 +11,9 @@ aliases:
 description: 人格的基本维度之一——反映个体对外部刺激的偏好和敏感程度
 domains:
   - psychology
-  - OB
+  - organizational-behavior
 tags:
-  - 人格
-  - 外向
-  - 内向
-  - Eysenck
-  - trait
+  - personality
 sources:
   - "Burger, Personality 7e, Ch9"
   - "Burger, Personality 7e, Ch10"

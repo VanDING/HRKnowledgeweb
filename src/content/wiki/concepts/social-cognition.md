@@ -6,7 +6,7 @@ aliases:
   - 社会思维
 description: "个体如何思考社会世界——如何选择, 解释, 记忆和使用社会信息的心理过程"
 domains: ["OB", "leadership", "HR-analytics"]
-tags: ["cognition", "perception", "decision-making"]
+tags: ["cognition"]
 sources:
   - "Baron & Branscombe, Social Psychology 13e, Ch2"
 source_lines: [2886, 4785]

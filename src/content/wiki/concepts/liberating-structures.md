@@ -12,10 +12,10 @@ domains:
   - culture
   - talent
 tags:
-  - 参与
-  - 方法论
-  - OD
-  - 团队
+  - engagement
+  - methodology
+  - organization-development
+  - teams
 sources:
   - "Carter et al., The Change Champion's Field Guide 1e, Ch18"
 source_lines: [214, 243]

@@ -7,14 +7,12 @@ aliases:
   - 未完成任务记忆效应
 description: 人们对未完成的任务比已完成的任务记忆得更清晰——未完成的任务在心理上保持'激活'状态
 domains:
-  - OB
+  - organizational-behavior
   - motivation
   - learning
   - performance-management
 tags:
-  - memory
   - motivation
-  - goal-setting
   - learning
   - productivity
 sources:

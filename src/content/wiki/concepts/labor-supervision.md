@@ -9,8 +9,8 @@ description: 规范劳动保障监察工作的行政法规
 domains:
   - legal
 tags:
-  - 争议解决
-  - 法律合规
+  - dispute-resolution
+  - compliance
 sources:
   - "国务院:劳动保障监察条例(2004)"
 source_lines: [18, 120]

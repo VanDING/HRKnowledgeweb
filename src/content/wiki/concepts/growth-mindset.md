@@ -6,9 +6,8 @@ domains:
   - training-development
   - culture-change
 tags:
-  - 思维模式
-  - 发展
-  - 学习
+  - development
+  - learning
 sources:
   - "Dweck (2006). Mindset: The New Psychology of Success."
   - "Dweck & Leggett (1988). A social-cognitive approach to motivation and personality."

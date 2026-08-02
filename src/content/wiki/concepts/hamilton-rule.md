@@ -7,12 +7,11 @@ aliases:
   - rB > C
 description: "利他行为可以在个体间进化的条件:受益者的适存度增益去亲缘系数后大于捐赠者的成本"
 domains:
-  - "psychology"
-  - "evolutionary-biology"
+  - psychology
+  - evolutionary-biology
 tags:
-  - "进化心理学"
-  - "亲缘选择"
-  - "利他"
+  - evolutionary-psychology
+  - altruism
 sources:
   - "Hames, The Handbook of EP, 2e, Ch19"
   - "Salmon, The Handbook of EP, 2e, Ch21"

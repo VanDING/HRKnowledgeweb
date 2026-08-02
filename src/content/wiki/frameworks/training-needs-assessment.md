@@ -10,9 +10,7 @@ domains:
   - training-development
   - hrm-foundation
 tags:
-  - 培训
-  - 需求评估
-  - 绩效分析
+  - training-development
 sources:
   - "Noe (2023): Chapter 3"
 source_lines: [6059, 7969]

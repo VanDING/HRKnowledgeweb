@@ -4,12 +4,9 @@ title: 人际关系运动 (Human Relations Movement)
 description: 基于霍桑实验开创的管理思想运动——强调社会需求、群体动力和监督质量是员工生产率和满意度的核心驱动力
 domains:
   - hrm-foundation
-  - OB
+  - organizational-behavior
 tags:
-  - 管理思想史
-  - Mayo
-  - 霍桑实验
-  - 社会人
+  - history
 sources:
   - "Mayo, The Human Problems of an Industrial Civilization, 1933"
   - "Roethlisberger & Dickson, Management and the Worker, 1939"

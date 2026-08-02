@@ -9,10 +9,8 @@ domains:
   - leadership
   - organizational-behavior
 tags:
-  - 领导风格
-  - 管理系统
-  - 组织行为
-  - 员工参与
+  - organizational-behavior
+  - employee-engagement
 sources:
   - "Wikipedia, Likert's management systems"
 related_concepts:

@@ -6,7 +6,6 @@ aliases:
   - "早期干预家庭访问计划"
 description: "Nurse–Family Partnership 是一项针对首次生育的低收入准妈妈的志愿者家庭访问计划,由注册护士提供社会支持, 健康教育和发展指导,经随机对照试验验证对母子发展有长期积极影响。"
 domains: ["psychology", "developmental-psychology", "HR"]
-tags: ["early-intervention", "home-visiting", "prenatal", "social-support", "public-health"]
 sources:
   - "Berk, Development Through the Lifespan 6e, Ch3"
 source_lines: [187, 216]

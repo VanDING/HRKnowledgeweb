@@ -12,10 +12,7 @@ domains:
   - organizational-change
   - hrm-foundation
 tags:
-  - OD
-  - organizational change
-  - intervention
-  - planned change
+  - organization-development
 sources:
   - Spector, I-O Psychology 7e, Ch14
 source_lines:

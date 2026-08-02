@@ -15,9 +15,6 @@ legal_provisions:
   - "《中华人民共和国涉外民事关系法律适用法》第18条"
   - "《承认及执行外国仲裁裁决公约》第1条"
 source_pdf: "[[raw/canonical/law/cases/指导性案例201号：德拉甘·可可托维奇诉上海恩渥餐饮管理有限公司、吕恩劳务合同纠纷案.pdf]]"
-tags:
-  - 法律案例
-  - 指导性案例
 status: draft
 created: 2026-07-09
 updated: 2026-07-09

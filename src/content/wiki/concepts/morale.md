@@ -12,9 +12,8 @@ domains:
   - hrm-foundation
   - organization-development
 tags:
-  - 核心概念
-  - 组织行为
-  - 群体动力
+  - organizational-behavior
+  - group-dynamics
 sources:
   - "Mayo, E. (1933). The Human Problems of an Industrial Civilization, Ch5."
 source_lines: [3529, 4413]

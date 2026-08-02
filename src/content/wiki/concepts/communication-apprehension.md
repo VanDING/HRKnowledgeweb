@@ -12,11 +12,8 @@ domains:
   - psychology-foundation
   - leadership
 tags:
-  - 沟通
-  - 焦虑
-  - 社交恐惧
-  - 公众演讲
-  - 职场沟通
+  - communication
+  - anxiety
 sources:
   - "Robbins & Judge, OB 18e, Ch13"
 status: draft

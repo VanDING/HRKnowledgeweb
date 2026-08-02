@@ -2,36 +2,35 @@
 type: concept
 title: 组织变革 (Organizational Change)
 aliases:
-- 组织变迁
-- 企业变革
+  - 组织变迁
+  - 企业变革
 description: The process of making things different in an organization through intentional,
   goal-oriented activities to adapt to environmental changes
 domains:
-- ob
-- change-management
-- leadership
+  - organizational-behavior
+  - change-management
+  - leadership
 tags:
-- 组织变革
-- 变革管理
-- 有计划变革
+  - organizational-change
+  - change-management
 sources:
 - Robbins, S.P. & Judge, T.A. (2019). Organizational Behavior (18e). Pearson, Chapter
   17
 source_lines:
-- 1981
-- 2011
+  - 1981
+  - 2011
 status: draft
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:
-- "[[wiki/concepts/change-management.md]]"
-- "[[wiki/concepts/resistance-to-change.md]]"
-- "[[wiki/concepts/organizational-change-stress.md]]"
-- "[[wiki/concepts/culture-change.md]]"
+  - "[[wiki/concepts/change-management.md]]"
+  - "[[wiki/concepts/resistance-to-change.md]]"
+  - "[[wiki/concepts/organizational-change-stress.md]]"
+  - "[[wiki/concepts/culture-change.md]]"
 related_frameworks:
-- "[[wiki/frameworks/kotter-8-step-change-model.md]]"
-- "[[wiki/frameworks/classical-decision-theory.md]]"
-- "[[wiki/frameworks/force-field-analysis.md]]"
+  - "[[wiki/frameworks/kotter-8-step-change-model.md]]"
+  - "[[wiki/frameworks/classical-decision-theory.md]]"
+  - "[[wiki/frameworks/force-field-analysis.md]]"
 related_playbooks:
 - "[[wiki/playbooks/change-management-process.md]]"
 related_templates:
@@ -39,7 +38,8 @@ related_templates:
 
 has_evidence: true
 related_evidence:
-  - "[[wiki/evidence/deloitte-2026-hc-trends.md]]"---
+  - "[[wiki/evidence/deloitte-2026-hc-trends.md]]"
+---
 # 组织变革 (Organizational Change)
 ## 书中定义(原文)
 

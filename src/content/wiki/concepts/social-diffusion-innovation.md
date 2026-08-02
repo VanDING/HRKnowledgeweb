@@ -12,11 +12,8 @@ domains:
   - strategy
   - learning
 tags:
-  - 扩散
-  - 创新
-  - 社会网络
-  - 变革
-  - 示范
+  - innovation
+  - change
 sources:
   - "Bandura (1986): Chapter 4"
 source_lines: [10163, 13025]

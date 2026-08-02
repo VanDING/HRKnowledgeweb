@@ -9,11 +9,8 @@ description: 领导者内在动机的组合模式——包括权力动机、成�
 domains:
   - leadership
 tags:
-  - 动机
-  - 权力
-  - 成就
-  - 归属
-  - 领导特质
+  - motivation
+  - power
 sources:
   - "Northouse, Leadership 8e, Ch2"
   - "McClelland, Human Motivation, 1987"

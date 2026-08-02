@@ -7,9 +7,8 @@ domains:
   - performance-compensation
   - leadership
 tags:
-  - 动机
-  - 期望
-  - 绩效
+  - motivation
+  - performance
 has_failure_modes: true
 sources:
   - "Vroom (1964). Work and Motivation."

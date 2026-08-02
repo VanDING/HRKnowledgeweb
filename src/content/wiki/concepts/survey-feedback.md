@@ -8,15 +8,12 @@ aliases:
   - "Employee Survey Feedback"
 description: "通过匿名问卷调查员工态度和意见,将结果反馈给组织并据此制定变革方案的组织发展技术"
 domains:
-  - "psychology"
-  - "organizational-change"
-  - "hr-analytics"
+  - psychology
+  - organizational-change
+  - hr-analytics
 tags:
-  - "survey"
-  - "feedback"
-  - "OD"
-  - "employee voice"
-  - "organizational change"
+  - feedback
+  - organization-development
 sources:
   - "Spector, I-O Psychology 7e, Ch14"
 source_lines: [15580, 15600]

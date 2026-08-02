@@ -13,10 +13,8 @@ domains:
   - leadership
   - organizational-behavior
 tags:
-  - Senge
-  - 愿景
-  - 承诺
-  - 投入
+  - vision
+  - commitment
 sources:
   - "Senge, P.M. (1990): Chapter 10"
 source_lines: [2076, 2349]

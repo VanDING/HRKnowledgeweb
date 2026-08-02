@@ -12,10 +12,7 @@ domains:
   - talent
   - culture
 tags:
-  - 家庭
-  - 进化
-  - 亲代投资
-  - 风险
+  - evolution
 sources:
   - "Buss (Ed.), The Handbook of EP, 2e"
   - "Buss, Evolutionary Psychology 6e, Ch7"

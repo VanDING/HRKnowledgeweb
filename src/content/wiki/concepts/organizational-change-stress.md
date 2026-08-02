@@ -7,16 +7,18 @@ aliases:
   - 组织变革与压力管理
 description: Organizational change is driven by workforce, technology, economic, competitive, social, and political forces. Effective change management requires understanding resistance, applying change models, and managing the stress that change inevitably produces.
 domains:
-  - OB
-  - HR
+  - organizational-behavior
+  - hr
   - management
 tags:
   - change
   - stress
-  - resilience
-  - well-being
+  - wellbeing
 sources:
   - 'Robbins & Judge (2019): Chapter 17'
+  - "Ulrich, D. (1997). Human Resource Champions, Ch6"
+source_lines:
+  - [5160, 5907]
   - 'Noe et al. (2016): Chapter 12'
   - 'Ulrich et al. (2012): Chapter 6'
   - 'Carter et al. (2013): The Change Champion''s Field Guide 1e, Ch4'
@@ -30,6 +32,8 @@ related_concepts:
   - "[[wiki/concepts/motivation-theories.md]]"
   - "[[wiki/concepts/organizational-behavior.md]]"
   - "[[wiki/concepts/organizational-culture-ob.md]]"
+  - "[[wiki/concepts/victory-through-organization.md]]"
+  - "[[wiki/concepts/outside-in-hr.md]]"
 related_frameworks: []
 related_playbooks:
   - "[[wiki/playbooks/change-management-process.md]]"
@@ -88,6 +92,23 @@ The demands-resources model explains that stress results from the balance betwee
 
 ## 多书视角
 
+## 书中定义(原文)
+
+> "HR professionals as change agents build a firm's capacity to handle all three types of change."
+>
+> — Ulrich (1997), Human Resource Champions, Ch6
+
+Ulrich 在四角色框架中将 **Change Agent（变革推动者）** 定义为建立组织"变革能力"的角色，核心交付物是**变革能力（Capacity for Change）**。
+**Ulrich (1997, Human Resource Champions, Ch6) 的视角：Change Agent 与变革能力**
+
+Ulrich 在四角色框架中将 **Change Agent（变革推动者）** 定义为建立组织"变革能力"的角色。三种变革类型——倡议（initiatives）、流程（processes）、文化（culture）——需要由 HR 作为变革催化剂来统筹推动。
+
+> "HR professionals as change agents build a firm's capacity to handle all three types of change. They make sure that initiatives are defined, developed, and delivered in a timely manner; that processes are stopped, started, and simplified; and that fundamental values within the organization are debated and appropriately adapted to changing business conditions."
+>
+> — Ulrich (1997), Human Resource Champions, Ch6
+
+Ulrich 用身体隐喻描绘三种变革：倡议如同每日营养补充——持续注入新想法；流程如同身体系统——重新定义组织的基础设施；文化变革则渗透组织的"灵魂和思想"——改变组织如何看待和感受自己。
+
 **Ulrich et al. (2012) 的视角**：Ulrich 将变革管理从组织层面扩展到 HR 专业人员个体胜任力层面，提出 Change Champion 的双重能力——发起变革（Initiating Change）与维持变革（Sustaining Change）。核心发现是 HR 在发起变革上更强（均值 3.94），但维持变革对业务影响更大（54% vs 46%）。Ulrich 的 10 项变革洞见提供了一个与 Lewin/Kotter 互补的框架——更强调个体的认知转变（如"变革来自演化与革命""可以推或拉"），而 Robbins 侧重变革的外驱动力和压力管理。两者结合：Robbins 帮助理解变革和组织压力源，Ulrich 帮助 HR 专业人员建立推动变革的具体能力。
 
 ## 实践含义
@@ -118,6 +139,7 @@ The demands-resources model explains that stress results from the balance betwee
 - 暂未提取
 
 ## 参考文献
+- Ulrich, D. (1997). *Human Resource Champions*, Ch6.
 - Robbins & Judge (2019): Chapter 17
 - Noe et al. (2016): Chapter 12
 - Ulrich et al. (2012): Chapter 6

@@ -7,7 +7,6 @@ aliases:
   - OB应用
 description: "The OB-HR perspective connects organizational behavior theory to human resource management practice, translating behavioral science insights into actionable HR policies for selection, training, performance management, and organizational development."
 domains: ["OB", "HR"]
-tags: ["ob-foundation", "evidence-based", "HR-strategy"]
 sources:
   - "Robbins & Judge (2019): Chapter 1"
   - "Robbins & Judge (2019): Chapter 16"

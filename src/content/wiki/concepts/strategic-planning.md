@@ -11,10 +11,8 @@ domains:
   - risk
   - planning
 tags:
-  - 战略
-  - 规划
-  - 情景分析
-  - 战略管理
+  - strategy
+  - planning
 sources:
   - "Wikipedia, Strategic planning"
 related_concepts:

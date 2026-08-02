@@ -7,10 +7,7 @@ domains:
   - hr-analytics
   - strategic-hrm
 tags:
-  - 数字化
-  - 成熟度
-  - HRIS
-  - 转型评估
+  - digital-transformation
 sources:
   - "原创写作, 技术管理域指标设计"
 related_concepts:

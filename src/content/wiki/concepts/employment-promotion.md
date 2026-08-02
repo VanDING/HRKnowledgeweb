@@ -9,8 +9,7 @@ description: 促进就业, 保障公平就业和反对就业歧视的法律
 domains:
   - legal
 tags:
-  - 就业用工
-  - 就业平等
+  - employment
 sources:
   - "全国人大常委会:中华人民共和国就业促进法(2015修正)"
 source_lines: [6, 171]

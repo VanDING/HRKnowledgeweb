@@ -11,11 +11,9 @@ domains:
   - employee-relations
   - legal
 tags:
-  - 工会
-  - 集体谈判
-  - 工人权益
-  - 劳动关系
-  - 劳动力组织
+  - labor-union
+  - collective-bargaining
+  - labor-relations
 sources:
   - "Wikipedia, Trade Union"
 related_concepts:

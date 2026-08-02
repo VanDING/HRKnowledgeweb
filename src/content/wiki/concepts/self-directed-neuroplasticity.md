@@ -15,11 +15,6 @@ domains:
   - learning
   - leadership
 tags:
-  - neuroplasticity
-  - self-directed change
-  - David Rock
-  - Jeffrey Schwartz
-  - brain change
   - attention
 sources:
   - Rock, Your Brain at Work, 2009, Scene 13-14

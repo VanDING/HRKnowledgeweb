@@ -8,13 +8,10 @@ aliases:
 description: 自我用来处理不想要的冲动和想法的无意识心理策略集合。
 domains:
   - psychology
-  - OB
+  - organizational-behavior
   - conflict
   - leadership
 tags:
-  - psychoanalytic
-  - Freud
-  - unconscious
   - coping
 sources:
   - 'Burger (2008): Chapter 3, 4'

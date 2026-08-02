@@ -8,12 +8,6 @@ description: Northouse 对领导力的核心定义:领导力是一个个体影�
 domains:
   - leadership
   - hrm-foundation
-tags:
-  - 领导力定义
-  - 过程
-  - 影响力
-  - 共同目标
-  - Northouse
 sources:
   - Northouse, Leadership 8e, Ch1
   - Bennis, On Becoming a Leader

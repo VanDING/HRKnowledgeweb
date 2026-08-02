@@ -7,17 +7,14 @@ aliases:
   - 领导者作为人才管家
   - Leadership Contract
   - 人才托管
-description: Avedon & Nyberg 提出的理念——领导者对人才的经营责任应与其对资本的经营责任同等对待"
+description: Avedon & Nyberg 提出的理念——领导者对人才的经营责任应与其对资本的经营责任同等对待
 domains:
   - talent
   - leadership
   - strategy
 tags:
-  - 继任计划
-  - 人才梯队
-  - 领导力发展
-  - 管道建设
-  - 人才治理
+  - succession-planning
+  - leadership-development
 sources:
   - "Nyberg, Ulrich et al., The Age of HR, 2026, Ch28"
 source_lines: [4210, 4505]

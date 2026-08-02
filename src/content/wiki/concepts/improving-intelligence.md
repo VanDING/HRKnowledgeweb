@@ -8,7 +8,7 @@ aliases:
   - Dweck成长型思维
 description: "智力是可塑的——可以通过环境富足, 培训计划和改变对智力的信念来提高"
 domains: ["training-development", "talent-lifecycle"]
-tags: ["智力", "成长型思维", "可塑性", "干预"]
+tags: ["intelligence"]
 sources:
   - "Sternberg & Sternberg (2016): Ch13"
 source_lines: [26000, 26655]

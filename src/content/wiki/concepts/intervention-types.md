@@ -2,41 +2,37 @@
 type: concept
 title: OD 干预类型 (Intervention Types)
 aliases:
-- Intervention Types
-- OD干预分类
-- Types of OD Interventions
-- Human Process Interventions
-- Technostructural Interventions
-- Human Resources Management Interventions
-- Strategic Interventions
+  - Intervention Types
+  - OD干预分类
+  - Types of OD Interventions
+  - Human Process Interventions
+  - Technostructural Interventions
+  - Human Resources Management Interventions
+  - Strategic Interventions
 description: Cummings 对 OD 干预的四分类体系——人类过程干预, 技术结构干预, 人力资源管理干预和战略干预,按组织问题类型和影响层级分类的综合性干预框架
 domains:
-- organization-development
-- change-management
+  - organization-development
+  - change-management
 tags:
-- OD干预
-- 组织变革
-- 人类过程
-- 技术结构
-- 人力资源
-- 战略
-- Cummings
+  - organizational-change
+  - human-resources
+  - strategy
 sources:
 - Cummings, T.G. & Worley, C.G. (2014). Organization Development & Change (9e). Cengage,
   Ch9
 source_lines:
-- 8877
-- 8906
+  - 8877
+  - 8906
 has_misconceptions: true
 status: draft
 created: 2026-07-06
 updated: 2026-07-08
 related_concepts:
-- "[[wiki/concepts/diagnostic-models.md]]"
-- "[[wiki/concepts/predictive-modeling.md]]"
+  - "[[wiki/concepts/diagnostic-models.md]]"
+  - "[[wiki/concepts/predictive-modeling.md]]"
 related_frameworks:
-- "[[wiki/frameworks/acai-model.md]]"
-- "[[wiki/frameworks/gap-analysis.md]]"
+  - "[[wiki/frameworks/acai-model.md]]"
+  - "[[wiki/frameworks/gap-analysis.md]]"
 related_playbooks:
 - "[[wiki/playbooks/crepid-method.md]]"
 ---

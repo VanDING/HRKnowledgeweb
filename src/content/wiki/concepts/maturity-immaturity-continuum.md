@@ -11,12 +11,6 @@ domains:
   - organizational-behavior
   - leadership
   - motivation
-tags:
-  - Argyris
-  - 人格发展
-  - 成熟
-  - 自我实现
-  - 成长
 sources:
   - Argyris, Personality and Organization (1957), Ch II
   - McGregor, The Human Side of Enterprise (1960)

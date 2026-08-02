@@ -6,12 +6,10 @@ aliases:
   - adult sex ratio
 description: "求偶期有性活动能力的男性与可受孕女性的平均比例,衡量性选择强度"
 domains:
-  - "psychology"
-  - "evolutionary-biology"
+  - psychology
+  - evolutionary-biology
 tags:
-  - "进化心理学"
-  - "性选择"
-  - "性别比例"
+  - evolutionary-psychology
 sources:
   - "Puts et al., The Handbook of EP, 2e, Ch13"
 source_lines: [19950, 20881]

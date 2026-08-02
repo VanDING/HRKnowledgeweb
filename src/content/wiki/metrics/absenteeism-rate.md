@@ -4,7 +4,7 @@ title: "Absenteeism Rate"
 aliases: ["absence rate", "缺勤率"]
 description: "Absenteeism rate measures the proportion of scheduled work time lost to unscheduled absences, serving as a key indicator of employee engagement, health, and organizational climate."
 domains: ["HR", "OB"]
-tags: ["metric", "attendance", "engagement", "well-being"]
+tags: ["metric"]
 sources:
   - "Robbins & Judge, OB 19e, Ch1"
   - "Robbins & Judge, OB 19e, Ch3"

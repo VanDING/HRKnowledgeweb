@@ -10,9 +10,8 @@ domains:
   - strategy
   - change-management
 tags:
-  - 组织发展
-  - 战略
-  - 效能评估
+  - organization-development
+  - strategy
 sources:
   - "Cummings, T. G. & Worley, C. G. (2009). Organization Development & Change (9e). South-Western Cengage Learning, Ch20."
   - "Cameron, K. S. & Quinn, R. E. (2011). Diagnosing and Changing Organizational Culture (3e). Jossey-Bass."

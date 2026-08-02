@@ -6,9 +6,9 @@ domains:
   - culture-change
   - leadership-teams
 tags:
-  - 心理安全
-  - 领导力
-  - 团队
+  - psychological-safety
+  - leadership
+  - teams
 has_pitfalls: true
 sources:
   - "Edmondson, The Fearless Organization, 2018, Ch4-7"

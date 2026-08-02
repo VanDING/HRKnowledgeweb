@@ -9,8 +9,6 @@ domains:
   - change-management
 tags:
   - case-study
-  - japan
-  - innovation
 sources:
   - "Nonaka, I. & Takeuchi, H. (1995), Chapter 1 & Chapter 5"
 source_lines: [6877, 6906]

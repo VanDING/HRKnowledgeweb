@@ -11,10 +11,9 @@ domains:
   - performance
   - hrm-foundation
 tags:
-  - 绩效
-  - 测量
-  - 知识
-  - 动机
+  - performance
+  - measurement
+  - motivation
 sources:
   - Aguinis, Performance Management 3e, Ch4
 source_lines:

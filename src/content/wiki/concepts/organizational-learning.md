@@ -10,16 +10,15 @@ aliases:
 description: 组织获取, 创造, 传播和应用知识以增强适应性和竞争力的系统化过程——包括单环学习(适应性)和双环学习(变革性),是学习型组织的核心机制
 domains:
   - organizational-behavior
-  - organizational-development
+  - organization-development
   - knowledge-management
   - strategy
 tags:
-  - 组织学习
-  - 知识管理
-  - 学习型组织
-  - 双环学习
-  - 单环学习
-  - 适应性
+  - organizational-learning
+  - knowledge-management
+  - learning-organization
+  - double-loop-learning
+  - adaptability
 sources:
   - Robbins, S.P. & Judge, T.A. (2019). Organizational Behavior (18e). Pearson, Chapter 17
 source_lines:

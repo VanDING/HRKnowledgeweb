@@ -11,10 +11,7 @@ domains:
   - hr-analytics
   - measurement
 tags:
-  - 测量
-  - 数据
-  - HR分析
-  - 指标设计
+  - measurement
 sources:
   - 'Becker, Huselid & Ulrich (2001): Chapter 5'
 source_lines:

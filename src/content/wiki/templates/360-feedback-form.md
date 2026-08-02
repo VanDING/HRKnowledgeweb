@@ -5,10 +5,9 @@ description: 用于收集管理者, 同事, 下属和自评的全方位绩效评
 domains:
   - performance
 tags:
-  - 360
-  - 反馈
-  - 领导力
-  - 评估
+  - feedback
+  - leadership
+  - assessment
 sources:
   - "Dessler, HRM 16e, Ch10"
 source_lines: [18676, 20821]

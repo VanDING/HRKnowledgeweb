@@ -13,12 +13,6 @@ domains:
   - hr-analytics
   - measurement
   - staffing
-tags:
-  - SDy
-  - 效用分析
-  - 绩效价值
-  - 选拔效用
-  - 培训ROI
 sources:
   - 'Cascio & Boudreau (2011): Chapter 9'
 source_lines:

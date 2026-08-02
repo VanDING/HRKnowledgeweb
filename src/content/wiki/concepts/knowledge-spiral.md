@@ -12,13 +12,8 @@ domains:
   - learning
   - organization-development
 tags:
-  - 知识管理
-  - 知识创造
-  - SECI
-  - 知识螺旋
-  - Nonaka
-  - 3347
-  - 4240
+  - knowledge-management
+  - knowledge-creation
 sources:
   - 'Nonaka, I. & Takeuchi, H. (1995): Chapter 3'
   - 'Nonaka, I. & Takeuchi, H. (1995): Chapter 8'

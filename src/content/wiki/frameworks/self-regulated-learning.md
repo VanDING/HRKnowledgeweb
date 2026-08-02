@@ -5,8 +5,8 @@ aliases:
   - self-regulated-learning
 description: 自我调节学习(Self-Regulated Learning)
 domains:
-  - "training-development"
-  - "psychology-foundation"
+  - training-development
+  - psychology-foundation
 sources:
   - "Zimmerman (2002); Pintrich (2000)"
 related_concepts:

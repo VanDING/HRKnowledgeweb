@@ -10,10 +10,6 @@ domains:
 tags:
   - case-study
   - history
-  - union
-  - sit-down-strike
-  - UAW
-  - GM
 updated: 2026-07-07
 related_concepts:
   - "[[wiki/concepts/union-organizing-process.md]]"

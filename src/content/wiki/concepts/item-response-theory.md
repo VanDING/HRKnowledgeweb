@@ -12,10 +12,7 @@ domains:
   - hr-analytics
   - training-development
 tags:
-  - 心理测量
-  - 测试设计
-  - 项目分析
-  - 能力评估
+  - psychometrics
 sources:
   - "Edwards, Predictive Analytics 3e, Ch8"
 related_concepts:

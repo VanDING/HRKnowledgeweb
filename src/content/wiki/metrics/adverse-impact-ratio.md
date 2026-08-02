@@ -13,14 +13,12 @@ domains:
   - hr-compliance
   - legal
   - recruitment
-  - hranalytics
+  - hr-analytics
   - deib
 tags:
-  - 合规
+  - compliance
   - EEO
-  - 公平雇佣
-  - 歧视
-  - 法律
+  - discrimination
 sources:
   - "Dessler, HRM 16e, Ch2"
   - "EEOC Uniform Guidelines"

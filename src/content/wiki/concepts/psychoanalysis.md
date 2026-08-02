@@ -10,12 +10,10 @@ aliases:
 description: Freud 创建的人格理论体系——强调潜意识动机、冲突和童年经验对行为的影响
 domains:
   - psychology
-  - OB
+  - organizational-behavior
 tags:
-  - Freud
-  - 精神分析
-  - 潜意识
-  - 心理动力学
+  - psychoanalysis
+  - unconscious
 sources:
   - "Burger, Personality 7e, Ch2"
 source_lines: [2275, 2365]

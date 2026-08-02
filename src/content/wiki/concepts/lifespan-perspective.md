@@ -11,13 +11,9 @@ domains:
   - psychology
   - talent
   - culture
-  - OD
+  - organization-development
 tags:
-  - lifespan
   - development
-  - plasticity
-  - multidisciplinary
-  - cohort
 sources:
   - "Berk, Development Through the Lifespan 6e, Ch1"
 source_lines: [1930, 1980]

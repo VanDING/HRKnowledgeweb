@@ -8,9 +8,7 @@ description: 基于 Aguinis 的评估表九大构成要素和八项质量标准�
 domains:
   - performance
 tags:
-  - 评估
-  - 表格设计
-  - PM工具
+  - assessment
 sources:
   - "Aguinis, Performance Management 3e, Ch6"
 source_lines: [5859, 6058]
@@ -22,6 +20,15 @@ related_concepts:
   - "[[wiki/concepts/performance-information-gathering.md]]"
   - "[[wiki/concepts/performance-measurement-methods.md]]"
 ---
+
+## 书中定义(原文)
+
+> "The design of the performance appraisal form is a critical step in the performance management process. The form should clearly define performance dimensions, include specific behavioral anchors or results criteria, and provide ample space for constructive feedback."
+>
+> — Aguinis, H. (2013). Performance Management, 3e, Ch6
+
+Aguinis (2013)定义
+
 # 绩效评估表设计模板
 
 ## 模板正文

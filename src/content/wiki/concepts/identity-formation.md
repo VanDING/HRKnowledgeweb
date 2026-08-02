@@ -9,7 +9,6 @@ aliases:
   - 自我同一性
 description: "The psychosocial task of forming a coherent sense of self during adolescence, involving exploration of and commitment to values, beliefs, and life goals—a process that extends into emerging adulthood and has lasting implications for psychological well-being and career development."
 domains: ["psychology", "OB", "HR", "culture"]
-tags: ["identity-formation", "adolescence", "Erikson", "Marcia", "career-development"]
 sources:
   - "Berk, Development Through the Lifespan 6e, Ch12"
 source_lines: [28890, 28934]

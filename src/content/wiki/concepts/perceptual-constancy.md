@@ -17,10 +17,8 @@ description: 物体知觉属性在刺激条件变化下保持相对不变的能�
 domains:
   - hr-analytics
 tags:
-  - Koffka
   - Gestalt
-  - 知觉
-  - 恒常性
+  - perception
 sources:
   - 'Koffka (1935): Ch3, Ch6'
 source_lines:

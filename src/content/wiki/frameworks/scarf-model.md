@@ -11,11 +11,6 @@ domains:
   - leadership
   - organizational-behavior
   - collaboration
-tags:
-  - social neuroscience
-  - reward and threat
-  - David Rock
-  - SCARF
 sources:
   - Rock, Your Brain at Work, 2009, Act III (Scene 10-12)
   - 'Teboul & Damier (2023): Ch10'

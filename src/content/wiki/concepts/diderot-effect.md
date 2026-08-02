@@ -7,14 +7,12 @@ aliases:
   - 连锁消费效应
 description: 获得一件新物品后,会引发一个消费链——购买与其匹配/互补的更多物品,最终偏离最初的消费意愿
 domains:
-  - OB
+  - organizational-behavior
   - culture
   - compensation
   - benefits
 tags:
-  - consumer-behavior
   - culture
-  - escalation
   - compensation
 sources:
   - McCracken, G. (1988). Culture and Consumption.

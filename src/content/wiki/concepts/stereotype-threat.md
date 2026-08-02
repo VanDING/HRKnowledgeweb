@@ -5,15 +5,13 @@ aliases:
   - 刻板印象威胁
 description: Stereotype threat is the degree to which individuals internally agree with negative stereotypes about their own group, creating fear of being judged accordingly and leading to performance impairment.
 domains:
-  - OB
+  - organizational-behavior
   - psychology
-  - HR
+  - hr
   - deib
 tags:
-  - diversity
   - bias
   - performance
-  - inclusion
 sources:
   - 'Robbins & Judge (2019): Chapter 2'
   - Baron & Branscombe, Social Psychology 13e, Ch4

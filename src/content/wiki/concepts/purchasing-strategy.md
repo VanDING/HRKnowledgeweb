@@ -8,10 +8,7 @@ description: 运用结构分析对抗供应商议价能力,系统性降低长期
 domains:
   - strategy
 tags:
-  - 战略
-  - Porter
-  - 采购
-  - 供应商
+  - strategy
 sources:
   - Porter, Competitive Strategy (1980), Ch6
 source_lines:

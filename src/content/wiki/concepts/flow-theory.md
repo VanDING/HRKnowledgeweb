@@ -2,31 +2,31 @@
 type: concept
 title: 心流理论（Flow Theory）
 aliases:
-- 心流
-- 最优体验
-- Flow
-- Csikszentmihalyi心流
-- Optimal Experience
+  - 心流
+  - 最优体验
+  - Flow
+  - Csikszentmihalyi心流
+  - Optimal Experience
 description: Mihaly Csikszentmihalyi 提出的当挑战与技能达到动态平衡时进入高度专注忘我愉悦高效的心理状态
 domains:
-- training-development
-- psychology-foundation
-- performance-compensation
-- wellbeing
+  - training-development
+  - psychology-foundation
+  - performance-compensation
+  - wellbeing
 sources:
 - learning-theories.com, Flow Theory
 status: draft
 created: 2026-07-07
 updated: 2026-07-07
 related_concepts:
-- "[[wiki/frameworks/employee-engagement.md]]"
-- "[[wiki/concepts/flow-experience.md]]"
-- "[[wiki/concepts/flow.md]]"
-- "[[wiki/concepts/intrinsic-motivation.md]]"
-- "[[wiki/concepts/self-determination-theory-sdt.md]]"
+  - "[[wiki/frameworks/employee-engagement.md]]"
+  - "[[wiki/concepts/flow-experience.md]]"
+  - "[[wiki/concepts/flow.md]]"
+  - "[[wiki/concepts/intrinsic-motivation.md]]"
+  - "[[wiki/concepts/self-determination-theory-sdt.md]]"
 related_frameworks:
-- "[[wiki/frameworks/kapp-gamification-three-layers.md]]"
-- "[[wiki/frameworks/broaden-and-build-theory.md]]"
+  - "[[wiki/frameworks/kapp-gamification-three-layers.md]]"
+  - "[[wiki/frameworks/broaden-and-build-theory.md]]"
 ---
 
 # 心流理论（Flow Theory）

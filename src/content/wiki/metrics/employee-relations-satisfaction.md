@@ -9,10 +9,6 @@ domains:
   - employee-relations
   - communication
   - hr-analytics
-tags:
-  - employee-relations
-  - satisfaction
-  - workplace-relations
 sources:
   - "Dessler, HRM 16e, Ch14"
   - "Armstrong, Armstrong's Handbook of Strategic HRM 8e, Ch27"

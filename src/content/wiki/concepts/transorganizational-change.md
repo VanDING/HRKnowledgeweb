@@ -10,10 +10,7 @@ domains:
   - organization-development
   - strategy
 tags:
-  - OD
-  - 跨组织
-  - 合并收购
-  - 网络
+  - organization-development
 sources:
   - Cummings & Worley, Organization Development & Change 9e, Ch22
 source_lines:

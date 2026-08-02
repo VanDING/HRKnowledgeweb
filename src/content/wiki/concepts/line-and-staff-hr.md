@@ -10,9 +10,7 @@ description: 组织中直线经理(直接负责业务产出)与 HR 职能部门�
 domains:
   - hrm-foundation
 tags:
-  - 组织设计
-  - HR职能
-  - 管理角色
+  - organizational-design
 sources:
   - Dessler, HRM 16e, Ch1
   - Ulrich et al., Victory Through Organization, Ch3

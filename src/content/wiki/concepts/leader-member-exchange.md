@@ -11,14 +11,6 @@ description: Northouse 对 LMX 理论的系统阐述——领导力发生在领�
 domains:
   - leadership
   - team-management
-tags:
-  - LMX
-  - 二元关系
-  - 圈内
-  - 圈外
-  - 关系质量
-  - 领导力形成
-  - Northouse
 sources:
   - 'Northouse (2019): Chapter 7'
 source_lines:

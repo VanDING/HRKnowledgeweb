@@ -10,12 +10,9 @@ domains:
   - strategy
   - culture
 tags:
-  - 领导力
-  - Bennis
-  - 组织
-  - 文化
-  - 系统
-  - 学习型组织
+  - leadership
+  - culture
+  - learning-organization
 sources:
   - 'Bennis (2009): Chapter 9'
 source_lines:

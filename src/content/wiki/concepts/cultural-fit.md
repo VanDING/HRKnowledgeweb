@@ -9,9 +9,8 @@ domains:
   - culture-change
   - international-hrm
 tags:
-  - 人格
-  - 跨文化
-  - 匹配
+  - personality
+  - cross-cultural
 sources:
   - 'Heine (2020): Ch7'
 source_lines:

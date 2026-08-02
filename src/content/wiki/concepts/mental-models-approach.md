@@ -10,13 +10,10 @@ description: 通过构建专家模型并与外行人的自然信念进行比较,
 domains:
   - psychology
   - risk-management
-  - HR-analytics
+  - hr-analytics
   - change-management
 tags:
-  - risk communication
-  - mental models
   - decision-making
-  - intervention
 sources:
   - 'Fischhoff (2012): Chapter 16'
 source_lines:

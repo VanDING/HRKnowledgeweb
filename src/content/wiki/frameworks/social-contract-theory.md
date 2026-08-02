@@ -11,10 +11,9 @@ domains:
   - culture
   - organization-development
 tags:
-  - 合作
-  - 推理
-  - 进化
-  - Cosmides
+  - cooperation
+  - reasoning
+  - evolution
 sources:
   - "Buss, Evolutionary Psychology 6e, Ch9"
   - "Buss (Ed.), The Handbook of EP, 2e"

@@ -9,12 +9,6 @@ description: Brandenburger & Nalebuff 对 Porter 五力框架的关键补充—�
 domains:
   - strategy
   - industry-analysis
-tags:
-  - five-forces
-  - industry-analysis
-  - complementor
-  - Porter
-  - Barney
 sources:
   - "Barney, Strategic Management 2012"
   - "Porter, Competitive Advantage"

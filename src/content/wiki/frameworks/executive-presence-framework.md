@@ -12,11 +12,8 @@ domains:
   - leadership
   - development
 tags:
-  - 高管风范
-  - 领导力发展
-  - 自我管理
-  - 个人发展
-  - 执行力
+  - leadership-development
+  - self-management
 sources:
   - "Nyberg, Ulrich et al., The Age of HR, 2026, Ch61"
   - "Goleman, D. (1995). Emotional Intelligence, Ch2(情商与领导力)"

@@ -8,7 +8,7 @@ aliases:
   - Dialectical Thinking
 description: "东亚文化中接受矛盾, 视现实为流动变化的认知倾向"
 domains: ["culture-change"]
-tags: ["认知", "思维", "跨文化"]
+tags: ["cognition"]
 sources:
   - "Heine (2020): Ch9"
   - "Peng & Nisbett (1999)"

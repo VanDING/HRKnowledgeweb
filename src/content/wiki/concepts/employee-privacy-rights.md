@@ -10,10 +10,6 @@ domains:
   - hr-compliance
   - legal
   - wellbeing
-tags:
-  - 隐私权
-  - 员工监控
-  - 数据保护
 sources:
   - "Dessler, G. (2020). Human Resource Management (16e). Pearson, Chapters 14, 16"
 source_lines: [28149, 28178]

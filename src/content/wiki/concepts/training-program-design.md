@@ -8,11 +8,6 @@ aliases:
 description: Noe 对培训项目设计的系统分析——从课程体系, 课时计划到微学习设计, 学习目标和课堂管理的完整设计实践
 domains:
   - training-development
-tags:
-  - 设计
-  - 课程
-  - 学习目标
-  - 微学习
 sources:
   - "Noe (2023): Chapter 5"
   - "Noe et al. (2016): Chapter 6"

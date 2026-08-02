@@ -10,9 +10,7 @@ domains:
   - strategy
   - talent
 tags:
-  - 全球人力资源
-  - 外派管理
-  - 跨文化
+  - cross-cultural
 sources:
   - "Dessler, G. (2020). Human Resource Management (16e). Pearson, Chapter 17"
 source_lines: [34344, 34373]

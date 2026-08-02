@@ -12,10 +12,9 @@ domains:
   - hr-analytics
   - governance
 tags:
-  - 伦理
-  - 数据隐私
-  - 指标
-  - 科学方法
+  - ethics
+  - data-privacy
+  - metric
 sources:
   - "Edwards, Edwards & Jang, Predictive HR Analytics 3e, Ch12"
 source_lines: [2, 31]

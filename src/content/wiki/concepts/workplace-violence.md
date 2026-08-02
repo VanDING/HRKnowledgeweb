@@ -10,11 +10,6 @@ domains:
   - hrm
   - safety
   - legal
-tags:
-  - 工作场所安全
-  - 暴力预防
-  - 加拿大法律
-  - Noe
 sources:
   - 'Noe et al. (2016): Chapter 12'
 source_lines:

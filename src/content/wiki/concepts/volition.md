@@ -12,10 +12,7 @@ domains:
   - psychology-foundation
   - motivation
 tags:
-  - will
-  - action control
   - self-regulation
-  - Rubicon model
 sources:
   - "Rheinberg, Motivation 9e, Ch7"
 related_concepts:

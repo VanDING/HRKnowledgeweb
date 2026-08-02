@@ -7,9 +7,7 @@ domains:
   - performance-compensation
   - employee-relations
 tags:
-  - 行为经济学
-  - 助推
-  - 有限理性
+  - behavioral-economics
 sources:
   - Thaler (2015). Misbehaving.
   - Kahneman (2011). Thinking, Fast and Slow.

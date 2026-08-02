@@ -12,9 +12,8 @@ domains:
   - organizational-behavior
   - employee-retention
 tags:
-  - 保留
-  - 离职
-  - 人员流动
+  - retention
+  - turnover
 sources:
   - "Wikipedia, Job embeddedness"
 related_concepts:

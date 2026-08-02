@@ -4,7 +4,7 @@ title: 转换生成语法 (Transformational Grammar)
 aliases: ["Chomsky's grammar", "generative grammar", "转换语法", "生成语法", "深层结构"]
 description: "Chomsky提出的区分深层结构和表层结构,通过转换规则连接的语法理论"
 domains: ["training-development"]
-tags: ["语言", "语法", "Chomsky", "结构"]
+tags: ["language"]
 sources:
   - "Sternberg & Sternberg (2016): Ch9"
 source_lines: [18389, 18437]

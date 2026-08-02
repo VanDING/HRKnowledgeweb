@@ -8,15 +8,8 @@ aliases:
   - "manifest-latent content"
 description: "Freud 认为梦是通往无意识的皇家大道,通过凝缩, 置换和象征化将隐藏欲望转化为显梦。"
 domains:
-  - "psychology"
-  - "OB"
-tags:
-  - "Freud"
-  - "dream"
-  - "unconscious"
-  - "manifest"
-  - "latent"
-  - "wish-fulfillment"
+  - psychology
+  - organizational-behavior
 sources:
   - "Burger (2008): Chapter 4"
 source_lines: [131, 160]

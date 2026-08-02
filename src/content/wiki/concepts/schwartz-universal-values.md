@@ -14,7 +14,6 @@ domains:
 tags:
   - positive-psychology
   - values
-  - Schwartz
   - culture
 sources:
   - 'Peterson (2006): Chapter 7'

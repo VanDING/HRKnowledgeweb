@@ -17,12 +17,9 @@ domains:
   - employee-relations
   - strategy
 tags:
-  - 未来
-  - 政策
-  - 战略
-  - 改革
-  - 工会
-  - 劳动法
+  - strategy
+  - labor-union
+  - labor-law
 sources:
   - 'Budd, Labor Relations: Striking a Balance 5e, Ch13'
   - "[[wiki/concepts/union-and-management-strategies.md]]"

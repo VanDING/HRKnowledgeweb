@@ -7,14 +7,13 @@ aliases:
   - 自我服务偏差
 description: 个体倾向于将成功归因于自己的能力和努力,将失败归因于外部因素——'成功是我的,失败是环境的'
 domains:
-  - OB
+  - organizational-behavior
   - performance-management
   - leadership
   - feedback
 tags:
   - attribution
   - performance
-  - self-perception
   - feedback
 sources:
   - 'Miller, D. T., & Ross, M. (1975). Self-serving biases in the attribution of causality: Fact or fiction? Psychological Bulletin, 82(2), 213-225.'

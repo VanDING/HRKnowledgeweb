@@ -10,12 +10,9 @@ domains:
   - culture
   - talent
 tags:
-  - 领导力
-  - Bennis
-  - 信任
-  - 同理心
-  - 授权
-  - 说服
+  - leadership
+  - trust
+  - empowerment
 sources:
   - "Bennis (2009): Chapter 8"
 source_lines: [7308, 8005]

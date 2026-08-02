@@ -10,10 +10,6 @@ domains:
   - psychology
   - motivation
   - performance
-tags:
-  - 经典动机
-  - McClelland
-  - Atkinson
 sources:
   - Rheinberg & Vollmeyer, Motivation 9e, Ch4
   - 'Burger (2008): Chapter 8'

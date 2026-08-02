@@ -13,10 +13,7 @@ domains:
   - action-control
   - self-regulation
 tags:
-  - 意志
-  - 行动
-  - 执行力
-  - 自我调节
+  - self-regulation
 sources:
   - '外部研究: Heckhausen, H., & Gollwitzer, P. M. (1987). Thought Contents and Cognitive Functioning in Motivational versus Volitional States of Mind. Motivation and Emotion, 11(2), 101-120.'
   - '外部研究: Gollwitzer, P. M. (1990). Action Phases and Mind-Sets. In E. T. Higgins & R. M. Sorrentino (Eds.), Handbook of Motivation and Cognition (Vol. 2, pp. 53-92). Guilford Press.'

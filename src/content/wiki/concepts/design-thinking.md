@@ -18,7 +18,8 @@ tags:
   - 创新
   - 问题解决
   - 创意
-sources: ["Wikipedia, Design thinking"]
+sources:
+  - "Wikipedia, Design thinking"
   - Robbins, S.P. & Judge, T.A. (2019). Organizational Behavior (18e). Pearson, Chapter 5
 source_lines:
   - 29
@@ -32,7 +33,8 @@ related_concepts:
   - wiki/concepts/organizational-learning.md
   - wiki/concepts/problem-solving.md
 related_frameworks:
-  - "wiki/frameworks/design-thinking.md"---
+  - "wiki/frameworks/design-thinking.md"
+---
 
 
 # 设计思维 (Design Thinking)

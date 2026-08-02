@@ -8,13 +8,11 @@ aliases:
   - 人均生产力
 description: 每名全职员工的平均创收能力——衡量劳动生产率的基础指标
 domains:
-  - hranalytics
+  - hr-analytics
   - strategy
   - performance
 tags:
-  - 生产力
-  - 营收
-  - 效率
+  - efficiency
 sources:
   - "Becker et al., The HR Scorecard, 2001"
   - "Cascio, Investing in People 2e, Ch5"

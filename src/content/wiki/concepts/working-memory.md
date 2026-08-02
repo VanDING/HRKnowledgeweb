@@ -11,10 +11,10 @@ domains:
   - training-development
   - psychology-foundation
 tags:
-  - 记忆
-  - 认知
-  - 学习
-  - 信息加工
+  - memory
+  - cognition
+  - learning
+  - information-processing
 sources:
   - "learning-theories.com, Information Processing Theory"
 related_concepts:

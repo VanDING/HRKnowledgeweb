@@ -9,8 +9,8 @@ description: 禁止任何用人单位招用未满16周岁未成年人的行政�
 domains:
   - legal
 tags:
-  - 就业用工
-  - 劳动保护
+  - employment
+  - labor-protection
 sources:
   - "国务院:禁止使用童工规定(2002)"
 source_lines: [18, 41]

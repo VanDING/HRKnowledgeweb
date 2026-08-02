@@ -12,13 +12,10 @@ domains:
   - psychology
   - talent
   - culture
-  - OD
+  - organization-development
 tags:
-  - protective factors
-  - adaptation
-  - adversity
   - coping
-  - well-being
+  - wellbeing
 sources:
   - "Berk, Development Through the Lifespan 6e, Ch1"
   - "Werner & Smith (2001)"

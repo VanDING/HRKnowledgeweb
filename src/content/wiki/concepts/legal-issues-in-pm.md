@@ -11,10 +11,8 @@ domains:
   - performance
   - legal
 tags:
-  - 法律
-  - 合规
-  - 绩效管理
-  - 诉讼预防
+  - compliance
+  - performance-management
 sources:
   - Aguinis, Performance Management 3e, Ch10
 source_lines:

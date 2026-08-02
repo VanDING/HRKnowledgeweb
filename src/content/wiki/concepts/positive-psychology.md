@@ -2,39 +2,37 @@
 type: concept
 title: 积极心理学 (Positive Psychology)
 aliases:
-- Positive Psychology
-- 积极心理学的定义
+  - Positive Psychology
+  - 积极心理学的定义
 description: 研究生命中「什么是对的「的科学——关注优势与美德,而非仅修复缺陷
 domains:
-- psychology
-- wellbeing
-- culture
+  - psychology
+  - wellbeing
+  - culture
 tags:
-- positive-psychology
-- Seligman
-- wellbeing
-- strengths
+  - positive-psychology
+  - wellbeing
 sources:
 - 'Peterson (2006): Chapter 1'
 source_lines:
-- 199
-- 1119
+  - 199
+  - 1119
 status: draft
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:
-- "[[wiki/concepts/optimistic-bias.md]]"
-- "[[wiki/concepts/positive-psychology-happiness.md]]"
-- "[[wiki/concepts/three-pillars-of-positive-psychology.md]]"
-- "[[wiki/concepts/eudaimonia.md]]"
-- "[[wiki/concepts/via-classification.md]]"
-- "[[wiki/concepts/signature-strengths.md]]"
+  - "[[wiki/concepts/optimistic-bias.md]]"
+  - "[[wiki/concepts/positive-psychology-happiness.md]]"
+  - "[[wiki/concepts/three-pillars-of-positive-psychology.md]]"
+  - "[[wiki/concepts/eudaimonia.md]]"
+  - "[[wiki/concepts/via-classification.md]]"
+  - "[[wiki/concepts/signature-strengths.md]]"
 related_frameworks:
-- "[[wiki/frameworks/humanistic-psychology.md]]"
-- "[[wiki/frameworks/broaden-and-build-theory.md]]"
+  - "[[wiki/frameworks/humanistic-psychology.md]]"
+  - "[[wiki/frameworks/broaden-and-build-theory.md]]"
 related_playbooks:
-- "[[wiki/playbooks/psychological-safety-building.md]]"
-- "[[wiki/playbooks/psychological-safety-toolkit.md]]"
+  - "[[wiki/playbooks/psychological-safety-building.md]]"
+  - "[[wiki/playbooks/psychological-safety-toolkit.md]]"
 related_templates:
 - "[[wiki/templates/psychological-safety-survey.md]]"
 ---

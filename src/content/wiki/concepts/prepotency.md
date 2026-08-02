@@ -8,14 +8,12 @@ aliases:
   - 优势需求
 description: 需求按优先层级排列——最紧迫的未满足需求主导行为和意识的组织原则
 domains:
-  - OB
-  - HR
+  - organizational-behavior
+  - hr
   - psychology
 tags:
   - motivation
   - needs
-  - hierarchy
-  - Maslow
 sources:
   - Maslow (1970). Motivation and Personality, 2nd ed, Ch3-Ch4
 source_lines:

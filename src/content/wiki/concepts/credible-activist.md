@@ -11,10 +11,8 @@ domains:
   - hrm-foundation
   - leadership
 tags:
-  - 胜任力
-  - 可信度
-  - 影响力
-  - 自我认知
+  - competency
+  - self-awareness
 sources:
   - Ulrich et al., HR from the Outside In 1e, Ch2
   - Ulrich et al., HR from the Outside In 1e, Ch4

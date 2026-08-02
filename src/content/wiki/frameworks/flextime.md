@@ -16,7 +16,8 @@ created: 2026-07-08
 updated: 2026-07-08
 
 related_frameworks:
-  - "wiki/frameworks/job-sharing.md"---
+  - "wiki/frameworks/job-sharing.md"
+---
 
 # Flextime（弹性工作时间）
 

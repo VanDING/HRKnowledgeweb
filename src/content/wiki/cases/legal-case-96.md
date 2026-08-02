@@ -13,9 +13,6 @@ keywords: "民事 股东资格确认 初始章程 股权转让限制 回购"
 legal_provisions:
   - "《中华人民共和国公司法》第11条"
 source_pdf: "[[raw/canonical/law/cases/指导案例96号：宋文军诉西安市大华餐饮有限公司股东资格确认纠纷案.pdf]]"
-tags:
-  - 法律案例
-  - 指导性案例
 status: draft
 created: 2026-07-09
 updated: 2026-07-09

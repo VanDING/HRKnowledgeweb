@@ -10,14 +10,11 @@ aliases:
 description: HRCS R7中业务影响最大的HR胜任力——在组织面临的深层对立需求之间进行管理的能力,取代了R6中的Business Ally成为模型核心
 domains:
   - strategy
-  - organizational-development
+  - organization-development
   - leadership
 tags:
-  - 胜任力
-  - 悖论管理
-  - 核心驱动者
-  - 领导力
-  - 组织敏捷性
+  - competency
+  - leadership
 reference_books:
   - Ulrich, Victory Through Organization 1e, 2017
   - 'Ulrich et al., HR from the Outside In 1e, 2012 (precursor: Business Ally)'

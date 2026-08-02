@@ -4,7 +4,7 @@ title: 工作记忆模型 (Baddeley's Working Memory Model)
 aliases: ["working memory model", "Baddeley模型", "Baddeley工作记忆"]
 description: "包含中央执行, 语音回路, 视空模板和情景缓冲器的动态记忆加工系统"
 domains: ["training-development", "hr-analytics"]
-tags: ["记忆", "工作记忆", "认知"]
+tags: ["memory"]
 sources:
   - "Sternberg & Sternberg (2016): Ch5"
 source_lines: [9350, 9530]

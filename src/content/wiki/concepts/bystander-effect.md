@@ -8,11 +8,6 @@ description: 紧急事件中旁观者越多,个体提供帮助的可能性越小
 domains:
   - culture-change
   - leadership-teams
-tags:
-  - prosocial
-  - helping
-  - group
-  - emergency
 sources:
   - Baron & Branscombe, Social Psychology 13e, Ch9
   - Darley & Latané (1968). Journal of Personality and Social Psychology

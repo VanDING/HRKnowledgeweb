@@ -6,16 +6,10 @@ aliases:
   - "Archetypal Theory"
 description: "荣格提出集体无意识——人类共有的, 遗传的心理结构,以原型为基本单元,通过梦, 神话和跨文化象征表达。"
 domains:
-  - "psychology"
-  - "DEI"
-  - "culture"
-  - "leadership"
-tags:
-  - "Jung"
-  - "collective-unconscious"
-  - "archetypes"
-  - "persona"
-  - "shadow"
+  - psychology
+  - DEI
+  - culture
+  - leadership
 sources:
   - "Burger (2008): Chapter 5"
 source_lines: [148, 177]

@@ -4,10 +4,6 @@ title: 工伤/病假返岗流程 SOP
 description: 员工因工伤或病假康复后返回工作岗位的标准管理流程
 domains:
   - employee-relations
-tags:
-  - 返岗
-  - 工伤
-  - 病假
 sources:
   - "工伤保险条例"
   - "企业职工患病或非因工负伤医疗期规定"

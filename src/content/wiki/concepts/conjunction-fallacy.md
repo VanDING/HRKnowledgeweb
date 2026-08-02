@@ -7,10 +7,10 @@ aliases:
   - Linda问题
 description: 人们认为包含更多细节的具体场景(合取事件)比其上位事件更可能发生——一个连贯的故事战胜了概率
 domains:
-  - OB
+  - organizational-behavior
   - decision-making
   - strategy
-  - HR-analytics
+  - hr-analytics
 tags:
   - cognitive-bias
   - probability

@@ -11,11 +11,6 @@ description: Milkovich 对特殊员工群体的薪酬设计——高管, 销售�
 domains:
   - compensation
   - strategy
-tags:
-  - 高管薪酬
-  - 销售激励
-  - 特殊群体
-  - 薪酬设计
 sources:
   - Milkovich, Newman & Gerhart, Compensation 11e, Ch14
 source_lines:

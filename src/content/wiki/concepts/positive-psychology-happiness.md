@@ -2,35 +2,33 @@
 type: concept
 title: 积极心理学与幸福 (Positive Psychology & Happiness)
 aliases:
-- Subjective Well-Being
-- Positive Psychology
-- Happiness Research
-- Seligman
+  - Subjective Well-Being
+  - Positive Psychology
+  - Happiness Research
+  - Seligman
 description: Seligman 的积极心理学关注积极情绪, 积极特质和积极制度——幸福感(主观幸福感)包括认知成分(生活满意度)和情感成分。
 domains:
-- psychology
-- OB
-- wellbeing
+  - psychology
+  - organizational-behavior
+  - wellbeing
 tags:
-- positive-psychology
-- happiness
-- subjective-wellbeing
-- Seligman
+  - positive-psychology
+  - happiness
 sources:
-- 'Burger (2008): Chapter 16'
-- 'Peterson (2006): Chapter 1, Chapter 4'
+  - 'Burger (2008): Chapter 16'
+  - 'Peterson (2006): Chapter 1, Chapter 4'
 status: draft
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:
-- [[wiki/concepts/optimistic-bias.md]]
-- [[wiki/concepts/flow.md]]
-- [[wiki/concepts/eudaimonia.md]]
+  - [[wiki/concepts/optimistic-bias.md]]
+  - [[wiki/concepts/flow.md]]
+  - [[wiki/concepts/eudaimonia.md]]
 related_frameworks:
 - [[wiki/frameworks/humanistic-psychology.md]]
 related_playbooks:
-- [[wiki/playbooks/psychological-safety-building.md]]
-- [[wiki/playbooks/psychological-safety-toolkit.md]]
+  - [[wiki/playbooks/psychological-safety-building.md]]
+  - [[wiki/playbooks/psychological-safety-toolkit.md]]
 related_templates:
 - [[wiki/templates/psychological-safety-survey.md]]
 ---

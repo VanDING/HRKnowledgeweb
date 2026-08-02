@@ -9,10 +9,7 @@ description: Porter 关于全球性行业中竞争优势的来源, 战略选项�
 domains:
   - strategy
 tags:
-  - 战略
-  - Porter
-  - 全球化
-  - 国际竞争
+  - strategy
 sources:
   - "Porter, Competitive Strategy (1980), Ch13"
 source_lines: [3785, 4058]

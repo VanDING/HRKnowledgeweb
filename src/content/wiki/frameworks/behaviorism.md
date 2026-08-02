@@ -7,9 +7,7 @@ domains:
   - training-development
   - culture-change
 tags:
-  - 行为主义
-  - 条件反射
-  - 操作性条件反射
+  - behaviorism
 sources:
   - "Watson (1919). Psychology from the Standpoint of a Behaviorist."
   - "Skinner (1953). Science and Human Behavior."

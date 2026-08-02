@@ -1,32 +1,33 @@
 ---
 type: evidence
-title: McKinsey (2026) — HR Monitor 2026: A Turning Point for the People Function
+title: "McKinsey (2026) — HR Monitor: 人力规划、技能缺口与AI采纳"
 source: McKinsey & Company
 report_type: 行业调查
 year: 2026
 key_findings:
-  - 战略性人力规划严重不足：仅 11% 的组织拥有 3 年以上人力规划；23% 的员工缺乏岗位所需技能，技术素养为增长最快的需求技能（20→6 位）
-  - 人才招聘市场转向雇主市场：offer 接受率 59%（YoY +3ppt），招聘成功率 50%（+4ppt），中位数招聘周期 70 天；补偿为 #1 吸引力驱动因素（47%），培训与发展重要性下降 12ppt
-  - 员工发展感知鸿沟显著：HR 认为仅 3% 从未被评估，但 20% 员工报告过去一年无职业发展面谈；24% 员工零培训（荷/德达 35%）
-  - 绩效评价体系失效：HR 报告 31% 评为"高于平均"，但 37% 员工自评高于期望——评分膨胀与感知错位并存
-  - AI 训练参与率：中国 49% > 美国 31% > 欧洲 25%；AI 日/周使用率中国最高（77%），美国下降 17ppt 至 47%
-methodology: 大规模问卷调查，样本覆盖 n≈1,300 HR 专业人员 + n≈5,500 员工，采集于 2026 年 1 月，覆盖 10 个国家（比利时、中国、法国、德国、意大利、荷兰、波兰、西班牙、英国、美国）
+  - 仅11%组织拥有3年以上人力规划；23%员工缺乏所需技能
+  - offer接受率59%(+3ppt)，招聘成功率50%(+4ppt)
+  - 20%员工报告过去一年无职业发展面谈；24%零培训
+  - 绩效评分膨胀：HR报31%高于平均 vs 37%员工自评高于期望
+  - AI训练参与率：中国49% > 美国31% > 欧洲25%
+  - 中国AI日/周使用率77%最高，美国↓17ppt至47%
+methodology: 大规模问卷，n≈1,300 HR+5,500员工，10国，2026年1月采集
 credibility_level: B
 applicability:
   industry: 全行业
-  region: 全球（10 国覆盖）
-  scale: 中大型企业为主
+  region: 全球（10国）
+  scale: 所有规模
 supported_concepts:
-  - "[[wiki/concepts/strategic-hrm.md]]"
-  - "[[wiki/concepts/workforce-planning.md]]"
-  - "[[wiki/concepts/talent-acquisition.md]]"
-  - "[[wiki/concepts/recruiting.md]]"
-  - "[[wiki/concepts/employer-branding.md]]"
-  - "[[wiki/concepts/training-evaluation.md]]"
-  - "[[wiki/concepts/performance-management.md]]"
-  - "[[wiki/concepts/feedback.md]]"
-  - "[[wiki/concepts/employee-retention.md]]"
-  - "[[wiki/concepts/employee-engagement.md]]"
+  - "[[wiki/concepts/people-analytics.md]]"
   - "[[wiki/concepts/ai-in-hr.md]]"
+  - "[[wiki/concepts/training-and-development.md]]"
   - "[[wiki/concepts/hr-metrics.md]]"
-  - "[[wiki/concepts/hr-as-strategic-partner.md]]"
+---
+
+## 调查方法与样本
+
+在线问卷，10国（中、美、德、英、法等），n≈6,800（HR 1,300+员工5,500）。
+
+## 实践启示
+
+仅11%有3年+人力规划，建议建立滚动式预测机制。23%存在技能缺口，需构建动态技能图谱。中国AI训练参与率49%远超欧美，AI日/周使用率77%最高。20%员工无职业面谈、24%零培训，需建立常态化发展对话。HR与员工绩效自评存在认知落差，建议引入多源反馈校准。

@@ -10,10 +10,6 @@ domains:
   - hr-compliance
   - wellbeing
   - legal
-tags:
-  - 职业安全
-  - 健康管理
-  - OSHA
 sources:
   - "Dessler, G. (2020). Human Resource Management (16e). Pearson, Chapter 16"
 source_lines: [19935, 19965]

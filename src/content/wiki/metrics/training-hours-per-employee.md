@@ -10,13 +10,12 @@ aliases:
 description: 每名员工(FTE)在特定时期内的平均培训时数——衡量组织对人才发展的投入强度和培训文化
 domains:
   - talent
-  - hranalytics
+  - hr-analytics
   - training-development
 tags:
-  - 培训
+  - training-development
   - L&D
-  - 发展
-  - 投入
+  - development
 sources:
   - "Armstrong, SHRM Handbook 8e, Ch39"
   - "Noe, Strategic HRM 2ce, Ch6"

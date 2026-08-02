@@ -11,11 +11,9 @@ domains:
   - motivation
   - leadership
 tags:
-  - 领导力
-  - 变革型领导
-  - 目标一致性
-  - 愿景
-  - 路径-目标理论
+  - leadership
+  - transformational-leadership
+  - vision
 sources:
   - Northouse, Leadership 8e
   - Locke & Latham, Goal Setting Theory

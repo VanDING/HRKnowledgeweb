@@ -4,7 +4,6 @@ title: 命题理论 (Propositional Theory)
 aliases: ["conceptual-propositional theory", "propositional representation", "命题表征", "Pylyshyn"]
 description: "所有知识以单一抽象命题格式存储,心理意象是派生现象而非独立表征系统"
 domains: ["training-development"]
-tags: ["心理表征", "命题", "意象"]
 sources:
   - "Sternberg & Sternberg (2016): Ch7"
 source_lines: [13570, 13680]

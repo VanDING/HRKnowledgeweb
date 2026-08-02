@@ -6,14 +6,9 @@ aliases:
   - "排行效应"
 description: "阿德勒认为出生顺序在儿童成长过程中创造不同的社会情境,从而系统性地影响人格发展。"
 domains:
-  - "psychology"
-  - "OB"
-  - "leadership"
-tags:
-  - "Adler"
-  - "birth-order"
-  - "firstborn"
-  - "individual-psychology"
+  - psychology
+  - organizational-behavior
+  - leadership
 sources:
   - "Burger (2008): Chapter 5"
 source_lines: [147, 176]

@@ -7,7 +7,6 @@ aliases:
   - "中年认知发展"
 description: "中年期的认知发展呈现分化趋势:晶体智力(语言, 语义知识)持续增长至中晚年,流体智力(信息加工速度, 空间定向)则逐渐下降；实用问题解决能力和专业特长(expertise)在中晚年达到高峰。"
 domains: ["psychology", "developmental-psychology", "HR"]
-tags: ["midlife", "cognitive-development", "Seattle-Longitudinal", "crystallized-intelligence", "fluid-intelligence"]
 sources:
   - "Berk, Development Through the Lifespan 6e, Ch15"
 source_lines: [36955, 37100]

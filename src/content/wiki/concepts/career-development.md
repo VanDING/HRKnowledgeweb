@@ -34,7 +34,8 @@ related_templates:
 
 has_evidence: true
 related_evidence:
-  - "[[wiki/evidence/global-hr-census-2026.md]]"---
+  - "[[wiki/evidence/global-hr-census-2026.md]]"
+---
 # 职业生涯发展 (Career Development)
 
 ## 书中定义(原文)

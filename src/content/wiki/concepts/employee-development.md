@@ -11,10 +11,7 @@ domains:
   - training-development
   - talent-development
 tags:
-  - 发展
-  - 职业
-  - 导师
-  - 轮岗
+  - development
 sources:
   - "Noe (2023): Chapter 9"
   - "Noe et al. (2016): Chapter 6"

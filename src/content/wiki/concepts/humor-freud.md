@@ -7,14 +7,8 @@ aliases:
   - "幽默心理学"
 description: Freud 认为幽默通过释放被压抑的性和攻击冲动来减轻心理紧张——倾向性笑话比非倾向性笑话释放更多心理能量。
 domains:
-  - "psychology"
-  - "OB"
-tags:
-  - "Freud"
-  - "humor"
-  - "jokes"
-  - "repression"
-  - "catharsis"
+  - psychology
+  - organizational-behavior
 sources:
   - "Burger (2008): Chapter 4"
 source_lines: [136, 165]

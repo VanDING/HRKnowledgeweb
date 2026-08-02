@@ -6,10 +6,8 @@ domains:
   - training-development
   - talent-acquisition
 tags:
-  - 培训
-  - 外部培训
+  - training-development
   - AI
-  - 学习组合
 sources:
   - "原创写作, AI人力资源转型模块 模块6：外部AI培训"
 status: draft

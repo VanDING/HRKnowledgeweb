@@ -10,10 +10,8 @@ domains:
   - training-development
   - strategy
 tags:
-  - 科学哲学
-  - 方法论
-  - 预测
-  - 控制
+  - methodology
+  - prediction
 sources:
   - "Skinner, Science and Human Behavior (1953): Ch2"
 source_lines: [161, 224]

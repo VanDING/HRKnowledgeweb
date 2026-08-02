@@ -8,16 +8,13 @@ aliases:
   - 脆弱-稳健-反脆弱
 description: 事物在波动和不确定性下的三类响应:脆弱者受损, 稳健者不受影响, 反脆弱者从中获益——核心:从混乱中成长
 domains:
-  - OB
-  - OD
+  - organizational-behavior
+  - organization-development
   - strategy
   - risk-management
   - leadership
 tags:
-  - antifragility
-  - uncertainty
   - risk
-  - disorder
 sources:
   - 'Taleb, N. N. (2012). Antifragile: Things That Gain from Disorder. Random House.'
 provenance: mined

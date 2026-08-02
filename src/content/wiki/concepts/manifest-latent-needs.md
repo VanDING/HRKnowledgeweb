@@ -10,12 +10,6 @@ description: Argyris 借用临床心理学区分,指出管理层常只满足员�
 domains:
   - organizational-behavior
   - leadership
-tags:
-  - Argyris
-  - 表层需求
-  - 深层需求
-  - 防御机制
-  - 人际关系
 sources:
   - 'Argyris, C. (1957): Personality and Organization, Ch IV'
 source_lines:

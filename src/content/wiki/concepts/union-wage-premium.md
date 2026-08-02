@@ -11,11 +11,9 @@ domains:
   - employee-relations
   - compensation
 tags:
-  - 工会
-  - 工资
-  - 薪酬
-  - 集体谈判
-  - 溢价
+  - labor-union
+  - compensation
+  - collective-bargaining
 sources:
   - "Budd, Labor Relations: Striking a Balance 5e, Ch4"
   - "Budd, Labor Relations: Striking a Balance 5e, Ch2"

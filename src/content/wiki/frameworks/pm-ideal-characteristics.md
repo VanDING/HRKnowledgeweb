@@ -8,11 +8,6 @@ description: Aguinis 提出的理想 PM 系统 14 项特征——从战略一致
 domains:
   - performance
   - hrm-foundation
-tags:
-  - PM系统设计
-  - 诊断
-  - 评估标准
-  - Aguinis
 sources:
   - "Aguinis, Performance Management 3e, Ch1"
 source_lines: [700, 1000]

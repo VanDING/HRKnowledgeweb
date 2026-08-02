@@ -10,9 +10,9 @@ description: 除薪酬以外组织以间接或非货币形式向员工提供的�
 domains:
   - compensation
 tags:
-  - 福利
-  - 薪酬
-  - 总报酬
+  - benefits
+  - compensation
+  - total-rewards
 sources:
   - "Dessler, HRM 16e, Ch13"
   - "Armstrong, SHRM Handbook 8e, Ch24"
@@ -41,7 +41,19 @@ related_playbooks:
 related_metrics:
   - "[[wiki/metrics/benefits-cost-per-employee.md]]"
   - "[[wiki/metrics/labor-cost-per-fte.md]]"
+source_lines:
+    - [1040, 2846]
+    - [21595, 22865]
 ---
+
+## 书中定义(原文)
+
+> "Employee benefits are the non-wage compensations provided to employees in addition to their normal wages or salaries, including protection programs, paid time off, and employee services."
+>
+> — Milkovich, G.T., Newman, J.M. & Gerhart, B. (2014). Compensation, 11e, Ch1, Ch12
+
+Card 的Milkovich (2014)定义
+
 # 福利体系 (Benefits)
 ## 共识定义
 

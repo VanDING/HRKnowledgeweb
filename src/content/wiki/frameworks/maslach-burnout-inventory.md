@@ -2,24 +2,19 @@
 type: framework
 title: 马斯拉赫职业倦怠量表（Maslach Burnout Inventory, MBI）
 aliases:
-- MBI
-- Maslach Burnout Inventory
+  - MBI
+  - Maslach Burnout Inventory
 description: 测量职业倦怠三个维度的标准化心理评估工具——情感耗竭、去人格化/犬儒主义、个人成就感/职业效能，是工作倦怠研究领域使用最广泛的量表
 domains:
 - wellbeing
-tags:
-- burnout-assessment
-- psychometric-tool
-- occupational-health
-- emotional-exhaustion
 sources:
 - Wikipedia, Maslach Burnout Inventory
 related_concepts:
-- "[[wiki/concepts/burnout.md]]"
-- "[[wiki/concepts/emotional-exhaustion.md]]"
+  - "[[wiki/concepts/burnout.md]]"
+  - "[[wiki/concepts/emotional-exhaustion.md]]"
 related_frameworks:
-- "[[wiki/frameworks/job-demands-resources-model.md]]"
-- "[[wiki/frameworks/occupational-burnout.md]]"
+  - "[[wiki/frameworks/job-demands-resources-model.md]]"
+  - "[[wiki/frameworks/occupational-burnout.md]]"
 status: draft
 created: 2026-07-08
 updated: 2026-07-08

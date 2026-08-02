@@ -11,9 +11,9 @@ domains:
   - legal
   - wellbeing
 tags:
-  - 风险管理
-  - 合规
-  - 安全
+  - risk-management
+  - compliance
+  - safety
 sources:
   - "Dessler, G. (2020). Human Resource Management (16e). Pearson, Chapter 16"
 source_lines: [5822, 5852]

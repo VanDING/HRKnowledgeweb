@@ -14,11 +14,9 @@ domains:
   - legal
 tags:
   - AI
-  - 透明度
-  - 沟通
-  - 员工信任
-  - 治理
-  - 伦理
+  - communication
+  - governance
+  - ethics
 sources:
   - "Nyberg, Ulrich et al., The Age of HR, 2026, Ch6"
 source_lines: [922, 1075]

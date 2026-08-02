@@ -8,14 +8,10 @@ aliases:
 description: "大量预先练习不能帮助在复杂图形中识别简单图形,证明知觉组织由内在因素决定"
 book_source: "Koffka (1935), Ch4"
 domains:
-  - "hranalytics"
+  - hr-analytics
 tags:
-  - "Koffka"
-  - "Gestalt"
-  - "Gottschaldt"
-  - "实验"
-  - "经验"
-  - "知觉组织"
+  - Gestalt
+  - experiment
 source_lines: [1907, 1937]
 status: draft
 created: 2026-07-06

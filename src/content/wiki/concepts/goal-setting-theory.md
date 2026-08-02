@@ -8,7 +8,7 @@ aliases:
 domains:
   - motivation
   - performance-management
-  - ob
+  - organizational-behavior
 sources:
   - "Robbins, Organizational Behavior 18e, Ch7"
   - "Locke & Latham, A Theory of Goal Setting & Task Performance, 1990"

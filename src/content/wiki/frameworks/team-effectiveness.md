@@ -13,9 +13,6 @@ domains:
   - team-dynamics
 tags:
   - teams
-  - team effectiveness
-  - IPO model
-  - group dynamics
 sources:
   - Spector, I-O Psychology 7e, Ch12
 source_lines:

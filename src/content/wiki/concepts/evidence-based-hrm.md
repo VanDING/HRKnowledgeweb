@@ -11,9 +11,7 @@ domains:
   - hr-analytics
   - hrm-foundation
 tags:
-  - 循证
-  - 数据驱动
-  - 决策
+  - decision-making
 sources:
   - "Dessler, HRM 16e, Ch3"
   - "Simon, Administrative Behavior"

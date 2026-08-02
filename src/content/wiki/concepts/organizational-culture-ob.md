@@ -7,13 +7,12 @@ aliases:
   - 组织文化
 description: Organizational culture is a system of shared meaning held by members that distinguishes the organization from others, expressed through adaptability, detail orientation, results orientation, people orientation, team orientation, and integrity.
 domains:
-  - OB
+  - organizational-behavior
   - management
-  - HR
+  - hr
 tags:
   - culture
   - values
-  - socialization
   - ethics
 sources:
   - 'Robbins & Judge (2019): Chapter 15'

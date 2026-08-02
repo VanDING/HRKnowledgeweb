@@ -8,11 +8,6 @@ aliases:
 description: Robert Kelley 提出的基于独立思考和主动参与两个维度划分的五种追随者类型——从被动追随者到模范追随者
 domains:
   - leadership
-tags:
-  - 追随力
-  - 追随者
-  - 角色
-  - 参与度
 sources:
   - Northouse, Leadership 8e, Ch12
   - Kelley, The Power of Followership, 1992

@@ -7,10 +7,8 @@ domains:
   - talent-acquisition
 tags:
   - DEIB
-  - 招聘
-  - 包容性
-  - 偏见缓解
-  - 公平招聘
+  - recruitment
+  - inclusion
 sources:
   - "Dessler, HRM 16e, Ch2"
   - "Robbins & Judge, Organizational Behavior 18e, Ch2"

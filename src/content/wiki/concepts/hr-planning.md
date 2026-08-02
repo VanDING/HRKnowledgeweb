@@ -12,9 +12,8 @@ domains:
   - talent
   - strategy
 tags:
-  - 规划
-  - 核心概念
-  - 预测
+  - planning
+  - prediction
 sources:
   - "Dessler, HRM 16e, Ch5"
   - "Armstrong, SHRM Handbook 8e, Ch9"

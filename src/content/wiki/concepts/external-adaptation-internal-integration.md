@@ -12,12 +12,8 @@ description: Schein 的文化二元问题域——组织文化产生于解决生
 domains:
   - culture-change
 tags:
-  - Schein
-  - 组织文化
-  - 组织设计
-  - 外部适应
-  - 内部整合
-  - 社会技术系统
+  - organizational-culture
+  - organizational-design
 sources:
   - "Schein, E.H. with Schein, P. (2017). Organizational Culture and Leadership, 5th ed. Wiley, Ch1."
   - "Schein, E.H. with Schein, P. (2017). Organizational Culture and Leadership, 5th ed. Wiley, Ch9."

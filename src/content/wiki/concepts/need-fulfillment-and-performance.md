@@ -6,14 +6,11 @@ aliases:
   - "需要满足与绩效"
 description: Maslow hierarchy findings in relation to managerial performance
 domains:
-  - "motivation"
-  - "organizational-behavior"
+  - motivation
+  - organizational-behavior
 tags:
-  - "need-satisfaction"
   - "motivation"
   - "performance"
-  - "maslow"
-  - "autonomy"
 sources:
   - "Porter & Lawler (1968): Chapter 6"
 source_lines: [3851, 4788]

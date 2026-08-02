@@ -10,11 +10,7 @@ description: Porter 关于如何识别和创造"好"买方,以及通过采购战
 domains:
   - strategy
 tags:
-  - 战略
-  - Porter
-  - 买方选择
-  - 采购战略
-  - 转换成本
+  - strategy
 sources:
   - "Porter, Competitive Strategy (1980), Ch6"
 source_lines: [1776, 2039]

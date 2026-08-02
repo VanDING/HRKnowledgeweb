@@ -16,7 +16,8 @@ created: 2026-07-09
 updated: 2026-07-09
 
 related_frameworks:
-  - "wiki/frameworks/organizational-justice.md"---
+  - "wiki/frameworks/organizational-justice.md"
+---
 
 # 公平感知（Justice Perceptions）
 

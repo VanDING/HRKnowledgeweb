@@ -11,10 +11,7 @@ domains:
   - organization-development
   - culture-change
 tags:
-  - 行为主义
-  - 强化
-  - 条件反射
-  - 行为分析
+  - behaviorism
 sources:
   - "Skinner, Science and Human Behavior (1953): Ch5-Ch7"
 source_lines: [459, 846]

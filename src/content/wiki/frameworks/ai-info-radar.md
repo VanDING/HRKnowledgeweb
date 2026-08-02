@@ -10,11 +10,6 @@ domains:
   - technology-management
 tags:
   - AI
-  - 信息雷达
-  - 情报监控
-  - 主动预警
-  - 感知系统
-  - 环境扫描
 sources:
   - "原创写作, AI人力资源转型模块 模块5：AI信息雷达"
 status: draft

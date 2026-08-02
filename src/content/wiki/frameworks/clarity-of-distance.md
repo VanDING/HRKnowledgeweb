@@ -6,13 +6,11 @@ aliases:
   - "四种距离干扰框架"
 description: "识别并克服阻碍自然清晰思维的四种心理框架的元认知模型"
 domains:
-  - "leadership"
-  - "coaching"
-  - "communication"
+  - leadership
+  - coaching
+  - communication
 tags:
-  - "元认知"
-  - "清晰思维"
-  - "倾听"
+  - metacognition
 sources:
   - "Rock, Quiet Leadership (2006), Step 2"
 source_lines: [3226, 3710]

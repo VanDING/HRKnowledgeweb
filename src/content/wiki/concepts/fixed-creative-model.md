@@ -10,10 +10,8 @@ domains:
   - leadership-teams
   - strategy
 tags:
-  - 领导力
-  - 模型
-  - 组织变革
-  - 泰勒主义
+  - leadership
+  - organizational-change
 sources:
   - "Teboul & Damier (2023): Introduction"
   - "Teboul & Damier (2023): Ch1"

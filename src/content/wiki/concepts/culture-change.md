@@ -6,13 +6,13 @@ aliases:
   - 文化转型
 description: The process of transforming an organization's underlying values, beliefs, and behavioral norms to align with new strategic directions
 domains:
-  - ob
+  - organizational-behavior
   - culture
   - change-management
 tags:
-  - 文化变革
-  - 组织文化
-  - 变革管理
+  - culture-change
+  - organizational-culture
+  - change-management
 sources:
   - "Robbins, S.P. & Judge, T.A. (2019). Organizational Behavior (18e). Pearson, Chapters 15, 17"
 source_lines: [23211, 23240]

@@ -8,11 +8,6 @@ description: 发生在工作场所的任何身体暴力、威胁、骚扰或恐�
 domains:
   - wellbeing
   - employee-relations
-tags:
-  - workplace-safety
-  - violence-prevention
-  - occupational-health
-  - security
 sources:
   - "Wikipedia, Workplace violence"
 related_concepts:

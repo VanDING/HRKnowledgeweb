@@ -3,12 +3,10 @@ type: metric
 title: HR 指标体系总览
 description: HR 量化指标的分类框架和最常用指标速查——涵盖成本, 生产力, 人才, 合规四大维度
 domains:
-  - hranalytics
+  - hr-analytics
   - strategy
 tags:
-  - 指标体系
-  - 度量
-  - 仪表盘
+  - measurement
 sources:
   - "Dessler, HRM 16e, Ch8"
   - "Armstrong, SHRM Handbook 8e, Ch41"

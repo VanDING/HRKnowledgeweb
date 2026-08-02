@@ -10,9 +10,9 @@ domains:
   - psychology
   - research-methods
 tags:
-  - 进化心理学
-  - 方法论
-  - 适应性
+  - evolutionary-psychology
+  - methodology
+  - adaptability
 sources:
   - Tooby & Cosmides, The Handbook of EP, 2e, Ch1
 source_lines:

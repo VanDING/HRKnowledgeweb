@@ -2,37 +2,36 @@
 type: playbook
 title: Organizational Change Management Process
 aliases:
-- change management
-- Kotter's 8 steps
+  - change management
+  - Kotter's 8 steps
 description: A structured process for leading organizational change, integrating Lewin's
   three-step model and Kotter's eight-step plan to diagnose, plan, implement, and
   sustain change while managing resistance.
 domains:
-- HR
-- OB
-- management
+  - hr
+  - organizational-behavior
+  - management
 tags:
-- change
-- process
-- leadership
+  - change
+  - leadership
 sources:
 - 'Robbins & Judge (2019): Chapter 17'
 source_lines:
-- 36863
-- 36956
+  - 36863
+  - 36956
 has_pitfalls: true
 status: draft
 created: 2026-07-05
 updated: 2026-07-08
 related_concepts:
-- "[[wiki/concepts/leadership-theories.md]]"
-- "[[wiki/concepts/organizational-change-stress.md]]"
-- "[[wiki/concepts/organizational-culture-ob.md]]"
+  - "[[wiki/concepts/leadership-theories.md]]"
+  - "[[wiki/concepts/organizational-change-stress.md]]"
+  - "[[wiki/concepts/organizational-culture-ob.md]]"
 related_frameworks:
-- "[[wiki/frameworks/kotter-8-step-change-model.md]]"
-- "[[wiki/frameworks/force-field-analysis.md]]"
-- "[[wiki/frameworks/schein-change-management-model.md]]"
-- "[[wiki/frameworks/lewin-change-process.md]]"
+  - "[[wiki/frameworks/kotter-8-step-change-model.md]]"
+  - "[[wiki/frameworks/force-field-analysis.md]]"
+  - "[[wiki/frameworks/schein-change-management-model.md]]"
+  - "[[wiki/frameworks/lewin-change-process.md]]"
 ---
 # Organizational Change Management Process
 ## 书中定义(原文)

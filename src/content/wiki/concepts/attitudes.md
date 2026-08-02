@@ -2,33 +2,29 @@
 type: concept
 title: 态度 (Attitudes)
 aliases:
-- attitude
-- 态度
+  - attitude
+  - 态度
 description: 对特定对象的总体评价——包含认知, 情感和行为倾向三个成分
 domains:
-- OB
-- culture-change
-- leadership
-tags:
-- attitude
-- persuasion
-- evaluation
+  - organizational-behavior
+  - culture-change
+  - leadership
 sources:
 - Baron & Branscombe, Social Psychology 13e, Ch5
 source_lines:
-- 8701
-- 10850
+  - 8701
+  - 10850
 status: draft
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:
-- "[[wiki/concepts/job-satisfaction.md]]"
-- "[[wiki/concepts/organizational-commitment.md]]"
-- "[[wiki/concepts/organizational-citizenship-behavior.md]]"
-- "[[wiki/concepts/emotions-moods.md]]"
+  - "[[wiki/concepts/job-satisfaction.md]]"
+  - "[[wiki/concepts/organizational-commitment.md]]"
+  - "[[wiki/concepts/organizational-citizenship-behavior.md]]"
+  - "[[wiki/concepts/emotions-moods.md]]"
 related_frameworks:
-- "[[wiki/frameworks/elaboration-likelihood-model.md]]"
-- "[[wiki/frameworks/cognitive-dissonance.md]]"
+  - "[[wiki/frameworks/elaboration-likelihood-model.md]]"
+  - "[[wiki/frameworks/cognitive-dissonance.md]]"
 ---
 # 态度 (Attitudes)
 

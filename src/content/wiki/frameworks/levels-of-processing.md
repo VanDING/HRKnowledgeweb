@@ -4,7 +4,7 @@ title: 加工水平模型 (Levels of Processing)
 aliases: ["levels of processing", "LOP", "depth of processing", "Craik-Lockhart", "加工深度"]
 description: "记忆保持取决于编码深度——从浅层(结构)到深层(语义)的加工水平决定了记忆效果"
 domains: ["training-development", "hr-analytics"]
-tags: ["记忆", "编码", "加工水平"]
+tags: ["memory"]
 sources:
   - "Sternberg & Sternberg (2016): Ch5"
 source_lines: [9460, 9550]

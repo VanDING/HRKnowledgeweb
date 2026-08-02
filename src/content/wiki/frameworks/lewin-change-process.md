@@ -2,48 +2,46 @@
 type: framework
 title: Lewin 变革过程模型
 aliases:
-- Lewin Change Process
-- 解冻-变革-再冻结
-- 三阶段变革模型
-- Unfreeze-Change-Refreeze
+  - Lewin Change Process
+  - 解冻-变革-再冻结
+  - 三阶段变革模型
+  - Unfreeze-Change-Refreeze
 description: Kurt Lewin 提出的组织变革三阶段模型——解冻现状, 移动到新水平, 再冻结新行为
 domains:
-- culture
-- strategy
+  - culture
+  - strategy
 tags:
-- change
-- OD
-- Lewin
-- force-field
+  - change
+  - organization-development
 sources:
-- Lewin, K. (1951). Field Theory in Social Science. Harper & Brothers, Ch9.
-- Dessler, G. (2020). Human Resource Management (16e). Pearson, Ch8.
-- Cummings & Worley (2009). Organization Development & Change (9e). Cengage, Ch2.
-- Kotter, J. (2012). Leading Change. Harvard Business Review Press, Ch2.
+  - Lewin, K. (1951). Field Theory in Social Science. Harper & Brothers, Ch9.
+  - Dessler, G. (2020). Human Resource Management (16e). Pearson, Ch8.
+  - Cummings & Worley (2009). Organization Development & Change (9e). Cengage, Ch2.
+  - Kotter, J. (2012). Leading Change. Harvard Business Review Press, Ch2.
 status: draft
 created: 2026-07-03
 updated: 2026-07-05
 prerequisites:
-- group-dynamics
-- resistance-to-change
+  - group-dynamics
+  - resistance-to-change
 leads_to:
-- kotter-eight-step-change
-- planned-change-model
+  - kotter-eight-step-change
+  - planned-change-model
 related_concepts:
-- [[wiki/concepts/life-space.md]]
-- [[wiki/concepts/resistance-to-change.md]]
-- [[wiki/concepts/tension-system.md]]
+  - [[wiki/concepts/life-space.md]]
+  - [[wiki/concepts/resistance-to-change.md]]
+  - [[wiki/concepts/tension-system.md]]
 related_frameworks:
-- [[wiki/frameworks/lewin-field-theory.md]]
-- [[wiki/frameworks/group-dynamics.md]]
-- [[wiki/frameworks/kotter-eight-step-change.md]]
-- [[wiki/frameworks/planned-change-model.md]]
-- [[wiki/frameworks/kotter-8-step-change-model.md]]
-- [[wiki/frameworks/schein-change-management-model.md]]
-- [[wiki/frameworks/force-field-analysis.md]]
+  - [[wiki/frameworks/lewin-field-theory.md]]
+  - [[wiki/frameworks/group-dynamics.md]]
+  - [[wiki/frameworks/kotter-eight-step-change.md]]
+  - [[wiki/frameworks/planned-change-model.md]]
+  - [[wiki/frameworks/kotter-8-step-change-model.md]]
+  - [[wiki/frameworks/schein-change-management-model.md]]
+  - [[wiki/frameworks/force-field-analysis.md]]
 related_cases:
-- [[wiki/cases/lippitt-white-experiment.md]]
-- [[wiki/cases/bavelas-factory-experiment.md]]
+  - [[wiki/cases/lippitt-white-experiment.md]]
+  - [[wiki/cases/bavelas-factory-experiment.md]]
 related_playbooks:
 - [[wiki/playbooks/change-management-process.md]]
 ---

@@ -2,32 +2,32 @@
 type: concept
 title: 代表性启发 (Representativeness Heuristic)
 aliases:
-- representativeness
-- 代表性启发
-- 相似性替代概率
+  - representativeness
+  - 代表性启发
+  - 相似性替代概率
 description: 人们在判断概率时,用相似性(case 符合原型/刻板的程度)替代概率——同时忽略了基率和证据的诊断性
 domains:
-- OB
-- decision-making
-- selection
-- HR-analytics
+  - organizational-behavior
+  - decision-making
+  - selection
+  - hr-analytics
 tags:
-- heuristics
-- probability
-- bias
-- decision-making
+  - heuristics
+  - probability
+  - bias
+  - decision-making
 sources:
 - 'Tversky, A., & Kahneman, D. (1974). Judgment under uncertainty: Heuristics and biases. Science, 185(4157), 1124-1131.'
 status: draft
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:
-- "[[wiki/concepts/availability-heuristic.md]]"
-- "[[wiki/concepts/confirmation-bias.md]]"
-- "[[wiki/concepts/conjunction-fallacy.md]]"
-- "[[wiki/concepts/decision-making-biases.md]]"
-- "[[wiki/concepts/dual-process-theory.md]]"
-- "[[wiki/concepts/heuristics.md]]"
+  - "[[wiki/concepts/availability-heuristic.md]]"
+  - "[[wiki/concepts/confirmation-bias.md]]"
+  - "[[wiki/concepts/conjunction-fallacy.md]]"
+  - "[[wiki/concepts/decision-making-biases.md]]"
+  - "[[wiki/concepts/dual-process-theory.md]]"
+  - "[[wiki/concepts/heuristics.md]]"
 ---
 # 代表性启发 (Representativeness Heuristic)
 ## 书中定义(原文)

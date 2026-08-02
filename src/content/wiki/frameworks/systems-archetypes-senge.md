@@ -13,11 +13,8 @@ domains:
   - organizational-behavior
   - systems-thinking
 tags:
-  - Senge
-  - 系统思考
-  - 系统动力学
-  - 杠杆点
-  - 组织诊断
+  - systems-thinking
+  - organizational-diagnosis
 sources:
   - "Senge, P.M. (1990): Chapter 6, Chapter 7, Appendix 2"
 source_lines: [1123, 1430, 3768, 3932]

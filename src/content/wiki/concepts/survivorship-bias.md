@@ -7,14 +7,12 @@ aliases:
   - 生存者偏差
 description: 一种系统性的认知偏差——只关注幸存者(成功者)而忽视失败者，导致对成功概率和原因的误判
 domains:
-  - OB
+  - organizational-behavior
   - decision-making
   - hr-analytics
   - talent-management
 tags:
   - cognitive-bias
-  - statistical-thinking
-  - hr-analytics
   - decision-making
 sources:
   - "Taleb, N. N. (2007). The Black Swan"

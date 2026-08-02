@@ -9,13 +9,12 @@ aliases:
 description: HR管理者从传统的行政支持角色转型为参与战略制定, 推动组织绩效的战略合作伙伴的理念和实践
 domains:
   - strategy
-  - HR
+  - hr
   - leadership
 tags:
-  - 战略
-  - HR转型
-  - 价值创造
-  - 战略伙伴
+  - strategy
+  - hr-transformation
+  - value-creation
 sources:
   - "Dessler, G. (2020). Human Resource Management (16e). Pearson, Chapter 1 & Chapter 3"
   - "Ulrich, D. & Brockbank, W. (2005). The HR Value Proposition. HBS Press"

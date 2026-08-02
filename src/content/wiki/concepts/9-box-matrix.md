@@ -12,11 +12,7 @@ domains:
   - talent-management
   - strategy
 tags:
-  - 人才盘点
-  - 继任规划
-  - 绩效评估
-  - 潜力评估
-  - 人才分类
+  - performance-appraisal
 sources:
   - "Dessler, HRM 16e, Ch5"
 status: draft

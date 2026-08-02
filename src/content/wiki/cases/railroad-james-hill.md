@@ -10,9 +10,6 @@ domains:
 tags:
   - case-study
   - history
-  - railroad
-  - Hill
-  - industrial-revolution
 updated: 2026-07-07
 related_concepts:
   - "[[wiki/concepts/labor-problem.md]]"

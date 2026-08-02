@@ -7,13 +7,12 @@ aliases:
   - gratification health hypothesis
 description: 基本需求的满足程度与心理健康水平正相关——需求满足不仅是消除匮乏,更是积极健康的基石
 domains:
-  - OB
-  - HR
+  - organizational-behavior
+  - hr
   - employee-wellbeing
 tags:
   - motivation
   - needs
-  - Maslow
   - wellbeing
 sources:
   - Maslow (1970). Motivation and Personality, 2nd ed, Ch5

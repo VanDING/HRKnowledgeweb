@@ -5,8 +5,8 @@ aliases:
   - fishbone-diagram
 description: 鱼骨图（Fishbone / Ishikawa Diagram）
 domains:
-  - "quality-management"
-  - "problem-solving"
+  - quality-management
+  - problem-solving
 sources:
   - "Cambridge IfM, Fishbone Diagram"
 related_concepts:

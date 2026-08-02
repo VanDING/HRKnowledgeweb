@@ -12,10 +12,8 @@ domains:
   - strategy
   - hr-strategy
 tags:
-  - 对齐
-  - 战略
-  - 一致性
-  - HR战略
+  - alignment
+  - strategy
 sources:
   - "Armstrong, M. & Taylor, S. (2014). Armstrong's Handbook of Human Resource Management Practice (13e). Kogan Page, Chapter 5, 6, 10"
   - "Milkovich, G.T., Newman, J.M. & Gerhart, B. (2014). Compensation (11e). McGraw-Hill, Chapter 2"
@@ -32,7 +30,19 @@ related_frameworks:
   - "[[wiki/frameworks/hrm-value-chain.md]]"
   - "[[wiki/frameworks/okr.md]]"
   - "[[wiki/frameworks/balanced-scorecard.md]]"
+source_lines:
+    - [832, 1087]
+    - [1907, 2296]
 ---
+
+## 书中定义(原文)
+
+> "Strategic alignment is the process of ensuring that HR strategies are fully congruent with the organization's business strategy. It involves systematically integrating people management decisions with strategic business objectives."
+>
+> — Armstrong, M. (2021). Armstrong's Handbook of Strategic HRM, 8e, Ch2, Ch6
+
+Armstrong (2021)框架定位
+
 # 战略对齐框架 (Strategic Alignment Framework)
 
 ## 框架定位

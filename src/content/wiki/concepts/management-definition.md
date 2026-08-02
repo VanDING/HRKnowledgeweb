@@ -8,10 +8,6 @@ description: The process of planning, organizing, staffing, leading, and control
 domains:
   - strategy
   - leadership
-tags:
-  - 管理
-  - 定义
-  - 过程
 sources:
   - "Dessler, G. (2020). Human Resource Management (16e). Pearson, Chapter 1"
 source_lines: [1718, 1748]

@@ -9,11 +9,7 @@ description: 情感是价值评估的结果——目标作为个人标准决定�
 domains:
   - motivation
 tags:
-  - 情感
-  - 满意度
-  - 压力
-  - 价值评估
-  - Locke & Latham
+  - stress
 sources:
   - 'Locke, E. A. & Latham, G. P. (1990): Chapter 10'
 source_lines:

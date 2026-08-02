@@ -7,11 +7,10 @@ domains:
   - leadership
   - performance
 tags:
-  - 反馈
-  - 沟通
-  - SBI
-  - 绩效
-  - 辅导
+  - feedback
+  - communication
+  - performance
+  - coaching
 sources:
   - "Dessler, HRM 16e, Ch10"
   - "Robbins & Judge, OB 18e, Ch11"

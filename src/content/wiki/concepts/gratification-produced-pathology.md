@@ -9,15 +9,11 @@ aliases:
   - "意义虚无"
 description: "过度满足低阶需求或元需求受挫导致的价值缺失, 意义虚无和无聊——不同于匮乏性心理病理"
 domains:
-  - "OB"
-  - "HR"
-  - "employee-wellbeing"
+  - organizational-behavior
+  - hr
+  - employee-wellbeing
 tags:
-  - "pathology"
-  - "gratification"
-  - "Maslow"
   - "values"
-  - "meaning"
 sources:
   - "Maslow (1970). Motivation and Personality, 2nd ed, Ch5, Ch16"
 source_lines: [3589, 3615]

@@ -12,11 +12,7 @@ domains:
   - leadership
   - change
 tags:
-  - 敏捷性
-  - 变革管理
-  - 可持续性
-  - 人力资源设计
-  - 组织韧性
+  - change-management
 sources:
   - Nyberg, Ulrich et al., The Age of HR, 2026, Ch45
 source_lines:

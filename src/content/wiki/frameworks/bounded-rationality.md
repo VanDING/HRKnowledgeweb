@@ -12,11 +12,11 @@ domains:
   - hr-analytics
   - leadership
 tags:
-  - 决策
-  - 认知
-  - 理性
-  - 管理哲学
-  - 组织设计
+  - decision-making
+  - cognition
+  - rationality
+  - management-philosophy
+  - organizational-design
 sources:
   - "Simon(1947/1997): Chapter IV"
   - "March & Simon(1958): Organizations"

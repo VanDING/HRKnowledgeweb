@@ -10,9 +10,8 @@ domains:
   - culture
   - strategy
 tags:
-  - 变革管理
-  - 组织变革
-  - 失败模式
+  - change-management
+  - organizational-change
 sources:
   - Kotter, Leading Change (2012), Ch1
 source_lines:

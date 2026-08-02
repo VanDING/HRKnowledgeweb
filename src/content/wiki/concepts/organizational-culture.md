@@ -2,44 +2,41 @@
 type: concept
 title: 组织文化 (Organizational Culture - Deep Dive)
 aliases:
-- 企业文化
-- 公司文化
-- 组织文化定义
+  - 企业文化
+  - 公司文化
+  - 组织文化定义
 description: An in-depth examination of organizational culture including its definition,
   formation, maintenance, and impact on organizational effectiveness
 domains:
-- ob
-- culture
-- change-management
+  - organizational-behavior
+  - culture
+  - change-management
 tags:
-- 组织文化
-- 文化形成
-- 文化维持
-- 伦理文化
+  - organizational-culture
 sources:
 - Robbins, S.P. & Judge, T.A. (2019). Organizational Behavior (18e). Pearson, Chapter
   15
 source_lines:
-- 106
-- 135
+  - 106
+  - 135
 has_misconceptions: true
 status: draft
 created: 2026-07-06
 updated: 2026-07-08
 related_concepts:
-- "[[wiki/concepts/organizational-culture-ob.md]]"
-- "[[wiki/frameworks/culture-formation-model.md]]"
-- "[[wiki/concepts/culture-as-a-control-mechanism.md]]"
-- "[[wiki/concepts/culture-change.md]]"
-- "[[wiki/concepts/organizational-design.md]]"
+  - "[[wiki/concepts/organizational-culture-ob.md]]"
+  - "[[wiki/frameworks/culture-formation-model.md]]"
+  - "[[wiki/concepts/culture-as-a-control-mechanism.md]]"
+  - "[[wiki/concepts/culture-change.md]]"
+  - "[[wiki/concepts/organizational-design.md]]"
 related_playbooks:
-- "[[wiki/playbooks/dialogic-qualitative-assessment.md]]"
-- "[[wiki/playbooks/psychological-safety-building.md]]"
-- "[[wiki/playbooks/psychological-safety-toolkit.md]]"
+  - "[[wiki/playbooks/dialogic-qualitative-assessment.md]]"
+  - "[[wiki/playbooks/psychological-safety-building.md]]"
+  - "[[wiki/playbooks/psychological-safety-toolkit.md]]"
 related_frameworks:
-- "[[wiki/frameworks/schein-culture-model.md]]"
-- "[[wiki/frameworks/competing-values-framework.md]]"
-- "[[wiki/frameworks/denison-culture-model.md]]"
+  - "[[wiki/frameworks/schein-culture-model.md]]"
+  - "[[wiki/frameworks/competing-values-framework.md]]"
+  - "[[wiki/frameworks/denison-culture-model.md]]"
 has_evidence: true
 related_evidence:
   - "[[wiki/evidence/hartnell-2011-culture-effectiveness.md]]"

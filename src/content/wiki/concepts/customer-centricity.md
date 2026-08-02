@@ -12,11 +12,7 @@ domains:
   - performance
   - leadership
 tags:
-  - 客户
-  - 战略
-  - 服务
-  - 价值主张
-  - 客户体验
+  - strategy
 sources:
   - "Kaplan & Norton, Strategy Maps, 2004, Ch2"
   - "Dessler, HRM 16e, Ch3"

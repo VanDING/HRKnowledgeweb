@@ -10,10 +10,7 @@ domains:
   - strategy
   - culture
 tags:
-  - 领导力
-  - Bennis
-  - 素质模型
-  - 诚信
+  - leadership
 sources:
   - "Bennis (2009): Chapter 2"
 prerequisites:

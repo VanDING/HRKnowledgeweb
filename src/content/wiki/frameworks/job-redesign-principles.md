@@ -13,11 +13,8 @@ domains:
   - organization-development
   - talent
 tags:
-  - 工作设计
-  - 工作丰富化
-  - 组织变革
-  - 实施原则
-  - Hackman & Oldham
+  - work-design
+  - organizational-change
 sources:
   - "Hackman, J. R. & Oldham, G. R. (1980). Work Redesign. Addison-Wesley, Ch6."
 source_lines: [5764, 6295]

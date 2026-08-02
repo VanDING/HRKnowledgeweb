@@ -2,34 +2,32 @@
 type: concept
 title: 社会惰化(Social Loafing)
 aliases:
-- Social Loafing
-- 社会懈怠
-- 社会逍遥
-- 社会性懒散
-- Ringelmann效应
+  - Social Loafing
+  - 社会懈怠
+  - 社会逍遥
+  - 社会性懒散
+  - Ringelmann效应
 description: 在群体中个体比单独工作时不自觉地付出较少努力的现象,群体规模越大个体努力越少
 domains:
-- psychology
-- organizational-behavior
-- team-dynamics
+  - psychology
+  - organizational-behavior
+  - team-dynamics
 tags:
-- social loafing
-- teams
-- motivation
-- group behavior
+  - teams
+  - motivation
 sources:
 - Spector, I-O Psychology 7e, Ch12
 source_lines:
-- 13265
-- 13272
+  - 13265
+  - 13272
 status: draft
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:
-- "[[wiki/concepts/group-behavior.md]]"
-- "[[wiki/concepts/group-decision-making.md]]"
-- "[[wiki/frameworks/team-effectiveness.md]]"
-- "[[wiki/concepts/conformity.md]]"
+  - "[[wiki/concepts/group-behavior.md]]"
+  - "[[wiki/concepts/group-decision-making.md]]"
+  - "[[wiki/frameworks/team-effectiveness.md]]"
+  - "[[wiki/concepts/conformity.md]]"
 related_frameworks:
 - "[[wiki/frameworks/team-effectiveness.md]]"
 related_cases:

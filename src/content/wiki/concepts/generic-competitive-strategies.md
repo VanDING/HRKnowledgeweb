@@ -11,11 +11,7 @@ description: Porter 提出的三种可选择的竞争战略——成本领先, �
 domains:
   - strategic-hrm
 tags:
-  - 战略
-  - Porter
-  - 成本领先
-  - 差异化
-  - 聚焦
+  - strategy
 sources:
   - "Porter, Competitive Advantage"
   - "Barney, Strategic Management 2012"

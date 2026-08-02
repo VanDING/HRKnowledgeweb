@@ -8,11 +8,10 @@ aliases:
 description: Eysenck 提出所有人格特质可归纳为三个基本维度:Extraversion, Neuroticism, Psychoticism,各自具有独立的生物学基础。
 domains:
   - psychology
-  - HR
-  - OB
+  - hr
+  - organizational-behavior
 tags:
   - personality
-  - biological-basis
   - individual-differences
 sources:
   - 'Burger (2008): Chapter 9'

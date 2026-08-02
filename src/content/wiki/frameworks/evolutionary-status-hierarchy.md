@@ -13,12 +13,8 @@ domains:
   - organization-development
   - leadership
 tags:
-  - 地位
-  - 等级
-  - 支配
-  - 声望
-  - 领导力
-  - van Vugt
+  - status
+  - leadership
 sources:
   - "van Vugt & Tybur (2016): Ch32"
 source_lines: [15324, 16200]

@@ -1,11 +1,30 @@
 ---
 type: template
 title: 纪律处分记录表
+description: 用于记录员工纪律处分程序的标准化表单——含违纪事实, 处分类型和后续行动计划
 domains:
+  - hr-compliance
+  - legal
+  - employee-relations
+tags:
+  - compliance
 sources:
+  - "Dessler, HRM 16e, Ch14"
+source_lines: [27783, 29638]
 status: draft
 created: 2026-07-03
 updated: 2026-07-03
+related_concepts:
+  - "[[wiki/concepts/employee-relations.md]]"
+  - "[[wiki/concepts/labor-relations.md]]"
+related_playbooks:
+  - "[[wiki/playbooks/progressive-discipline.md]]"
+---
+# 纪律处分记录表
+
+## 模板正文
+用于记录从口头警告到终止雇佣的渐进式纪律处分过程。
+
 ---
 
 | 字段 | 内容 |

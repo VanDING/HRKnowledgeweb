@@ -10,9 +10,8 @@ description: 西方文化偏向分析性思维(聚焦对象),东亚文化偏向�
 domains:
   - culture-change
 tags:
-  - 认知
-  - 跨文化
-  - 思维风格
+  - cognition
+  - cross-cultural
 sources:
   - 'Heine (2020): Ch9'
   - Nisbett (2003)

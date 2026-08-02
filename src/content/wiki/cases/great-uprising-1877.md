@@ -10,10 +10,7 @@ domains:
 tags:
   - case-study
   - history
-  - railroad
   - strike
-  - 1877
-  - uprising
 updated: 2026-07-07
 related_concepts:
   - "[[wiki/concepts/labor-problem.md]]"

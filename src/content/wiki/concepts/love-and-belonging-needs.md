@@ -8,15 +8,11 @@ aliases:
   - 社会需求
 description: 对情感关系, 友谊, 亲密关系和群体归属的需求——需求层次第三层级
 domains:
-  - OB
-  - HR
+  - organizational-behavior
+  - hr
   - leadership-teams
 tags:
   - needs
-  - belonging
-  - love
-  - Maslow
-  - social
 sources:
   - Maslow (1970). Motivation and Personality, 2nd ed, Ch4
 source_lines:

@@ -11,10 +11,8 @@ domains:
   - hrm-foundation
   - talent-management
 tags:
-  - 核心概念
-  - 选拔
-  - 人岗匹配
-  - 管理思想史
+  - selection
+  - history
 sources:
   - "Taylor, F.W. (1911): Chapter I, Chapter II"
 source_lines: [82, 870]

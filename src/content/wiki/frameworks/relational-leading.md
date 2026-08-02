@@ -11,10 +11,8 @@ domains:
   - culture-change
   - strategy
 tags:
-  - 领导力
-  - 关系过程
-  - 对话
-  - 协作决策
+  - leadership
+  - dialogue
 sources:
   - "Gergen, An Invitation to Social Construction 4e, Ch8"
   - "Northouse, Leadership: Theory and Practice 8e, 2019, Ch1"

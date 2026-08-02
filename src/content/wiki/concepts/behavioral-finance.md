@@ -10,10 +10,7 @@ domains:
   - behavioral-economics
   - finance
 tags:
-  - behavioral-finance
   - behavioral-economics
-  - market-efficiency
-  - anomalies
 sources:
   - 'Thaler, R. H. (2015). Misbehaving: The Making of Behavioral Economics. W. W. Norton, Part VI: Ch21-Ch26'
 source_lines:

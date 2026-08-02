@@ -10,15 +10,8 @@ description: 双性化是指一个人同时具备传统上被认为属于男性�
 domains:
   - psychology
   - DEI
-  - OB
+  - organizational-behavior
   - leadership
-tags:
-  - Bem
-  - gender
-  - androgyny
-  - BSRI
-  - masculinity
-  - femininity
 sources:
   - 'Burger (2008): Chapter 14'
 source_lines:

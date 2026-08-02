@@ -11,11 +11,6 @@ domains:
   - hrm-foundation
   - talent
   - organization-development
-tags:
-  - 工作诊断
-  - 工作特征测量
-  - 诊断工具
-  - Hackman & Oldham
 sources:
   - "Hackman, J. R. & Oldham, G. R. (1980). Work Redesign. Addison-Wesley, Ch5."
   - "Hackman, J. R. & Oldham, G. R. (1975). Development of the Job Diagnostic Survey. Journal of Applied Psychology, 60, 159-170."

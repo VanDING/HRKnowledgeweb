@@ -10,10 +10,8 @@ domains:
   - operations
   - quality
 tags:
-  - 持续改进
-  - 精益管理
-  - 质量管理
-  - 全员参与
+  - continuous-improvement
+  - quality-management
 sources:
   - "Wikipedia, Kaizen"
 related_frameworks:

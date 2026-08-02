@@ -5,8 +5,8 @@ aliases:
   - social-psychology
 description: 社会心理学（Social Psychology）
 domains:
-  - "psychology-foundation"
-  - "organizational-behavior"
+  - psychology-foundation
+  - organizational-behavior
 sources:
   - "Allport (1954); Baron & Branscombe (2012)"
 related_concepts:

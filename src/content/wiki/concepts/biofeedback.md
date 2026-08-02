@@ -6,13 +6,10 @@ aliases:
   - "Biofeedback Therapy"
 description: "使用生理监测设备帮助个体学习自主控制自主神经功能(肌肉紧张, 心率, 脑波等)。"
 domains:
-  - "psychology"
-  - "clinical"
-  - "wellbeing"
+  - psychology
+  - clinical
+  - wellbeing
 tags:
-  - "biofeedback"
-  - "operant-conditioning"
-  - "physiological-control"
   - "stress"
 sources:
   - "Burger (2008): Chapter 13"

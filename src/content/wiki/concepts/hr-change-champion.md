@@ -10,23 +10,23 @@ domains:
   - change-management
   - hrm-foundation
 tags:
-  - 胜任力
-  - 变革管理
-  - 变革推动
-  - 变革维持
+  - competency
+  - change-management
 sources:
+  - "Ulrich, D. (1997). Human Resource Champions, Ch6"
   - 'Ulrich et al. (2012): Chapter 6'
 source_lines:
   - 4537
   - 5397
 status: draft
 created: 2026-07-03
-updated: 2026-07-05
+updated: 2026-07-21
 related_concepts:
   - "[[wiki/concepts/credible-activist.md]]"
   - "[[wiki/concepts/organizational-change-stress.md]]"
   - "[[wiki/concepts/outside-in-hr.md]]"
   - "[[wiki/concepts/resistance-to-change.md]]"
+  - "[[wiki/concepts/victory-through-organization.md]]"
 related_frameworks:
   - "[[wiki/frameworks/hrcs-competency-model.md]]"
   - "[[wiki/frameworks/kotter-eight-step-change.md]]"
@@ -55,7 +55,35 @@ Change Champion 是 HR 专业人员发起变革（将变革压力转化为具体
 
 Ulrich 指出，HR 专业人员帮助组织回答关于变革的三个核心问题：**为什么变革重要、什么应该被改变、以及谁支持变革**。（Ulrich et al., 2012, Ch6）
 
-与 Ulrich 1997 年 4 角色模型中的"Change Agent"相比，Change Champion 是一个更主动、更具领导力的角色——它不是被动地充当变革代理，而是主动倡导和推动变革的发生与持续。
+### 1997 年源起：Change Agent（变革推动者）
+
+Ulrich（1997）在《Human Resource Champions》中首次定义了 **Change Agent（变革推动者）** 角色——HR 四角色框架中面向未来/战略 × 人员维度的角色。其核心交付物是**变革能力（Capacity for Change）**。
+
+> "HR professionals as change agents build a firm's capacity to handle all three types of change. They make sure that initiatives are defined, developed, and delivered in a timely manner; that processes are stopped, started, and simplified; and that fundamental values within the organization are debated and appropriately adapted to changing business conditions."
+>
+> — Ulrich (1997), Human Resource Champions, Ch6
+
+三种变革类型：
+1. **倡议变革（Initiative Changes）** — 实施新项目、程序或流程（如新组织架构、客户服务计划、质量改进）
+2. **流程变革（Process Changes）** — 组织核心流程的简化、增值评估和再造
+3. **文化变革（Cultural Changes）** — 根本性的业务方式重构——组织的身份认同被重塑
+
+> "HR professionals play a critical role as change agents when they perform the following functions: lead transformation by doing it first within the HR function; serve as a catalyst for change, a facilitator of change, and a designer of systems for change; use the pilot's checklist for change with line managers."
+>
+> — Ulrich (1997), Human Resource Champions, Ch6
+
+### 1997 → 2012 演变
+
+与 Ulrich 1997 年四角色模型中的 **Change Agent** 相比，2012 年的 **Change Champion** 是一个更主动、更具领导力的角色——前者是推动者和催化剂（catalyst, facilitator, designer），后者是倡导者和经营者（advocate, sustainer, institutionalizer）。关键演变：
+
+| 维度 | Change Agent (1997) | Change Champion (2012) |
+|:-----|:--------------------|:----------------------|
+| 角色定位 | 变革催化剂、推动者、系统设计师 | 变革倡导者、维持者、制度化者 |
+| 焦点 | 帮助组织响应变革 | 主动发起+维持变革 |
+| 变革类型 | 三种（倡议、流程、文化） | 三个层面（个体、项目、制度） |
+| 核心交付 | 变革能力（Capacity for Change） | 发起变革+维持变革双能力 |
+| 比喻 | "a friend, not a foe" | "a credible, visible, value-added business partner" |
+| 案例 | GE Workout、Sears 转型 | Hilton、Viterra |
 
 ## 核心逻辑/机制
 

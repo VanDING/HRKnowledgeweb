@@ -11,10 +11,7 @@ domains:
   - culture
   - strategy
 tags:
-  - 进化
-  - 环境
-  - 错配
-  - EEA
+  - evolution
 sources:
   - "Buss (Ed.), The Handbook of EP, 2e"
   - "Buss, Evolutionary Psychology 6e, Ch3"

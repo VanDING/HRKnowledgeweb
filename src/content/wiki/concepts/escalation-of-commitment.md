@@ -10,20 +10,20 @@ aliases:
   - 非理性坚持
 description: 即使在有明确证据表明决策错误时，仍坚持该决策的倾向
 domains:
-  - OB
+  - organizational-behavior
   - decision-making
   - psychology
 tags:
-  - 决策偏差
-  - 承诺
-  - 沉没成本
-  - escalation
+  - commitment
 sources:
   - "Robbins & Judge, Organizational Behavior 18e, Ch6"
 source_lines: [10323, 10340]
 status: draft
 created: 2026-07-07
 updated: 2026-07-07
+has_evidence: true
+related_evidence:
+  - "[[wiki/evidence/sleesman-2012-escalation-commitment.md]]"
 related_concepts:
   - "[[wiki/concepts/overconfidence-bias.md]]"
   - "[[wiki/concepts/optimism-bias.md]]"

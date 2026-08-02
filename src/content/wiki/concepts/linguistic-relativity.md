@@ -8,7 +8,7 @@ aliases:
   - 语言决定论
 description: "语言影响思维的假说,强版本主张语言决定思维,弱版本主张语言影响思维"
 domains: ["leadership-teams", "training-development"]
-tags: ["语言", "思维", "文化", "认知"]
+tags: ["language"]
 sources:
   - "Sternberg & Sternberg (2016): Ch10"
   - "Heine (2020): Ch9"

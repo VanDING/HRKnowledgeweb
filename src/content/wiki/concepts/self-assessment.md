@@ -12,13 +12,11 @@ aliases:
 description: 个体对自己的知识、能力、特质和表现的评估与判断过程
 domains:
   - psychology
-  - OB
+  - organizational-behavior
   - leadership
 tags:
-  - 自我评估
-  - 自我认知
-  - 元认知
-  - 自我觉察
+  - self-awareness
+  - metacognition
 sources:
   - "Burger, Personality 7e, Ch2"
   - "Robbins & Judge, Organizational Behavior 18e, Ch6"

@@ -12,11 +12,10 @@ domains:
   - compensation
   - hrm-foundation
 tags:
-  - 薪酬管理
-  - 预算
-  - 沟通
-  - 合规
-  - 治理
+  - compensation
+  - communication
+  - compliance
+  - governance
 sources:
   - Milkovich, Newman & Gerhart, Compensation 11e, Ch17-Ch18
 source_lines:

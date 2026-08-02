@@ -15,12 +15,10 @@ domains:
   - team
   - leadership
 tags:
-  - 心理安全
-  - 领导力
-  - 工具包
-  - 参与
-  - 框架
-  - 反馈
+  - psychological-safety
+  - leadership
+  - engagement
+  - feedback
 sources:
   - "Edmondson, The Fearless Organization, 2018, Ch7"
 source_lines: [5683, 6200]

@@ -10,11 +10,6 @@ domains:
   - wellbeing
   - occupational-health
   - hr-analytics
-tags:
-  - stress-assessment
-  - risk-assessment
-  - psychosocial-risk
-  - occupational-health
 sources:
   - "Armstrong, Armstrong's Handbook of Strategic HRM 8e, Ch27"
   - "Spector, I-O Psychology 7e, Ch11"

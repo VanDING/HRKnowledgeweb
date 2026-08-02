@@ -11,10 +11,8 @@ description: 人类行为受基因和文化两个继承系统的影响,二者通
 domains:
   - culture
 tags:
-  - 文化
-  - 进化
-  - 继承
-  - Henrich
+  - culture
+  - evolution
 sources:
   - "Chudek, Muthukrishna & Henrich (2016): Ch30"
 source_lines: [11708, 11900]

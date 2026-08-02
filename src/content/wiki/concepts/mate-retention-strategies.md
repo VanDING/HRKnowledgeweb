@@ -12,11 +12,7 @@ description: 个体为维护与配偶或伴侣的配对关系、防止伴侣被�
 domains:
   - psychology-foundation
 tags:
-  - 进化心理学
-  - 配偶选择
-  - 关系维护
-  - 嫉妒
-  - 两性差异
+  - evolutionary-psychology
 sources:
   - "Buss, Evolutionary Psychology (Vol 2), Ch20"
 related_concepts:

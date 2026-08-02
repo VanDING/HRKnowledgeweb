@@ -10,9 +10,8 @@ domains:
   - culture
   - organization-development
 tags:
-  - 文化
-  - 价值观
-  - 行为准则
+  - culture
+  - values
 related_concepts:
   - "[[wiki/concepts/code-of-conduct.md]]"
 status: draft

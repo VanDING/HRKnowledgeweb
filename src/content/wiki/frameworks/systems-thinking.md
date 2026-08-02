@@ -9,7 +9,8 @@ domains:
   - organization-development
   - change-management
   - strategic-hrm
-sources: ["Wikipedia, Systems thinking"]
+sources:
+  - "Wikipedia, Systems thinking"
   - "Wikipedia, Systems thinking"
 related_concepts:
   - "wiki/concepts/systems-thinking.md"
@@ -23,7 +24,8 @@ related_frameworks:
   - "wiki/frameworks/facilitation.md"
 status: draft
 created: 2026-07-08
-updated: 2026-07-08---
+updated: 2026-07-08
+---
 
 
 # 系统思考 (Systems Thinking)

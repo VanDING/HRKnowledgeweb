@@ -12,10 +12,8 @@ domains:
   - organizational-culture
 tags:
   - DEIB
-  - 成熟度
-  - 文化变革
-  - 包容性
-  - 归属感
+  - culture-change
+  - inclusion
 sources:
   - "Dessler, HRM 16e, Ch2"
   - "Robbins & Judge, Organizational Behavior 18e, Ch2"

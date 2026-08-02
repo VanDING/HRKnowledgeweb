@@ -11,10 +11,8 @@ domains:
   - training-development
   - leadership
 tags:
-  - 教练
-  - 辅导
-  - 目标设定
-  - 结构化提问
+  - coaching
+  - goal-setting
 sources:
   - "Whitmore, J. (2017). Coaching for Performance 5e, Ch1-Ch4(GROW 模型的原著与完整方法论)"
   - "Gallwey, W.T. (2000). The Inner Game of Work, Ch1(内在游戏理论:GROW 的前身核心概念)"

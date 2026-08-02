@@ -3,18 +3,18 @@ type: framework
 title: 员工敬业度（Employee Engagement）
 description: 员工与组织之间关系的多维度框架，涵盖Kahn三维度定义、四大子概念和驱动因子体系
 domains:
-- engagement
-- organizational-behavior
+  - engagement
+  - organizational-behavior
 sources:
 - Wikipedia, Employee engagement
 status: draft
 created: 2026-07-08
 updated: 2026-07-08
 related_frameworks:
-- "[[wiki/frameworks/job-characteristics-model.md]]"
-- "[[wiki/frameworks/affective-events-theory.md]]"
-- "[[wiki/frameworks/job-demands-resources-model.md]]"
-- "[[wiki/frameworks/self-determination-theory.md]]"
+  - "[[wiki/frameworks/job-characteristics-model.md]]"
+  - "[[wiki/frameworks/affective-events-theory.md]]"
+  - "[[wiki/frameworks/job-demands-resources-model.md]]"
+  - "[[wiki/frameworks/self-determination-theory.md]]"
 ---
 
 # 员工敬业度（Employee Engagement）

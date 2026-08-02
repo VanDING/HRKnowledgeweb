@@ -8,10 +8,6 @@ description: A selection interview method using predetermined job-related questi
 domains:
   - talent
   - performance
-tags:
-  - 面试方法
-  - 人员选拔
-  - 结构化
 sources:
   - "Dessler, G. (2020). Human Resource Management (16e). Pearson, Chapter 7"
 source_lines: [6450, 6479]

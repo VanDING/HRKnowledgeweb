@@ -13,11 +13,10 @@ domains:
   - leadership
   - organizational-design
 tags:
-  - 沟通
-  - 组织设计
-  - 信息
-  - 决策
-  - 协调
+  - communication
+  - organizational-design
+  - decision-making
+  - coordination
 sources:
   - "Simon, Administrative Behavior"
   - "McGregor, The Human Side of Enterprise"

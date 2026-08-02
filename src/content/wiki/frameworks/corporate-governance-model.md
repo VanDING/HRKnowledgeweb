@@ -14,12 +14,9 @@ domains:
   - organization-development
   - leadership
 tags:
-  - 治理
-  - 董事会
-  - 战略决策
-  - 组织设计
-  - 利益相关者
-  - Cummings
+  - governance
+  - organizational-design
+  - stakeholders
 sources:
   - Cummings, T.G. & Worley, C.G. (2014). Organization Development & Change (9e). Cengage, Ch14
   - 'Northouse, P.G. (2019). Leadership: Theory and Practice (8e). Sage, Ch16'

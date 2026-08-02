@@ -12,10 +12,7 @@ domains:
   - talent-management
   - strategy
 tags:
-  - 人才评估
-  - 高潜人才
-  - 继任规划
-  - 绩效
+  - performance
 sources:
   - "Armstrong, M. & Taylor, S. (2014). Armstrong's Handbook of Human Resource Management Practice (13e). Kogan Page, Chapter 22"
 source_lines: [293, 322]

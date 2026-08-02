@@ -11,8 +11,6 @@ domains:
 tags:
   - case-study
   - history
-  - Ford
-  - efficiency-wage
   - compensation
 updated: 2026-07-07
 related_concepts:

@@ -2,32 +2,26 @@
 type: framework
 title: 压力交易模型(Transactional Model of Stress)
 aliases:
-- Transactional Model of Stress
-- Lazarus & Folkman
-- 认知评估模型
-- 压力交易理论
-- 压力认知交互模型
-- Coping Theory
+  - Transactional Model of Stress
+  - Lazarus & Folkman
+  - 认知评估模型
+  - 压力交易理论
+  - 压力认知交互模型
+  - Coping Theory
 description: Lazarus & Folkman 提出的压力交易模型——将压力视为人与环境之间的动态交互过程,通过初级评估(判断是否威胁), 次级评估(判断应对资源)和应对策略选择来理解压力反应的个体差异
 domains:
-- occupational-health
-- psychology
-- well-being
-- organizational-behavior
+  - occupational-health
+  - psychology
+  - well-being
+  - organizational-behavior
 tags:
-- stress
-- coping
-- appraisal
-- Lazarus
-- Folkman
-- transactional model
-- challenge stressors
-- hindrance stressors
+  - stress
+  - coping
 sources:
 - Robbins, S.P. & Judge, T.A. (2019). Organizational Behavior (18e). Pearson, Chapter 17
 source_lines:
-- 2064
-- 2094
+  - 2064
+  - 2094
 status: draft
 created: 2026-07-06
 updated: 2026-07-08
@@ -37,11 +31,11 @@ leads_to:
 - emotional-exhaustion
 has_failure_modes: true
 related_concepts:
-- "[[wiki/concepts/emotional-alignment.md]]"
-- "[[wiki/concepts/emotional-exhaustion.md]]"
-- "[[wiki/concepts/job-stress.md]]"
-- "[[wiki/concepts/organizational-climate.md]]"
-- "[[wiki/concepts/employee-wellbeing.md]]"
+  - "[[wiki/concepts/emotional-alignment.md]]"
+  - "[[wiki/concepts/emotional-exhaustion.md]]"
+  - "[[wiki/concepts/job-stress.md]]"
+  - "[[wiki/concepts/organizational-climate.md]]"
+  - "[[wiki/concepts/employee-wellbeing.md]]"
 ---
 # 压力交易模型（Transactional Model of Stress）
 

@@ -8,12 +8,9 @@ aliases:
   - "Functional Whole"
 description: 功能整体的构成——各部分作为部分从属于整体并由整体决定
 domains:
-  - "culture-change"
+  - culture-change
 tags:
-  - "Koffka"
   - "Gestalt"
-  - "范畴"
-  - "整体论"
 sources:
   - "Koffka (1935): Ch1"
 source_lines: [211, 302]

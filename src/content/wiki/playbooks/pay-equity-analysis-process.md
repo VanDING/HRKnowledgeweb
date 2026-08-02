@@ -6,9 +6,7 @@ domains:
   - performance-compensation
   - employee-relations
 tags:
-  - 薪酬公平
-  - 合规
-  - 分析
+  - compliance
 sources:
   - "Dessler, HRM 16e, Ch11"
   - "Noe et al., Strategic HRM 2ce, Ch5"

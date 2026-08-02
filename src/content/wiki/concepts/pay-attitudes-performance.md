@@ -7,15 +7,13 @@ aliases:
   - "薪酬态度与绩效"
 description: Empirical findings on pay attitudes and performance
 domains:
-  - "compensation"
-  - "motivation"
-  - "HR"
+  - compensation
+  - motivation
+  - hr
 tags:
-  - "pay"
   - "performance"
   - "motivation"
   - "rewards"
-  - "incentives"
 sources:
   - "Porter & Lawler (1968): Chapter 4"
 source_lines: [1947, 3216]

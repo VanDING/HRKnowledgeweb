@@ -4,7 +4,7 @@ title: "Employee Selection Process"
 aliases: ["hiring process", "recruitment and selection"]
 description: "A structured end-to-end selection process from job analysis through onboarding, integrating multiple validated selection methods to maximize person-job and person-organization fit."
 domains: ["HR"]
-tags: ["selection", "hiring", "recruitment", "assessment"]
+tags: ["selection"]
 sources:
   - "Robbins & Judge (2019): Chapter 16"
 source_lines: [34051, 35200]

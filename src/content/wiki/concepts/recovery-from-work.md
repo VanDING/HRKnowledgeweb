@@ -12,12 +12,6 @@ description: 员工在工作之外恢复被消耗的心理和生理资源的过�
 domains:
   - wellbeing
   - occupational-health
-tags:
-  - 恢复
-  - 心理脱离
-  - 压力管理
-  - 工作倦怠
-  - 休息
 sources:
   - "Spector, I-O Psychology 7e, Ch11"
 related_concepts:

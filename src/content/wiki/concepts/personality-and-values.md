@@ -9,7 +9,7 @@ aliases:
   - 人格与价值观
 description: "Personality is the sum of ways individuals react to and interact with others, described through measurable traits. Values represent basic convictions about desirable modes of conduct, shaping attitudes and behavior across situations."
 domains: ["OB", "HR", "psychology"]
-tags: ["personality", "values", "individual-differences", "assessment"]
+tags: ["personality"]
 sources:
   - "Robbins & Judge (2019): Chapter 4"
 source_lines: [7256, 9478]

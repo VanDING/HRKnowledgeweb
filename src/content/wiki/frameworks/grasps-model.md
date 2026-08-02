@@ -8,11 +8,6 @@ aliases:
 description: 由 Grant Wiggins 与 Jay McTighe 提出的真实世界学习任务设计六要素框架，用于评估学习者的迁移能力
 domains:
   - training-development
-tags:
-  - 教学评估
-  - 真实任务
-  - UbD
-  - 逆向设计
 sources:
   - "Wiggins, G. & McTighe, J. (2005). Understanding by Design 2e, Ch7-Ch9（逆向设计与真实评估）"
   - "Merrill, M.D. (2002). First Principles of Instruction. ETR&D, 50(3)（首要教学原理与真实问题驱动）"

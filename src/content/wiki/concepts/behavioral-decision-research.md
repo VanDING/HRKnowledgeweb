@@ -12,13 +12,9 @@ domains:
   - psychology
   - decision-making
   - risk-management
-  - HR-analytics
+  - hr-analytics
 tags:
   - decision-making
-  - judgment
-  - normative
-  - descriptive
-  - prescriptive
 sources:
   - 'Fischhoff (2012): Chapter 1'
   - 'Fischhoff (2012): Chapter 16'
@@ -27,6 +23,8 @@ sources:
   - "[[wiki/frameworks/judgment-decision-making.md]]"
   - "[[wiki/frameworks/normative-descriptive-prescriptive-loop.md]]"
   - "[[wiki/cases/fischhoff-graduate-admissions-dawes.md]]"
+source_lines:
+  - [427, 785]
 status: draft
 created: 2026-07-05
 updated: 2026-07-05
@@ -45,6 +43,13 @@ related_cases:
   - "[[wiki/cases/fischhoff-graduate-admissions-dawes.md]]"
 ---
 # 行为决策研究(Behavioral Decision Research)
+## 书中定义(原文)
+
+> "Thus, any account of decision-making processes must consider both the decisions and the individuals making them. The field of beha..."
+>
+> — Fischhoff (2012), Ch1
+
+Fischhoff 将行为决策研究（Behavioral Decision Research, BDR）定义为研究人们如何做出判断与决策的学科，其核心方法是将实际决策过程与规范标准进行对照。
 ## 共识定义
 
 行为决策研究是研究人类决策的跨学科范式，系统整合**规范分析**（应该怎么做）、**描述研究**（实际怎么做）和**干预设计**（如何改进），以弥合理想与现实的差距。

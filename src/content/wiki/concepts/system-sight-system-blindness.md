@@ -11,12 +11,11 @@ description: Barry Oshry 提出的区分——人们是盲目地被动反应于�
 domains:
   - leadership
   - culture
-  - OD
+  - organization-development
 tags:
-  - 系统思考
-  - 中间管理层
-  - 组织行为
-  - OD
+  - systems-thinking
+  - organizational-behavior
+  - organization-development
 sources:
   - Carter et al., The Change Champion's Field Guide 1e, Ch8
 source_lines:

@@ -9,13 +9,9 @@ aliases:
   - 人工成本占比
 description: 每名全职员工的平均总雇佣成本——含薪资, 福利, 培训, 招聘分摊等全部人力支出
 domains:
-  - hranalytics
+  - hr-analytics
   - compensation
   - finance
-tags:
-  - 劳动力成本
-  - 人工成本
-  - 运营效率
 sources:
   - "Cascio, Investing in People 2e, Ch5"
   - "Edwards, Predictive HR Analytics 3e, Ch6"

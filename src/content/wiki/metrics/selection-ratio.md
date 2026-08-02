@@ -10,11 +10,10 @@ aliases:
 description: 录用人数占候选人总数的比例——衡量招聘流程的选拔性和严格度
 domains:
   - recruitment
-  - hranalytics
+  - hr-analytics
 tags:
-  - 招聘
-  - 甄选
-  - 选拔
+  - recruitment
+  - selection
 sources:
   - "Dessler, HRM 16e, Ch6"
   - "Cascio, Investing in People 2e, Ch8"

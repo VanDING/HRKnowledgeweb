@@ -9,9 +9,8 @@ domains:
   - performance
   - strategy
 tags:
-  - 目标
-  - 绩效
-  - 管理
+  - goal
+  - performance
 sources:
   - "Dessler, HRM 16e, Ch9"
   - "Doerr, Measure What Matters 1e, Ch2"

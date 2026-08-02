@@ -12,10 +12,7 @@ domains:
   - culture
   - leadership
 tags:
-  - 自主性
-  - 自我决定
-  - 主动性
-  - 能动性
+  - autonomy
 sources:
   - 'Bandura (1986): Chapter 1'
 source_lines:

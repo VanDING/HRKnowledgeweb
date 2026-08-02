@@ -8,14 +8,10 @@ aliases:
   - "动机诊断框架"
 description: "通过七个递进问题系统分析个体动机形式和缺陷类型的诊断框架。"
 domains:
-  - "psychology"
-  - "motivation"
-  - "diagnostics"
-  - "HR"
-tags:
-  - "动机诊断"
-  - "Rheinberg"
-  - "个体分析"
+  - psychology
+  - motivation
+  - diagnostics
+  - hr
 sources:
   - "Rheinberg & Vollmeyer, Motivation 9e, Ch9"
 source_lines: [8925, 9265]

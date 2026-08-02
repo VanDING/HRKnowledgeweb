@@ -11,11 +11,6 @@ description: 组织主动设计的系统化健康促进项目，包括健身设�
 domains:
   - wellbeing
   - hrm-foundation
-tags:
-  - 健康促进
-  - 员工健康
-  - 健康管理
-  - 福利设计
 sources:
   - "Armstrong, Armstrong's Handbook of HRM 8e, Ch27"
 related_concepts:

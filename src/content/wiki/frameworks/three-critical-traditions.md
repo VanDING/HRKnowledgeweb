@@ -6,9 +6,7 @@ domains:
   - culture-change
   - strategy
 tags:
-  - 建构主义
-  - 批判理论
-  - 后现代
+  - constructivism
 sources:
   - "Gergen, An Invitation to Social Construction 4e, Ch1"
 source_lines: [1157, 2104]

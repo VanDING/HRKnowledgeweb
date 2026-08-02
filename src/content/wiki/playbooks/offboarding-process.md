@@ -6,9 +6,9 @@ domains:
   - talent
   - employee-relations
 tags:
-  - 离职
-  - 流程
-  - 员工关系
+  - turnover
+  - process-management
+  - employee-relations
 sources:
   - Dessler, HRM 16e, Ch14
   - Noe et al., Strategic HRM 2ce, Ch10

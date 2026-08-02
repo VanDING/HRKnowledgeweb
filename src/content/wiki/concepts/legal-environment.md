@@ -10,10 +10,9 @@ description: 组织在人力资源管理中必须遵守的法律法规体系，�
 domains:
   - legal
 tags:
-  - 法律合规
-  - 劳动法
-  - 劳动关系
-  - 法规
+  - compliance
+  - labor-law
+  - labor-relations
 sources:
   - "全国人大常委会:中华人民共和国劳动法 (2018)"
   - "全国人大常委会:中华人民共和国劳动合同法 (2012)"

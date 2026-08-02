@@ -10,10 +10,6 @@ domains:
   - psychology
   - culture
   - hr-analytics
-tags:
-  - I-O心理学
-  - 学科基础
-  - 定义
 sources:
   - "Spector, I-O Psychology 7e, Ch1"
 source_lines: [717, 917]

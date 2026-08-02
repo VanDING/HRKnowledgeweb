@@ -13,10 +13,7 @@ domains:
   - psychology
   - organizational-behavior
 tags:
-  - 场论
-  - 动机
-  - 吸引力
-  - 心理力
+  - motivation
 sources:
   - "Lewin, K. (1935). A Dynamic Theory of Personality. McGraw-Hill."
   - "Lewin, K. (1951). Field Theory in Social Science. Harper & Brothers."

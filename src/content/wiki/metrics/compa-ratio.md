@@ -4,7 +4,7 @@ title: "薪酬比较比率(Compa-Ratio)"
 aliases: ["Compa-Ratio", "Compa Ratio", "薪酬比率"]
 description: "衡量员工实际薪酬相对于薪酬等级中点的位置——compa-ratio = 实际薪资 / 等级中点 × 100%"
 domains: ["compensation"]
-tags: ["薪酬", "指标", "薪资管理"]
+tags: ["compensation"]
 sources:
   - "Milkovich, Newman & Gerhart (2014): Chapter 8"
 source_lines: [641, 670]
@@ -17,6 +17,15 @@ related_concepts:
 related_frameworks:
   - "[[wiki/frameworks/pay-structure-design.md]]"
 ---
+
+## 书中定义(原文)
+
+> "The compa-ratio compares an employee's actual pay rate to the midpoint of the pay range, computed by dividing the employee's pay rate by the midpoint. A compa-ratio of 1.0 (or 100 percent) means the employee is paid exactly at the market rate."
+>
+> — Milkovich, G.T., Newman, J.M. & Gerhart, B. (2014). Compensation, 11e, Ch8
+
+Milkovich (2014)定义
+
 # 薪酬比较比率(Compa-Ratio)
 ## 指标定义
 

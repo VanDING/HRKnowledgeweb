@@ -4,12 +4,9 @@ title: 心理契约框架 (Psychological Contract Framework)
 description: 将心理契约作为理解劳动雇佣关系中隐含期望与互惠义务的分析框架——员工以忠诚和投入换取经济安全与职业保障的非正式契约
 domains:
   - employee-relations
-  - HR
+  - hr
   - engagement
 tags:
-  - psychological-contract
-  - labor-relations
-  - employment-relationship
   - trust
 sources:
   - Budd, Labor Relations 5e, Ch10

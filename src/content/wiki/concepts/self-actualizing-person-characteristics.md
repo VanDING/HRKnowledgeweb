@@ -7,12 +7,11 @@ aliases:
   - 自我实现者特质
 description: Maslow 通过对历史人物和临床样本的研究,归纳出自我实现者的 15+ 项核心人格特征
 domains:
-  - OB
-  - HR
+  - organizational-behavior
+  - hr
   - leadership-teams
 tags:
   - self-actualization
-  - Maslow
   - personality
   - positive-psychology
 sources:

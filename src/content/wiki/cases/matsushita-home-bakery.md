@@ -9,8 +9,6 @@ domains:
   - organizational-culture
 tags:
   - case-study
-  - japan
-  - innovation
 sources:
   - "Nonaka, I. & Takeuchi, H. (1995), Chapter 4"
 source_lines: [11385, 11414]

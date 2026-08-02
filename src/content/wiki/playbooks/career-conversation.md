@@ -6,10 +6,6 @@ description: 管理者与员工进行职业发展规划面谈的标准操作流�
 domains:
   - talent
   - leadership-teams
-tags:
-  - 职业发展
-  - 面谈
-  - 人才保留
 has_pitfalls: true
 sources:
   - "Noe et al., Strategic HRM 2ce, Ch10"

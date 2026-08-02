@@ -10,11 +10,8 @@ domains:
   - motivation
   - performance-management
 tags:
-  - 反馈寻求
-  - 主动性
-  - 目标设定
-  - 跨文化
-  - 权力距离
+  - goal-setting
+  - cross-cultural
 sources:
   - 'Locke & Latham (2013): Chapter 5'
   - 'Locke & Latham (2013): Chapter 31'

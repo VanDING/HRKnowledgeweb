@@ -11,10 +11,6 @@ domains:
   - psychology-foundation
   - strategic-hrm
 tags:
-  - wellbeing-framework
-  - PERMA
-  - JD-R
-  - total-worker-health
   - positive-psychology
 sources:
   - "Armstrong, Armstrong's Handbook of Strategic HRM 8e, Ch27"

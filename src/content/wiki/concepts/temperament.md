@@ -9,13 +9,7 @@ description: 气质是个体对环境反应的普遍行为倾向和情绪模式,
 domains:
   - psychology
   - developmental-psychology
-  - OB
-tags:
-  - temperament
-  - Thomas & Chess
-  - Kagan
-  - inhibited
-  - Goodness of Fit
+  - organizational-behavior
 sources:
   - Berk, Development Through the Lifespan 6e, Ch4, Ch6
   - 'Burger (2008): Chapter 9'

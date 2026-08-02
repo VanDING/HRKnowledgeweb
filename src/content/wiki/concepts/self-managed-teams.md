@@ -10,15 +10,15 @@ aliases:
   - 自组织团队
 description: 由小型员工团队自主完成整体产品组装或服务交付，较少依赖外部监督的工作组织形式
 domains:
-  - OB
+  - organizational-behavior
   - organization-development
   - hrm-foundation
 tags:
-  - 团队
-  - 自主性
-  - 自我管理
-  - 授权
-  - 工作设计
+  - teams
+  - autonomy
+  - self-management
+  - empowerment
+  - work-design
 sources:
   - "Spector, I-O Psychology 7e, Ch12"
 source_lines: [13900, 14030]

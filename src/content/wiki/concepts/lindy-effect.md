@@ -7,15 +7,12 @@ aliases:
   - 长寿效应
 description: 一个事物(技术, 思想, 书籍)存在的时间越长,其未来预期存续时间就越长——衰老与韧性的关系是非线性的
 domains:
-  - OB
+  - organizational-behavior
   - strategy
   - learning
   - knowledge-management
 tags:
-  - longevity
   - strategy
-  - knowledge
-  - organizational-resilience
 sources:
   - 'Taleb, N. N. (2012). Antifragile: Things That Gain from Disorder.'
 status: draft

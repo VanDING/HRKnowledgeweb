@@ -9,10 +9,8 @@ domains:
   - leadership-teams
   - strategy
 tags:
-  - 领导力
-  - 流程
-  - 纪律
-  - 偏见管理
+  - leadership
+  - process-management
 sources:
   - "Teboul & Damier (2023): Ch11"
   - "Teboul & Damier (2023): Introduction"

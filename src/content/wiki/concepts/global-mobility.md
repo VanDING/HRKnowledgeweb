@@ -14,11 +14,7 @@ domains:
   - global-management
   - talent-management
 tags:
-  - 全球流动
-  - 外派
-  - 跨文化管理
-  - 国际人力资源
-  - 人才配置
+  - expatriate
 sources:
   - "Robbins, S.P. & Judge, T.A. (2019). Organizational Behavior (18e). Pearson, Chapters 2, 4, 16"
 source_lines: [16712, 16741]

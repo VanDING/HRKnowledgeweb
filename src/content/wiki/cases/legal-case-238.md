@@ -17,9 +17,6 @@ court: "最高人民法院"
 judgment_year: 2021
 keywords: "民事 确认劳动关系 新业态用工 个体工商户 承揽、合作协 议 实际履行情况 劳动管理"
 source_pdf: "[[raw/canonical/law/cases/指导性案例238号：圣某欢诉江苏某网络科技有限公司确认劳动关系纠纷案.pdf]]"
-tags:
-  - 法律案例
-  - 指导性案例
 status: draft
 created: 2026-07-09
 updated: 2026-07-09

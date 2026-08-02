@@ -9,16 +9,13 @@ aliases:
   - 人力资源价值主张
 description: Dave Ulrich 提出的 HR 多重角色框架,将 HR 职能定位为战略伙伴, 变革推动者, 员工支持者和行政专家,以实现组织价值创造
 domains:
-  - HR
+  - hr
   - strategy
   - leadership
   - organization-development
 tags:
-  - Ulrich
-  - HR角色
-  - 价值创造
-  - HR转型
-  - 战略伙伴
+  - value-creation
+  - hr-transformation
 sources:
   - Dessler, G. (2020). Human Resource Management (16e). Pearson, Chapter 1 & Chapter
 source_lines:

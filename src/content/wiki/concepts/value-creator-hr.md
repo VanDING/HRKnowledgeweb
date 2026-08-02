@@ -11,11 +11,8 @@ domains:
   - strategy
   - leadership
 tags:
-  - HR转型
-  - 价值创造
-  - 商业思维
-  - 角色转型
-  - 业务伙伴
+  - hr-transformation
+  - value-creation
 sources:
   - Nyberg, Ulrich et al., The Age of HR, 2026, Ch43
 source_lines:

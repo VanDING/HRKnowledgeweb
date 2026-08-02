@@ -10,11 +10,8 @@ domains:
   - motivation
   - performance-management
 tags:
-  - 反馈
-  - 目标
-  - 知识传递
-  - 绩效信息
-  - Locke & Latham
+  - feedback
+  - goal
 sources:
   - 'Locke, E. A. & Latham, G. P. (1990): Chapter 8'
 source_lines:

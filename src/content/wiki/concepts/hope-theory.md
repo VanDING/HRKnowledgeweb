@@ -7,13 +7,11 @@ aliases:
   - 希望理论(Snyder)
 description: "目标导向期望,由能动性(agency)和路径(pathways)两个可分离成分组成"
 domains:
-  - "psychology"
-  - "wellbeing"
-  - "performance"
+  - psychology
+  - wellbeing
+  - performance
 tags:
   - "positive-psychology"
-  - "hope"
-  - "Snyder"
   - "motivation"
 sources:
   - "Peterson (2006): Chapter 5"

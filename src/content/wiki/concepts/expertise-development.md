@@ -12,12 +12,7 @@ domains:
   - training-development
   - talent-management
 tags:
-  - 专长
-  - 专家
-  - 技能发展
-  - 刻意练习
-  - 能力
-  - 新手到专家
+  - competency
 sources:
   - "Ericsson, Cambridge Handbook of Expertise and Expert Performance, 2006"
   - "Dreyfus & Dreyfus, Mind Over Machine, 1986"

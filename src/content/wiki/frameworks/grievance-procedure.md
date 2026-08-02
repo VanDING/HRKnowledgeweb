@@ -7,11 +7,9 @@ domains:
   - employee-relations
   - legal
 tags:
-  - 申诉
-  - 员工关系
-  - 争议解决
-  - 集体协议
-  - 劳资关系
+  - employee-relations
+  - dispute-resolution
+  - labor-relations
 sources:
   - "Wikipedia, Grievance (labour)"
 related_concepts:

@@ -4,7 +4,7 @@ title: 多存储记忆模型 (Atkinson-Shiffrin Multistore Model)
 aliases: ["Atkinson-Shiffrin model", "多存储模型", "记忆三存储模型"]
 description: "记忆分为感觉存储, 短时存储和长时存储三阶段的信息加工模型"
 domains: ["training-development"]
-tags: ["记忆", "信息加工", "短时记忆", "长时记忆"]
+tags: ["memory"]
 sources:
   - "Sternberg & Sternberg (2016): Ch5"
 source_lines: [9000, 9200]

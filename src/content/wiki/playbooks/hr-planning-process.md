@@ -7,9 +7,9 @@ domains:
   - talent
   - strategic-hr
 tags:
-  - 规划
-  - 人力资源
-  - 流程
+  - planning
+  - human-resources
+  - process-management
 sources:
   - "Dessler, HRM 16e, Ch5"
   - "Armstrong, SHRM Handbook 8e, Ch21"

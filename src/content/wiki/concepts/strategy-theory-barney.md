@@ -16,12 +16,7 @@ domains:
   - strategy
 tags:
   - strategy
-  - Barney
-  - 战略
-  - 战略管理
-  - 竞争优势
-  - emergent strategy
-  - intended strategy
+  - competitive-advantage
 sources:
   - Barney, J.B. & Hesterly, W.S. (2012). Strategic Management and Competitive Advantage (4e). Pearson. Ch1.
 source_lines:

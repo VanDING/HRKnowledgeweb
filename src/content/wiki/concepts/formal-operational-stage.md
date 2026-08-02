@@ -6,7 +6,6 @@ aliases:
   - "形式运算思维"
 description: "形式运算阶段(约11岁起)是Piaget认知发展理论的第四阶段,个体获得抽象, 系统, 科学思维的能力——能够「对运算进行运算「,进行假设-演绎推理和命题思维。"
 domains: ["psychology", "developmental-psychology"]
-tags: ["Piaget", "formal-operational", "abstract-reasoning", "adolescent-development"]
 sources:
   - "Berk, Development Through the Lifespan 6e, Ch11"
 source_lines: [27438, 27516]

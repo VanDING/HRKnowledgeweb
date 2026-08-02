@@ -12,10 +12,8 @@ domains:
   - strategy
 tags:
   - field-theory
-  - Lewin
   - Gestalt
   - methodology
-  - social-psychology
 sources:
   - "Lewin, K. (1951). Field Theory in Social Science. Harper & Brothers, Ch1, Ch2, Ch3, Ch4."
   - "Lewin, K. (1936). Principles of Topological Psychology. McGraw-Hill."

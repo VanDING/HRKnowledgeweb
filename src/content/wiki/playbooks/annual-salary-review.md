@@ -5,9 +5,7 @@ description: 企业年度薪酬普调的标准操作流程,从预算编制到执
 domains:
   - performance-compensation
 tags:
-  - 调薪
-  - 年度
-  - 流程
+  - process-management
 sources:
   - "Dessler, HRM 16e, Ch11"
   - "Armstrong, SHRM Handbook 8e, Ch27"

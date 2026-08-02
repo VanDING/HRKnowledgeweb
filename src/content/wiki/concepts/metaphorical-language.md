@@ -9,7 +9,6 @@ aliases:
   - 概念隐喻
 description: 使用非字面比较来表达想法——隐喻引导思维和推理
 domains: ["leadership-teams", "training-development"]
-tags: ["隐喻", "语言", "思维", "沟通"]
 sources:
   - "Sternberg & Sternberg (2016): Ch10"
 source_lines: [20050, 20100]

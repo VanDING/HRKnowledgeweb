@@ -10,11 +10,9 @@ domains:
   - leadership
   - organizational-behavior
 tags:
-  - Senge
-  - 个人成长
-  - 创造力
-  - 学习型组织
-  - 愿景
+  - creativity
+  - learning-organization
+  - vision
 sources:
   - 'Senge, P.M. (1990): Chapter 8'
 source_lines:

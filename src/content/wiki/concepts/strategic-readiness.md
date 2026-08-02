@@ -11,10 +11,8 @@ domains:
   - strategy
   - performance
 tags:
-  - 准备度
-  - 无形资本
-  - 衡量
-  - 对齐
+  - readiness
+  - alignment
 sources:
   - Kaplan & Norton, Strategy Maps, 2004, Ch7
 source_lines:

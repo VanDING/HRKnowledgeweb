@@ -11,12 +11,7 @@ domains:
   - leadership
   - talent-development
 tags:
-  - 技能
-  - 技术技能
-  - 人际技能
-  - 概念技能
-  - 领导力发展
-  - Northouse
+  - leadership-development
 sources:
   - 'Northouse (2019): Chapter 3'
 source_lines:

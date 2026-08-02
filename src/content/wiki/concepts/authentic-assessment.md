@@ -9,11 +9,6 @@ aliases:
 description: 要求学习者在真实或模拟的真实世界情境中展示有意义的知识和技能应用的评估方式
 domains:
   - training-development
-tags:
-  - 教学评估
-  - 真实任务
-  - 逆向设计
-  - UbD
 sources:
   - "Wiggins, G. & McTighe, J. (2005). Understanding by Design 2e, Ch7-Ch9"
   - "Merrill, M.D. (2002). First Principles of Instruction. ETR&D, 50(3)"

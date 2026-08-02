@@ -9,9 +9,7 @@ domains:
   - strategy
   - hr-analytics
 tags:
-  - 人力资源
-  - 功能
-  - 部门
+  - human-resources
 has_misconceptions: true
 sources:
   - "Dessler, G. (2020). Human Resource Management (16e). Pearson, Chapter 1"

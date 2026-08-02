@@ -5,8 +5,8 @@ aliases:
   - criterion-validity
 description: 效标效度（Criterion Validity）
 domains:
-  - "talent-acquisition"
-  - "hr-analytics"
+  - talent-acquisition
+  - hr-analytics
 sources:
   - "Spector, I-O Psychology 7e, Ch5"
 related_concepts:

@@ -9,14 +9,14 @@ aliases:
   - Psychological Empowerment
 description: 通过赋予员工决策权、自主性和资源控制权来增强内在工作动机的管理策略
 domains:
-  - OB
+  - organizational-behavior
   - hrm-foundation
   - organization-development
 tags:
-  - 授权
-  - 自主性
-  - 参与
-  - 团队
+  - empowerment
+  - autonomy
+  - engagement
+  - teams
   - motivation
 sources:
   - "Spector, I-O Psychology 7e, Ch12"

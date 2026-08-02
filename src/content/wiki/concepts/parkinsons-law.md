@@ -7,15 +7,12 @@ aliases:
   - 工作膨胀定律
 description: 工作会膨胀以填满分配给它的时间——你给多少时间,工作就会用多少时间
 domains:
-  - OB
+  - organizational-behavior
   - performance-management
   - productivity
   - time-management
 tags:
   - productivity
-  - time-management
-  - behavorial
-  - work-design
 sources:
   - Parkinson, C. N. (1955). Parkinson's Law. The Economist.
   - Parkinson, C. N. (1957). Parkinson's Law and Other Studies in Administration.

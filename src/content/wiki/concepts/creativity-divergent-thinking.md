@@ -9,7 +9,7 @@ aliases:
   - 发散思维
 description: "生成新颖有用想法的能力,涉及发散思维(生成多种方案)和收敛思维(聚焦最佳方案)"
 domains: ["training-development", "leadership-teams", "talent-lifecycle"]
-tags: ["创造力", "发散思维", "创新", "认知"]
+tags: ["creativity"]
 sources:
   - "Sternberg & Sternberg (2016): Ch11"
 source_lines: [20934, 20960]

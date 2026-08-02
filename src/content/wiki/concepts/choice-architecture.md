@@ -7,7 +7,7 @@ aliases:
   - 选择环境设计
 description: 决策环境的设计方式——选择呈现的方式影响人们最终做出的决定
 domains: ["decision-making", "behavioral-economics", "change-management", "benefits"]
-tags: ["behavioral-economics", "choice-architecture", "nudge", "default-options", "design"]
+tags: ["behavioral-economics"]
 has_misconceptions: true
 sources:
   - "Thaler, R. H. (2015). Misbehaving: The Making of Behavioral Economics. W. W. Norton, Ch27, Ch31-Ch33"

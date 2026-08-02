@@ -14,11 +14,9 @@ domains:
   - global
   - legal
 tags:
-  - 公共政策
-  - 合规
-  - 战略
-  - HR 专业能力
-  - 风险管理
+  - compliance
+  - strategy
+  - risk-management
 sources:
   - Nyberg, Ulrich et al., The Age of HR, 2026, Ch55
 source_lines:

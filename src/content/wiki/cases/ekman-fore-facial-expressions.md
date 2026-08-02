@@ -6,9 +6,7 @@ description: "Ekman & Friesen 在巴布亚新几内亚 Fore 部落的研究,证�
 domains:
   - culture-change
 tags:
-  - 情绪
-  - 面部表情
-  - 普遍性
+  - emotion
 sources:
   - "Heine (2020): Ch10"
   - "Ekman & Friesen (1971)"

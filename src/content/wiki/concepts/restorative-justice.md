@@ -10,10 +10,8 @@ domains:
   - organization-development
   - deib
 tags:
-  - 冲突
-  - 正义
-  - 对话
-  - 修复
+  - conflict
+  - dialogue
 sources:
   - Gergen, An Invitation to Social Construction 4e, Ch5
 source_lines:

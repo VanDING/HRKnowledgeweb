@@ -10,9 +10,7 @@ domains:
   - culture-change
 tags:
   - field-theory
-  - Lewin
   - development
-  - frustration
 sources:
   - Lewin, K. (1951). Field Theory in Social Science. Harper & Brothers, Ch5.
 source_lines:
