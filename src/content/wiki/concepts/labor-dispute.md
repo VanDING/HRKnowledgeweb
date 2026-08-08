@@ -1,4 +1,5 @@
 ---
+
 type: concept
 title: 劳动争议 Labor Dispute
 aliases:
@@ -26,10 +27,14 @@ related_concepts:
   - "[[wiki/concepts/grievance.md]]"
   - "[[wiki/concepts/legal-issues-in-hr.md]]"
 related_frameworks:
+related_playbooks:
+  - "[[wiki/playbooks/minor-claims-board-claim-hk.md]]"
 status: draft
 created: 2026-07-09
 updated: 2026-07-09
+
 ---
+
 
 # 劳动争议 Labor Dispute
 

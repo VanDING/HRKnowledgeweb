@@ -7,7 +7,8 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "astro": "astro"
+    "astro": "astro",
+    "sync:content": "python3 scripts/sync-content.py"
   },
   "keywords": [
     "hr",

@@ -24,6 +24,7 @@ related_concepts:
   - "[[wiki/concepts/sexual-harassment.md]]"
 related_playbooks:
   - "[[wiki/playbooks/progressive-discipline.md]]"
+  - "[[wiki/playbooks/discrimination-complaint-hk.md]]"
 related_templates:
   - "[[wiki/templates/disciplinary-action-form.md]]"
 ---

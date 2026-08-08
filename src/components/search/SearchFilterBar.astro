@@ -14,7 +14,7 @@ const { options } = Astro.props;
 
 <div id="filter-bar" class="filter-bar">
   {options.map((opt) => (
-    <button data-type={opt.type}
+    <button type="button" data-type={opt.type} aria-pressed={opt.type === "" ? "true" : "false"}
       class:list={["filter-btn", "type-filter", opt.type === "" && "is-active"]}
       {...(opt.i18nKey ? { "data-i18n": opt.i18nKey } : {})}>
       {opt.label}

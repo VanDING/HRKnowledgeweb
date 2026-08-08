@@ -2,6 +2,7 @@
 import { getCollection } from "astro:content";
 import BaseLayout from "@layouts/BaseLayout.astro";
 import { DOMAINS, CARD_TYPE_MAP, TYPE_TO_DIR, matchesDomain } from "@lib/domains";
+import { isCardEntry } from "@lib/content";
 
 export async function getStaticPaths() {
   return DOMAINS.map((d) => ({ params: { slug: d.slug } }));
@@ -15,11 +16,11 @@ if (!meta) {
   return Astro.redirect("/domains/");
 }
 
-const allEntries = await getCollection("wiki");
+const allEntries = (await getCollection("wiki")).filter(isCardEntry);
 const relatedEntries = allEntries.filter((e) => matchesDomain(e, meta));
 
 // Group by card type (use consistent ordering from shared module)
-const typeOrder = ["concept", "framework", "playbook", "metric", "template", "case", "evidence"];
+const typeOrder = ["concept", "framework", "playbook", "metric", "template", "case", "evidence", "reference"];
 
 const grouped = typeOrder
   .map((t) => ({

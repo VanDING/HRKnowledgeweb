@@ -14,15 +14,17 @@ tags:
 sources:
   - "劳动和社会保障部:最低工资规定(2004)"
 source_lines: [9, 107]
-status: draft
-created: 2026-07-06
-updated: 2026-07-06
 related_concepts:
+  - "[[wiki/concepts/trade-board-hk.md]]"
+  - "[[wiki/concepts/minimum-wage-hk.md]]"
   - "[[wiki/concepts/salary-payment.md]]"
   - "[[wiki/concepts/labor-law.md]]"
   - "[[wiki/concepts/salary-survey.md]]"
   - "[[wiki/concepts/compensation.md]]"
-  - "[[wiki/concepts/salary-survey.md]]"
+  - "[[wiki/concepts/trade-board-minimum-wage-hk.md]]"
+status: draft
+created: 2026-07-06
+updated: 2026-07-06
 related_frameworks:
   - "[[wiki/frameworks/china-labor-law-system.md]]"
 ---

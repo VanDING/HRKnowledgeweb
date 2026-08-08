@@ -2,9 +2,10 @@
 import { getCollection } from "astro:content";
 import BaseLayout from "@layouts/BaseLayout.astro";
 import StatsStrip from "@components/layout/StatsStrip.astro";
-import { DOMAINS, countCardsForDomain, matchesDomain, CARD_TYPE_MAP } from "@lib/domains";
+import { DOMAINS, matchesDomain, CARD_TYPE_MAP, CARD_TYPES } from "@lib/domains";
+import { isCardEntry } from "@lib/content";
 
-const allEntries = await getCollection("wiki");
+const allEntries = (await getCollection("wiki")).filter(isCardEntry);
 const totalCards = allEntries.length;
 const domainCount = DOMAINS.length;
 
@@ -43,7 +44,7 @@ const maxTypeCount = Math.max(...sorted.flatMap(d => d.typeBreakdown.map(tb => t
       items={[
         { value: totalCards, label: "Cards", i18nKey: "stats.cards" },
         { value: domainCount, label: "Domains", i18nKey: "stats.domains" },
-        { value: 7, label: "Card Types", i18nKey: "stats.card-types" },
+        { value: CARD_TYPES.length, label: "Card Types", i18nKey: "stats.card-types" },
       ]}
     />
     <div style="margin-bottom:3rem;"></div>

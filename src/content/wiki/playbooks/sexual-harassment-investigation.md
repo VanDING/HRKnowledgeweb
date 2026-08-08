@@ -25,6 +25,7 @@ related_concepts:
   - "[[wiki/concepts/sexual-harassment.md]]"
 related_playbooks:
   - "[[wiki/playbooks/employee-relations-incident.md]]"
+  - "[[wiki/playbooks/discrimination-complaint-hk.md]]"
 ---
 # 性骚扰调查流程 SOP
 

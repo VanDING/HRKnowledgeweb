@@ -22,6 +22,7 @@ related_concepts:
   - "[[wiki/concepts/labor-law.md]]"
   - "[[wiki/concepts/recruiting.md]]"
   - "[[wiki/concepts/employee-wellbeing.md]]"
+  - "[[wiki/concepts/factory-young-persons-hk.md]]"
 related_frameworks:
   - "[[wiki/frameworks/china-labor-law-system.md]]"
 related_playbooks:

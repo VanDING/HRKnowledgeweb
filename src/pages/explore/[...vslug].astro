@@ -97,7 +97,7 @@ const viewsRelated = data.views_related
       <span>{title}</span>
     </nav>
 
-    <div style="position:relative;">
+    <div class:list={["reading-layout", wikiLinks.length > 0 && "reading-layout--with-sidebar"]}>
       <article style="min-width:0;">
 
         <header style="margin-bottom:2rem;padding-bottom:1.5rem;border-bottom:1px solid var(--color-border);">

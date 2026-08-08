@@ -145,7 +145,7 @@ blockquote cite { display: block; margin-top: 0.5rem; font-size: var(--text-capt
 
 /* ── Card Body (Reading Mode) ── */
 .card-body {
-  max-width: none;
+  max-width: 72ch;
 }
 .card-body p {
   margin-bottom: 1.25rem;
@@ -293,6 +293,7 @@ hr {
   display: flex;
   align-items: center;
   gap: 4px;
+  min-width: 0;
 }
 .nav-link {
   padding: 6px 14px;
@@ -392,6 +393,13 @@ hr {
   .nav-bar {
     height: 56px;
   }
+  .nav-links {
+    max-width: calc(100vw - 32px);
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+  .nav-links::-webkit-scrollbar { display: none; }
+  .nav-link { flex-shrink: 0; }
   .nav-logo-text {
     display: none;
   }
@@ -504,6 +512,49 @@ hr {
   width: 220px;
   border-left: 1px solid var(--color-border-light);
   padding-left: 1.5rem;
+}
+
+.reading-layout--with-sidebar {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 220px;
+  gap: 2rem;
+  align-items: start;
+}
+.reading-layout--with-sidebar .reading-sidebar {
+  position: sticky;
+  top: calc(72px + 1.5rem);
+  right: auto;
+  width: auto;
+}
+.card-description,
+.card-sources {
+  flex: 1 1 100%;
+  max-width: 72ch;
+  overflow-wrap: anywhere;
+  line-height: 1.6;
+}
+.card-status {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 8px;
+  border: 1px solid var(--color-border-light);
+  font-size: var(--text-xs);
+  line-height: 1.4;
+  letter-spacing: 0.03em;
+}
+.card-status[data-status="draft"] { color: #8a5a00; }
+.card-status[data-status="review"] { color: #315f86; }
+.card-status[data-status="stable"] { color: #2d6a4f; }
+.card-status[data-status="extracted"] { color: #6941a5; }
+.dark-theme .card-status[data-status="draft"] { color: #e0ad56; }
+.dark-theme .card-status[data-status="review"] { color: #8bb8df; }
+.dark-theme .card-status[data-status="stable"] { color: #8ac7a8; }
+.dark-theme .card-status[data-status="extracted"] { color: #c2a1ed; }
+
+.structured-guide-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1px;
 }
 
 /* Responsive: collapse sidebar inline on small screens */
@@ -983,6 +1034,31 @@ hr {
   }
   .reading-sidebar {
     position: static;
+    border-left: none;
+    border-top: 1px solid var(--color-border-light);
+    padding-left: 0;
+    padding-top: 1.5rem;
+    margin-top: 2rem;
+  }
+  .reading-layout--with-sidebar {
+    display: block;
+  }
+  .reading-layout--with-sidebar .reading-sidebar {
+    top: auto;
+    width: auto;
+  }
+  .structured-guide-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (min-width: 769px) and (max-width: 1180px) {
+  .reading-layout--with-sidebar {
+    display: block;
+  }
+  .reading-layout--with-sidebar .reading-sidebar {
+    position: static;
+    width: auto;
     border-left: none;
     border-top: 1px solid var(--color-border-light);
     padding-left: 0;

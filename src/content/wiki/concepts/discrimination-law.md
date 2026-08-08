@@ -2,29 +2,42 @@
 type: concept
 title: 反歧视法 (Discrimination Law)
 aliases:
-- Discrimination Law
-description: Laws prohibiting employment discrimination based on protected characteristics such as race, gender, age, and
+  - Discrimination Law
+description:
+  Laws prohibiting employment discrimination based on protected characteristics such as race, gender, age, and
   disability
 domains:
   - legal
   - deib
 tags:
-- hr
+  - hr
 sources:
   - Title VII of Civil Rights Act (1964); ADEA; ADA; UK Equality Act (2010)
   - "[[wiki/concepts/equal-employment-opportunity.md]]"
   - "[[wiki/concepts/adverse-impact.md]]"
   - "[[wiki/concepts/affirmative-action.md]]"
-status: draft
-created: 2026-07-06
-updated: 2026-07-06
 related_concepts:
+  - "[[wiki/concepts/sexual-harassment-hk.md]]"
+  - "[[wiki/concepts/reasonable-accommodation-hk.md]]"
+  - "[[wiki/concepts/discrimination-victimisation-hk.md]]"
+  - "[[wiki/concepts/factory-women-employment-hk.md]]"
+  - "[[wiki/concepts/family-status-discrimination-hk.md]]"
+  - "[[wiki/concepts/equal-opportunities-commission-hk.md]]"
+  - "[[wiki/concepts/disability-discrimination-hk.md]]"
+  - "[[wiki/concepts/race-discrimination-hk.md]]"
+  - "[[wiki/concepts/discrimination-exceptions-hk.md]]"
   - "[[wiki/concepts/adverse-impact.md]]"
   - "[[wiki/concepts/affirmative-action.md]]"
   - "[[wiki/concepts/eeo-compliance.md]]"
   - "[[wiki/concepts/equal-employment-opportunity.md]]"
-has_misconceptions: true
-has_evidence: true
+  - "[[wiki/concepts/sex-discrimination-hk.md]]"
+status: draft
+created: 2026-07-06
+updated: 2026-07-06
+has_misconceptions:
+  true
+has_evidence:
+  true
 related_evidence:
   - "[[wiki/evidence/manpower-2025-employment-compliance.md]]"
 ---

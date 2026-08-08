@@ -2,8 +2,9 @@
 import { getCollection } from "astro:content";
 import BaseLayout from "@layouts/BaseLayout.astro";
 import { CARD_TYPES } from "@lib/domains";
+import { isCardEntry } from "@lib/content";
 
-const allWiki = await getCollection("wiki");
+const allWiki = (await getCollection("wiki")).filter(isCardEntry);
 const allViews = await getCollection("views");
 
 const typeCounts: Record<string, number> = {};
@@ -39,7 +40,6 @@ const typeDescriptions: Record<string, string> = {
       <p style="margin-top:0.75rem;font-size:1rem;color:var(--color-ink-muted);max-width:60ch;">
         {totalCards} <span data-i18n="stats.cards">Cards</span> · {CARD_TYPES.length} <span data-i18n="stats.card-types">Card Types</span>
       </p>
-      <p style="margin-top:0.5rem;font-size:0.9375rem;color:var(--color-ink-light);"><strong style="color:var(--color-ink-muted);">{totalCards}</strong> <span data-i18n="stats.cards">Cards</span> · <strong style="color:var(--color-ink-muted);">{CARD_TYPES.length}</strong> <span data-i18n="stats.card-types">Card Types</span></p>
     </header>
 
     <section style="margin-bottom:4rem;">
@@ -62,7 +62,7 @@ const typeDescriptions: Record<string, string> = {
 
     <section>
       <h2 style="font-size:0.75rem;font-weight:600;color:var(--color-ink-light);text-transform:uppercase;letter-spacing:0.06em;margin-bottom:1.5rem;" data-i18n="types.structured-guides">Structured Guides</h2>
-      <div style="display:grid;grid-template-columns:1fr 1fr;">
+      <div class="structured-guide-grid">
 
         <a href="/types/decisions/" class="masonry-card">
           <div class="mc-watermark">◇</div>

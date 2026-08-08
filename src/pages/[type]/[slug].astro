@@ -131,10 +131,11 @@ const schemaJson = JSON.stringify({
 <WikiLayout
   title={title}
   titleZh={titleZh}
-  type={dirFromSlug}
-  domains={domains}
-  sources={sources}
-  status={data.status || undefined}
+   type={dirFromSlug}
+   domains={domains}
+   sources={sources}
+   description={data.description || undefined}
+   status={data.status || undefined}
   created={created}
   updated={updated}
   hasSidebar={sidebarGroups.length > 0}

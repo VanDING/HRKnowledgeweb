@@ -3,8 +3,9 @@ import { getCollection } from "astro:content";
 import BaseLayout from "@layouts/BaseLayout.astro";
 import StatsStrip from "@components/layout/StatsStrip.astro";
 import { DOMAINS, CARD_TYPES } from "@lib/domains";
+import { isCardEntry } from "@lib/content";
 
-const allEntries = await getCollection("wiki");
+const allEntries = (await getCollection("wiki")).filter(isCardEntry);
 const allViews = await getCollection("views");
 const totalCards = allEntries.length;
 const totalDomains = DOMAINS.length;
@@ -168,7 +169,7 @@ function evidenceSlug(entry: any): string {
         <div class="mc-symbol">◈</div>
         <div class="mc-en">Domain</div>
         <div class="mc-zh">按领域浏览</div>
-        <div class="mc-desc">22 个 HR 职能领域，每个领域涵盖多种卡片类型。从战略 HRM 到 CSR & ESG，系统化知识集群。</div>
+        <div class="mc-desc">26 个 HR 职能领域，每个领域涵盖多种卡片类型。从战略 HRM 到 CSR & ESG，系统化知识集群。</div>
       </a>
 
       <a href="/paths/" class="masonry-card">

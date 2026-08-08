@@ -119,8 +119,12 @@ const cardTypes = [
     // Filter click handlers
     filters.forEach(btn => {
       btn.addEventListener('click', () => {
-        filters.forEach(b => b.classList.remove('is-active'));
+        filters.forEach(b => {
+          b.classList.remove('is-active');
+          b.setAttribute('aria-pressed', 'false');
+        });
         btn.classList.add('is-active');
+        btn.setAttribute('aria-pressed', 'true');
         activeFilter = btn.getAttribute('data-type') || '';
         renderResults();
         syncURL();
@@ -230,6 +234,7 @@ const cardTypes = [
       if (activeBtn) {
         filters.forEach(b => b.classList.remove('is-active'));
         activeBtn.classList.add('is-active');
+        activeBtn.setAttribute('aria-pressed', 'true');
       }
     }
 

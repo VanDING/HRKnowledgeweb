@@ -17,10 +17,28 @@ tags:
 sources:
   - "Budd, Labor Relations: Striking a Balance 5e, Ch4"
   - "Dessler, Human Resource Management 16e, Ch2"
-status: draft
-created: 2026-07-06
-updated: 2026-07-08
 related_concepts:
+  - "[[wiki/concepts/insolvency-protection-fund-hk.md]]"
+  - "[[wiki/concepts/factory-machinery-guarding-hk.md]]"
+  - "[[wiki/concepts/factory-ordinance-hk.md]]"
+  - "[[wiki/concepts/occupational-deafness-hk.md]]"
+  - "[[wiki/concepts/factory-young-persons-hk.md]]"
+  - "[[wiki/concepts/factory-notification-hk.md]]"
+  - "[[wiki/concepts/overseas-employment-contract-hk.md]]"
+  - "[[wiki/concepts/osh-place-duty-hk.md]]"
+  - "[[wiki/concepts/osh-employee-duty-hk.md]]"
+  - "[[wiki/concepts/work-injury-compensation-hk.md]]"
+  - "[[wiki/concepts/factory-safety-personnel-hk.md]]"
+  - "[[wiki/concepts/radiation-worker-protection-hk.md]]"
+  - "[[wiki/concepts/osh-offences-penalties-hk.md]]"
+  - "[[wiki/concepts/factory-women-employment-hk.md]]"
+  - "[[wiki/concepts/imported-worker-scheme-hk.md]]"
+  - "[[wiki/concepts/illegal-employment-hk.md]]"
+  - "[[wiki/concepts/osh-enforcement-hk.md]]"
+  - "[[wiki/concepts/osh-general-duty-hk.md]]"
+  - "[[wiki/concepts/radiation-ordinance-hk.md]]"
+  - "[[wiki/concepts/labour-dispute-hk.md]]"
+  - "[[wiki/concepts/trade-union-hk.md]]"
   - "[[wiki/concepts/labor-law-general.md]]"
   - "[[wiki/concepts/eeo-compliance.md]]"
   - "[[wiki/concepts/labor-relations.md]]"
@@ -28,6 +46,10 @@ related_concepts:
   - "[[wiki/concepts/employment-at-will-doctrine.md]]"
   - "[[wiki/concepts/legal-issues-in-hr.md]]"
   - "[[wiki/concepts/equal-pay.md]]"
+  - "[[wiki/concepts/employer-sponsor-duty-hk.md]]"
+status: draft
+created: 2026-07-06
+updated: 2026-07-08
 related_frameworks:
   - "[[wiki/frameworks/eeo-compliance-framework.md]]"
 related_playbooks:

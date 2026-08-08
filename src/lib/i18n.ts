@@ -48,8 +48,8 @@ export const DICT: Record<string, { zh: string; en: string }> = {
   "home.ways-to-enter":   { zh: "入口",         en: "Ways to Enter" },
   "home.browse-knowledge": { zh: "浏览知识库",   en: "Browse the Knowledge" },
   "home.hero-desc": {
-    zh: "从管理原典与教材出发，提炼两千余张知识卡片，生长出的专业知识库。",
-    en: "A professional knowledge base distilled from classic management texts — 2,000+ knowledge cards across 22 domains.",
+    zh: "从管理原典、法规、研究与案例出发，提炼两千六百余张知识卡片，生长出的专业知识库。",
+    en: "A professional knowledge base distilled from classic texts, laws, research, and cases — 2,600+ knowledge cards across 26 domains.",
   },
 
   // ── Domain Page ──
@@ -147,6 +147,7 @@ export const DICT: Record<string, { zh: string; en: string }> = {
   "cardtype.template":  { zh: "模板",     en: "Template" },
   "cardtype.case":      { zh: "案例",     en: "Case" },
   "cardtype.evidence":  { zh: "证据",     en: "Evidence" },
+  "cardtype.reference": { zh: "参考实现", en: "Reference" },
 
   // ── View Types ──
   "viewtype.path":     { zh: "学习路径", en: "Learning Path" },
@@ -211,6 +212,14 @@ export const DICT: Record<string, { zh: string; en: string }> = {
     zh: "法律法规均来自中国官方发布（全国人大/国务院/人社部/最高法的官方网页与数据库），非商业出版物。",
     en: "All legal texts come from official Chinese government releases (NPC, State Council, MOHRSS, SPC websites and databases), not commercial publications.",
   },
+  "sources.legal-hk-title": { zh: "Hong Kong Legal — 香港法例", en: "Hong Kong Ordinances" },
+  "sources.legal-hk-desc": {
+    zh: "香港特别行政区与人力资源管理相关的 25 部官方合并版法例，保留繁体原文、Cap 编号与合并版日期。",
+    en: "25 official consolidated Hong Kong ordinances relevant to HR management, with Cap numbers and consolidation dates.",
+  },
+  "sources.col-cap": { zh: "Cap 编号", en: "Cap" },
+  "sources.col-date": { zh: "合并版日期", en: "Consolidated" },
+  "sources.col-sections": { zh: "条数", en: "Sections" },
   "sources.legal-statutes":   { zh: "法律 (Statutes)",   en: "Statutes" },
   "sources.legal-regulations":{ zh: "行政法规 (Regulations)", en: "Regulations" },
   "sources.legal-rules":      { zh: "部门规章 (Rules)", en: "Rules" },

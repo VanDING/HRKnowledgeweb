@@ -1,4 +1,5 @@
 ---
+
 type: playbook
 title: 安全健康事故响应流程 SOP
 description: 工作场所安全事故与职业病事件的应急响应与处理标准流程
@@ -22,9 +23,12 @@ related_concepts:
   - "[[wiki/concepts/safety-and-health.md]]"
 related_playbooks:
   - "[[wiki/playbooks/leave-management-process.md]]"
+  - "[[wiki/playbooks/osh-compliance-hk.md]]"
 related_metrics:
   - "[[wiki/metrics/absenteeism-rate.md]]"
+
 ---
+
 # 安全健康事故响应流程 SOP
 
 ## 书中定义(原文)

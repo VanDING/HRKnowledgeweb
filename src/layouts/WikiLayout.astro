@@ -10,6 +10,7 @@ export interface Props {
   type: string;
   domains?: string[];
   sources?: string[];
+  description?: string;
   status?: string;
   created?: string;
   updated?: string;
@@ -22,6 +23,7 @@ const {
   type: dirName,
   domains = [],
   sources: rawSources = [],
+  description,
   status,
   created,
   updated,
@@ -58,7 +60,7 @@ const symbol = cardTypeSymbol[dirName] || "◈";
 const statusText = status ? statusLabel(status) : "";
 ---
 
-<BaseLayout title={pageTitle}>
+<BaseLayout title={pageTitle} description={description}>
   <div style="background:var(--color-paper-light);">
   <div style="max-width:var(--max-width-content);margin:0 auto;padding:2.5rem var(--spacing-page-pad) 7.5rem;">
 
@@ -79,8 +81,8 @@ const statusText = status ? statusLabel(status) : "";
       <span>{pageTitle}</span>
     </nav>
 
-    <!-- Content + Sidebar (sidebar overflows to the right) -->
-    <div style="position:relative;">
+    <!-- Content + Sidebar (responsive reading layout) -->
+    <div class:list={["reading-layout", hasSidebar && "reading-layout--with-sidebar"]}>
 
       <!-- Article (full width) -->
       <article style="min-width:0;">
@@ -91,9 +93,11 @@ const statusText = status ? statusLabel(status) : "";
           <h1 style="font-size:clamp(1.5rem,3vw,2.25rem);font-weight:700;line-height:1.15;letter-spacing:-0.02em;">{pageTitle}</h1>
           {titleZh && <div style="margin-top:0.25rem;font-size:1.125rem;font-weight:400;color:var(--color-ink-muted);">{titleZh}</div>}
           <div style="margin-top:0.75rem;display:flex;flex-wrap:wrap;gap:1rem;font-size:var(--text-caption);color:var(--color-ink-subtle);">
-            {sources.length > 0 && <span>{sources.join(" · ")}</span>}
+            {description && <span class="card-description">{description}</span>}
+            {sources.length > 0 && <span class="card-sources">{sources.join(" · ")}</span>}
             {created && <span><span data-i18n="meta.created">Created</span> {created}</span>}
             {updated && updated !== created && <span><span data-i18n="meta.updated">Updated</span> {updated}</span>}
+            {statusText && <span class="card-status" data-status={status}>{statusText}</span>}
           </div>
         </header>
 

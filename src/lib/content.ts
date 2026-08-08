@@ -5,7 +5,13 @@
  * card type classification, and slug resolution.
  */
 
-import { CARD_TYPES, VIEW_TYPES } from "./domains";
+import { CARD_TYPES, TYPE_TO_DIR, VIEW_TYPES } from "./domains";
+
+/** Return true for wiki entries that have a public card route. */
+export function isCardEntry(entry: any): boolean {
+  const type = entry?.data?.type;
+  return typeof type === "string" && Boolean(TYPE_TO_DIR[type]);
+}
 
 // ── Safe Array Filter ──
 

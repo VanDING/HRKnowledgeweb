@@ -14,7 +14,7 @@
 The complete inventory of primary sources behind this knowledge base — every idea in the wiki traces back to one of these.
 
 - **63 books** (including management classics, sorted by year)
-- **45 legal texts** + 19 guiding cases (official Chinese government releases)
+- **45 mainland legal texts** + **25 Hong Kong ordinances** + 19 guiding cases (official releases)
 - **19 institutions' industry reports**
 - **10 research themes** — meta-analyses & empirical studies
 - **66 management tools** (Cambridge IfM) & **113 learning theories** (learning-theories.com)

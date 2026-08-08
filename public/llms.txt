@@ -1,6 +1,6 @@
 # Human Resource Knowledge OS
 
-> A professional HR knowledge base distilled from 42 classic management textbooks and sources. 2,463 knowledge cards across 22 domains, organized by HR function.
+> A professional HR knowledge base distilled from 63 books, official laws, research, and cases. 2,613 routable knowledge cards across 26 domains, organized by HR function.
 
 ## About
 
@@ -9,47 +9,52 @@ This website is a comprehensive HR (Human Resource) knowledge operating system. 
 ## Core Pages
 
 - Home: https://hrknowledge.dev/
-- Domains: https://hrknowledge.dev/domains/ (22 HR knowledge domains)
+- Domains: https://hrknowledge.dev/domains/ (26 HR knowledge domains)
 - Topics: https://hrknowledge.dev/topics/ (cross-domain thematic analysis)
 - Learning Paths: https://hrknowledge.dev/paths/ (structured learning routes for HR professionals)
-- Knowledge Types: https://hrknowledge.dev/types/ (7 card types: Concepts, Frameworks, Playbooks, Metrics, Templates, Cases, Evidence)
+- Knowledge Types: https://hrknowledge.dev/types/ (8 card types: Concepts, Frameworks, Playbooks, Metrics, Templates, Cases, Evidence, References)
 - Blog: https://hrknowledge.dev/blog/ (personal articles & insights)
 - Search: https://hrknowledge.dev/search/ (full-text knowledge search)
 
 ## Content Summary
 
 ### By Domain (cards count)
-- HRM Foundation: 927 cards
-- Psychology Foundation: 572 cards
-- Strategic HRM: 435 cards
-- Leadership & Teams: 422 cards
-- Organizational Culture: 367 cards
-- Training & Development: 343 cards
-- Talent Management: 252 cards
-- Performance Management: 239 cards
-- Organization Development: 229 cards
-- Change Management: 226 cards
-- HR Analytics: 240 cards
-- Legal & Ethics: 195 cards
-- Employee Relations: 153 cards
-- Compensation & Benefits: 145 cards
-- Motivation: 140 cards
-- Decision Making: 123 cards
-- Wellbeing & Welfare: 119 cards
-- Talent Acquisition: 87 cards
-- Communication & Collaboration: 56 cards
-- DEIB: 50 cards
-- Technology Management: 50 cards
-- CSR & ESG: 24 cards
+- HRM Foundation: 979 cards
+- Strategy & Business Thinking: 444 cards
+- Organizational Behavior: 323 cards
+- Psychology Foundation: 587 cards
+- Strategic HRM: 448 cards
+- Leadership & Teams: 430 cards
+- Organizational Culture: 371 cards
+- Training & Development: 350 cards
+- Learning & Cognition: 81 cards
+- Talent Management: 262 cards
+- Performance Management: 244 cards
+- Organization Development: 243 cards
+- HR Analytics: 241 cards
+- Change Management: 233 cards
+- Legal & Ethics: 330 cards
+- HR Compliance: 90 cards
+- Employee Relations: 174 cards
+- Compensation & Benefits: 151 cards
+- Motivation: 142 cards
+- Decision Making: 126 cards
+- Wellbeing & Welfare: 123 cards
+- Talent Acquisition & Staffing: 89 cards
+- Communication & Collaboration: 60 cards
+- DEIB: 52 cards
+- Technology Management: 55 cards
+- CSR & ESG: 26 cards
 
 ### By Card Type
-- Concepts: 1,501
-- Frameworks: 506
+- Concepts: 1,625
+- Frameworks: 511
 - Cases: 217
-- Playbooks: 73
-- Evidence: 72
-- Metrics: 50
-- Templates: 40
+- Playbooks: 85
+- Evidence: 86
+- Metrics: 49
+- Templates: 39
+- References: 1
 
 ### Language
 - Primary: Chinese (Simplified)
@@ -58,6 +63,7 @@ This website is a comprehensive HR (Human Resource) knowledge operating system. 
 
 ## Additional Resources
 - Feed: https://hrknowledge.dev/feed.xml
+- Sources: https://hrknowledge.dev/sources/ (books, mainland laws, Hong Kong ordinances, reports, studies, tools, and theories)
 
 ## Related
 - GitHub: https://github.com/VanDING/HRKnowledgeweb

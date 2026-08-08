@@ -18,6 +18,8 @@ related_sources:
   - "raw/canonical/law/labor-law-2018/labor-law.md"
   - "raw/canonical/law/contract-law-2012/contract-law.md"
 source_lines: [3071, 3100]
+related_playbooks:
+  - "[[wiki/playbooks/discrimination-complaint-hk.md]]"
 status: draft
 created: 2026-07-03
 updated: 2026-07-08

@@ -30,7 +30,7 @@ export interface ViewTypeInfo {
   symbol: string;
 }
 
-// ── All 22 Domains ──
+// ── All 26 Domains ──
 // Keywords use exact-match via equals() in matchesDomain().
 // Compound phrases only — avoid single-word broad tokens.
 
@@ -38,16 +38,20 @@ export const DOMAINS: DomainMeta[] = [
   // NOTE: With exact matching (equals/token) these single-word keywords are SAFE —
   // they only match when the card's domain label is an exact match, not a substring.
   { slug: "strategic-hrm", en: "Strategic Human Resource Management", zh: "战略人力资源管理", desc: "HR 与组织战略对齐、国际化与跨文化管理", keywords: ["strategic-hrm", "strategic-hr", "hr-strategy", "strategy", "global-hr"] },
+  { slug: "strategy", en: "Strategy & Business Thinking", zh: "战略与商业思维", desc: "竞争战略、产业分析、组织能力与战略执行", keywords: ["strategy", "strategic", "business-strategy", "competitive-strategy", "corporate-strategy"] },
   { slug: "hrm-foundation", en: "HRM Foundation", zh: "HRM 基础", desc: "HR 的学科定位、核心职能框架与历史演进", keywords: ["hrm-foundation", "hrm", "hr-management", "hr", "management", "entrepreneurship", "planning", "finance", "public-administration"] },
+  { slug: "organizational-behavior", en: "Organizational Behavior", zh: "组织行为学", desc: "个体、群体和组织三个层面的行为规律", keywords: ["organizational-behavior", "organizational-behaviour", "ob", "group-behavior", "work-behavior"] },
   { slug: "performance-management", en: "Performance Management", zh: "绩效管理", desc: "目标设定、评估反馈与持续绩效改进", keywords: ["performance-management", "performance", "performance-compensation"] },
   { slug: "compensation", en: "Compensation & Benefits", zh: "薪酬与福利", desc: "全面薪酬设计、激励与福利管理", keywords: ["compensation", "compensation-benefits", "total-rewards", "benefits"] },
   { slug: "talent-acquisition", en: "Talent Acquisition & Staffing", zh: "人才获取与配置", desc: "招聘渠道、选拔方法与人岗匹配体系", keywords: ["talent-acquisition", "recruitment", "staffing", "selection", "assessment"] },
   { slug: "training-development", en: "Training & Development", zh: "培训与发展", desc: "能力建模、学习体系设计与职业发展路径", keywords: ["training-development", "training", "learning-development", "learning", "job-design"] },
+  { slug: "learning", en: "Learning & Cognition", zh: "学习与认知", desc: "学习理论、认知科学与组织学习", keywords: ["learning", "learning-science", "cognition", "knowledge-management", "organizational-learning"] },
   { slug: "organization-development", en: "Organization Development", zh: "组织发展", desc: "组织诊断、变革干预与系统改进方法论", keywords: ["organization-development", "od", "organization-dev", "organizational-development"] },
   { slug: "leadership", en: "Leadership & Teams", zh: "领导力与团队", desc: "领导理论、团队动力学与高管发展实践", keywords: ["leadership", "leadership-teams", "leadership-and-management", "team-dynamics", "team-management", "conflict", "cross-cultural"] },
   { slug: "hr-analytics", en: "HR Analytics", zh: "HR 分析学", desc: "数据驱动的 HR 决策、预测模型与人力资本分析", keywords: ["hr-analytics", "people-analytics", "hr-metrics", "hranalytics", "research-methods", "research-methodology"] },
   { slug: "organizational-culture", en: "Organizational Culture", zh: "组织文化", desc: "文化诊断、价值观管理与文化变革方法论", keywords: ["organizational-culture", "culture", "culture-change"] },
   { slug: "legal-ethics", en: "Legal & Ethics", zh: "法律与伦理", desc: "劳动法体系、就业法与 HR 伦理决策框架", keywords: ["legal-ethics", "legal", "legal-ethics-compliance", "employment-law", "hr-compliance", "ethics", "ethics-values", "policy", "risk-management"] },
+  { slug: "hr-compliance", en: "HR Compliance", zh: "人力资源合规", desc: "合规框架、监管应对与 HR 风险控制", keywords: ["hr-compliance", "compliance", "risk-management", "data-privacy", "occupational-safety"] },
   { slug: "change-management", en: "Change Management", zh: "变革管理", desc: "组织变革的诊断、规划与系统实施方法", keywords: ["change-management", "change"] },
   { slug: "employee-relations", en: "Employee Relations", zh: "员工关系", desc: "劳资关系、员工参与与心理契约管理", keywords: ["employee-relations", "labor-relations", "employee-engagement"] },
   { slug: "deib", en: "DEIB", zh: "多元、公平、包容与归属", desc: "系统化建设与实践", keywords: ["deib", "diversity-inclusion", "diversity", "inclusion"] },

@@ -31,7 +31,7 @@ export const GET: APIRoute = async () => {
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>Human Resource Knowledge</title>
-    <description>Human Resource Knowledge Operating System - 从42部经典著作中提炼的专业知识库</description>
+   <description>Human Resource Knowledge Operating System - 从经典管理著作、法规、研究与案例中构建的专业知识库</description>
     <link>${siteUrl}</link>
     <language>zh-cn</language>
     <lastBuildDate>${new Date().toUTCString()}</lastBuildDate>

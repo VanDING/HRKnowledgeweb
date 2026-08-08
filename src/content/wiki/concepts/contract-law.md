@@ -36,6 +36,9 @@ sources:
   - "[[wiki/concepts/progressive-discipline.md]]"
   - raw/canonical/law/contract-law-2012/contract-law.md
   - raw/canonical/law/contract-law-implementation-2008/contract-law-implementation.md
+related_concepts:
+  - "[[wiki/concepts/overseas-employment-contract-hk.md]]"
+  - "[[wiki/concepts/overseas-employment-approval-hk.md]]"
 status: draft
 created: 2026-07-06
 updated: 2026-07-06
