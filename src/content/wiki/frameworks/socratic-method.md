@@ -15,12 +15,12 @@ sources:
   - "Vygotsky, L. (1978). Mind in Society. Harvard UP, Ch6."
   - "learning-theories.com, Inquiry-Based Learning"
 related_concepts:
-  - [[wiki/frameworks/inquiry-based-learning.md]]
-  - [[wiki/concepts/critical-thinking.md]]
-  - [[wiki/concepts/questioning-technique.md]]
+  - "[[wiki/frameworks/inquiry-based-learning.md]]"
+  - "[[wiki/concepts/critical-thinking.md]]"
+  - "[[wiki/concepts/questioning-technique.md]]"
 related_frameworks:
-  - [[wiki/frameworks/inquiry-based-learning.md]]
-  - [[wiki/frameworks/piaget-cognitive-development.md]]
+  - "[[wiki/frameworks/inquiry-based-learning.md]]"
+  - "[[wiki/frameworks/piaget-cognitive-development.md]]"
 status: draft
 created: 2026-07-09
 updated: 2026-07-09

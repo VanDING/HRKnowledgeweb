@@ -39,8 +39,6 @@ related_playbooks:
 related_templates:
 - "[[wiki/templates/multifactor-leadership-questionnaire.md]]"
 related_cases:
-  - 29585
-  - 27062
 ---
 # Leadership Theories
 ## 共识定义

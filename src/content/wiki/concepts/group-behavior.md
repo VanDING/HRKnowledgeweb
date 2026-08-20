@@ -29,8 +29,6 @@ related_concepts:
 related_frameworks:
 - "[[wiki/frameworks/team-effectiveness-models.md]]"
 related_cases:
-  - 20657
-  - 18480
 ---
 # Group Behavior and Dynamics
 ## 共识定义

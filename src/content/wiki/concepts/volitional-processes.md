@@ -21,13 +21,13 @@ status: draft
 created: 2026-07-07
 updated: 2026-07-07
 related_concepts:
-  - [[wiki/concepts/action-control.md]]
-  - [[wiki/concepts/adjusted-behaviour.md]]
-  - [[wiki/concepts/goal-setting-theory-core.md]]
-  - [[wiki/concepts/implementation-intentions.md]]
-  - [[wiki/frameworks/rubicon-model.md]]
+  - "[[wiki/concepts/action-control.md]]"
+  - "[[wiki/concepts/adjusted-behaviour.md]]"
+  - "[[wiki/concepts/goal-setting-theory-core.md]]"
+  - "[[wiki/concepts/implementation-intentions.md]]"
+  - "[[wiki/frameworks/rubicon-model.md]]"
 related_frameworks:
-  - [[wiki/frameworks/rubicon-model.md]]
+  - "[[wiki/frameworks/rubicon-model.md]]"
 ---
 
 # 意志过程

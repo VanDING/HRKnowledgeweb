@@ -22,25 +22,25 @@ status: draft
 created: 2026-07-06
 updated: 2026-07-08
 related_concepts:
-  - wiki/concepts/labor-law.md
-  - wiki/concepts/contract-law.md
-  - wiki/concepts/social-insurance-system.md
-  - wiki/concepts/trade-union.md
-  - wiki/concepts/personal-information.md
-  - wiki/concepts/mediation-arbitration.md
-  - wiki/concepts/employment-promotion.md
-  - wiki/concepts/work-safety.md
-  - wiki/concepts/annual-leave-system.md
-  - wiki/concepts/judicial-interpretation.md
-  - wiki/concepts/organizational-behavior.md
-  - wiki/concepts/strategic-hrm.md
-  - wiki/concepts/legal-environment.md
-  - wiki/concepts/labor-law-general.md
+  - "wiki/concepts/labor-law.md"
+  - "wiki/concepts/contract-law.md"
+  - "wiki/concepts/social-insurance-system.md"
+  - "wiki/concepts/trade-union.md"
+  - "wiki/concepts/personal-information.md"
+  - "wiki/concepts/mediation-arbitration.md"
+  - "wiki/concepts/employment-promotion.md"
+  - "wiki/concepts/work-safety.md"
+  - "wiki/concepts/annual-leave-system.md"
+  - "wiki/concepts/judicial-interpretation.md"
+  - "wiki/concepts/organizational-behavior.md"
+  - "wiki/concepts/strategic-hrm.md"
+  - "wiki/concepts/legal-environment.md"
+  - "wiki/concepts/labor-law-general.md"
 related_frameworks:
-  - wiki/frameworks/hrm-value-chain.md
+  - "wiki/frameworks/hrm-value-chain.md"
 related_playbooks:
-  - wiki/playbooks/hr-compliance-review.md
-  - wiki/playbooks/layoff-implementation.md
+  - "wiki/playbooks/hr-compliance-review.md"
+  - "wiki/playbooks/layoff-implementation.md"
 ---
 # 中国劳动法律体系
 

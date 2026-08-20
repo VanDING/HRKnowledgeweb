@@ -20,8 +20,6 @@ related_concepts:
   - "[[wiki/concepts/leadership-theories.md]]"
 related_frameworks:
   - "[[wiki/frameworks/northouse-leadership-framework.md]]"
-  - 1890
-  - 17018
   - "[[wiki/frameworks/basic-leadership-ingredients.md]]"
 related_playbooks:
   - "[[wiki/playbooks/psychological-safety-toolkit.md]]"

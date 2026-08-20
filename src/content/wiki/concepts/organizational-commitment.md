@@ -21,15 +21,15 @@ status: draft
 created: 2026-07-03
 updated: 2026-07-08
 related_concepts:
-  - [[wiki/concepts/employee-turnover.md]]
-  - [[wiki/concepts/employee-wellbeing.md]]
-  - [[wiki/concepts/job-satisfaction.md]]
-  - [[wiki/concepts/organizational-citizenship-behavior.md]]
-  - [[wiki/frameworks/psychological-contract.md]]
-  - [[wiki/concepts/attitudes.md]]
+  - "[[wiki/concepts/employee-turnover.md]]"
+  - "[[wiki/concepts/employee-wellbeing.md]]"
+  - "[[wiki/concepts/job-satisfaction.md]]"
+  - "[[wiki/concepts/organizational-citizenship-behavior.md]]"
+  - "[[wiki/frameworks/psychological-contract.md]]"
+  - "[[wiki/concepts/attitudes.md]]"
 related_frameworks:
-  - [[wiki/frameworks/social-exchange-theory.md]]
-  - [[wiki/frameworks/affective-events-theory.md]]
+  - "[[wiki/frameworks/social-exchange-theory.md]]"
+  - "[[wiki/frameworks/affective-events-theory.md]]"
 has_misconceptions: true
 has_evidence: true
 related_evidence:

@@ -26,10 +26,10 @@ prerequisites:
   - "three-cs-strategic-partnership"
 leads_to: []
 related_concepts:
-  - [[wiki/concepts/dominant-coalition.md]]
-  - [[wiki/concepts/g3-model.md]]
-  - [[wiki/concepts/hr-as-business-architect.md]]
-  - [[wiki/concepts/three-cs-strategic-partnership.md]]
+  - "[[wiki/concepts/dominant-coalition.md]]"
+  - "[[wiki/concepts/g3-model.md]]"
+  - "[[wiki/concepts/hr-as-business-architect.md]]"
+  - "[[wiki/concepts/three-cs-strategic-partnership.md]]"
 related_frameworks: []
 related_cases: []
 ---

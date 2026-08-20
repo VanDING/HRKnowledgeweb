@@ -23,11 +23,11 @@ status: draft
 created: 2026-07-07
 updated: 2026-07-07
 related_concepts:
-  - [[wiki/concepts/bureaucracy.md]]
-  - [[wiki/concepts/culture-as-a-control-mechanism.md]]
-  - [[wiki/concepts/enabling-institutions.md]]
-  - [[wiki/concepts/formal-organization-principles.md]]
-  - [[wiki/concepts/external-adaptation-internal-integration.md]]
+  - "[[wiki/concepts/bureaucracy.md]]"
+  - "[[wiki/concepts/culture-as-a-control-mechanism.md]]"
+  - "[[wiki/concepts/enabling-institutions.md]]"
+  - "[[wiki/concepts/formal-organization-principles.md]]"
+  - "[[wiki/concepts/external-adaptation-internal-integration.md]]"
 ---
 # 秩序概念
 

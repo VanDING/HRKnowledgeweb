@@ -27,8 +27,6 @@ related_concepts:
 related_frameworks:
   - "[[wiki/frameworks/hr-scorecard.md]]"
   - "[[wiki/frameworks/hr-bundles.md]]"
-  - 4424
-  - 6079
 related_playbooks:
   - "[[wiki/playbooks/performance-review-meeting.md]]"
   - "[[wiki/playbooks/performance-review-process.md]]"

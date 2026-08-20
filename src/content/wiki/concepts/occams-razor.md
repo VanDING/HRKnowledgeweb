@@ -25,9 +25,9 @@ status: draft
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:
-  - [[wiki/concepts/evidence-based-hrm.md]]
-  - [[wiki/concepts/first-principles-thinking.md]]
-  - [[wiki/concepts/hanlons-razor.md]]
+  - "[[wiki/concepts/evidence-based-hrm.md]]"
+  - "[[wiki/concepts/first-principles-thinking.md]]"
+  - "[[wiki/concepts/hanlons-razor.md]]"
 ---
 
 # 奥卡姆剃刀 (Occam's Razor)

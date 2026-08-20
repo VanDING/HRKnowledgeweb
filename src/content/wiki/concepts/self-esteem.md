@@ -20,15 +20,15 @@ status: draft
 created: 2026-07-07
 updated: 2026-07-07
 related_concepts:
-  - [[wiki/concepts/personality.md]]
-  - [[wiki/concepts/self-schema.md]]
-  - [[wiki/concepts/possible-selves.md]]
-  - [[wiki/concepts/self-discrepancy.md]]
-  - [[wiki/concepts/core-self-evaluation.md]]
-  - [[wiki/concepts/self-esteem-burger.md]]
-  - [[wiki/concepts/self-assessment.md]]
+  - "[[wiki/concepts/personality.md]]"
+  - "[[wiki/concepts/self-schema.md]]"
+  - "[[wiki/concepts/possible-selves.md]]"
+  - "[[wiki/concepts/self-discrepancy.md]]"
+  - "[[wiki/concepts/core-self-evaluation.md]]"
+  - "[[wiki/concepts/self-esteem-burger.md]]"
+  - "[[wiki/concepts/self-assessment.md]]"
 related_frameworks:
-  - [[wiki/frameworks/markus-kitayama-self-construal.md]]
+  - "[[wiki/frameworks/markus-kitayama-self-construal.md]]"
 ---
 # 自尊 (Self-Esteem)
 

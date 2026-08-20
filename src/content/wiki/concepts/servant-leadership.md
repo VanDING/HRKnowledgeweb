@@ -20,10 +20,10 @@ related_evidence:
   - "[[wiki/evidence/legood-2020-trust-leadership.md]]"
   - "[[wiki/evidence/lee-2019-servant-leadership.md]]"
 related_concepts:
-  - [[wiki/frameworks/authentic-leadership.md]]
-  - [[wiki/concepts/leader-roles.md]]
-  - [[wiki/concepts/leadership-ethics.md]]
-  - [[wiki/concepts/transformational-leadership-northouse.md]]
+  - "[[wiki/frameworks/authentic-leadership.md]]"
+  - "[[wiki/concepts/leader-roles.md]]"
+  - "[[wiki/concepts/leadership-ethics.md]]"
+  - "[[wiki/concepts/transformational-leadership-northouse.md]]"
 related_frameworks:
   - "[[wiki/frameworks/northouse-leadership-framework.md]]"
 related_playbooks:
@@ -32,8 +32,8 @@ related_playbooks:
 related_templates:
   - "[[wiki/templates/multifactor-leadership-questionnaire.md]]"
 related_cases:
-  - [[wiki/cases/northouse-everyone-loves-mrs-noble.md]]
-  - [[wiki/cases/northouse-servant-leadership-takes-flight.md]]
+  - "[[wiki/cases/northouse-everyone-loves-mrs-noble.md]]"
+  - "[[wiki/cases/northouse-servant-leadership-takes-flight.md]]"
 ---
 # 服务型领导
 

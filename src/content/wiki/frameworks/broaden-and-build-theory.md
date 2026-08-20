@@ -19,11 +19,11 @@ status: draft
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:
-  - [[wiki/concepts/emotions-moods.md]]
-  - [[wiki/concepts/positive-psychology.md]]
-  - [[wiki/frameworks/employee-engagement.md]]
-  - [[wiki/concepts/psychological-capital.md]]
-  - [[wiki/concepts/flow-theory.md]]
+  - "[[wiki/concepts/emotions-moods.md]]"
+  - "[[wiki/concepts/positive-psychology.md]]"
+  - "[[wiki/frameworks/employee-engagement.md]]"
+  - "[[wiki/concepts/psychological-capital.md]]"
+  - "[[wiki/concepts/flow-theory.md]]"
 ---
 
 # 拓展-建构理论 (Broaden-and-Build Theory)

@@ -31,8 +31,6 @@ related_concepts:
   - "[[wiki/concepts/people-analytics.md]]"
 related_frameworks:
   - "[[wiki/frameworks/hrcs-competency-model.md]]"
-  - 1075
-  - 9677
 related_cases:
   - "[[wiki/cases/unilever-sustainable-living.md]]"
 ---

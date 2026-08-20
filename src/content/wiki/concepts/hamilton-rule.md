@@ -19,9 +19,9 @@ status: draft
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:
-  - [[wiki/concepts/kin-selection.md]]
-  - [[wiki/concepts/inclusive-fitness.md]]
-  - [[wiki/concepts/reciprocal-altruism.md]]
+  - "[[wiki/concepts/kin-selection.md]]"
+  - "[[wiki/concepts/inclusive-fitness.md]]"
+  - "[[wiki/concepts/reciprocal-altruism.md]]"
 ---
 # 汉密尔顿法则
 

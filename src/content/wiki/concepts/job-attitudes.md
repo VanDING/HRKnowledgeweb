@@ -34,8 +34,6 @@ related_templates:
   - "[[wiki/templates/job-analysis-questionnaire.md]]"
   - "[[wiki/templates/job-description-template.md]]"
 related_cases:
-  - 5850
-  - 5675
 has_evidence: true
 related_evidence:
   - "[[wiki/evidence/harrison-2006-job-attitudes.md]]"

@@ -31,8 +31,6 @@ related_frameworks:
   - "[[wiki/frameworks/brain-stage-model.md]]"
   - "[[wiki/frameworks/dance-toward-insight.md]]"
   - "[[wiki/frameworks/create-model.md]]"
-  - 777
-  - 908
 ---
 
 # 洞察（AHA时刻的神经科学）

@@ -26,8 +26,6 @@ related_concepts:
   - "[[wiki/concepts/job-analysis.md]]"
 related_frameworks:
   - ''
-  - 9985
-  - 12081
 related_playbooks:
   - "[[wiki/playbooks/test-validation-process.md]]"
 ---

@@ -11,15 +11,15 @@ sources:
   - "Robbins & Judge, Organizational Behavior 18e"
   - "Spector, Industrial & Organizational Psychology 7e"
 related_concepts:
-  - [[wiki/concepts/social-psychology.md]]
-  - [[wiki/frameworks/cognitive-psychology.md]]
-  - [[wiki/concepts/motivation-theories.md]]
-  - [[wiki/frameworks/self-determination-theory.md]]
-  - [[wiki/concepts/self-efficacy.md]]
-  - [[wiki/concepts/emotional-intelligence.md]]
+  - "[[wiki/concepts/social-psychology.md]]"
+  - "[[wiki/frameworks/cognitive-psychology.md]]"
+  - "[[wiki/concepts/motivation-theories.md]]"
+  - "[[wiki/frameworks/self-determination-theory.md]]"
+  - "[[wiki/concepts/self-efficacy.md]]"
+  - "[[wiki/concepts/emotional-intelligence.md]]"
 related_frameworks:
-  - [[wiki/frameworks/social-cognitive-theory.md]]
-  - [[wiki/frameworks/self-determination-theory.md]]
+  - "[[wiki/frameworks/social-cognitive-theory.md]]"
+  - "[[wiki/frameworks/self-determination-theory.md]]"
 status: draft
 created: 2026-07-09
 updated: 2026-07-09

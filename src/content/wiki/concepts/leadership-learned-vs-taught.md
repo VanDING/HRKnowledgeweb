@@ -31,8 +31,6 @@ related_playbooks:
 related_templates:
   - "[[wiki/templates/multifactor-leadership-questionnaire.md]]"
 related_cases:
-  - 5121
-  - 2680
 ---
 
 # 领导力不能教，只能学

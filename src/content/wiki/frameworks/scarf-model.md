@@ -25,19 +25,19 @@ leads_to:
   - collaboration-facilitation
   - organizational-change
 related_concepts:
-  - [[wiki/concepts/amygdala-emotional-hijack.md]]
-  - [[wiki/concepts/labeling-emotion-regulation.md]]
-  - [[wiki/concepts/mindfulness-director.md]]
-  - [[wiki/concepts/mirror-neurons.md]]
-  - [[wiki/concepts/reappraisal.md]]
-  - [[wiki/frameworks/self-determination-theory.md]]
-  - [[wiki/concepts/self-directed-neuroplasticity.md]]
-  - [[wiki/concepts/seven-capital-biases.md]]
-  - [[wiki/frameworks/toward-away-states.md]]
+  - "[[wiki/concepts/amygdala-emotional-hijack.md]]"
+  - "[[wiki/concepts/labeling-emotion-regulation.md]]"
+  - "[[wiki/concepts/mindfulness-director.md]]"
+  - "[[wiki/concepts/mirror-neurons.md]]"
+  - "[[wiki/concepts/reappraisal.md]]"
+  - "[[wiki/frameworks/self-determination-theory.md]]"
+  - "[[wiki/concepts/self-directed-neuroplasticity.md]]"
+  - "[[wiki/concepts/seven-capital-biases.md]]"
+  - "[[wiki/frameworks/toward-away-states.md]]"
 related_frameworks:
-  - [[wiki/frameworks/brain-stage-model.md]]
-  - [[wiki/frameworks/creative-leadership-model.md]]
-  - [[wiki/frameworks/toward-away-states.md]]
+  - "[[wiki/frameworks/brain-stage-model.md]]"
+  - "[[wiki/frameworks/creative-leadership-model.md]]"
+  - "[[wiki/frameworks/toward-away-states.md]]"
 related_cases:
   - 
 ---

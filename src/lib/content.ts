@@ -103,11 +103,68 @@ export interface ResolvedWikilink {
   url: string;
 }
 
+export interface ContentLinkTarget {
+  url: string;
+  title: string;
+}
+
+export type ContentLinkResolver = (path: string) => ContentLinkTarget | null;
+
+// Historical source paths kept as a Web compatibility layer. The destination
+// is always an existing canonical content file; unresolved ontology gaps stay
+// visible to the built-link audit.
+const CONTENT_PATH_ALIASES: Record<string, string> = {
+  "wiki/metrics/healthcare-cost-per-capita.md": "wiki/metrics/employee-healthcare-cost-per-capita.md",
+  "wiki/frameworks/job-demands-resources.md": "wiki/frameworks/job-demands-resources-model.md",
+  "wiki/concepts/anchoring.md": "wiki/concepts/anchoring-bias.md",
+  "wiki/concepts/representativeness-heuristic.md": "wiki/concepts/representativeness.md",
+  "wiki/concepts/retention.md": "wiki/concepts/employee-retention.md",
+  "wiki/concepts/team-decision-making.md": "wiki/concepts/group-decision-making.md",
+  "wiki/frameworks/team-effectiveness-framework.md": "wiki/frameworks/team-effectiveness.md",
+  "wiki/playbooks/meeting-facilitation-guide.md": "wiki/frameworks/facilitation.md",
+  "wiki/concepts/status-hierarchy.md": "wiki/frameworks/evolutionary-status-hierarchy.md",
+  "wiki/concepts/strategic-workforce-planning.md": "wiki/concepts/workforce-planning.md",
+  "wiki/concepts/learning-development.md": "wiki/concepts/training-development.md",
+  "views/domains/learning-development.md": "views/domains/training-development.md",
+  "views/domains/psychology.md": "views/domains/psychology-foundation.md",
+  "views/domains/global-hr.md": "views/domains/strategic-hrm.md",
+  "views/topics/ob-psychology.md": "views/domains/organizational-behavior.md",
+  "views/paths/talent-management.md": "views/paths/talent-management-path.md",
+  "views/actions/performance-review-process.md": "views/actions/performance-review-meeting-action.md",
+  "views/actions/annual-salary-review.md": "views/actions/annual-salary-review-action.md",
+  "views/actions/annual-salary-adjustment.md": "views/actions/annual-salary-review-action.md",
+  "views/actions/culture-transformation-plan.md": "views/topics/culture-transformation.md",
+};
+
 // ── Constants ──
 
 
 
 // ── Wikilink Parsing ──
+
+/**
+ * Keep Obsidian alias separators from being interpreted as Markdown table
+ * delimiters. Fenced code blocks are left untouched.
+ */
+export function protectWikilinkPipes(markdown: string): string {
+  let fence: string | null = null;
+  return markdown
+    .split("\n")
+    .map((line) => {
+      const fenceMatch = line.match(/^\s*(`{3,}|~{3,})/);
+      if (fenceMatch) {
+        const marker = fenceMatch[1][0];
+        fence = fence === marker ? null : fence || marker;
+        return line;
+      }
+      if (fence) return line;
+      return line.replace(
+        /\[\[([^\]\n|]+?)(?<!\\)\|([^\]\n]+?)\]\]/g,
+        "[[$1\\|$2]]"
+      );
+    })
+    .join("\n");
+}
 
 /**
  * Parse an Obsidian wikilink like [[wiki/concepts/xxx.md|Label]]
@@ -178,9 +235,64 @@ export function parseWikilink(raw: string): ResolvedWikilink | null {
  *   [[wiki/concepts/slug.md#section|Label]]
  *   [[views/domains/slug.md|Label]]
  */
-export function transformWikilinks(markdown: string): string {
-  return markdown.replace(
-    /\[\[([^\]]+?)(?:\\\|([^\]]+?))?\]\]/g,
+export function createContentLinkResolver(
+  wikiEntries: any[],
+  viewEntries: any[] = []
+): ContentLinkResolver {
+  const exact = new Map<string, ContentLinkTarget>();
+  const wikiBySlug = new Map<string, ContentLinkTarget>();
+  const viewBySlug = new Map<string, ContentLinkTarget>();
+
+  for (const entry of wikiEntries) {
+    const entryPath = (((entry as any).slug || (entry as any).id || "") as string).replace(/\.md$/, "");
+    const type = entry?.data?.type as string | undefined;
+    const dir = type ? TYPE_TO_DIR[type] : undefined;
+    if (!entryPath || !dir) continue;
+    const slug = entryPath.split("/").pop() || entryPath;
+    const target = {
+      url: `/${dir}/${slug}/`,
+      title: entry.data.title || slug.replace(/-/g, " "),
+    };
+    exact.set(`wiki/${entryPath}.md`, target);
+    if (!wikiBySlug.has(slug)) wikiBySlug.set(slug, target);
+  }
+
+  for (const entry of viewEntries) {
+    const entryPath = (((entry as any).slug || (entry as any).id || "") as string).replace(/\.md$/, "");
+    if (!entryPath || !entry?.data?.view_type) continue;
+    const target = {
+      url: `/explore/${entryPath}/`,
+      title: entry.data.title || entryPath.split("/").pop()?.replace(/-/g, " ") || entryPath,
+    };
+    exact.set(`views/${entryPath}.md`, target);
+    const slug = entryPath.split("/").pop() || entryPath;
+    if (!viewBySlug.has(slug)) viewBySlug.set(slug, target);
+  }
+
+  for (const [alias, canonical] of Object.entries(CONTENT_PATH_ALIASES)) {
+    const target = exact.get(canonical);
+    if (target) exact.set(alias, target);
+  }
+
+  return (path: string) => {
+    const normalized = path
+      .trim()
+      .replace(/^['"]+|['"]+$/g, "")
+      .replace(/#.*$/, "")
+      .replace(/^(?:\.\.\/|\.\/)+/, "")
+      .replace(/^\//, "");
+    const withExtension = normalized.endsWith(".md") ? normalized : `${normalized}.md`;
+    const direct = exact.get(withExtension);
+    if (direct) return direct;
+    if (normalized.startsWith("raw/")) return null;
+    const slug = normalized.split("/").pop()?.replace(/\.md$/, "") || "";
+    return wikiBySlug.get(slug) || viewBySlug.get(slug) || null;
+  };
+}
+
+export function transformWikilinks(markdown: string, resolver?: ContentLinkResolver): string {
+  const transformed = markdown.replace(
+    /\[\[([^\]|]+?)(?:(?:\\\||\|)([^\]]+?))?\]\]/g,
     (_, path: string, label: string | undefined) => {
       // Handle escaped pipe (\|) as alias separator
       const normalizedPath = path.replace(/\\\|/g, "|");
@@ -195,19 +307,46 @@ export function transformWikilinks(markdown: string): string {
       const anchor = path.match(/#(.+)$/)?.[1] || "";
       const parts = cleanPath.split("/");
       let url = "#";
-      const displayLabel = finalLabel || parts[parts.length - 1];
+      let displayLabel = finalLabel || parts[parts.length - 1];
+      const resolved = resolver?.(path.replace(/#.*$/, ""));
 
-      if (parts[0] === "wiki" && parts.length >= 3) {
+      if (resolved) {
+        url = `${resolved.url}${anchor ? `#${anchor}` : ""}`;
+        if (!finalLabel) displayLabel = resolved.title;
+      }
+
+      if (!resolved && parts[0] === "wiki" && parts.length >= 3) {
         const cardType = parts[1];
         const slug = parts.slice(2).join("/");
         // Strip .md from slug if present
         const cleanSlug = slug.replace(/\.md$/, "");
         url = `/${cardType}/${cleanSlug}/${anchor ? `#${anchor}` : ""}`;
-      } else if (parts[0] === "views") {
+      } else if (!resolved && parts[0] === "views") {
         url = `/explore/${parts.slice(1).join("/").replace(/\.md$/, "")}${anchor ? `#${anchor}` : ""}`;
       }
 
       return `<a href="${url}" class="wikilink">${displayLabel}</a>`;
+    }
+  );
+
+  return transformed.replace(
+    /href=(["'])((?:(?:\.\.\/|\.\/)+)?\/?[^"'#?:]+?\.md)(#[^"']*)?\1/g,
+    (match, quote: string, rawPath: string, anchor: string | undefined) => {
+      const normalized = rawPath
+        .replace(/^(?:\.\.\/|\.\/)+/, "")
+        .replace(/^\//, "");
+      const resolved = resolver?.(normalized);
+      if (resolved) return `href=${quote}${resolved.url}${anchor || ""}${quote}`;
+
+      const cleanPath = normalized.replace(/\.md$/, "");
+      const parts = cleanPath.split("/");
+      if (parts[0] === "wiki" && parts.length >= 3) {
+        return `href=${quote}/${parts[1]}/${parts.slice(2).join("/")}/${anchor || ""}${quote}`;
+      }
+      if (parts[0] === "views" && parts.length >= 3) {
+        return `href=${quote}/explore/${parts.slice(1).join("/")}/${anchor || ""}${quote}`;
+      }
+      return match;
     }
   );
 }

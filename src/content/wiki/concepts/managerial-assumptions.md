@@ -33,8 +33,6 @@ related_concepts:
 related_frameworks:
   - "[[wiki/frameworks/theory-x.md]]"
   - "[[wiki/frameworks/theory-y.md]]"
-  - 1534
-  - 3258
   - "[[wiki/frameworks/principles-scientific-management.md]]"
 ---
 # 管理假设

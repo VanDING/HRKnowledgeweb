@@ -2,13 +2,21 @@
 import { getCollection } from "astro:content";
 import BaseLayout from "@layouts/BaseLayout.astro";
 import SearchFilterBar from "@components/search/SearchFilterBar.astro";
-import { CARD_TYPES } from "@lib/domains";
+import { CARD_TYPES, VIEW_TYPES } from "@lib/domains";
 
-const allEntries = await getCollection("wiki");
+const [allEntries, allViews] = await Promise.all([
+  getCollection("wiki"),
+  getCollection("views"),
+]);
+const searchableWiki = allEntries.filter(e => CARD_TYPES.some(ct => ct.type === e.data.type));
+const searchableViews = allViews.filter(e => e.data.view_type);
+const searchableCount = searchableWiki.length + searchableViews.length;
 
 const cardTypes = [
   { type: "", label: "All Types", i18nKey: "search.filter-all" },
   ...CARD_TYPES.map((ct) => ({ type: ct.type, label: ct.label + "s", i18nKey: "cardtype." + ct.type })),
+  ...VIEW_TYPES.map((vt) => ({ type: vt.type, label: vt.label, i18nKey: "viewtype." + vt.type })),
+  { type: "domain", label: "Domain Views", i18nKey: "viewtype.domain" },
 ];
 
 // Search index loaded via async JSON endpoint at /search/index.json
@@ -20,7 +28,7 @@ const cardTypes = [
     <!-- Search Header -->
     <header class="page-header">
       <h1 class="page-h1" data-i18n="nav.search">Search</h1>
-      <p class="page-subtitle">{allEntries.length} <span data-i18n="stats.cards">cards</span> across {CARD_TYPES.length} <span data-i18n="stats.card-types">types</span></p>
+      <p class="page-subtitle">{searchableCount} searchable entries across cards and views</p>
     </header>
 
     <!-- Search Bar -->
@@ -86,13 +94,16 @@ const cardTypes = [
             domains: item.domains || [],
             sources: item.sources || [],
             status: item.status || '',
+            aliasesText: (item.aliases || []).join(' '),
+            tagsText: (item.tags || []).join(' '),
             domainsText: (item.domains || []).join(' '),
             sourcesText: (item.sources || []).join(' '),
+            url: item.url,
           };
         });
         miniSearch = new MiniSearch({
-          fields: ['title', 'description', 'domainsText', 'typeLabel', 'sourcesText'],
-          storeFields: ['id', 'title', 'description', 'type', 'typeLabel', 'symbol', 'dir', 'slug', 'domains', 'sources', 'status'],
+          fields: ['title', 'description', 'aliasesText', 'tagsText', 'domainsText', 'typeLabel', 'sourcesText'],
+          storeFields: ['id', 'title', 'description', 'type', 'typeLabel', 'symbol', 'dir', 'slug', 'url', 'domains', 'sources', 'status'],
           searchOptions: {
             prefix: true,
             fuzzy: 0.2,
@@ -186,8 +197,9 @@ const cardTypes = [
       results.innerHTML = filtered.slice(0, 50).map((item, i) => {
         const domains = item.domains || [];
         const sources = item.sources || [];
+        const itemUrl = escapeHtml(item.url || ('/' + item.dir + '/' + item.slug + '/'));
         return `
-          <a href="/${item.dir}/${item.slug}/" class="showcase-row" style="padding:1rem 0;">
+          <a href="${itemUrl}" class="showcase-row" style="padding:1rem 0;">
             <span class="num" style="align-self:start;margin-top:1px;">${(i + 1).toString().padStart(2, '0')}</span>
             <div>
               <div class="search-result-title-line">

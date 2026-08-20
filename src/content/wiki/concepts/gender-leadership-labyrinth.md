@@ -22,12 +22,12 @@ related_concepts:
   - "[[wiki/concepts/culture-and-leadership.md]]"
   - "[[wiki/concepts/glass-ceiling.md]]"
 related_playbooks:
-  - [[wiki/playbooks/psychological-safety-toolkit.md]]
-  - [[wiki/playbooks/succession-process.md]]
+  - "[[wiki/playbooks/psychological-safety-toolkit.md]]"
+  - "[[wiki/playbooks/succession-process.md]]"
 related_templates:
-  - [[wiki/templates/multifactor-leadership-questionnaire.md]]
+  - "[[wiki/templates/multifactor-leadership-questionnaire.md]]"
 related_cases:
-  - [[wiki/cases/northouse-glass-ceiling.md]]
+  - "[[wiki/cases/northouse-glass-ceiling.md]]"
 ---
 
 # 领导力迷宫——性别与领导

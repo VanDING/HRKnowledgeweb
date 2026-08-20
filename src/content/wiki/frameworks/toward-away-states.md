@@ -28,14 +28,14 @@ leads_to:
   - "labeling-emotion-regulation"
   - "reappraisal"
 related_concepts:
-  - [[wiki/concepts/allostatic-load.md]]
-  - [[wiki/concepts/amygdala-emotional-hijack.md]]
-  - [[wiki/concepts/burnout.md]]
-  - [[wiki/concepts/coping-strategies.md]]
-  - [[wiki/concepts/dopamine-norepinephrine.md]]
-  - [[wiki/concepts/labeling-emotion-regulation.md]]
-  - [[wiki/concepts/mindfulness-director.md]]
-  - [[wiki/concepts/reappraisal.md]]
+  - "[[wiki/concepts/allostatic-load.md]]"
+  - "[[wiki/concepts/amygdala-emotional-hijack.md]]"
+  - "[[wiki/concepts/burnout.md]]"
+  - "[[wiki/concepts/coping-strategies.md]]"
+  - "[[wiki/concepts/dopamine-norepinephrine.md]]"
+  - "[[wiki/concepts/labeling-emotion-regulation.md]]"
+  - "[[wiki/concepts/mindfulness-director.md]]"
+  - "[[wiki/concepts/reappraisal.md]]"
 related_frameworks:
   - "[[wiki/frameworks/scarf-model.md]]"
   - "[[wiki/frameworks/brain-stage-model.md]]"

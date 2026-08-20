@@ -21,14 +21,14 @@ status: draft
 created: 2026-07-07
 updated: 2026-07-07
 related_concepts:
-  - [[wiki/concepts/personality.md]]
-  - [[wiki/concepts/big-five-personality.md]]
-  - [[wiki/concepts/extraversion-arousal-theory.md]]
-  - [[wiki/concepts/shyness.md]]
-  - [[wiki/concepts/social-anxiety.md]]
+  - "[[wiki/concepts/personality.md]]"
+  - "[[wiki/concepts/big-five-personality.md]]"
+  - "[[wiki/concepts/extraversion-arousal-theory.md]]"
+  - "[[wiki/concepts/shyness.md]]"
+  - "[[wiki/concepts/social-anxiety.md]]"
 related_frameworks:
-  - [[wiki/frameworks/eysenck-pen-model.md]]
-  - [[wiki/frameworks/big-five-personality-model.md]]
+  - "[[wiki/frameworks/eysenck-pen-model.md]]"
+  - "[[wiki/frameworks/big-five-personality-model.md]]"
 ---
 # 外向-内向 (Extraversion-Introversion)
 

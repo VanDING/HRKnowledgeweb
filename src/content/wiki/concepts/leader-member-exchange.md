@@ -20,24 +20,24 @@ status: draft
 created: 2026-07-04
 updated: 2026-07-05
 related_concepts:
-  - [[wiki/concepts/followership.md]]
-  - [[wiki/concepts/leadership-definition.md]]
-  - [[wiki/concepts/style-approach-leadership.md]]
-  - [[wiki/concepts/transformational-leadership-northouse.md]]
+  - "[[wiki/concepts/followership.md]]"
+  - "[[wiki/concepts/leadership-definition.md]]"
+  - "[[wiki/concepts/style-approach-leadership.md]]"
+  - "[[wiki/concepts/transformational-leadership-northouse.md]]"
 related_frameworks:
-  - [[wiki/frameworks/northouse-leadership-framework.md]]
-  - [[wiki/frameworks/social-exchange-theory.md]]
+  - "[[wiki/frameworks/northouse-leadership-framework.md]]"
+  - "[[wiki/frameworks/social-exchange-theory.md]]"
 related_playbooks:
-  - [[wiki/playbooks/change-management-process.md]]
-  - [[wiki/playbooks/psychological-safety-toolkit.md]]
-  - [[wiki/playbooks/succession-process.md]]
+  - "[[wiki/playbooks/change-management-process.md]]"
+  - "[[wiki/playbooks/psychological-safety-toolkit.md]]"
+  - "[[wiki/playbooks/succession-process.md]]"
 related_templates:
-  - [[wiki/templates/change-readiness-assessment.md]]
-  - [[wiki/templates/lmx-7-questionnaire.md]]
-  - [[wiki/templates/multifactor-leadership-questionnaire.md]]
+  - "[[wiki/templates/change-readiness-assessment.md]]"
+  - "[[wiki/templates/lmx-7-questionnaire.md]]"
+  - "[[wiki/templates/multifactor-leadership-questionnaire.md]]"
 related_cases:
-  - [[wiki/cases/northouse-lmx-best-assignments.md]]
-  - [[wiki/cases/northouse-lmx-working-fair.md]]
+  - "[[wiki/cases/northouse-lmx-best-assignments.md]]"
+  - "[[wiki/cases/northouse-lmx-working-fair.md]]"
 has_evidence: true
 related_evidence:
   - "[[wiki/evidence/gerstner-1997-lmx-meta.md]]"

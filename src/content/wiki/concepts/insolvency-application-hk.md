@@ -28,11 +28,11 @@ status: draft
 created: 2026-08-05
 updated: 2026-08-05
 related_concepts:
-  - [[wiki/concepts/insolvency-protection-fund-hk.md]]
-  - [[wiki/concepts/insolvency-claim-hk.md]]
-  - [[wiki/concepts/insolvency-claim-types-hk.md]]
-  - [[wiki/concepts/insolvency-subrogation-hk.md]]
-  - [[wiki/concepts/wage-payment-hk.md]]
+  - "[[wiki/concepts/insolvency-protection-fund-hk.md]]"
+  - "[[wiki/concepts/insolvency-claim-hk.md]]"
+  - "[[wiki/concepts/insolvency-claim-types-hk.md]]"
+  - "[[wiki/concepts/insolvency-subrogation-hk.md]]"
+  - "[[wiki/concepts/wage-payment-hk.md]]"
 ---
 
 # 特惠金申请程序与时限（香港）

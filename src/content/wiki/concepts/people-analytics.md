@@ -25,27 +25,27 @@ created: 2026-07-03
 updated: 2026-07-08
 has_misconceptions: true
 related_concepts:
-  - [[wiki/concepts/evidence-based-hrm.md]]
-  - [[wiki/concepts/strategic-hrm.md]]
-  - [[wiki/concepts/hrm-and-performance.md]]
-  - [[wiki/concepts/analytics-designer-interpreter.md]]
-  - [[wiki/concepts/hr-innovator-integrator.md]]
-  - [[wiki/concepts/ml-in-hr.md]]
-  - [[wiki/concepts/evidence-based-hr.md]]
+  - "[[wiki/concepts/evidence-based-hrm.md]]"
+  - "[[wiki/concepts/strategic-hrm.md]]"
+  - "[[wiki/concepts/hrm-and-performance.md]]"
+  - "[[wiki/concepts/analytics-designer-interpreter.md]]"
+  - "[[wiki/concepts/hr-innovator-integrator.md]]"
+  - "[[wiki/concepts/ml-in-hr.md]]"
+  - "[[wiki/concepts/evidence-based-hr.md]]"
 has_evidence: true
 related_evidence:
   - "[[wiki/evidence/aon-2026-human-capital-trends.md]]"
 related_frameworks:
-  - [[wiki/frameworks/hr-scorecard.md]]
-  - [[wiki/frameworks/acai-model.md]]
-  - [[wiki/frameworks/lamp-framework.md]]
+  - "[[wiki/frameworks/hr-scorecard.md]]"
+  - "[[wiki/frameworks/acai-model.md]]"
+  - "[[wiki/frameworks/lamp-framework.md]]"
 related_playbooks:
-  - [[wiki/playbooks/people-analytics-project.md]]
-  - [[wiki/playbooks/salary-survey-process.md]]
-  - [[wiki/playbooks/test-validation-process.md]]
+  - "[[wiki/playbooks/people-analytics-project.md]]"
+  - "[[wiki/playbooks/salary-survey-process.md]]"
+  - "[[wiki/playbooks/test-validation-process.md]]"
 related_metrics:
-  - [[wiki/metrics/engagement-score.md]]
-  - [[wiki/metrics/hr-metrics-overview.md]]
+  - "[[wiki/metrics/engagement-score.md]]"
+  - "[[wiki/metrics/hr-metrics-overview.md]]"
 ---
 # 人员分析 (People Analytics)
 ## 共识定义

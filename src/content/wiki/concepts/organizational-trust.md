@@ -25,13 +25,13 @@ status: draft
 created: 2026-07-07
 updated: 2026-07-07
 related_concepts:
-  - [[wiki/concepts/trust.md]]
-  - [[wiki/concepts/psychological-safety.md]]
-  - [[wiki/concepts/organizational-culture-ob.md]]
-  - [[wiki/concepts/organizational-commitment.md]]
-  - [[wiki/frameworks/employee-engagement.md]]
-  - [[wiki/concepts/justice.md]]
-  - [[wiki/concepts/employee-voice.md]]
+  - "[[wiki/concepts/trust.md]]"
+  - "[[wiki/concepts/psychological-safety.md]]"
+  - "[[wiki/concepts/organizational-culture-ob.md]]"
+  - "[[wiki/concepts/organizational-commitment.md]]"
+  - "[[wiki/frameworks/employee-engagement.md]]"
+  - "[[wiki/concepts/justice.md]]"
+  - "[[wiki/concepts/employee-voice.md]]"
 ---
 # 组织信任 (Organizational Trust)
 

@@ -25,14 +25,14 @@ status: draft
 created: 2026-07-07
 updated: 2026-07-07
 related_concepts:
-  - [[wiki/concepts/participation.md]]
-  - [[wiki/concepts/job-design.md]]
-  - [[wiki/concepts/self-managed-teams.md]]
-  - [[wiki/frameworks/job-characteristics-model.md]]
-  - [[wiki/concepts/employee-involvement.md]]
-  - [[wiki/frameworks/employee-engagement.md]]
+  - "[[wiki/concepts/participation.md]]"
+  - "[[wiki/concepts/job-design.md]]"
+  - "[[wiki/concepts/self-managed-teams.md]]"
+  - "[[wiki/frameworks/job-characteristics-model.md]]"
+  - "[[wiki/concepts/employee-involvement.md]]"
+  - "[[wiki/frameworks/employee-engagement.md]]"
 related_frameworks:
-  - [[wiki/frameworks/job-characteristics-model.md]]
+  - "[[wiki/frameworks/job-characteristics-model.md]]"
 ---
 # 授权 (Empowerment)
 

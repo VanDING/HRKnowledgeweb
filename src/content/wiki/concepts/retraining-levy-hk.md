@@ -25,9 +25,9 @@ status: draft
 created: 2026-08-05
 updated: 2026-08-05
 related_concepts:
-  - [[wiki/concepts/retraining-council-hk.md]]
-  - [[wiki/concepts/retraining-scheme-hk.md]]
-  - [[wiki/concepts/ec-insurance-levy-hk.md]]
+  - "[[wiki/concepts/retraining-council-hk.md]]"
+  - "[[wiki/concepts/retraining-scheme-hk.md]]"
+  - "[[wiki/concepts/ec-insurance-levy-hk.md]]"
 ---
 
 # 再培训征款（香港）

@@ -25,11 +25,11 @@ status: draft
 created: 2026-08-05
 updated: 2026-08-05
 related_concepts:
-  - [[wiki/concepts/retraining-scheme-hk.md]]
-  - [[wiki/concepts/retraining-eligibility-hk.md]]
-  - [[wiki/concepts/retraining-levy-hk.md]]
-  - [[wiki/concepts/retraining-allowance-hk.md]]
-  - [[wiki/concepts/ec-assistance-fund-hk.md]]
+  - "[[wiki/concepts/retraining-scheme-hk.md]]"
+  - "[[wiki/concepts/retraining-eligibility-hk.md]]"
+  - "[[wiki/concepts/retraining-levy-hk.md]]"
+  - "[[wiki/concepts/retraining-allowance-hk.md]]"
+  - "[[wiki/concepts/ec-assistance-fund-hk.md]]"
 ---
 
 # 雇员再培训局设立与职能（香港）

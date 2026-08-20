@@ -2,7 +2,8 @@
 import { getCollection } from "astro:content";
 import { Marked } from "marked";
 import WikiLayout from "@layouts/WikiLayout.astro";
-import { cardTypeLabel, transformWikilinks, safeStrings, safePlainStrings } from "@lib/content";
+import { cardTypeLabel, protectWikilinkPipes, transformWikilinks, safeStrings, safePlainStrings } from "@lib/content";
+import { getContentIndex } from "@lib/content-index";
 import { TYPE_TO_DIR, CARD_TYPE_MAP } from "@lib/domains";
 
 const marked = new Marked({ gfm: true });
@@ -39,6 +40,7 @@ export interface Props { entry: any; }
 
 const { entry } = Astro.props;
 const { data, body } = entry;
+const { resolveContentLink } = await getContentIndex();
 const fullSlug = ((entry as any).slug || (entry as any).id || "") as string;
 const dirFromSlug = fullSlug.split("/")[0] || "concepts";
 
@@ -79,7 +81,9 @@ for (const [field, info] of Object.entries(fieldToLabel)) {
     .filter((s: any) => typeof s === "string" && s.trim())
     .map((s: string) => {
       // Strip [[wiki/...|Label]] or plain wiki/... format
-      let clean = s.replace(/^\[\[|\]\]$/g, ""); // Strip outer brackets
+      let clean = s.trim().replace(/^['"]+|['"]+$/g, "");
+      clean = clean.replace(/^\[\[|\]\]$/g, ""); // Strip outer brackets
+      clean = clean.replace(/^['"]+|['"]+$/g, "");
       clean = clean.replace(/\\\|/g, "|"); // Normalize escaped pipe used as alias separator
       // Extract label if |Label suffix exists
       let label = "";
@@ -88,21 +92,23 @@ for (const [field, info] of Object.entries(fieldToLabel)) {
         label = clean.slice(pipeIdx + 1).trim();
         clean = clean.slice(0, pipeIdx);
       }
+      const sourcePath = clean.includes("/") ? clean : `wiki/${info.dir}/${clean}.md`;
+      const resolved = resolveContentLink(sourcePath);
       // Remove .md extension and wiki/ prefix
       clean = clean.replace(/\.md$/, "");
       const parts = clean.replace(/^wiki\//, "").split("/");
       const slug = parts.pop() || "";
       // Generate name: use label if present, otherwise slug → title case
-      const name = label || slug.replace(/-/g, " ").replace(/\b\w/g, (c: string) => c.toUpperCase());
+      const name = label || resolved?.title || slug.replace(/-/g, " ").replace(/\b\w/g, (c: string) => c.toUpperCase());
       // URL: /{dir}/{slug}/ (e.g. /concepts/performance-management/)
-      return { name, url: `/${info.dir}/${slug}/` };
+      return { name, url: resolved?.url || `/${info.dir}/${slug}/` };
     });
   if (items.length) sidebarGroups.push({ ...info, items });
 }
 
 // Convert markdown to HTML, then transform wikilinks
 let bodyHtml = body
-  ? transformWikilinks(marked.parse(body, { async: false }) as string)
+  ? transformWikilinks(marked.parse(protectWikilinkPipes(body), { async: false }) as string, resolveContentLink)
   : "";
 // Strip the first <h1> from rendered content (duplicates the page title)
 bodyHtml = bodyHtml.replace(/<h1>.*?<\/h1>\s*/i, "");

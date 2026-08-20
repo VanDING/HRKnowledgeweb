@@ -35,8 +35,6 @@ related_frameworks:
   - "[[wiki/frameworks/maslach-burnout-inventory.md]]"
   - "[[wiki/frameworks/job-demands-resources-model.md]]"
 related_cases:
-  - 12509
-  - 12492
 has_evidence: true
 related_evidence:
   - "[[wiki/evidence/lee-ashforth-1996-burnout.md]]"

@@ -20,14 +20,14 @@ status: draft
 created: 2026-07-09
 updated: 2026-07-09
 related_concepts:
-  - [[wiki/concepts/active-listening.md]]
-  - [[wiki/concepts/feedback.md]]
-  - [[wiki/concepts/conflict-resolution.md]]
-  - [[wiki/concepts/crucial-conversations.md]]
+  - "[[wiki/concepts/active-listening.md]]"
+  - "[[wiki/concepts/feedback.md]]"
+  - "[[wiki/concepts/conflict-resolution.md]]"
+  - "[[wiki/concepts/crucial-conversations.md]]"
 related_frameworks:
-  - [[wiki/concepts/self-determination-theory-sdt.md]]
+  - "[[wiki/concepts/self-determination-theory-sdt.md]]"
 related_cases:
-  - [[wiki/cases/bandura-hemingway.md]]
+  - "[[wiki/cases/bandura-hemingway.md]]"
 ---
 
 # 沟通焦虑(Communication Apprehension)

@@ -26,10 +26,10 @@ status: draft
 created: 2026-08-05
 updated: 2026-08-05
 related_concepts:
-  - [[wiki/concepts/minor-claims-board-hk.md]]
-  - [[wiki/concepts/minor-claims-jurisdiction-hk.md]]
-  - [[wiki/concepts/minor-claims-procedure-hk.md]]
-  - [[wiki/concepts/minor-claims-appeal-hk.md]]
+  - "[[wiki/concepts/minor-claims-board-hk.md]]"
+  - "[[wiki/concepts/minor-claims-jurisdiction-hk.md]]"
+  - "[[wiki/concepts/minor-claims-procedure-hk.md]]"
+  - "[[wiki/concepts/minor-claims-appeal-hk.md]]"
 ---
 
 # 仲裁裁决与执行（香港）

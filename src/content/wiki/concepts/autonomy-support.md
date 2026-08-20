@@ -23,12 +23,12 @@ status: draft
 created: 2026-07-09
 updated: 2026-07-09
 related_concepts:
-  - [[wiki/concepts/autonomy-self-determination.md]]
-  - [[wiki/concepts/intrinsic-extrinsic-motivation.md]]
-  - [[wiki/concepts/flow-experience.md]]
+  - "[[wiki/concepts/autonomy-self-determination.md]]"
+  - "[[wiki/concepts/intrinsic-extrinsic-motivation.md]]"
+  - "[[wiki/concepts/flow-experience.md]]"
 related_frameworks:
-  - [[wiki/frameworks/self-determination-theory.md]]
-  - [[wiki/frameworks/job-characteristics-model.md]]
+  - "[[wiki/frameworks/self-determination-theory.md]]"
+  - "[[wiki/frameworks/job-characteristics-model.md]]"
 ---
 
 # 自主性支持

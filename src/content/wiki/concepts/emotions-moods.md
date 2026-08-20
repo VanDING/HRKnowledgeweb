@@ -30,8 +30,6 @@ related_frameworks:
   - "[[wiki/frameworks/affective-events-theory.md]]"
   - "[[wiki/frameworks/broaden-and-build-theory.md]]"
 related_cases:
-  - 14045
-  - 11747
 ---
 # Emotions and Moods in the Workplace
 ## 共识定义

@@ -26,11 +26,11 @@ status: draft
 created: 2026-07-09
 updated: 2026-07-09
 related_concepts:
-  - [[wiki/concepts/social-anxiety-disorder.md]]
-  - [[wiki/concepts/dominance-hierarchy.md]]
-  - [[wiki/concepts/relative-deprivation.md]]
-  - [[wiki/concepts/perception-and-attribution.md]]
-  - [[wiki/concepts/employee-wellbeing.md]]
+  - "[[wiki/concepts/social-anxiety-disorder.md]]"
+  - "[[wiki/concepts/dominance-hierarchy.md]]"
+  - "[[wiki/concepts/relative-deprivation.md]]"
+  - "[[wiki/concepts/perception-and-attribution.md]]"
+  - "[[wiki/concepts/employee-wellbeing.md]]"
 ---
 
 # 社会地位

@@ -16,9 +16,9 @@ status: draft
 created: 2026-07-07
 updated: 2026-07-07
 related_concepts:
-  - [[wiki/concepts/cross-cultural-leadership-globe.md]]
-  - [[wiki/concepts/leadership-motive-pattern.md]]
-  - [[wiki/concepts/gender-leadership-labyrinth.md]]
+  - "[[wiki/concepts/cross-cultural-leadership-globe.md]]"
+  - "[[wiki/concepts/leadership-motive-pattern.md]]"
+  - "[[wiki/concepts/gender-leadership-labyrinth.md]]"
 ---
 ## 共识定义
 

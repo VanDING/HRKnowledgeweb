@@ -26,9 +26,9 @@ status: draft
 created: 2026-08-05
 updated: 2026-08-05
 related_concepts:
-  - [[wiki/concepts/retraining-council-hk.md]]
-  - [[wiki/concepts/retraining-scheme-hk.md]]
-  - [[wiki/concepts/retraining-eligibility-hk.md]]
+  - "[[wiki/concepts/retraining-council-hk.md]]"
+  - "[[wiki/concepts/retraining-scheme-hk.md]]"
+  - "[[wiki/concepts/retraining-eligibility-hk.md]]"
 ---
 
 # 再培训津贴（香港）

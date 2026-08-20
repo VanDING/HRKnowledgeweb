@@ -22,11 +22,11 @@ status: draft
 created: 2026-07-07
 updated: 2026-07-07
 related_concepts:
-  - [[wiki/concepts/depression-cognitive-style.md]]
-  - [[wiki/concepts/learned-helplessness.md]]
-  - [[wiki/concepts/burnout.md]]
-  - [[wiki/concepts/emotional-exhaustion.md]]
-  - [[wiki/concepts/explanatory-style.md]]
+  - "[[wiki/concepts/depression-cognitive-style.md]]"
+  - "[[wiki/concepts/learned-helplessness.md]]"
+  - "[[wiki/concepts/burnout.md]]"
+  - "[[wiki/concepts/emotional-exhaustion.md]]"
+  - "[[wiki/concepts/explanatory-style.md]]"
 ---
 # 重性抑郁障碍
 

@@ -24,17 +24,15 @@ status: draft
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:
-  - [[wiki/concepts/b-cognition.md]]
-  - [[wiki/concepts/b-values.md]]
-  - [[wiki/concepts/higher-and-lower-needs.md]]
-  - [[wiki/concepts/peak-experience.md]]
-  - [[wiki/concepts/self-actualization.md]]
+  - "[[wiki/concepts/b-cognition.md]]"
+  - "[[wiki/concepts/b-values.md]]"
+  - "[[wiki/concepts/higher-and-lower-needs.md]]"
+  - "[[wiki/concepts/peak-experience.md]]"
+  - "[[wiki/concepts/self-actualization.md]]"
 related_frameworks:
-  - [[wiki/frameworks/hierarchy-of-needs.md]]
-  - 11282
-  - 11874
+  - "[[wiki/frameworks/hierarchy-of-needs.md]]"
 related_templates:
-  - [[wiki/templates/porter-lawler-need-satisfaction-survey.md]]
+  - "[[wiki/templates/porter-lawler-need-satisfaction-survey.md]]"
 ---
 # 元动机 (Metamotivation)
 

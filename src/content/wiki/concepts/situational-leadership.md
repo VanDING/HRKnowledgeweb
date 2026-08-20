@@ -17,18 +17,18 @@ status: draft
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:
-  - [[wiki/concepts/leadership-theories.md]]
-  - [[wiki/concepts/adaptive-leadership.md]]
-  - [[wiki/concepts/distributed-leadership.md]]
+  - "[[wiki/concepts/leadership-theories.md]]"
+  - "[[wiki/concepts/adaptive-leadership.md]]"
+  - "[[wiki/concepts/distributed-leadership.md]]"
 related_frameworks:
-  - [[wiki/frameworks/situational-leadership.md]]
-  - [[wiki/frameworks/path-goal-theory.md]]
-  - [[wiki/frameworks/contingency-leadership.md]]
+  - "[[wiki/frameworks/situational-leadership.md]]"
+  - "[[wiki/frameworks/path-goal-theory.md]]"
+  - "[[wiki/frameworks/contingency-leadership.md]]"
 related_playbooks:
-  - [[wiki/playbooks/psychological-safety-toolkit.md]]
-  - [[wiki/playbooks/succession-process.md]]
+  - "[[wiki/playbooks/psychological-safety-toolkit.md]]"
+  - "[[wiki/playbooks/succession-process.md]]"
 related_templates:
-  - [[wiki/templates/multifactor-leadership-questionnaire.md]]
+  - "[[wiki/templates/multifactor-leadership-questionnaire.md]]"
 ---
 # 情境领导 (Situational Leadership)
 

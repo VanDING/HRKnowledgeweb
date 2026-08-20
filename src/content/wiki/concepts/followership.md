@@ -15,9 +15,9 @@ status: draft
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:
-  - [[wiki/frameworks/leader-member-exchange.md]]
-  - [[wiki/concepts/leadership-definition.md]]
-  - [[wiki/concepts/leadership-ethics.md]]
+  - "[[wiki/frameworks/leader-member-exchange.md]]"
+  - "[[wiki/concepts/leadership-definition.md]]"
+  - "[[wiki/concepts/leadership-ethics.md]]"
 related_frameworks:
   - "[[wiki/frameworks/northouse-leadership-framework.md]]"
 ---

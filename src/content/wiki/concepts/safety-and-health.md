@@ -32,8 +32,6 @@ related_concepts:
   - "[[wiki/concepts/occupational-disease.md]]"
   - "[[wiki/concepts/work-injury-insurance.md]]"
   - "[[wiki/concepts/work-safety.md]]"
-  - 31502
-  - 34301
 related_playbooks:
   - "[[wiki/playbooks/return-to-work.md]]"
   - "[[wiki/playbooks/safety-incident-response.md]]"

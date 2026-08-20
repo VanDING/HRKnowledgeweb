@@ -22,10 +22,10 @@ status: stable
 created: 2026-07-03
 updated: 2026-07-08
 related_concepts:
-  - [[wiki/concepts/hr-strategy-foundation.md]]
-  - [[wiki/concepts/human-resource-management.md]]
-  - [[wiki/concepts/special-training-issues.md]]
-  - [[wiki/concepts/succession-planning.md]]
+  - "[[wiki/concepts/hr-strategy-foundation.md]]"
+  - "[[wiki/concepts/human-resource-management.md]]"
+  - "[[wiki/concepts/special-training-issues.md]]"
+  - "[[wiki/concepts/succession-planning.md]]"
 related_frameworks:
   - "[[wiki/frameworks/hofstede-cultural-dimensions.md]]"
   - "[[wiki/frameworks/cultural-psychology.md]]"

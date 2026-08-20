@@ -19,13 +19,13 @@ status: draft
 created: 2026-07-06
 updated: 2026-07-09
 related_concepts:
-  - [[wiki/concepts/change-management.md]]
-  - [[wiki/concepts/organization-development.md]]
-  - [[wiki/concepts/organizational-culture.md]]
-  - [[wiki/concepts/organizational-effectiveness.md]]
-  - [[wiki/concepts/competing-values-framework.md]]
+  - "[[wiki/concepts/change-management.md]]"
+  - "[[wiki/concepts/organization-development.md]]"
+  - "[[wiki/concepts/organizational-culture.md]]"
+  - "[[wiki/concepts/organizational-effectiveness.md]]"
+  - "[[wiki/concepts/competing-values-framework.md]]"
 related_frameworks:
-- [[wiki/frameworks/schein-culture-model.md]]
+- "[[wiki/frameworks/schein-culture-model.md]]"
 ---
 # 竞争价值框架 (Competing Values Framework, CVF)
 

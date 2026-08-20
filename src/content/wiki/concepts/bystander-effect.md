@@ -18,8 +18,6 @@ related_concepts:
   - "[[wiki/concepts/empathy-trust-leadership.md]]"
 related_frameworks:
   - "[[wiki/frameworks/group-dynamics.md]]"
-  - 16914
-  - 17280
 ---
 # 旁观者效应 (Bystander Effect)
 

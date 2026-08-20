@@ -20,11 +20,11 @@ status: draft
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:
-  - [[wiki/concepts/positive-psychology-happiness.md]]
-  - [[wiki/concepts/positive-emotions.md]]
-  - [[wiki/concepts/optimistic-bias.md]]
-  - [[wiki/concepts/happiness-set-point.md]]
-  - [[wiki/concepts/eudaimonia.md]]
+  - "[[wiki/concepts/positive-psychology-happiness.md]]"
+  - "[[wiki/concepts/positive-emotions.md]]"
+  - "[[wiki/concepts/optimistic-bias.md]]"
+  - "[[wiki/concepts/happiness-set-point.md]]"
+  - "[[wiki/concepts/eudaimonia.md]]"
 related_frameworks: []
 ---
 # 主观幸福感 (Subjective Well-Being)

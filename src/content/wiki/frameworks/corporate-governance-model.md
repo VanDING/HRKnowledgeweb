@@ -24,15 +24,15 @@ status: draft
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:
-  - [[wiki/concepts/leadership-ethics.md]]
-  - [[wiki/concepts/distributed-leadership.md]]
-  - [[wiki/concepts/leadership-theories.md]]
-  - [[wiki/concepts/diagnostic-models.md]]
+  - "[[wiki/concepts/leadership-ethics.md]]"
+  - "[[wiki/concepts/distributed-leadership.md]]"
+  - "[[wiki/concepts/leadership-theories.md]]"
+  - "[[wiki/concepts/diagnostic-models.md]]"
 related_frameworks:
-  - [[wiki/frameworks/northouse-leadership-framework.md]]
-  - [[wiki/frameworks/ai-tripartite-governance.md]]
-  - [[wiki/frameworks/compliance-program.md]]
-  - [[wiki/concepts/ai-ethics.md]]
+  - "[[wiki/frameworks/northouse-leadership-framework.md]]"
+  - "[[wiki/frameworks/ai-tripartite-governance.md]]"
+  - "[[wiki/frameworks/compliance-program.md]]"
+  - "[[wiki/concepts/ai-ethics.md]]"
 ---
 # 公司治理模型 (Corporate Governance Model)
 

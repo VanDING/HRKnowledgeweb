@@ -26,11 +26,11 @@ status: draft
 created: 2026-08-05
 updated: 2026-08-05
 related_concepts:
-  - [[wiki/concepts/retraining-council-hk.md]]
-  - [[wiki/concepts/retraining-scheme-hk.md]]
-  - [[wiki/concepts/retraining-allowance-hk.md]]
-  - [[wiki/concepts/employment-contract-hk.md]]
-  - [[wiki/concepts/continuous-contract-hk.md]]
+  - "[[wiki/concepts/retraining-council-hk.md]]"
+  - "[[wiki/concepts/retraining-scheme-hk.md]]"
+  - "[[wiki/concepts/retraining-allowance-hk.md]]"
+  - "[[wiki/concepts/employment-contract-hk.md]]"
+  - "[[wiki/concepts/continuous-contract-hk.md]]"
 ---
 
 # 再培训资格与课程（香港）

@@ -29,8 +29,6 @@ related_frameworks:
   - "[[wiki/frameworks/hofstede-cultural-dimensions.md]]"
   - "[[wiki/frameworks/big-five-personality-model.md]]"
 related_cases:
-  - 1567
-  - 1418
 ---
 # Organizational Behavior (OB)
 ## 共识定义

@@ -29,8 +29,6 @@ related_playbooks:
   - "[[wiki/playbooks/layoff-implementation.md]]"
 has_misconceptions: true
 related_cases:
-  - 10576
-  - 1175
 
 has_evidence: true
 related_evidence:

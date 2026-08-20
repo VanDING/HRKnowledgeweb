@@ -22,10 +22,10 @@ status: stable
 created: 2026-07-04
 updated: 2026-07-06
 related_concepts:
-  - [[wiki/concepts/administrative-man.md]]
-  - [[wiki/concepts/decision-making-biases.md]]
-  - [[wiki/concepts/efficiency-criterion.md]]
-  - [[wiki/concepts/evidence-based-hrm.md]]
+  - "[[wiki/concepts/administrative-man.md]]"
+  - "[[wiki/concepts/decision-making-biases.md]]"
+  - "[[wiki/concepts/efficiency-criterion.md]]"
+  - "[[wiki/concepts/evidence-based-hrm.md]]"
 related_frameworks:
   - "[[wiki/frameworks/bounded-rationality.md]]"
   - "[[wiki/frameworks/means-end-hierarchy.md]]"

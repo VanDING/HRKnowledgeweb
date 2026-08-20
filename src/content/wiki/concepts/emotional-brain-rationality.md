@@ -25,8 +25,6 @@ related_concepts:
   - "[[wiki/concepts/dual-process-theory.md]]"
   - "[[wiki/concepts/emotional-intelligence.md]]"
   - "[[wiki/concepts/triune-brain.md]]"
-  - 1502
-  - 1984
 ---
 
 # 情绪脑与理性高估 (Emotional Brain & Overrated Rationality)

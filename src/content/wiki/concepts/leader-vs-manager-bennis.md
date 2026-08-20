@@ -32,8 +32,6 @@ related_playbooks:
 related_templates:
   - "[[wiki/templates/multifactor-leadership-questionnaire.md]]"
 related_cases:
-  - 3291
-  - 1365
 ---
 
 # 领导者与管理者（Bennis）

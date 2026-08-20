@@ -24,10 +24,10 @@ status: stable
 created: 2026-07-03
 updated: 2026-07-06
 related_concepts:
-  - [[wiki/concepts/human-resource-management.md]]
-  - [[wiki/concepts/recruiting.md]]
-  - [[wiki/concepts/strategic-hrm.md]]
-  - [[wiki/concepts/succession-planning.md]]
+  - "[[wiki/concepts/human-resource-management.md]]"
+  - "[[wiki/concepts/recruiting.md]]"
+  - "[[wiki/concepts/strategic-hrm.md]]"
+  - "[[wiki/concepts/succession-planning.md]]"
 related_frameworks:
   - "[[wiki/frameworks/hrm-value-chain.md]]"
   - "[[wiki/frameworks/5i-model.md]]"

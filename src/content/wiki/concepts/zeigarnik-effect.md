@@ -28,9 +28,9 @@ status: draft
 created: 2026-07-05
 updated: 2026-07-09
 related_concepts:
-  - [[wiki/concepts/goal-commitment.md]]
-  - [[wiki/concepts/goal-setting-theory-core.md]]
-  - [[wiki/concepts/training-program-design.md]]
+  - "[[wiki/concepts/goal-commitment.md]]"
+  - "[[wiki/concepts/goal-setting-theory-core.md]]"
+  - "[[wiki/concepts/training-program-design.md]]"
 ---
 
 # 蔡加尼克效应 (Zeigarnik Effect)

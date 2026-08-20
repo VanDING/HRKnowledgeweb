@@ -20,18 +20,18 @@ status: draft
 created: 2026-07-07
 updated: 2026-07-07
 related_concepts:
-  - [[wiki/concepts/self-esteem.md]]
-  - [[wiki/concepts/self-assessment.md]]
-  - [[wiki/concepts/locus-of-control.md]]
-  - [[wiki/concepts/self-efficacy.md]]
-  - [[wiki/concepts/emotional-stability.md]]
-  - [[wiki/concepts/core-self-evaluation.md]]
-  - [[wiki/concepts/job-satisfaction.md]]
+  - "[[wiki/concepts/self-esteem.md]]"
+  - "[[wiki/concepts/self-assessment.md]]"
+  - "[[wiki/concepts/locus-of-control.md]]"
+  - "[[wiki/concepts/self-efficacy.md]]"
+  - "[[wiki/concepts/emotional-stability.md]]"
+  - "[[wiki/concepts/core-self-evaluation.md]]"
+  - "[[wiki/concepts/job-satisfaction.md]]"
 related_metrics:
-  - [[wiki/metrics/economic-value-added.md]]
+  - "[[wiki/metrics/economic-value-added.md]]"
 related_templates:
-  - [[wiki/frameworks/job-characteristics-model.md]]
-  - [[wiki/templates/job-diagnostic-survey-instrument.md]]
+  - "[[wiki/frameworks/job-characteristics-model.md]]"
+  - "[[wiki/templates/job-diagnostic-survey-instrument.md]]"
 ---
 # 自我评价模型 (Self-Evaluation Model)
 

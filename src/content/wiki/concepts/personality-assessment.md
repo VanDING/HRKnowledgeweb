@@ -19,9 +19,9 @@ sources:
   - "Robbins & Judge, OB 18e, Ch4"
   - "Dessler, HRM 16e, Ch6"
 related_concepts:
-  - [[wiki/concepts/person-organization-fit.md]]
-  - [[wiki/concepts/psychological-testing.md]]
-  - [[wiki/concepts/holland-career-typology.md]]
+  - "[[wiki/concepts/person-organization-fit.md]]"
+  - "[[wiki/concepts/psychological-testing.md]]"
+  - "[[wiki/concepts/holland-career-typology.md]]"
 related_playbooks:
 status: draft
 created: 2026-07-09

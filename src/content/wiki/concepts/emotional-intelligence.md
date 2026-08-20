@@ -26,18 +26,16 @@ status: draft
 created: 2026-07-05
 updated: 2026-07-06
 related_concepts:
-  - [[wiki/concepts/emotional-brain-rationality.md]]
-  - [[wiki/concepts/emotions-moods.md]]
-  - [[wiki/concepts/leadership-theories.md]]
-  - [[wiki/concepts/personality-and-values.md]]
-  - [[wiki/concepts/self-regulation-delay-gratification.md]]
-  - [[wiki/concepts/seven-capital-biases.md]]
-  - [[wiki/concepts/mindfulness.md]]
+  - "[[wiki/concepts/emotional-brain-rationality.md]]"
+  - "[[wiki/concepts/emotions-moods.md]]"
+  - "[[wiki/concepts/leadership-theories.md]]"
+  - "[[wiki/concepts/personality-and-values.md]]"
+  - "[[wiki/concepts/self-regulation-delay-gratification.md]]"
+  - "[[wiki/concepts/seven-capital-biases.md]]"
+  - "[[wiki/concepts/mindfulness.md]]"
 related_frameworks:
-  - [[wiki/frameworks/facilitation.md]]
+  - "[[wiki/frameworks/facilitation.md]]"
 related_cases:
-  - 18768
-  - 18754
 
 has_evidence: true
 related_evidence:

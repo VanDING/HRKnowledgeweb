@@ -27,8 +27,6 @@ related_frameworks:
   - "[[wiki/frameworks/four-lessons-self-knowledge.md]]"
   - "[[wiki/frameworks/basic-leadership-ingredients.md]]"
 related_cases:
-  - 4028
-  - 2680
 ---
 
 # 自我认知（Bennis）

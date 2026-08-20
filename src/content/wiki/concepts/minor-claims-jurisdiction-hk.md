@@ -28,12 +28,12 @@ status: draft
 created: 2026-08-05
 updated: 2026-08-05
 related_concepts:
-  - [[wiki/concepts/minor-claims-board-hk.md]]
-  - [[wiki/concepts/minor-claims-procedure-hk.md]]
-  - [[wiki/concepts/minor-claims-enforcement-hk.md]]
-  - [[wiki/concepts/minimum-wage-hk.md]]
-  - [[wiki/concepts/wage-payment-hk.md]]
-  - [[wiki/concepts/severance-payment-hk.md]]
+  - "[[wiki/concepts/minor-claims-board-hk.md]]"
+  - "[[wiki/concepts/minor-claims-procedure-hk.md]]"
+  - "[[wiki/concepts/minor-claims-enforcement-hk.md]]"
+  - "[[wiki/concepts/minimum-wage-hk.md]]"
+  - "[[wiki/concepts/wage-payment-hk.md]]"
+  - "[[wiki/concepts/severance-payment-hk.md]]"
 ---
 
 # 仲裁处管辖权与金额限额（香港）

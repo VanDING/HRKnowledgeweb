@@ -24,12 +24,12 @@ related_concepts:
   - "[[wiki/concepts/followership.md]]"
   - "[[wiki/concepts/leadership-motive-pattern.md]]"
 related_playbooks:
-  - [[wiki/playbooks/psychological-safety-toolkit.md]]
-  - [[wiki/playbooks/succession-process.md]]
+  - "[[wiki/playbooks/psychological-safety-toolkit.md]]"
+  - "[[wiki/playbooks/succession-process.md]]"
 related_templates:
-  - [[wiki/templates/multifactor-leadership-questionnaire.md]]
+  - "[[wiki/templates/multifactor-leadership-questionnaire.md]]"
 related_cases:
-  - [[wiki/cases/northouse-leader-under-fire.md]]
+  - "[[wiki/cases/northouse-leader-under-fire.md]]"
 ---
 # 领导力黑暗面
 

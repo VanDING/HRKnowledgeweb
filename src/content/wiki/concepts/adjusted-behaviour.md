@@ -23,11 +23,11 @@ status: draft
 created: 2026-07-07
 updated: 2026-07-09
 related_concepts:
-  - [[wiki/concepts/action-control.md]]
-  - [[wiki/concepts/self-regulation.md]]
-  - [[wiki/concepts/goal-setting-theory-core.md]]
-  - [[wiki/concepts/volitional-processes.md]]
-  - [[wiki/concepts/forethought.md]]
+  - "[[wiki/concepts/action-control.md]]"
+  - "[[wiki/concepts/self-regulation.md]]"
+  - "[[wiki/concepts/goal-setting-theory-core.md]]"
+  - "[[wiki/concepts/volitional-processes.md]]"
+  - "[[wiki/concepts/forethought.md]]"
 ---
 # 调整行为
 

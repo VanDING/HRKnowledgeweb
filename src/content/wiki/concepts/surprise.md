@@ -16,10 +16,10 @@ sources:
   - "Kahneman, D., Thinking, Fast and Slow"
   - "Meyer, W.U. et al., Toward a Process Analysis of Emotions: The Case of Surprise"
 related_concepts:
-  - [[wiki/concepts/shock-effect.md]]
-  - [[wiki/concepts/amygdala-emotional-hijack.md]]
-  - [[wiki/concepts/change-management.md]]
-  - [[wiki/concepts/emotional-brain-rationality.md]]
+  - "[[wiki/concepts/shock-effect.md]]"
+  - "[[wiki/concepts/amygdala-emotional-hijack.md]]"
+  - "[[wiki/concepts/change-management.md]]"
+  - "[[wiki/concepts/emotional-brain-rationality.md]]"
 status: draft
 created: 2026-07-09
 updated: 2026-07-09

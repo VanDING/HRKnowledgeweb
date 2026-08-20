@@ -24,13 +24,13 @@ status: draft
 created: 2026-07-07
 updated: 2026-07-07
 related_concepts:
-  - [[wiki/concepts/self-evaluation-model.md]]
-  - [[wiki/concepts/self-esteem.md]]
-  - [[wiki/concepts/self-schema.md]]
-  - [[wiki/concepts/self-discrepancy.md]]
-  - [[wiki/concepts/dunning-kruger-effect.md]]
-  - [[wiki/concepts/overconfidence-bias.md]]
-  - [[wiki/concepts/core-self-evaluation.md]]
+  - "[[wiki/concepts/self-evaluation-model.md]]"
+  - "[[wiki/concepts/self-esteem.md]]"
+  - "[[wiki/concepts/self-schema.md]]"
+  - "[[wiki/concepts/self-discrepancy.md]]"
+  - "[[wiki/concepts/dunning-kruger-effect.md]]"
+  - "[[wiki/concepts/overconfidence-bias.md]]"
+  - "[[wiki/concepts/core-self-evaluation.md]]"
 ---
 # 自我评估 (Self-Assessment)
 

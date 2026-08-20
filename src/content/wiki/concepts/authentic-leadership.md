@@ -18,11 +18,11 @@ has_evidence: true
 related_evidence:
   - "[[wiki/evidence/hoch-2018-ethical-servant-leadership.md]]"
 related_concepts:
-  - [[wiki/concepts/leadership-ethics.md]]
-  - [[wiki/concepts/self-knowledge-bennis.md]]
-  - [[wiki/concepts/positive-psychological-capital.md]]
-  - [[wiki/concepts/servant-leadership.md]]
-  - [[wiki/concepts/transformational-leadership-northouse.md]]
+  - "[[wiki/concepts/leadership-ethics.md]]"
+  - "[[wiki/concepts/self-knowledge-bennis.md]]"
+  - "[[wiki/concepts/positive-psychological-capital.md]]"
+  - "[[wiki/concepts/servant-leadership.md]]"
+  - "[[wiki/concepts/transformational-leadership-northouse.md]]"
 related_frameworks:
   - "[[wiki/frameworks/northouse-leadership-framework.md]]"
 related_playbooks:
@@ -31,8 +31,8 @@ related_playbooks:
 related_templates:
   - "[[wiki/templates/multifactor-leadership-questionnaire.md]]"
 related_cases:
-  - [[wiki/cases/northouse-leader-under-fire.md]]
-  - [[wiki/cases/northouse-reluctant-first-lady.md]]
+  - "[[wiki/cases/northouse-leader-under-fire.md]]"
+  - "[[wiki/cases/northouse-reluctant-first-lady.md]]"
 ---
 # 真实型领导
 

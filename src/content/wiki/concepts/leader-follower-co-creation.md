@@ -20,10 +20,10 @@ related_concepts:
   - "[[wiki/concepts/leadership-definition.md]]"
   - "[[wiki/frameworks/leader-member-exchange.md]]"
 related_playbooks:
-  - [[wiki/playbooks/psychological-safety-toolkit.md]]
-  - [[wiki/playbooks/succession-process.md]]
+  - "[[wiki/playbooks/psychological-safety-toolkit.md]]"
+  - "[[wiki/playbooks/succession-process.md]]"
 related_templates:
-  - [[wiki/templates/multifactor-leadership-questionnaire.md]]
+  - "[[wiki/templates/multifactor-leadership-questionnaire.md]]"
 ---
 # 领导-追随共同创造
 

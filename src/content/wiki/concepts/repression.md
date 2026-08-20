@@ -20,13 +20,13 @@ status: draft
 created: 2026-07-07
 updated: 2026-07-07
 related_concepts:
-  - [[wiki/frameworks/psychoanalysis.md]]
-  - [[wiki/concepts/defense-mechanisms.md]]
-  - [[wiki/concepts/anxiety.md]]
-  - [[wiki/concepts/unconscious.md]]
+  - "[[wiki/frameworks/psychoanalysis.md]]"
+  - "[[wiki/concepts/defense-mechanisms.md]]"
+  - "[[wiki/concepts/anxiety.md]]"
+  - "[[wiki/concepts/unconscious.md]]"
 related_frameworks:
-  - [[wiki/frameworks/structural-model-idegosuperego.md]]
-  - [[wiki/frameworks/structural-model.md]]
+  - "[[wiki/frameworks/structural-model-idegosuperego.md]]"
+  - "[[wiki/frameworks/structural-model.md]]"
 ---
 # 压抑 (Repression)
 

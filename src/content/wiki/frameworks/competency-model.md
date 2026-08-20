@@ -22,11 +22,11 @@ status: draft
 created: 2026-07-03
 updated: 2026-07-03
 related_concepts:
-  - wiki/concepts/human-resource-management.md
-  - wiki/concepts/job-analysis.md
-  - wiki/concepts/job-description.md
-  - wiki/frameworks/pay-for-performance.md
-  - wiki/concepts/skill-based-pay.md
+  - "wiki/concepts/human-resource-management.md"
+  - "wiki/concepts/job-analysis.md"
+  - "wiki/concepts/job-description.md"
+  - "wiki/frameworks/pay-for-performance.md"
+  - "wiki/concepts/skill-based-pay.md"
 related_playbooks:
   - "wiki/playbooks/conduct-effective-interview.md"
 

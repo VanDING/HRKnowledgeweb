@@ -30,8 +30,6 @@ related_concepts:
   - "[[wiki/concepts/training-and-development.md]]"
 related_frameworks:
   - "[[wiki/frameworks/theory-y.md]]"
-  - 9485
-  - 10876
 ---
 # 管理人才开发
 

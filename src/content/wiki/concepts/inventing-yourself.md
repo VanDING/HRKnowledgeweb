@@ -21,16 +21,14 @@ status: draft
 created: 2026-07-04
 updated: 2026-07-05
 related_concepts:
-  - [[wiki/frameworks/authentic-leadership.md]]
-  - [[wiki/concepts/deploying-yourself.md]]
-  - [[wiki/concepts/leader-vs-manager-bennis.md]]
-  - [[wiki/concepts/self-knowledge-bennis.md]]
+  - "[[wiki/frameworks/authentic-leadership.md]]"
+  - "[[wiki/concepts/deploying-yourself.md]]"
+  - "[[wiki/concepts/leader-vs-manager-bennis.md]]"
+  - "[[wiki/concepts/self-knowledge-bennis.md]]"
 related_frameworks:
-  - [[wiki/frameworks/four-lessons-self-knowledge.md]]
-  - [[wiki/frameworks/basic-leadership-ingredients.md]]
+  - "[[wiki/frameworks/four-lessons-self-knowledge.md]]"
+  - "[[wiki/frameworks/basic-leadership-ingredients.md]]"
 related_cases:
-  - 4028
-  - 2680
 ---
 
 # 发明自我

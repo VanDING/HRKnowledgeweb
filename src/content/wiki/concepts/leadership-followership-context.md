@@ -21,8 +21,6 @@ related_concepts:
   - "[[wiki/concepts/neuroleadership.md]]"
 related_frameworks:
   - "[[wiki/frameworks/creative-leadership-model.md]]"
-  - 71
-  - 160
 related_playbooks:
   - "[[wiki/playbooks/psychological-safety-toolkit.md]]"
   - "[[wiki/playbooks/succession-process.md]]"

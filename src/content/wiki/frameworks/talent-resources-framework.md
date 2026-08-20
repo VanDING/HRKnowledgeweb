@@ -30,12 +30,12 @@ prerequisites:
 leads_to:
   - "5i-model"
 related_concepts:
-  - [[wiki/frameworks/employee-engagement.md]]
-  - [[wiki/concepts/organizational-culture.md]]
-  - [[wiki/concepts/talent-management.md]]
-  - [[wiki/concepts/talent-philosophy.md]]
-  - [[wiki/concepts/talent-stewardship.md]]
-  - [[wiki/concepts/training-and-development.md]]
+  - "[[wiki/frameworks/employee-engagement.md]]"
+  - "[[wiki/concepts/organizational-culture.md]]"
+  - "[[wiki/concepts/talent-management.md]]"
+  - "[[wiki/concepts/talent-philosophy.md]]"
+  - "[[wiki/concepts/talent-stewardship.md]]"
+  - "[[wiki/concepts/training-and-development.md]]"
 related_frameworks:
   - "[[wiki/frameworks/5i-model.md]]"
   - "[[wiki/frameworks/stakeholder-hr.md]]"

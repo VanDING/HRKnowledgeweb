@@ -27,7 +27,7 @@ status: draft
 created: 2026-07-05
 updated: 2026-07-09
 related_concepts:
-  - [[wiki/concepts/fundamental-attribution-error.md]]
+  - "[[wiki/concepts/fundamental-attribution-error.md]]"
 ---
 
 # 自利归因偏差 (Self-Serving Bias)

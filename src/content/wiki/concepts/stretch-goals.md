@@ -25,8 +25,6 @@ related_concepts:
   - "[[wiki/concepts/goal-setting-theory-2013.md]]"
 related_frameworks:
   - "[[wiki/frameworks/okr.md]]"
-  - 493
-  - 4442
 related_playbooks:
   - "[[wiki/playbooks/okr-cycle.md]]"
 related_cases:

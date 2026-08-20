@@ -73,9 +73,7 @@ related_cases:
 
   - "[[wiki/cases/fischhoff-saw-palmetto.md]]"
 
-  - 4120
 
-  - 4200
 
 ---
 

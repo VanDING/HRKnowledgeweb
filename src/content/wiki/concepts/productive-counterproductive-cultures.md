@@ -41,8 +41,6 @@ related_cases:
   - "[[wiki/cases/rusk-state-department.md]]"
   - "[[wiki/cases/intel-andy-grove.md]]"
   - "[[wiki/cases/royal-dutch-shell.md]]"
-  - 3025
-  - 3774
 ---
 
 # 生产性文化与反生产性文化 (Productive vs. Counterproductive Cultures)

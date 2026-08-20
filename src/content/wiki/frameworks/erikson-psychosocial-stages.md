@@ -28,17 +28,17 @@ leads_to:
   - career-development
   - life-long-learning
 related_concepts:
-  - [[wiki/concepts/defense-mechanisms.md]]
-  - [[wiki/concepts/generativity.md]]
-  - [[wiki/concepts/identity-crisis.md]]
-  - [[wiki/concepts/self-discrepancy.md]]
-  - [[wiki/concepts/self-esteem-burger.md]]
-  - [[wiki/concepts/self-esteem.md]]
+  - "[[wiki/concepts/defense-mechanisms.md]]"
+  - "[[wiki/concepts/generativity.md]]"
+  - "[[wiki/concepts/identity-crisis.md]]"
+  - "[[wiki/concepts/self-discrepancy.md]]"
+  - "[[wiki/concepts/self-esteem-burger.md]]"
+  - "[[wiki/concepts/self-esteem.md]]"
 related_frameworks:
-  - [[wiki/frameworks/developmental-psychology.md]]
-  - [[wiki/frameworks/psychoanalysis.md]]
+  - "[[wiki/frameworks/developmental-psychology.md]]"
+  - "[[wiki/frameworks/psychoanalysis.md]]"
 related_cases:
-  - [[wiki/cases/vaillant-harvard-adjustment.md]]
+  - "[[wiki/cases/vaillant-harvard-adjustment.md]]"
 ---
 # Erikson's Psychosocial Stages（生命周期八阶段）
 

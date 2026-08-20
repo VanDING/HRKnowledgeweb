@@ -31,8 +31,6 @@ related_concepts:
 related_frameworks:
   - "[[wiki/frameworks/amo-framework.md]]"
 related_cases:
-  - 1677
-  - 1342
 ---
 
 # HRM Functions

@@ -32,8 +32,6 @@ related_metrics:
   - "[[wiki/metrics/human-capital-value-added.md]]"
   - "[[wiki/metrics/revenue-per-employee.md]]"
 related_cases:
-  - 7525
-  - 7151
 source_lines: 
 - [7151, 7525]
 ---

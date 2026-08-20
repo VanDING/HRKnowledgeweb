@@ -15,12 +15,12 @@ sources:
   - Spector, I-O Psychology 7e, Ch11
   - Wikipedia, Occupational Stress
 related_concepts:
-  - [[wiki/concepts/job-stress.md]]
-  - [[wiki/concepts/burnout.md]]
-  - [[wiki/concepts/workload-management.md]]
-  - [[wiki/concepts/employee-wellbeing.md]]
+  - "[[wiki/concepts/job-stress.md]]"
+  - "[[wiki/concepts/burnout.md]]"
+  - "[[wiki/concepts/workload-management.md]]"
+  - "[[wiki/concepts/employee-wellbeing.md]]"
 related_frameworks:
-- [[wiki/frameworks/job-demands-resources-model.md]]
+- "[[wiki/frameworks/job-demands-resources-model.md]]"
 status: draft
 created: 2026-07-09
 updated: 2026-07-09

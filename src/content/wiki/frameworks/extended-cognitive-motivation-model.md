@@ -13,11 +13,11 @@ sources:
   - "Rheinberg & Vollmeyer, Motivation 9e, Ch7"
   - "Rheinberg & Vollmeyer, Motivation 9e, Ch9"
 related_concepts:
-  - [[wiki/concepts/intrinsic-extrinsic-motivation.md]]
+  - "[[wiki/concepts/intrinsic-extrinsic-motivation.md]]"
 related_frameworks:
-  - [[wiki/frameworks/motivation-diagnosis-framework.md]]
-  - [[wiki/frameworks/rubicon-model.md]]
-  - [[wiki/frameworks/flow-components-framework.md]]
+  - "[[wiki/frameworks/motivation-diagnosis-framework.md]]"
+  - "[[wiki/frameworks/rubicon-model.md]]"
+  - "[[wiki/frameworks/flow-components-framework.md]]"
 status: draft
 created: 2026-07-09
 updated: 2026-07-09

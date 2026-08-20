@@ -31,8 +31,6 @@ related_concepts:
 related_frameworks:
   - "[[wiki/frameworks/hrcs-competency-model.md]]"
   - "[[wiki/frameworks/hr-scorecard.md]]"
-  - 1030
-  - 9276
 related_playbooks:
 - "[[wiki/playbooks/people-analytics-project.md]]"
 related_cases:

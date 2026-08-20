@@ -19,14 +19,14 @@ status: draft
 created: 2026-07-09
 updated: 2026-07-09
 related_concepts:
-  - [[wiki/concepts/crucial-conversations.md]]
-  - [[wiki/concepts/conflict-resolution.md]]
-  - [[wiki/concepts/negotiation.md]]
-  - [[wiki/concepts/feedback.md]]
+  - "[[wiki/concepts/crucial-conversations.md]]"
+  - "[[wiki/concepts/conflict-resolution.md]]"
+  - "[[wiki/concepts/negotiation.md]]"
+  - "[[wiki/concepts/feedback.md]]"
 related_frameworks:
-  - [[wiki/concepts/strategic-hrm.md]]
+  - "[[wiki/concepts/strategic-hrm.md]]"
 related_cases:
-  - [[wiki/cases/bandura-paul-watkins.md]]
+  - "[[wiki/cases/bandura-paul-watkins.md]]"
 ---
 
 # 危机沟通(Crisis Communication)

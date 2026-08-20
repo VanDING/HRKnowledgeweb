@@ -23,31 +23,31 @@ created: 2026-07-09
 updated: 2026-07-09
 has_failure_modes: true
 related_concepts:
-  - [[wiki/concepts/employee-wellbeing.md]]
-  - [[wiki/concepts/health-promotion.md]]
-  - [[wiki/concepts/occupational-health-psychology.md]]
-  - [[wiki/concepts/positive-psychology.md]]
-  - [[wiki/concepts/eudaimonia.md]]
-  - [[wiki/concepts/job-stress.md]]
-  - [[wiki/concepts/burnout.md]]
+  - "[[wiki/concepts/employee-wellbeing.md]]"
+  - "[[wiki/concepts/health-promotion.md]]"
+  - "[[wiki/concepts/occupational-health-psychology.md]]"
+  - "[[wiki/concepts/positive-psychology.md]]"
+  - "[[wiki/concepts/eudaimonia.md]]"
+  - "[[wiki/concepts/job-stress.md]]"
+  - "[[wiki/concepts/burnout.md]]"
 related_frameworks:
-  - [[wiki/frameworks/job-demands-resources-model.md]]
-  - [[wiki/frameworks/total-worker-health.md]]
-  - [[wiki/frameworks/psychosocial-safety-climate.md]]
-  - [[wiki/frameworks/transactional-model-of-stress.md]]
-  - [[wiki/frameworks/demand-control-model.md]]
+  - "[[wiki/frameworks/job-demands-resources-model.md]]"
+  - "[[wiki/frameworks/total-worker-health.md]]"
+  - "[[wiki/frameworks/psychosocial-safety-climate.md]]"
+  - "[[wiki/frameworks/transactional-model-of-stress.md]]"
+  - "[[wiki/frameworks/demand-control-model.md]]"
 related_metrics:
-  - [[wiki/metrics/wellbeing-index.md]]
-  - [[wiki/metrics/presenteeism-rate.md]]
-  - [[wiki/metrics/engagement-score.md]]
+  - "[[wiki/metrics/wellbeing-index.md]]"
+  - "[[wiki/metrics/presenteeism-rate.md]]"
+  - "[[wiki/metrics/engagement-score.md]]"
 related_playbooks:
-  - [[wiki/playbooks/wellbeing-program-design.md]]
-  - [[wiki/playbooks/stress-management.md]]
-  - [[wiki/playbooks/mental-health-first-aid.md]]
+  - "[[wiki/playbooks/wellbeing-program-design.md]]"
+  - "[[wiki/playbooks/stress-management.md]]"
+  - "[[wiki/playbooks/mental-health-first-aid.md]]"
 related_templates:
-  - [[wiki/templates/employee-wellbeing-survey.md]]
-  - [[wiki/templates/stress-risk-assessment.md]]
-  - [[wiki/templates/wellbeing-action-plan.md]]
+  - "[[wiki/templates/employee-wellbeing-survey.md]]"
+  - "[[wiki/templates/stress-risk-assessment.md]]"
+  - "[[wiki/templates/wellbeing-action-plan.md]]"
 ---
 
 # 综合员工福祉模型（Comprehensive Wellbeing Model）

@@ -22,11 +22,11 @@ status: draft
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:
-  - [[wiki/concepts/defense-mechanisms.md]]
-  - [[wiki/concepts/job-stress.md]]
-  - [[wiki/concepts/burnout.md]]
+  - "[[wiki/concepts/defense-mechanisms.md]]"
+  - "[[wiki/concepts/job-stress.md]]"
+  - "[[wiki/concepts/burnout.md]]"
 related_frameworks:
-  - [[wiki/frameworks/psychoanalysis.md]]
+  - "[[wiki/frameworks/psychoanalysis.md]]"
 ---
 # 应对策略 (Coping Strategies)
 

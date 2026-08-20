@@ -18,9 +18,9 @@ status: draft
 created: 2026-07-03
 updated: 2026-07-09
 related_concepts:
-  - [[wiki/concepts/human-resource-management.md]]
-  - [[wiki/concepts/performance-management.md]]
-  - [[wiki/concepts/strategic-hrm.md]]
+  - "[[wiki/concepts/human-resource-management.md]]"
+  - "[[wiki/concepts/performance-management.md]]"
+  - "[[wiki/concepts/strategic-hrm.md]]"
 related_frameworks:
   - "[[wiki/frameworks/okr.md]]"
 ---

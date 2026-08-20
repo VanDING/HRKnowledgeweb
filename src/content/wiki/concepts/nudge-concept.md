@@ -30,8 +30,6 @@ related_concepts:
   - "[[wiki/concepts/default-options.md]]"
   - "[[wiki/concepts/libertarian-paternalism.md]]"
   - "[[wiki/concepts/three-bounds.md]]"
-  - 10153
-  - 11463
 related_playbooks:
   - "[[wiki/playbooks/save-more-tomorrow.md]]"
 ---

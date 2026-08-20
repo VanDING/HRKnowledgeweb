@@ -25,27 +25,27 @@ status: draft
 created: 2026-07-07
 updated: 2026-07-09
 related_concepts:
-  - [[wiki/concepts/job-design.md]]
-  - [[wiki/concepts/critical-psychological-states.md]]
-  - [[wiki/concepts/growth-need-strength.md]]
-  - [[wiki/concepts/motivation-theories.md]]
-  - [[wiki/concepts/job-satisfaction.md]]
-  - [[wiki/concepts/empowerment.md]]
-  - [[wiki/concepts/self-managed-teams.md]]
-  - [[wiki/playbooks/job-crafting.md]]
+  - "[[wiki/concepts/job-design.md]]"
+  - "[[wiki/concepts/critical-psychological-states.md]]"
+  - "[[wiki/concepts/growth-need-strength.md]]"
+  - "[[wiki/concepts/motivation-theories.md]]"
+  - "[[wiki/concepts/job-satisfaction.md]]"
+  - "[[wiki/concepts/empowerment.md]]"
+  - "[[wiki/concepts/self-managed-teams.md]]"
+  - "[[wiki/playbooks/job-crafting.md]]"
 related_frameworks:
-  - [[wiki/frameworks/job-characteristics-model.md]]
+  - "[[wiki/frameworks/job-characteristics-model.md]]"
 related_playbooks:
-  - [[wiki/playbooks/jd-writing-process.md]]
-  - [[wiki/playbooks/job-analysis-process.md]]
+  - "[[wiki/playbooks/jd-writing-process.md]]"
+  - "[[wiki/playbooks/job-analysis-process.md]]"
 related_metrics:
-  - [[wiki/metrics/motivating-potential-score.md]]
+  - "[[wiki/metrics/motivating-potential-score.md]]"
 related_templates:
-  - [[wiki/templates/job-analysis-questionnaire.md]]
-  - [[wiki/frameworks/job-characteristics-model.md]]
-  - [[wiki/templates/job-description-template.md]]
-  - [[wiki/templates/job-diagnostic-survey-instrument.md]]
-  - [[wiki/templates/job-rating-form.md]]
+  - "[[wiki/templates/job-analysis-questionnaire.md]]"
+  - "[[wiki/frameworks/job-characteristics-model.md]]"
+  - "[[wiki/templates/job-description-template.md]]"
+  - "[[wiki/templates/job-diagnostic-survey-instrument.md]]"
+  - "[[wiki/templates/job-rating-form.md]]"
 ---
 # 工作特征模型 (Job Characteristics Model)
 

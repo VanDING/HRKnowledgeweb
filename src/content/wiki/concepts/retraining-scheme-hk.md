@@ -27,10 +27,10 @@ status: draft
 created: 2026-08-05
 updated: 2026-08-05
 related_concepts:
-  - [[wiki/concepts/retraining-council-hk.md]]
-  - [[wiki/concepts/retraining-eligibility-hk.md]]
-  - [[wiki/concepts/retraining-levy-hk.md]]
-  - [[wiki/concepts/retraining-allowance-hk.md]]
+  - "[[wiki/concepts/retraining-council-hk.md]]"
+  - "[[wiki/concepts/retraining-eligibility-hk.md]]"
+  - "[[wiki/concepts/retraining-levy-hk.md]]"
+  - "[[wiki/concepts/retraining-allowance-hk.md]]"
 ---
 
 # 再培训制度框架（香港）

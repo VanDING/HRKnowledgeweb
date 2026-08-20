@@ -21,16 +21,16 @@ status: draft
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:
-  - [[wiki/concepts/optimistic-bias.md]]
-  - [[wiki/concepts/flow.md]]
-  - [[wiki/concepts/eudaimonia.md]]
+  - "[[wiki/concepts/optimistic-bias.md]]"
+  - "[[wiki/concepts/flow.md]]"
+  - "[[wiki/concepts/eudaimonia.md]]"
 related_frameworks:
-- [[wiki/frameworks/humanistic-psychology.md]]
+- "[[wiki/frameworks/humanistic-psychology.md]]"
 related_playbooks:
-  - [[wiki/playbooks/psychological-safety-building.md]]
-  - [[wiki/playbooks/psychological-safety-toolkit.md]]
+  - "[[wiki/playbooks/psychological-safety-building.md]]"
+  - "[[wiki/playbooks/psychological-safety-toolkit.md]]"
 related_templates:
-- [[wiki/templates/psychological-safety-survey.md]]
+- "[[wiki/templates/psychological-safety-survey.md]]"
 ---
 # 积极心理学与幸福 (Positive Psychology & Happiness)
 

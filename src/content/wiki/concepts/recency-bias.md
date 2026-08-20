@@ -20,12 +20,12 @@ status: draft
 created: 2026-07-05
 updated: 2026-07-09
 related_concepts:
-  - [[wiki/concepts/anchoring-bias.md]]
-  - [[wiki/concepts/decision-making-biases.md]]
-  - [[wiki/concepts/performance-appraisal-critique.md]]
-  - [[wiki/concepts/rater-training.md]]
+  - "[[wiki/concepts/anchoring-bias.md]]"
+  - "[[wiki/concepts/decision-making-biases.md]]"
+  - "[[wiki/concepts/performance-appraisal-critique.md]]"
+  - "[[wiki/concepts/rater-training.md]]"
 related_frameworks:
-  - [[wiki/frameworks/attribution-theory.md]]
+  - "[[wiki/frameworks/attribution-theory.md]]"
 ---
 
 # 近因偏差 (Recency Bias)

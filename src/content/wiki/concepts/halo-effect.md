@@ -27,9 +27,9 @@ status: draft
 created: 2026-07-05
 updated: 2026-07-09
 related_concepts:
-  - [[wiki/concepts/decision-making-biases.md]]
-  - [[wiki/concepts/performance-appraisal-critique.md]]
-  - [[wiki/concepts/rater-training.md]]
+  - "[[wiki/concepts/decision-making-biases.md]]"
+  - "[[wiki/concepts/performance-appraisal-critique.md]]"
+  - "[[wiki/concepts/rater-training.md]]"
 ---
 # 晕轮效应 (Halo Effect)
 ## 共识定义

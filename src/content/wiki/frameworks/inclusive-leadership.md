@@ -22,17 +22,17 @@ status: draft
 created: 2026-07-08
 updated: 2026-07-08
 related_concepts:
-  - [[wiki/concepts/deib.md]]
-  - [[wiki/concepts/psychological-safety.md]]
-  - [[wiki/concepts/managing-diversity.md]]
-  - [[wiki/frameworks/social-identity-theory.md]]
-  - [[wiki/concepts/stereotype-threat.md]]
-  - [[wiki/concepts/gender-and-leadership.md]]
-  - [[wiki/concepts/unconscious-bias.md]]
+  - "[[wiki/concepts/deib.md]]"
+  - "[[wiki/concepts/psychological-safety.md]]"
+  - "[[wiki/concepts/managing-diversity.md]]"
+  - "[[wiki/frameworks/social-identity-theory.md]]"
+  - "[[wiki/concepts/stereotype-threat.md]]"
+  - "[[wiki/concepts/gender-and-leadership.md]]"
+  - "[[wiki/concepts/unconscious-bias.md]]"
 related_frameworks:
-  - [[wiki/frameworks/diversity-equity-and-inclusion.md]]
+  - "[[wiki/frameworks/diversity-equity-and-inclusion.md]]"
 related_playbooks:
-  - [[wiki/playbooks/psychological-safety-building.md]]
+  - "[[wiki/playbooks/psychological-safety-building.md]]"
 ---
 
 # 包容性领导力 (Inclusive Leadership)

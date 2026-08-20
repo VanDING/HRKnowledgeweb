@@ -18,17 +18,17 @@ status: draft
 created: 2026-07-05
 updated: 2026-07-09
 related_concepts:
-  - [[wiki/frameworks/employee-engagement.md]]
-  - [[wiki/concepts/goal-commitment.md]]
-  - [[wiki/concepts/goal-difficulty-specificity.md]]
-  - [[wiki/concepts/goals-complex-tasks.md]]
-  - [[wiki/concepts/job-design.md]]
-  - [[wiki/concepts/learning-goals.md]]
+  - "[[wiki/frameworks/employee-engagement.md]]"
+  - "[[wiki/concepts/goal-commitment.md]]"
+  - "[[wiki/concepts/goal-difficulty-specificity.md]]"
+  - "[[wiki/concepts/goals-complex-tasks.md]]"
+  - "[[wiki/concepts/job-design.md]]"
+  - "[[wiki/concepts/learning-goals.md]]"
 related_frameworks:
-  - [[wiki/frameworks/goal-mechanisms.md]]
-  - [[wiki/frameworks/high-performance-cycle.md]]
-  - [[wiki/frameworks/job-characteristics-model.md]]
-  - [[wiki/frameworks/job-redesign-principles.md]]
+  - "[[wiki/frameworks/goal-mechanisms.md]]"
+  - "[[wiki/frameworks/high-performance-cycle.md]]"
+  - "[[wiki/frameworks/job-characteristics-model.md]]"
+  - "[[wiki/frameworks/job-redesign-principles.md]]"
 ---
 # 金发姑娘法则 (Goldilocks Rule)
 ## 框架定位

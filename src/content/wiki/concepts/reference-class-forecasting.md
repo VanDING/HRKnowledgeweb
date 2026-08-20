@@ -23,14 +23,14 @@ status: draft
 created: 2026-07-07
 updated: 2026-07-07
 related_concepts:
-  - [[wiki/concepts/optimism-bias.md]]
-  - [[wiki/concepts/planning-fallacy.md]]
-  - [[wiki/concepts/escalation-of-commitment.md]]
-  - [[wiki/concepts/base-rate-fallacy.md]]
-  - [[wiki/concepts/heuristics-and-biases.md]]
-  - [[wiki/concepts/anchoring-bias.md]]
+  - "[[wiki/concepts/optimism-bias.md]]"
+  - "[[wiki/concepts/planning-fallacy.md]]"
+  - "[[wiki/concepts/escalation-of-commitment.md]]"
+  - "[[wiki/concepts/base-rate-fallacy.md]]"
+  - "[[wiki/concepts/heuristics-and-biases.md]]"
+  - "[[wiki/concepts/anchoring-bias.md]]"
 related_frameworks:
-  - [[wiki/frameworks/prospect-theory.md]]
+  - "[[wiki/frameworks/prospect-theory.md]]"
 ---
 # 参考类预测 (Reference Class Forecasting)
 

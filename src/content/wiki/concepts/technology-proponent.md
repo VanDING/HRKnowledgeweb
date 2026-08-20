@@ -33,8 +33,6 @@ related_concepts:
   - "[[wiki/concepts/total-rewards-steward.md]]"
 related_frameworks:
   - "[[wiki/frameworks/hrcs-competency-model.md]]"
-  - 1075
-  - 9677
 ---
 
 # Technology Proponent (技术倡导者)

@@ -21,11 +21,11 @@ status: draft
 created: 2026-07-09
 updated: 2026-07-09
 related_concepts:
-  - [[wiki/concepts/social-anxiety-disorder.md]]
-  - [[wiki/concepts/evolutionary-psychiatry.md]]
-  - [[wiki/concepts/amygdala-emotional-hijack.md]]
-  - [[wiki/playbooks/stress-management.md]]
-  - [[wiki/concepts/employee-wellbeing.md]]
+  - "[[wiki/concepts/social-anxiety-disorder.md]]"
+  - "[[wiki/concepts/evolutionary-psychiatry.md]]"
+  - "[[wiki/concepts/amygdala-emotional-hijack.md]]"
+  - "[[wiki/playbooks/stress-management.md]]"
+  - "[[wiki/concepts/employee-wellbeing.md]]"
 ---
 
 # 焦虑障碍

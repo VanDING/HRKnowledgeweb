@@ -21,15 +21,13 @@ status: draft
 created: 2026-07-05
 updated: 2026-07-06
 related_concepts:
-  - [[wiki/concepts/acculturation.md]]
-  - [[wiki/concepts/frame-switching.md]]
-  - [[wiki/concepts/identity-denial.md]]
-  - [[wiki/concepts/managing-diversity.md]]
-  - [[wiki/concepts/perception-and-attribution.md]]
+  - "[[wiki/concepts/acculturation.md]]"
+  - "[[wiki/concepts/frame-switching.md]]"
+  - "[[wiki/concepts/identity-denial.md]]"
+  - "[[wiki/concepts/managing-diversity.md]]"
+  - "[[wiki/concepts/perception-and-attribution.md]]"
 related_frameworks: []
 related_cases:
-  - 3560
-  - 3520
 ---
 # Stereotype Threat
 ## 共识定义

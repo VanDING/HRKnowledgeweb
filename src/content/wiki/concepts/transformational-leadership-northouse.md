@@ -16,20 +16,20 @@ status: draft
 created: 2026-07-04
 updated: 2026-07-05
 related_concepts:
-  - [[wiki/frameworks/authentic-leadership.md]]
-  - [[wiki/frameworks/leader-member-exchange.md]]
-  - [[wiki/concepts/motivation-theories.md]]
-  - [[wiki/concepts/servant-leadership.md]]
+  - "[[wiki/frameworks/authentic-leadership.md]]"
+  - "[[wiki/frameworks/leader-member-exchange.md]]"
+  - "[[wiki/concepts/motivation-theories.md]]"
+  - "[[wiki/concepts/servant-leadership.md]]"
 related_frameworks:
-  - [[wiki/frameworks/northouse-leadership-framework.md]]
+  - "[[wiki/frameworks/northouse-leadership-framework.md]]"
 related_playbooks:
-  - [[wiki/playbooks/psychological-safety-toolkit.md]]
-  - [[wiki/playbooks/succession-process.md]]
+  - "[[wiki/playbooks/psychological-safety-toolkit.md]]"
+  - "[[wiki/playbooks/succession-process.md]]"
 related_templates:
-  - [[wiki/templates/multifactor-leadership-questionnaire.md]]
+  - "[[wiki/templates/multifactor-leadership-questionnaire.md]]"
 related_cases:
-  - [[wiki/cases/northouse-vision-failed.md]]
-  - [[wiki/cases/northouse-wounded-team.md]]
+  - "[[wiki/cases/northouse-vision-failed.md]]"
+  - "[[wiki/cases/northouse-wounded-team.md]]"
 ---
 # 变革型领导（Northouse）
 

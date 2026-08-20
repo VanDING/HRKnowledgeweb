@@ -22,11 +22,11 @@ status: draft
 created: 2026-07-07
 updated: 2026-07-09
 related_concepts:
-  - [[wiki/concepts/amygdala-emotional-hijack.md]]
-  - [[wiki/concepts/emotional-brain-rationality.md]]
-  - [[wiki/concepts/change-management.md]]
-  - [[wiki/frameworks/expectancy-theory.md]]
-  - [[wiki/concepts/surprise.md]]
+  - "[[wiki/concepts/amygdala-emotional-hijack.md]]"
+  - "[[wiki/concepts/emotional-brain-rationality.md]]"
+  - "[[wiki/concepts/change-management.md]]"
+  - "[[wiki/frameworks/expectancy-theory.md]]"
+  - "[[wiki/concepts/surprise.md]]"
 ---
 # 震惊效应
 

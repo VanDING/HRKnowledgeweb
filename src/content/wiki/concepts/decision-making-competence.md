@@ -36,8 +36,6 @@ related_frameworks:
   - "[[wiki/frameworks/competence-assessment-approach.md]]"
 related_cases:
   - "[[wiki/cases/fischhoff-graduate-admissions-dawes.md]]"
-  - 635
-  - 663
 ---
 # 决策能力(Decision-Making Competence)
 ## 书中定义(原文)

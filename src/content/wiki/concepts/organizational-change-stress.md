@@ -40,8 +40,6 @@ related_playbooks:
 related_templates:
   - "[[wiki/templates/change-readiness-assessment.md]]"
 related_cases:
-  - 39257
-  - 36530
 ---
 # Organizational Change and Stress Management
 ## 共识定义

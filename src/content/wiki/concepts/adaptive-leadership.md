@@ -23,20 +23,20 @@ status: draft
 created: 2026-07-04
 updated: 2026-07-05
 related_concepts:
-  - [[wiki/concepts/followership.md]]
-  - [[wiki/concepts/organizational-change-stress.md]]
-  - [[wiki/concepts/servant-leadership.md]]
-  - [[wiki/concepts/transformational-leadership-northouse.md]]
+  - "[[wiki/concepts/followership.md]]"
+  - "[[wiki/concepts/organizational-change-stress.md]]"
+  - "[[wiki/concepts/servant-leadership.md]]"
+  - "[[wiki/concepts/transformational-leadership-northouse.md]]"
 related_frameworks:
-  - [[wiki/frameworks/northouse-leadership-framework.md]]
-  - [[wiki/frameworks/lewin-change-process.md]]
+  - "[[wiki/frameworks/northouse-leadership-framework.md]]"
+  - "[[wiki/frameworks/lewin-change-process.md]]"
 related_playbooks:
-  - [[wiki/playbooks/psychological-safety-toolkit.md]]
-  - [[wiki/playbooks/succession-process.md]]
+  - "[[wiki/playbooks/psychological-safety-toolkit.md]]"
+  - "[[wiki/playbooks/succession-process.md]]"
 related_templates:
-  - [[wiki/templates/multifactor-leadership-questionnaire.md]]
+  - "[[wiki/templates/multifactor-leadership-questionnaire.md]]"
 related_cases:
-  - [[wiki/cases/taming-bacchus-adaptive.md]]
+  - "[[wiki/cases/taming-bacchus-adaptive.md]]"
 ---
 
 # 适应性领导

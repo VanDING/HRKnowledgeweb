@@ -36,8 +36,6 @@ related_cases:
   - "[[wiki/cases/shoveling-experiment-bethlehem.md]]"
   - "[[wiki/cases/gilbreth-bricklaying.md]]"
   - "[[wiki/cases/ball-bearing-inspection.md]]"
-  - 1
-  - 42077
 ---
 
 # 科学管理 (Scientific Management)

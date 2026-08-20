@@ -28,8 +28,6 @@ related_frameworks:
   - "[[wiki/frameworks/intrasexual-intersexual-selection.md]]"
   - "[[wiki/frameworks/three-ingredients-natural-selection.md]]"
   - "[[wiki/frameworks/intrasexual-intersexual-selection.md]]"
-  - 483
-  - 520
 related_playbooks:
   - "[[wiki/playbooks/conduct-effective-interview.md]]"
   - "[[wiki/playbooks/selection-process.md]]"

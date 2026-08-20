@@ -21,13 +21,13 @@ status: draft
 created: 2026-07-07
 updated: 2026-07-07
 related_concepts:
-  - [[wiki/concepts/achievement-motivation.md]]
-  - [[wiki/frameworks/expectancy-theory.md]]
-  - [[wiki/concepts/goal-setting-theory-core.md]]
-  - [[wiki/concepts/hope-theory.md]]
-  - [[wiki/frameworks/risk-choice-model.md]]
+  - "[[wiki/concepts/achievement-motivation.md]]"
+  - "[[wiki/frameworks/expectancy-theory.md]]"
+  - "[[wiki/concepts/goal-setting-theory-core.md]]"
+  - "[[wiki/concepts/hope-theory.md]]"
+  - "[[wiki/frameworks/risk-choice-model.md]]"
 related_frameworks:
-  - [[wiki/frameworks/risk-choice-model.md]]
+  - "[[wiki/frameworks/risk-choice-model.md]]"
 ---
 # 希望成功与恐惧失败
 

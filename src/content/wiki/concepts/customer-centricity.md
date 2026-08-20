@@ -20,15 +20,15 @@ status: draft
 created: 2026-07-09
 updated: 2026-07-09
 related_concepts:
-  - [[wiki/concepts/strategy-alignment.md]]
-  - [[wiki/concepts/strategic-hrm.md]]
-  - [[wiki/concepts/employee-relations.md]]
-  - [[wiki/concepts/employee-value-proposition.md]]
+  - "[[wiki/concepts/strategy-alignment.md]]"
+  - "[[wiki/concepts/strategic-hrm.md]]"
+  - "[[wiki/concepts/employee-relations.md]]"
+  - "[[wiki/concepts/employee-value-proposition.md]]"
 related_frameworks:
-  - [[wiki/frameworks/strategy-map.md]]
-  - [[wiki/frameworks/balanced-scorecard.md]]
+  - "[[wiki/frameworks/strategy-map.md]]"
+  - "[[wiki/frameworks/balanced-scorecard.md]]"
 related_cases:
-  - [[wiki/cases/bandura-hemingway.md]]
+  - "[[wiki/cases/bandura-hemingway.md]]"
 ---
 
 # 以客户为中心(Customer Centricity)

@@ -18,13 +18,11 @@ status: draft
 created: 2026-07-03
 updated: 2026-07-03
 related_concepts:
-  - [[wiki/concepts/compensation.md]]
-  - [[wiki/concepts/employee-relations.md]]
-  - [[wiki/concepts/gig-economy-and-contingent-workforce.md]]
-  - [[wiki/concepts/hris-technology.md]]
-  - [[wiki/concepts/human-resource-management.md]]
-  - 35859
-  - 37600
+  - "[[wiki/concepts/compensation.md]]"
+  - "[[wiki/concepts/employee-relations.md]]"
+  - "[[wiki/concepts/gig-economy-and-contingent-workforce.md]]"
+  - "[[wiki/concepts/hris-technology.md]]"
+  - "[[wiki/concepts/human-resource-management.md]]"
 ---
 
 # 中小企业人力资源管理

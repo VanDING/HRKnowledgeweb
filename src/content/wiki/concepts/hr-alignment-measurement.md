@@ -40,8 +40,6 @@ related_concepts:
 related_frameworks:
   - "[[wiki/frameworks/hr-scorecard.md]]"
   - "[[wiki/frameworks/hrm-value-chain.md]]"
-  - 709
-  - 6381
   - "[[wiki/frameworks/balanced-scorecard.md]]"
   - "[[wiki/frameworks/strategy-map.md]]"
 related_templates:

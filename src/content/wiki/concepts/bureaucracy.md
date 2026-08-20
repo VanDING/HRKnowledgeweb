@@ -16,9 +16,9 @@ status: draft
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:
-  - [[wiki/concepts/organizational-design.md]]
-  - [[wiki/concepts/organizational-structure.md]]
-  - [[wiki/concepts/span-of-control.md]]
+  - "[[wiki/concepts/organizational-design.md]]"
+  - "[[wiki/concepts/organizational-structure.md]]"
+  - "[[wiki/concepts/span-of-control.md]]"
 ---
 # 科层制 (Bureaucracy)
 

@@ -26,12 +26,12 @@ related_concepts:
   - "[[wiki/concepts/leadership-ethics.md]]"
   - "[[wiki/frameworks/authentic-leadership.md]]"
 related_playbooks:
-  - [[wiki/playbooks/psychological-safety-toolkit.md]]
-  - [[wiki/playbooks/succession-process.md]]
+  - "[[wiki/playbooks/psychological-safety-toolkit.md]]"
+  - "[[wiki/playbooks/succession-process.md]]"
 related_templates:
-  - [[wiki/templates/multifactor-leadership-questionnaire.md]]
+  - "[[wiki/templates/multifactor-leadership-questionnaire.md]]"
 related_cases:
-  - [[wiki/cases/northouse-vision-failed.md]]
+  - "[[wiki/cases/northouse-vision-failed.md]]"
 ---
 # 伪变革型领导
 

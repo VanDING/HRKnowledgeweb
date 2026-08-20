@@ -21,12 +21,12 @@ status: draft
 created: 2026-07-07
 updated: 2026-07-07
 related_concepts:
-  - [[wiki/concepts/eudaimonia.md]]
-  - [[wiki/concepts/flow-experience.md]]
-  - [[wiki/concepts/b-cognition.md]]
-  - [[wiki/frameworks/employee-engagement.md]]
-  - [[wiki/concepts/hope-theory.md]]
-  - [[wiki/playbooks/job-crafting.md]]
+  - "[[wiki/concepts/eudaimonia.md]]"
+  - "[[wiki/concepts/flow-experience.md]]"
+  - "[[wiki/concepts/b-cognition.md]]"
+  - "[[wiki/frameworks/employee-engagement.md]]"
+  - "[[wiki/concepts/hope-theory.md]]"
+  - "[[wiki/playbooks/job-crafting.md]]"
 ---
 # 意义与重要性
 

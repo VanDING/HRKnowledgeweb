@@ -27,8 +27,6 @@ related_concepts:
 related_frameworks:
   - "[[wiki/frameworks/schein-three-levels-of-culture.md]]"
   - "[[wiki/frameworks/hofstede-cultural-dimensions.md]]"
-  - 3177
-  - 3771
 ---
 
 # 文化智力 (Cultural Intelligence / CQ)

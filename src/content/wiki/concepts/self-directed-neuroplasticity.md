@@ -35,8 +35,6 @@ related_frameworks:
   - "[[wiki/frameworks/aria-insight-model.md]]"
   - "[[wiki/frameworks/brain-stage-model.md]]"
   - "[[wiki/frameworks/create-model.md]]"
-  - 1983
-  - 2446
 ---
 # 自我导向的神经可塑性
 

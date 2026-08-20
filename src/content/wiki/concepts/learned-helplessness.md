@@ -25,8 +25,8 @@ created: 2026-07-05
 updated: 2026-07-05
 related_concepts:
   - "[[wiki/concepts/achievement-motivation.md]]"
-  - [[wiki/concepts/attribution-motivation.md]]
-  - [[wiki/concepts/self-evaluation-model.md]]
+  - "[[wiki/concepts/attribution-motivation.md]]"
+  - "[[wiki/concepts/self-evaluation-model.md]]"
 ---
 # 习得性无助（Erlernte Hilflosigkeit）
 

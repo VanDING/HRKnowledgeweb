@@ -13,9 +13,9 @@ sources:
   - "Rheinberg & Vollmeyer, Motivation 9e, Ch6"
   - "Rock, Your Brain at Work, 2009"
 related_concepts:
-  - [[wiki/concepts/flow-experience.md]]
-  - [[wiki/concepts/intrinsic-extrinsic-motivation.md]]
-  - [[wiki/concepts/optimal-experience.md]]
+  - "[[wiki/concepts/flow-experience.md]]"
+  - "[[wiki/concepts/intrinsic-extrinsic-motivation.md]]"
+  - "[[wiki/concepts/optimal-experience.md]]"
 status: draft
 created: 2026-07-09
 updated: 2026-07-09

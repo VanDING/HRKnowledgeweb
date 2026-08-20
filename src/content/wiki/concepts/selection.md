@@ -47,8 +47,6 @@ related_metrics:
 related_templates:
   - "[[wiki/templates/interview-evaluation-form.md]]"
 related_cases:
-  - 35200
-  - 34051
 ---
 # Employee Selection and HR Practices
 ## 共识定义

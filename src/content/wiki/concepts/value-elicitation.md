@@ -72,9 +72,7 @@ related_frameworks:
 
 related_cases:
 
-  - 3959
 
-  - 3567
 
   - "[[wiki/cases/fischhoff-happiness-survey-inconsistency.md]]"
 

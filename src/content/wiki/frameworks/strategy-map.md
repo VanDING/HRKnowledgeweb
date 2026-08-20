@@ -23,16 +23,16 @@ status: draft
 created: 2026-07-03
 updated: 2026-07-09
 related_concepts:
-  - [[wiki/concepts/customer-value-proposition.md]]
-  - [[wiki/concepts/human-capital-management.md]]
-  - [[wiki/concepts/human-capital-readiness.md]]
-  - [[wiki/concepts/information-capital-readiness.md]]
-  - [[wiki/concepts/intangible-assets.md]]
-  - [[wiki/concepts/organization-capital.md]]
-  - [[wiki/concepts/strategic-hrm.md]]
-  - [[wiki/concepts/strategic-readiness.md]]
-  - [[wiki/concepts/strategic-theme.md]]
-  - [[wiki/concepts/value-gap.md]]
+  - "[[wiki/concepts/customer-value-proposition.md]]"
+  - "[[wiki/concepts/human-capital-management.md]]"
+  - "[[wiki/concepts/human-capital-readiness.md]]"
+  - "[[wiki/concepts/information-capital-readiness.md]]"
+  - "[[wiki/concepts/intangible-assets.md]]"
+  - "[[wiki/concepts/organization-capital.md]]"
+  - "[[wiki/concepts/strategic-hrm.md]]"
+  - "[[wiki/concepts/strategic-readiness.md]]"
+  - "[[wiki/concepts/strategic-theme.md]]"
+  - "[[wiki/concepts/value-gap.md]]"
 related_frameworks:
   - "[[wiki/frameworks/balanced-scorecard.md]]"
   - "[[wiki/frameworks/hr-scorecard.md]]"

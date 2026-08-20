@@ -26,11 +26,11 @@ status: draft
 created: 2026-08-05
 updated: 2026-08-05
 related_concepts:
-  - [[wiki/concepts/insolvency-protection-fund-hk.md]]
-  - [[wiki/concepts/insolvency-claim-hk.md]]
-  - [[wiki/concepts/insolvency-application-hk.md]]
-  - [[wiki/concepts/wage-payment-hk.md]]
-  - [[wiki/concepts/severance-payment-hk.md]]
+  - "[[wiki/concepts/insolvency-protection-fund-hk.md]]"
+  - "[[wiki/concepts/insolvency-claim-hk.md]]"
+  - "[[wiki/concepts/insolvency-application-hk.md]]"
+  - "[[wiki/concepts/wage-payment-hk.md]]"
+  - "[[wiki/concepts/severance-payment-hk.md]]"
 ---
 
 # 基金代位追讨（香港）

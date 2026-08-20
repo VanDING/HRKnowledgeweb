@@ -36,8 +36,6 @@ related_concepts:
   - "[[wiki/concepts/strategic-hrm.md]]"
 related_frameworks:
   - "[[wiki/frameworks/total-rewards.md]]"
-  - 25695
-  - 27782
 related_playbooks:
   - "[[wiki/playbooks/data-privacy-hr.md]]"
   - "[[wiki/playbooks/hr-compliance-review.md]]"

@@ -29,8 +29,6 @@ related_concepts:
 related_frameworks:
   - "[[wiki/frameworks/schein-three-levels-of-culture.md]]"
   - "[[wiki/frameworks/lewin-field-theory.md]]"
-  - 1985
-  - 2050
 related_playbooks:
   - "[[wiki/playbooks/dialogic-qualitative-assessment.md]]"
 ---

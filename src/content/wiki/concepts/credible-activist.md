@@ -32,8 +32,6 @@ related_concepts:
 related_frameworks:
   - "[[wiki/frameworks/hawthorne-experiments.md]]"
   - "[[wiki/frameworks/hrcs-competency-model.md]]"
-  - 1075
-  - 9677
 ---
 
 # Credible Activist (可信赖的行动者)

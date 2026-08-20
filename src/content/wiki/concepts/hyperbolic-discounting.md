@@ -29,8 +29,6 @@ related_concepts:
   - "[[wiki/concepts/commitment-device.md]]"
   - "[[wiki/concepts/compensation.md]]"
   - "[[wiki/concepts/self-regulation.md]]"
-  - 1521
-  - 13694
 related_frameworks:
   - "[[wiki/frameworks/planner-doer-model.md]]"
 ---

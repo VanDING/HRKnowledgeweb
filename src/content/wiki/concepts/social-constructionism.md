@@ -30,8 +30,6 @@ related_frameworks:
   - "[[wiki/frameworks/three-critical-traditions.md]]"
   - "[[wiki/frameworks/social-identity-theory.md]]"
   - "[[wiki/frameworks/cultural-psychology.md]]"
-  - 1163
-  - 10472
 ---
 
 # 社会建构论 (Social Constructionism)

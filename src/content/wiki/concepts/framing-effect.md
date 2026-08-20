@@ -29,8 +29,8 @@ status: draft
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:
-  - [[wiki/concepts/anchoring-bias.md]]
-  - [[wiki/concepts/loss-aversion.md]]
+  - "[[wiki/concepts/anchoring-bias.md]]"
+  - "[[wiki/concepts/loss-aversion.md]]"
 ---
 # 框架效应 (Framing Effect)
 ## 共识定义

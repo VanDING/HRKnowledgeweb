@@ -39,8 +39,6 @@ related_frameworks:
   - "[[wiki/frameworks/psychological-safety-four-quadrant.md]]"
 related_playbooks:
   - "[[wiki/playbooks/psychological-safety-toolkit.md]]"
-  - 30
-  - 50
 ---
 
 # 声音不对称 (Voice Asymmetry / Silence)

@@ -13,14 +13,14 @@ status: draft
 created: 2026-07-07
 updated: 2026-07-07
 related_concepts:
-  - [[wiki/frameworks/human-relations-movement.md]]
-  - [[wiki/concepts/morale.md]]
-  - [[wiki/concepts/employee-voice.md]]
-  - [[wiki/frameworks/employee-engagement.md]]
-  - [[wiki/concepts/participation.md]]
+  - "[[wiki/frameworks/human-relations-movement.md]]"
+  - "[[wiki/concepts/morale.md]]"
+  - "[[wiki/concepts/employee-voice.md]]"
+  - "[[wiki/frameworks/employee-engagement.md]]"
+  - "[[wiki/concepts/participation.md]]"
 related_frameworks:
-  - [[wiki/frameworks/hawthorne-experiments.md]]
-  - [[wiki/frameworks/human-relations-movement.md]]
+  - "[[wiki/frameworks/hawthorne-experiments.md]]"
+  - "[[wiki/frameworks/human-relations-movement.md]]"
 ---
 
 # 霍桑访谈法 (Hawthorne Interview Method)

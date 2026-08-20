@@ -21,21 +21,19 @@ status: draft
 created: 2026-07-05
 updated: 2026-07-09
 related_concepts:
-  - [[wiki/frameworks/employee-engagement.md]]
-  - [[wiki/concepts/job-attitudes.md]]
-  - [[wiki/concepts/motivation-applications.md]]
-  - [[wiki/concepts/motivation-theories.md]]
+  - "[[wiki/frameworks/employee-engagement.md]]"
+  - "[[wiki/concepts/job-attitudes.md]]"
+  - "[[wiki/concepts/motivation-applications.md]]"
+  - "[[wiki/concepts/motivation-theories.md]]"
 related_frameworks: []
 related_playbooks:
-  - [[wiki/playbooks/pay-equity-analysis-process.md]]
-  - [[wiki/playbooks/performance-review-meeting.md]]
-  - [[wiki/playbooks/performance-review-process.md]]
-  - [[wiki/playbooks/salary-adjustment-process.md]]
+  - "[[wiki/playbooks/pay-equity-analysis-process.md]]"
+  - "[[wiki/playbooks/performance-review-meeting.md]]"
+  - "[[wiki/playbooks/performance-review-process.md]]"
+  - "[[wiki/playbooks/salary-adjustment-process.md]]"
 related_metrics:
-  - [[wiki/metrics/performance-rating-distribution.md]]
+  - "[[wiki/metrics/performance-rating-distribution.md]]"
 related_cases:
-  - 17170
-  - 16770
 has_evidence: true
 related_evidence:
   - "[[wiki/evidence/jenkins-1998-financial-incentives.md]]"

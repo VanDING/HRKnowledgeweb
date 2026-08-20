@@ -27,10 +27,10 @@ leads_to:
   - "soft-boundary-organizations"
   - "relational-governance"
 related_concepts:
-  - [[wiki/frameworks/appreciative-inquiry.md]]
-  - [[wiki/concepts/generative-degenerative-dialogue.md]]
-  - [[wiki/concepts/organizational-culture-definition.md]]
-  - [[wiki/concepts/relational-process-co-action.md]]
+  - "[[wiki/frameworks/appreciative-inquiry.md]]"
+  - "[[wiki/concepts/generative-degenerative-dialogue.md]]"
+  - "[[wiki/concepts/organizational-culture-definition.md]]"
+  - "[[wiki/concepts/relational-process-co-action.md]]"
 related_frameworks:
   - "[[wiki/frameworks/appreciative-inquiry.md]]"
 ---

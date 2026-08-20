@@ -26,8 +26,6 @@ related_concepts:
   - "[[wiki/concepts/reciprocal-altruism.md]]"
 related_cases:
   - "[[wiki/cases/hamilton-rule-theory.md]]"
-  - 868
-  - 920
 ---
 
 # 包容性适应度

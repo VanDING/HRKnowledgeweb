@@ -3,7 +3,8 @@ import { getCollection } from "astro:content";
 import { Marked } from "marked";
 import BaseLayout from "@layouts/BaseLayout.astro";
 import { VIEW_TYPE_MAP } from "@lib/domains";
-import { transformWikilinks } from "@lib/content";
+import { protectWikilinkPipes, transformWikilinks } from "@lib/content";
+import { getContentIndex } from "@lib/content-index";
 
 const marked = new Marked({ gfm: true });
 
@@ -41,10 +42,11 @@ const description = data.description || "";
 const viewType = data.view_type || "";
 
 const t = VIEW_TYPE_MAP[viewType] || { label: viewType, labelZh: viewType, symbol: "◈" };
+const { resolveContentLink, wikiByPath, viewsByPath } = await getContentIndex();
 
 // Render markdown body, transform wikilinks, strip duplicate h1
 let bodyHtml = body
-  ? transformWikilinks(marked.parse(body, { async: false }) as string)
+  ? transformWikilinks(marked.parse(protectWikilinkPipes(body), { async: false }) as string, resolveContentLink)
   : "";
 bodyHtml = bodyHtml.replace(/<h1>.*?<\/h1>\s*/i, "");
 
@@ -56,12 +58,17 @@ const wikiLinks = wikiRelated
   .filter((s: any) => typeof s === "string")
   .map((s: string) => {
     // Strip [[...]] and extract label if present
-    let clean = s.replace(/^\[\[|\]\]$/g, "");
+    let clean = s.trim().replace(/^['"]+|['"]+$/g, "");
+    clean = clean.replace(/^\[\[|\]\]$/g, "");
+    clean = clean.replace(/^['"]+|['"]+$/g, "");
     clean = clean.replace(/\\\|/g, "|"); // Normalize escaped pipe as alias separator
     let label = "";
     const pipeIdx = clean.lastIndexOf("|");
     if (pipeIdx > -1) { label = clean.slice(pipeIdx + 1).trim(); clean = clean.slice(0, pipeIdx); }
     // Parse path: wiki/{type}/{slug}.md
+    const sourcePath = clean.endsWith(".md") ? clean : `${clean}.md`;
+    const relatedEntry = wikiByPath.get(sourcePath);
+    const resolved = resolveContentLink(sourcePath);
     clean = clean.replace(/\.md$/, "").replace(/^wiki\//, "");
     const parts = clean.split("/");
     const type = parts[0] || "concepts";
@@ -71,21 +78,26 @@ const wikiLinks = wikiRelated
       metrics: "metrics", templates: "templates", cases: "cases", evidence: "evidence", references: "references",
     };
     const dir = dirMap[type] || "concepts";
-    const name = label || slug.replace(/-/g, " ").replace(/\b\w/g, (c: string) => c.toUpperCase());
-    return { name, url: `/${dir}/${slug}/` };
+    const name = label || resolved?.title || relatedEntry?.data?.title || slug.replace(/-/g, " ").replace(/\b\w/g, (c: string) => c.toUpperCase());
+    return { name, url: resolved?.url || `/${dir}/${slug}/` };
   })
 
 const viewsRelated = data.views_related
   ? (typeof data.views_related === "object"
-    ? Object.entries(data.views_related).map(([k, v]) => ({
-        name: k.split("/").pop()?.replace(/\.md$/, "").replace(/-/g, " ").replace(/\b\w/g, (c: string) => c.toUpperCase()) || k,
-        desc: v as string,
-      }))
+    ? Object.entries(data.views_related).map(([k, v]) => {
+        const resolved = resolveContentLink(k);
+        return {
+          name: resolved?.title || viewsByPath.get(k)?.data?.title || k.split("/").pop()?.replace(/\.md$/, "").replace(/-/g, " ").replace(/\b\w/g, (c: string) => c.toUpperCase()) || k,
+          desc: v as string,
+          url: resolved?.url || `/explore/${k.replace(/^views\//, "").replace(/\.md$/, "")}/`,
+        };
+      })
     : [])
   : [];
+const hasSidebar = wikiLinks.length > 0 || viewsRelated.length > 0;
 ---
 
-<BaseLayout title={title}>
+<BaseLayout title={title} description={description}>
   <div style="background:var(--color-paper-light);">
   <div style="max-width:var(--max-width-content);margin:0 auto;padding:2.5rem var(--spacing-page-pad) 5rem;">
 
@@ -97,7 +109,7 @@ const viewsRelated = data.views_related
       <span>{title}</span>
     </nav>
 
-    <div class:list={["reading-layout", wikiLinks.length > 0 && "reading-layout--with-sidebar"]}>
+    <div class:list={["reading-layout", hasSidebar && "reading-layout--with-sidebar"]}>
       <article style="min-width:0;">
 
         <header style="margin-bottom:2rem;padding-bottom:1.5rem;border-bottom:1px solid var(--color-border);">
@@ -132,14 +144,29 @@ const viewsRelated = data.views_related
 
       </article>
 
-      {wikiLinks.length > 0 && (
+      {hasSidebar && (
       <aside class="reading-sidebar">
-        <div class="sidebar-label" data-i18n="sidebar.related-wiki">相关卡片</div>
-        {wikiLinks.map((link: any) => (
-          <div class="sidebar-group" style="margin-bottom:0.5rem;">
-            <a href={link.url} class="sidebar-link"><span class="sym">◈</span>{link.name}</a>
+        {wikiLinks.length > 0 && (
+          <>
+            <div class="sidebar-label" data-i18n="sidebar.related-wiki">相关卡片</div>
+            {wikiLinks.map((link: any) => (
+              <div class="sidebar-group" style="margin-bottom:0.5rem;">
+                <a href={link.url} class="sidebar-link"><span class="sym">◈</span>{link.name}</a>
+              </div>
+            ))}
+          </>
+        )}
+        {viewsRelated.length > 0 && (
+          <div style="margin-top:1.5rem;">
+            <div class="sidebar-label" data-i18n="sidebar.related-views">相关视图</div>
+            {viewsRelated.map((link: any) => (
+              <div class="sidebar-group" style="margin-bottom:0.75rem;">
+                <a href={link.url} class="sidebar-link"><span class="sym">◇</span>{link.name}</a>
+                {link.desc && <p style="margin:0.25rem 0 0 1.25rem;font-size:0.75rem;line-height:1.45;color:var(--color-ink-subtle);">{link.desc}</p>}
+              </div>
+            ))}
           </div>
-        ))}
+        )}
       </aside>
       )}
     </div>

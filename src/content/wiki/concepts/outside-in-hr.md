@@ -41,8 +41,6 @@ related_concepts:
   - "[[wiki/concepts/organizational-change-stress.md]]"
 related_frameworks:
   - "[[wiki/frameworks/hrcs-competency-model.md]]"
-  - 1075
-  - 9677
 ---
 
 # 从外到内 HR (Outside-In HR)

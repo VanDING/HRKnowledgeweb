@@ -26,13 +26,13 @@ status: draft
 created: 2026-08-05
 updated: 2026-08-05
 related_concepts:
-  - [[wiki/concepts/insolvency-protection-fund-hk.md]]
-  - [[wiki/concepts/insolvency-claim-types-hk.md]]
-  - [[wiki/concepts/insolvency-application-hk.md]]
-  - [[wiki/concepts/insolvency-subrogation-hk.md]]
-  - [[wiki/concepts/wage-payment-hk.md]]
-  - [[wiki/concepts/severance-payment-hk.md]]
-  - [[wiki/concepts/termination-notice-hk.md]]
+  - "[[wiki/concepts/insolvency-protection-fund-hk.md]]"
+  - "[[wiki/concepts/insolvency-claim-types-hk.md]]"
+  - "[[wiki/concepts/insolvency-application-hk.md]]"
+  - "[[wiki/concepts/insolvency-subrogation-hk.md]]"
+  - "[[wiki/concepts/wage-payment-hk.md]]"
+  - "[[wiki/concepts/severance-payment-hk.md]]"
+  - "[[wiki/concepts/termination-notice-hk.md]]"
 ---
 
 # 特惠金申请资格与条件（香港）
@@ -70,3 +70,4 @@ related_concepts:
 
 - 香港法例第380章《破產欠薪保障條例》第15-18條（合并版日期：2025-05-01）
 - raw/canonical/law/hk/cap-380-protection-wages-insolvency-ordinance/cap-380-protection-wages-insolvency-ordinance.md
+

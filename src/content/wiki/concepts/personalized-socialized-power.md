@@ -30,7 +30,7 @@ related_concepts:
   - "[[wiki/concepts/leadership-ethics.md]]"
   - "[[wiki/concepts/followership.md]]"
 related_cases:
-  - [[wiki/cases/northouse-vision-failed.md]]
+  - "[[wiki/cases/northouse-vision-failed.md]]"
 ---
 
 # 个人化与社会化权力

@@ -46,8 +46,6 @@ related_metrics:
 - "[[wiki/metrics/engagement-score.md]]"
 has_misconceptions: true
 related_cases:
-  - 5765
-  - 5745
 has_evidence: true
 related_evidence:
   - "[[wiki/evidence/harter-2002-engagement-meta.md]]"

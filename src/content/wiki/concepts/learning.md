@@ -12,14 +12,14 @@ sources:
   - "Schunk, Learning Theories: An Educational Perspective (2012)"
   - "learning-theories.com, Learning"
 related_concepts:
-  - [[wiki/concepts/self-directed-learning.md]]
-  - [[wiki/concepts/continuous-learning.md]]
-  - [[wiki/concepts/experiential-learning.md]]
-  - [[wiki/concepts/social-learning-theory.md]]
-  - [[wiki/concepts/learning-transfer.md]]
+  - "[[wiki/concepts/self-directed-learning.md]]"
+  - "[[wiki/concepts/continuous-learning.md]]"
+  - "[[wiki/concepts/experiential-learning.md]]"
+  - "[[wiki/concepts/social-learning-theory.md]]"
+  - "[[wiki/concepts/learning-transfer.md]]"
 related_frameworks:
-  - [[wiki/frameworks/experiential-learning-cycle.md]]
-  - [[wiki/frameworks/bloom-taxonomy.md]]
+  - "[[wiki/frameworks/experiential-learning-cycle.md]]"
+  - "[[wiki/frameworks/bloom-taxonomy.md]]"
 status: draft
 created: 2026-07-09
 updated: 2026-07-09

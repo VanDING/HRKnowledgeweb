@@ -20,12 +20,12 @@ related_concepts:
   - "[[wiki/concepts/ethical-leadership.md]]"
   - "[[wiki/concepts/transformational-leadership-northouse.md]]"
 related_playbooks:
-  - [[wiki/playbooks/psychological-safety-toolkit.md]]
-  - [[wiki/playbooks/succession-process.md]]
+  - "[[wiki/playbooks/psychological-safety-toolkit.md]]"
+  - "[[wiki/playbooks/succession-process.md]]"
 related_templates:
-  - [[wiki/templates/multifactor-leadership-questionnaire.md]]
+  - "[[wiki/templates/multifactor-leadership-questionnaire.md]]"
 related_cases:
-  - [[wiki/cases/northouse-everyone-loves-mrs-noble.md]]
+  - "[[wiki/cases/northouse-everyone-loves-mrs-noble.md]]"
 ---
 # 服务型领导者的十大特征
 

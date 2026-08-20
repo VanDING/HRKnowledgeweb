@@ -24,22 +24,20 @@ status: stable
 created: 2026-07-03
 updated: 2026-07-06
 related_concepts:
-  - [[wiki/concepts/benefits.md]]
-  - [[wiki/concepts/compensation.md]]
-  - [[wiki/concepts/dispatch.md]]
-  - [[wiki/concepts/employee-relations.md]]
-  - [[wiki/concepts/hris-technology.md]]
-  - [[wiki/concepts/human-resource-management.md]]
-  - [[wiki/concepts/new-employment.md]]
-  - [[wiki/concepts/non-compete.md]]
-  - [[wiki/concepts/recruiting.md]]
-  - [[wiki/concepts/small-business-hrm.md]]
-  - 12082
-  - 13697
+  - "[[wiki/concepts/benefits.md]]"
+  - "[[wiki/concepts/compensation.md]]"
+  - "[[wiki/concepts/dispatch.md]]"
+  - "[[wiki/concepts/employee-relations.md]]"
+  - "[[wiki/concepts/hris-technology.md]]"
+  - "[[wiki/concepts/human-resource-management.md]]"
+  - "[[wiki/concepts/new-employment.md]]"
+  - "[[wiki/concepts/non-compete.md]]"
+  - "[[wiki/concepts/recruiting.md]]"
+  - "[[wiki/concepts/small-business-hrm.md]]"
 related_playbooks:
-  - [[wiki/playbooks/hr-planning-process.md]]
+  - "[[wiki/playbooks/hr-planning-process.md]]"
 related_metrics:
-  - [[wiki/metrics/contingent-workforce-ratio.md]]
+  - "[[wiki/metrics/contingent-workforce-ratio.md]]"
 ---
 # 零工经济与合约工
 

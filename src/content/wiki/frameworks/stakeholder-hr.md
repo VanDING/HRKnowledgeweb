@@ -27,17 +27,17 @@ status: draft
 created: 2026-07-03
 updated: 2026-07-03
 related_concepts:
-  - [[wiki/concepts/ai-and-hr.md]]
-  - [[wiki/concepts/hr-capability-builder.md]]
-  - [[wiki/concepts/hrm-and-performance.md]]
-  - [[wiki/concepts/hrm-evolution.md]]
-  - [[wiki/concepts/human-capital-management.md]]
-  - [[wiki/concepts/leadership-theories.md]]
-  - [[wiki/concepts/outside-in-hr.md]]
-  - [[wiki/concepts/people-analytics.md]]
-  - [[wiki/concepts/strategic-hrm.md]]
+  - "[[wiki/concepts/ai-and-hr.md]]"
+  - "[[wiki/concepts/hr-capability-builder.md]]"
+  - "[[wiki/concepts/hrm-and-performance.md]]"
+  - "[[wiki/concepts/hrm-evolution.md]]"
+  - "[[wiki/concepts/human-capital-management.md]]"
+  - "[[wiki/concepts/leadership-theories.md]]"
+  - "[[wiki/concepts/outside-in-hr.md]]"
+  - "[[wiki/concepts/people-analytics.md]]"
+  - "[[wiki/concepts/strategic-hrm.md]]"
 related_frameworks:
-  - [[wiki/frameworks/hr-scorecard.md]]
+  - "[[wiki/frameworks/hr-scorecard.md]]"
 ---
 # 利益相关者 HR 框架 (Stakeholder HR / Four Pivots)
 

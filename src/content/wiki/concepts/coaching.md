@@ -16,11 +16,11 @@ status: draft
 created: 2026-07-08
 updated: 2026-07-08
 related_concepts:
-  - wiki/concepts/leadership-development.md
-  - wiki/concepts/mentoring.md
-  - wiki/concepts/performance-coaching.md
+  - "wiki/concepts/leadership-development.md"
+  - "wiki/concepts/mentoring.md"
+  - "wiki/concepts/performance-coaching.md"
 related_frameworks:
-  - wiki/frameworks/grow-model.md
+  - "wiki/frameworks/grow-model.md"
 ---
 
 

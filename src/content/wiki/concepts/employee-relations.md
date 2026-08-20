@@ -24,8 +24,6 @@ related_concepts:
   - "[[wiki/concepts/labor-relations.md]]"
 related_frameworks:
   - ''
-  - 27783
-  - 29638
 related_playbooks:
   - "[[wiki/playbooks/data-privacy-hr.md]]"
   - "[[wiki/playbooks/employee-relations-incident.md]]"

@@ -1,7 +1,7 @@
 ---
 type: index
 title: 热点专题门户
-description: 跨业务域的热点专题知识地图，聚合多个域的卡片形成主题视角 —— 已扩展至 8 个专题
+description: 跨业务域的热点专题知识地图，聚合多个域的卡片形成主题视角 —— 已扩展至 9 个专题
 ---
 
 # 热点专题门户
@@ -22,6 +22,7 @@ description: 跨业务域的热点专题知识地图，聚合多个域的卡片�
 | [员工体验 🆕](employee-experience.md) | wellbeing / culture / leadership / hr-analytics / communication | 从候选人到校友——系统性地设计人在组织全旅程中的感受 |
 | [反馈与教练文化 🆕](feedback-coaching-culture.md) | performance / leadership / communication / training / culture | 从绩效对话到持续反馈——建设教练式管理文化和反馈闭环 |
 | [学习与成长生态 🆕](learning-growth-ecosystem.md) | training-development / learning / psychology / leadership / OD | 70-20-10——从个体认知到组织学习能力的贯通设计 |
+| [香港雇佣法律 🆕](hong-kong-employment-law.md) | legal / hr-compliance / employee-relations | 25 部香港法例、117 张概念卡与 13 张操作手册的体系化入口（Cap 分组） |
 
 ## 使用说明
 

@@ -19,6 +19,7 @@ views_related:
   "views/domains/talent-acquisition.md": "招聘选拔中的公平就业合规要求"
   "views/domains/performance-compensation.md": "绩效评估与薪酬设计的法律合规"
   "views/domains/hrm-foundation.md": "合规管理是 HRM 的基本保障职能"
+  "views/topics/hong-kong-employment-law.md": "香港雇佣法律——香港合规操作面的专属专题（25 部法例）"
 wiki_related:
   - "wiki/concepts/compliance.md"
   - "wiki/concepts/compliance-management.md"
@@ -29,6 +30,10 @@ wiki_related:
   - "wiki/playbooks/hr-compliance-review.md"
   - "wiki/playbooks/data-privacy-hr.md"
   - "wiki/metrics/eeo-complaint-rate.md"
+  - "wiki/concepts/minimum-wage-hk.md"
+  - "wiki/concepts/mpf-employer-duty-hk.md"
+  - "wiki/concepts/osh-general-duty-hk.md"
+  - "wiki/concepts/employers-liability-insurance-hk.md"
 created: 2026-07-08
 updated: 2026-07-08
 status: draft
@@ -95,6 +100,7 @@ status: draft
 
 | 卡片 | 说明 |
 |:-----|:-----|
+| [[views/topics/hong-kong-employment-law.md|香港雇佣法律专题]] | 25 部香港法例、117 概念卡 + 13 操作手册的体系化入口（Cap 分组，含简体检索对照） |
 | [[wiki/concepts/legal-issues-in-hr.md\|HR 法律问题]] | 人力资源管理中常见的法律风险与防范 |
 | [[wiki/concepts/legal-issues-in-pm.md\|绩效管理中的法律问题]] | 绩效评估中的歧视与不当解雇风险 |
 | [[wiki/concepts/employment-at-will-doctrine.md\|自由雇佣原则]] | 雇佣自由原则的适用范围与例外 |

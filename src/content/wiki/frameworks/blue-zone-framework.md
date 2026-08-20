@@ -28,11 +28,11 @@ prerequisites:
   - "strategic-hrm"
 leads_to: []
 related_concepts:
-  - [[wiki/concepts/organizational-culture.md]]
-  - [[wiki/concepts/strategic-hrm.md]]
-  - [[wiki/concepts/talent-management.md]]
+  - "[[wiki/concepts/organizational-culture.md]]"
+  - "[[wiki/concepts/strategic-hrm.md]]"
+  - "[[wiki/concepts/talent-management.md]]"
 related_frameworks:
-  - [[wiki/frameworks/stakeholder-hr.md]]
+  - "[[wiki/frameworks/stakeholder-hr.md]]"
 related_cases:
   - "[[wiki/cases/suntrust-purpose-renewal.md]]"
   - "[[wiki/cases/marriott-employee-care.md]]"

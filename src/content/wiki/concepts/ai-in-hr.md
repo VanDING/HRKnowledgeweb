@@ -21,17 +21,17 @@ sources:
   - "Davenport, The AI Advantage, 2018"
   - "Agrawal, Gans & Goldfarb, Prediction Machines, 2018"
 related_concepts:
-  - [[wiki/concepts/ai-and-hr.md]]
-  - [[wiki/concepts/people-analytics.md]]
-  - [[wiki/concepts/ai-ethics.md]]
-  - [[wiki/concepts/strategic-hrm.md]]
-  - [[wiki/concepts/human-capital-management.md]]
+  - "[[wiki/concepts/ai-and-hr.md]]"
+  - "[[wiki/concepts/people-analytics.md]]"
+  - "[[wiki/concepts/ai-ethics.md]]"
+  - "[[wiki/concepts/strategic-hrm.md]]"
+  - "[[wiki/concepts/human-capital-management.md]]"
 related_frameworks:
-  - [[wiki/frameworks/acai-model.md]]
-  - [[wiki/frameworks/stakeholder-hr.md]]
-  - [[wiki/frameworks/human-in-the-loop-protocol.md]]
+  - "[[wiki/frameworks/acai-model.md]]"
+  - "[[wiki/frameworks/stakeholder-hr.md]]"
+  - "[[wiki/frameworks/human-in-the-loop-protocol.md]]"
 related_cases:
-  - [[wiki/cases/bandura-aswan-dam.md]]
+  - "[[wiki/cases/bandura-aswan-dam.md]]"
 status: draft
 created: 2026-07-09
 updated: 2026-07-09

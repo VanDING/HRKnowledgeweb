@@ -17,8 +17,8 @@ status: draft
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:
-  - [[wiki/concepts/planning-fallacy.md]]
-  - [[wiki/concepts/reference-class-forecasting.md]]
+  - "[[wiki/concepts/planning-fallacy.md]]"
+  - "[[wiki/concepts/reference-class-forecasting.md]]"
 ---
 # 乐观偏见 (Optimistic Bias)
 ## 共识定义

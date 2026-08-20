@@ -32,8 +32,6 @@ related_templates:
   - "[[wiki/templates/psychological-safety-survey.md]]"
 has_misconceptions: true
 related_cases:
-  - 9917
-  - 9639
 source_lines: 
 - [9639, 9917]
 ---

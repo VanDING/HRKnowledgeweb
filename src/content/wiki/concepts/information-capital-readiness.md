@@ -29,8 +29,6 @@ related_concepts:
   - "[[wiki/concepts/strategic-readiness.md]]"
 related_frameworks:
   - "[[wiki/frameworks/strategy-map.md]]"
-  - 6370
-  - 7049
 ---
 # 信息资本准备度 (Information Capital Readiness)
 

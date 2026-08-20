@@ -32,8 +32,6 @@ related_frameworks:
   - "[[wiki/frameworks/hrcs-competency-model.md]]"
 related_playbooks:
   - "[[wiki/playbooks/strategic-planning-process.md]]"
-  - 1075
-  - 9677
 ---
 
 # Strategic Positioner (战略定位者)

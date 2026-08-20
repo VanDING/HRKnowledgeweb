@@ -25,8 +25,6 @@ related_frameworks:
   - "[[wiki/frameworks/cognitive-psychology.md]]"
   - "[[wiki/frameworks/behaviorism.md]]"
   - "[[wiki/frameworks/gestalt-psychology.md]]"
-  - 1182
-  - 1195
 related_playbooks:
   - "[[wiki/playbooks/psychological-safety-building.md]]"
   - "[[wiki/playbooks/psychological-safety-toolkit.md]]"

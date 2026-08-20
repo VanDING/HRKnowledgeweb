@@ -22,6 +22,7 @@ views_related:
   "views/domains/strategic-hrm.md": "治理与风险管理是战略 HRM 的保障"
   "views/domains/deib.md": "反歧视与公平就业法律是 DEIB 的法律底线"
   "views/domains/hr-compliance.md": "合规操作面已拆分至独立的人力资源合规域"
+  "views/topics/hong-kong-employment-law.md": "香港雇佣法律——本域法律框架的地域专章（25 部法例）"
 wiki_related:
   - "wiki/concepts/legal-issues-in-hr.md"
   - "wiki/concepts/employment-law.md"
@@ -33,6 +34,10 @@ wiki_related:
   - "wiki/concepts/corporate-social-responsibility.md"
   - "wiki/concepts/data-privacy.md"
   - "wiki/concepts/corporate-governance.md"
+  - "wiki/concepts/continuous-contract-hk.md"
+  - "wiki/concepts/employment-contract-hk.md"
+  - "wiki/concepts/severance-payment-hk.md"
+  - "wiki/concepts/sex-discrimination-hk.md"
 created: 2026-07-06
 updated: 2026-07-06
 status: draft
@@ -47,6 +52,8 @@ status: draft
 ## 领域定位
 
 法律与伦理域覆盖 HR 从业者必须了解的法律框架（劳动法、反歧视法、雇佣法）和伦理决策框架。本域不替代法律专业意见，但提供 HR 执行层面所需的法律意识与伦理判断方法。
+
+> **香港雇佣法律**：库内已完整收录香港特别行政区 25 部 HR 相关法例（繁体官方合并版）及 117 张概念卡、13 张操作手册。体系化入口见 [[views/topics/hong-kong-employment-law.md|香港雇佣法律专题]]；香港法例原文位于 `raw/canonical/law/hk/{slug}/{slug}.md`，简体检索对照见 `raw/canonical/law/hk/_search-index.md`。
 
 > **注意**：原「法律、伦理与合规」已拆分为本域（法律与伦理）和 [[views/domains/hr-compliance.md|人力资源合规]] 域。本域聚焦法律知识基础与伦理决策框架，合规操作（数据隐私、安全合规、劳动监察应对等）及相关指标、流程请参见 [[views/domains/hr-compliance.md|人力资源合规]] 域。
 

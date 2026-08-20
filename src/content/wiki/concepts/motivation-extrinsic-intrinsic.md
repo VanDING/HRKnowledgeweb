@@ -12,12 +12,12 @@ sources:
   - "Deci & Ryan, Self-Determination Theory (2000)"
   - "Robbins & Judge, Organizational Behavior 18e, Ch7"
 related_concepts:
-  - [[wiki/concepts/intrinsic-extrinsic-motivation.md]]
-  - [[wiki/concepts/motivation-theories.md]]
-  - [[wiki/frameworks/self-determination-theory.md]]
+  - "[[wiki/concepts/intrinsic-extrinsic-motivation.md]]"
+  - "[[wiki/concepts/motivation-theories.md]]"
+  - "[[wiki/frameworks/self-determination-theory.md]]"
 related_frameworks:
-  - [[wiki/frameworks/self-determination-theory.md]]
-  - [[wiki/frameworks/expectancy-theory.md]]
+  - "[[wiki/frameworks/self-determination-theory.md]]"
+  - "[[wiki/frameworks/expectancy-theory.md]]"
 status: draft
 created: 2026-07-09
 updated: 2026-07-09

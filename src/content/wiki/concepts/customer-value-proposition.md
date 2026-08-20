@@ -23,8 +23,6 @@ related_concepts:
 related_frameworks:
   - "[[wiki/frameworks/strategy-map.md]]"
   - "[[wiki/frameworks/balanced-scorecard.md]]"
-  - 1518
-  - 1799
 ---
 # 客户价值主张 (Customer Value Proposition)
 

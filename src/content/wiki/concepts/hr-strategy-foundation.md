@@ -25,8 +25,6 @@ related_frameworks:
 related_templates:
   - "[[wiki/templates/strategy-map-canvas.md]]"
 related_cases:
-  - 3587
-  - 2942
 source_lines: 
 - [2942, 3587]
 ---

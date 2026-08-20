@@ -24,13 +24,13 @@ status: draft
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:
-  - [[wiki/frameworks/design-thinking.md]]
-  - [[wiki/concepts/evidence-based-hrm.md]]
-  - [[wiki/concepts/occams-razor.md]]
-  - [[wiki/concepts/strategy-theory-barney.md]]
+  - "[[wiki/frameworks/design-thinking.md]]"
+  - "[[wiki/concepts/evidence-based-hrm.md]]"
+  - "[[wiki/concepts/occams-razor.md]]"
+  - "[[wiki/concepts/strategy-theory-barney.md]]"
 related_frameworks:
-  - [[wiki/frameworks/bounded-rationality.md]]
-  - [[wiki/frameworks/rbv-framework.md]]
+  - "[[wiki/frameworks/bounded-rationality.md]]"
+  - "[[wiki/frameworks/rbv-framework.md]]"
 ---
 # 第一性原理思维框架 (First Principles Thinking)
 ## 框架定位

@@ -43,8 +43,6 @@ related_frameworks:
   - "[[wiki/frameworks/observational-learning.md]]"
   - "[[wiki/frameworks/social-cognitive-theory.md]]"
 related_cases:
-  - 32038
-  - 27555
 ---
 # 自我效能（Self-Efficacy）
 

@@ -24,12 +24,10 @@ status: draft
 created: 2026-07-05
 updated: 2026-07-08
 related_concepts:
-  - [[wiki/concepts/hrm-functions.md]]
-  - [[wiki/concepts/strategic-hrm.md]]
+  - "[[wiki/concepts/hrm-functions.md]]"
+  - "[[wiki/concepts/strategic-hrm.md]]"
 related_frameworks: []
 related_cases:
-  - 1087
-  - 832
 source_lines:
     - [418, 831]
     - [832, 1087]

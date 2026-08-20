@@ -15,12 +15,12 @@ sources:
   - "Senge, P.M., The Fifth Discipline, Ch2"
   - "Argyris, C., Organizational Traps"
 related_concepts:
-  - [[wiki/concepts/learning-disabilities.md]]
-  - [[wiki/concepts/double-loop-learning.md]]
-  - [[wiki/concepts/organizational-traps.md]]
-  - [[wiki/concepts/laws-of-systems-thinking.md]]
+  - "[[wiki/concepts/learning-disabilities.md]]"
+  - "[[wiki/concepts/double-loop-learning.md]]"
+  - "[[wiki/concepts/organizational-traps.md]]"
+  - "[[wiki/concepts/laws-of-systems-thinking.md]]"
 related_frameworks:
-  - [[wiki/frameworks/five-disciplines-framework.md]]
+  - "[[wiki/frameworks/five-disciplines-framework.md]]"
 status: draft
 created: 2026-07-09
 updated: 2026-07-09

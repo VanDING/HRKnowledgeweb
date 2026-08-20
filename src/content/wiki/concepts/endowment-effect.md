@@ -21,13 +21,11 @@ status: draft
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:
-  - [[wiki/concepts/behavioral-economics.md]]
-  - [[wiki/concepts/compensation.md]]
-  - [[wiki/concepts/loss-aversion.md]]
-  - [[wiki/concepts/resistance-to-change.md]]
-  - [[wiki/concepts/scarcity-bias.md]]
-  - 1521
-  - 13694
+  - "[[wiki/concepts/behavioral-economics.md]]"
+  - "[[wiki/concepts/compensation.md]]"
+  - "[[wiki/concepts/loss-aversion.md]]"
+  - "[[wiki/concepts/resistance-to-change.md]]"
+  - "[[wiki/concepts/scarcity-bias.md]]"
 ---
 
 # 禀赋效应 (Endowment Effect)

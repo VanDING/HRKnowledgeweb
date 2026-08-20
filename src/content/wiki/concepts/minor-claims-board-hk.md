@@ -27,11 +27,11 @@ status: draft
 created: 2026-08-05
 updated: 2026-08-05
 related_concepts:
-  - [[wiki/concepts/minor-claims-jurisdiction-hk.md]]
-  - [[wiki/concepts/minor-claims-procedure-hk.md]]
-  - [[wiki/concepts/minor-claims-enforcement-hk.md]]
-  - [[wiki/concepts/minor-claims-appeal-hk.md]]
-  - [[wiki/concepts/ec-dispute-resolution-hk.md]]
+  - "[[wiki/concepts/minor-claims-jurisdiction-hk.md]]"
+  - "[[wiki/concepts/minor-claims-procedure-hk.md]]"
+  - "[[wiki/concepts/minor-claims-enforcement-hk.md]]"
+  - "[[wiki/concepts/minor-claims-appeal-hk.md]]"
+  - "[[wiki/concepts/ec-dispute-resolution-hk.md]]"
 
 ---
 

@@ -17,10 +17,10 @@ status: draft
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:
-  - [[wiki/concepts/self-efficacy.md]]
+  - "[[wiki/concepts/self-efficacy.md]]"
 related_frameworks:
-  - [[wiki/frameworks/behaviorism.md]]
-  - [[wiki/frameworks/social-cognitive-theory.md]]
+  - "[[wiki/frameworks/behaviorism.md]]"
+  - "[[wiki/frameworks/social-cognitive-theory.md]]"
 ---
 # 行为矫正 (Behavior Modification)
 

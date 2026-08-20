@@ -13,12 +13,12 @@ domains:
 sources:
 - Rheinberg & Vollmeyer, Motivation 9e, Ch6
 related_concepts:
-  - [[wiki/concepts/intrinsic-extrinsic-motivation.md]]
-  - [[wiki/concepts/flow-theory.md]]
-  - [[wiki/frameworks/self-determination-theory.md]]
-  - [[wiki/concepts/activity-incentives.md]]
-  - [[wiki/concepts/self-determination-theory.md]]
-  - [[wiki/concepts/flow.md]]
+  - "[[wiki/concepts/intrinsic-extrinsic-motivation.md]]"
+  - "[[wiki/concepts/flow-theory.md]]"
+  - "[[wiki/frameworks/self-determination-theory.md]]"
+  - "[[wiki/concepts/activity-incentives.md]]"
+  - "[[wiki/concepts/self-determination-theory.md]]"
+  - "[[wiki/concepts/flow.md]]"
 has_evidence: true
 related_evidence:
   - "[[wiki/evidence/cerasoli-2014-intrinsic-motivation.md]]"

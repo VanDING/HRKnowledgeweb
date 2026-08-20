@@ -26,9 +26,9 @@ status: draft
 created: 2026-07-05
 updated: 2026-07-09
 related_concepts:
-  - [[wiki/concepts/performance-appraisal-critique.md]]
-  - [[wiki/concepts/self-assessment.md]]
-  - [[wiki/concepts/training-needs-analysis.md]]
+  - "[[wiki/concepts/performance-appraisal-critique.md]]"
+  - "[[wiki/concepts/self-assessment.md]]"
+  - "[[wiki/concepts/training-needs-analysis.md]]"
 ---
 
 # 达克效应 (Dunning-Kruger Effect)

@@ -27,8 +27,6 @@ related_concepts:
 related_frameworks:
   - "[[wiki/frameworks/strategy-map.md]]"
   - "[[wiki/frameworks/balanced-scorecard.md]]"
-  - 1690
-  - 1715
 related_playbooks:
   - "[[wiki/playbooks/strategic-planning-process.md]]"
 ---

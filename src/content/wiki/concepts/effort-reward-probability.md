@@ -22,17 +22,17 @@ status: draft
 created: 2026-07-05
 updated: 2026-07-09
 related_concepts:
-  - [[wiki/concepts/pay-attitudes-performance.md]]
-  - [[wiki/concepts/performance-satisfaction-sequence.md]]
-  - [[wiki/concepts/porter-lawler-model-revision.md]]
-  - [[wiki/concepts/role-perceptions.md]]
+  - "[[wiki/concepts/pay-attitudes-performance.md]]"
+  - "[[wiki/concepts/performance-satisfaction-sequence.md]]"
+  - "[[wiki/concepts/porter-lawler-model-revision.md]]"
+  - "[[wiki/concepts/role-perceptions.md]]"
 related_frameworks:
-  - [[wiki/frameworks/porter-lawler-expectancy-model.md]]
-  - [[wiki/frameworks/porter-lawler-model-implications.md]]
-  - [[wiki/frameworks/expectancy-theory.md]]
-  - [[wiki/frameworks/self-determination-theory.md]]
+  - "[[wiki/frameworks/porter-lawler-expectancy-model.md]]"
+  - "[[wiki/frameworks/porter-lawler-model-implications.md]]"
+  - "[[wiki/frameworks/expectancy-theory.md]]"
+  - "[[wiki/frameworks/self-determination-theory.md]]"
 related_cases:
-  - [[wiki/cases/scanlon-plan-implementations.md]]
+  - "[[wiki/cases/scanlon-plan-implementations.md]]"
 ---
 # Effort-Reward Probability（努力-奖励概率）
 

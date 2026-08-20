@@ -117,6 +117,7 @@ export const DICT: Record<string, { zh: string; en: string }> = {
   // ── Sidebar ──
   "sidebar.related-cards": { zh: "关联卡片",     en: "Related Cards" },
   "sidebar.related-wiki":  { zh: "相关卡片",     en: "Related Cards" },
+  "sidebar.related-views": { zh: "相关视图",     en: "Related Views" },
   "sidebar.no-related":    { zh: "无关联卡片",   en: "No Related Cards" },
   "sidebar.related":       { zh: "相关",         en: "Related" },
 
@@ -154,6 +155,7 @@ export const DICT: Record<string, { zh: string; en: string }> = {
   "viewtype.decision": { zh: "决策指南", en: "Decision Guide" },
   "viewtype.topic":    { zh: "专题",     en: "Topic" },
   "viewtype.action":   { zh: "行动手册", en: "Action Playbook" },
+  "viewtype.domain":   { zh: "领域视图", en: "Domain View" },
 
   // ── Insights ──
   "insights.label":   { zh: "研究",    en: "Research" },

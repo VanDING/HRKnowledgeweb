@@ -31,8 +31,6 @@ related_frameworks:
 related_playbooks:
   - "[[wiki/playbooks/dialogic-qualitative-assessment.md]]"
 related_cases:
-  - 34050
-  - 31622
 ---
 # Organizational Culture
 ## 共识定义

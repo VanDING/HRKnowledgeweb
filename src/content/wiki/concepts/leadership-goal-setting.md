@@ -21,20 +21,18 @@ status: stable
 created: 2026-07-04
 updated: 2026-07-06
 related_concepts:
-  - [[wiki/concepts/goal-commitment.md]]
-  - [[wiki/concepts/goal-difficulty-specificity.md]]
-  - [[wiki/concepts/goal-setting-theory-2013.md]]
-  - [[wiki/concepts/transformational-leadership-northouse.md]]
+  - "[[wiki/concepts/goal-commitment.md]]"
+  - "[[wiki/concepts/goal-difficulty-specificity.md]]"
+  - "[[wiki/concepts/goal-setting-theory-2013.md]]"
+  - "[[wiki/concepts/transformational-leadership-northouse.md]]"
 related_frameworks:
-  - [[wiki/frameworks/path-goal-leadership.md]]
-  - 1890
-  - 17018
+  - "[[wiki/frameworks/path-goal-leadership.md]]"
 related_playbooks:
-  - [[wiki/playbooks/okr-cycle.md]]
-  - [[wiki/playbooks/psychological-safety-toolkit.md]]
-  - [[wiki/playbooks/succession-process.md]]
+  - "[[wiki/playbooks/okr-cycle.md]]"
+  - "[[wiki/playbooks/psychological-safety-toolkit.md]]"
+  - "[[wiki/playbooks/succession-process.md]]"
 related_templates:
-  - [[wiki/templates/multifactor-leadership-questionnaire.md]]
+  - "[[wiki/templates/multifactor-leadership-questionnaire.md]]"
 ---
 
 # 领导力与目标设定

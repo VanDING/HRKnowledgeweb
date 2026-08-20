@@ -14,15 +14,15 @@ status: draft
 created: 2026-07-07
 updated: 2026-07-07
 related_concepts:
-  - [[wiki/frameworks/human-relations-movement.md]]
-  - [[wiki/concepts/hrm-evolution.md]]
-  - [[wiki/concepts/organizational-behavior.md]]
-  - [[wiki/concepts/morale.md]]
-  - [[wiki/concepts/scientific-management.md]]
+  - "[[wiki/frameworks/human-relations-movement.md]]"
+  - "[[wiki/concepts/hrm-evolution.md]]"
+  - "[[wiki/concepts/organizational-behavior.md]]"
+  - "[[wiki/concepts/morale.md]]"
+  - "[[wiki/concepts/scientific-management.md]]"
 related_frameworks:
-  - [[wiki/frameworks/hawthorne-experiments.md]]
-  - [[wiki/frameworks/hawthorne-interview-method.md]]
-  - [[wiki/frameworks/theory-y.md]]
+  - "[[wiki/frameworks/hawthorne-experiments.md]]"
+  - "[[wiki/frameworks/hawthorne-interview-method.md]]"
+  - "[[wiki/frameworks/theory-y.md]]"
 ---
 
 # 人际关系运动 (Human Relations Movement)

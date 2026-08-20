@@ -14,11 +14,11 @@ sources:
   - "learning-theories.com, Staged Self-Directed Learning (SSDL) Model"
   - "Grow, G. (1991). Teaching Learners to be Self-Directed"
 related_concepts:
-  - [[wiki/concepts/self-directed-learning.md]]
-  - [[wiki/concepts/experiential-learning.md]]
+  - "[[wiki/concepts/self-directed-learning.md]]"
+  - "[[wiki/concepts/experiential-learning.md]]"
 related_frameworks:
-  - [[wiki/frameworks/experiential-learning-cycle.md]]
-  - [[wiki/frameworks/70-20-10-model.md]]
+  - "[[wiki/frameworks/experiential-learning-cycle.md]]"
+  - "[[wiki/frameworks/70-20-10-model.md]]"
 status: draft
 created: 2026-07-09
 updated: 2026-07-09

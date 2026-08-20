@@ -30,16 +30,16 @@ status: draft
 created: 2026-07-05
 updated: 2026-07-09
 related_concepts:
-  - [[wiki/concepts/anchoring-bias.md]]
-  - [[wiki/concepts/confirmation-bias.md]]
-  - [[wiki/concepts/decision-making-biases.md]]
-  - [[wiki/concepts/dunning-kruger-effect.md]]
-  - [[wiki/concepts/fundamental-attribution-error.md]]
-  - [[wiki/concepts/halo-effect.md]]
-  - [[wiki/concepts/heuristics.md]]
+  - "[[wiki/concepts/anchoring-bias.md]]"
+  - "[[wiki/concepts/confirmation-bias.md]]"
+  - "[[wiki/concepts/decision-making-biases.md]]"
+  - "[[wiki/concepts/dunning-kruger-effect.md]]"
+  - "[[wiki/concepts/fundamental-attribution-error.md]]"
+  - "[[wiki/concepts/halo-effect.md]]"
+  - "[[wiki/concepts/heuristics.md]]"
 related_frameworks:
-  - [[wiki/frameworks/attribution-theory.md]]
-  - [[wiki/frameworks/prospect-theory.md]]
+  - "[[wiki/frameworks/attribution-theory.md]]"
+  - "[[wiki/frameworks/prospect-theory.md]]"
 ---
 # 认知偏见法典 (Cognitive Bias Codex)
 

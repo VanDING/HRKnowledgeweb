@@ -38,8 +38,6 @@ related_playbooks:
 related_metrics:
   - "[[wiki/metrics/performance-rating-distribution.md]]"
 related_cases:
-  - 1475
-  - 689
 ---
 # Performance → Satisfaction Sequence
 

@@ -30,14 +30,14 @@ status: draft
 created: 2026-08-05
 updated: 2026-08-05
 related_concepts:
-  - [[wiki/concepts/insolvency-claim-hk.md]]
-  - [[wiki/concepts/insolvency-claim-types-hk.md]]
-  - [[wiki/concepts/insolvency-application-hk.md]]
-  - [[wiki/concepts/insolvency-subrogation-hk.md]]
-  - [[wiki/concepts/ec-assistance-fund-hk.md]]
-  - [[wiki/concepts/wage-payment-hk.md]]
-  - [[wiki/concepts/severance-payment-hk.md]]
-  - [[wiki/concepts/employment-law.md]]
+  - "[[wiki/concepts/insolvency-claim-hk.md]]"
+  - "[[wiki/concepts/insolvency-claim-types-hk.md]]"
+  - "[[wiki/concepts/insolvency-application-hk.md]]"
+  - "[[wiki/concepts/insolvency-subrogation-hk.md]]"
+  - "[[wiki/concepts/ec-assistance-fund-hk.md]]"
+  - "[[wiki/concepts/wage-payment-hk.md]]"
+  - "[[wiki/concepts/severance-payment-hk.md]]"
+  - "[[wiki/concepts/employment-law.md]]"
 ---
 
 # 破产欠薪保障基金与条例框架（香港）

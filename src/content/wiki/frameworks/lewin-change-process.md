@@ -28,22 +28,22 @@ leads_to:
   - kotter-eight-step-change
   - planned-change-model
 related_concepts:
-  - [[wiki/concepts/life-space.md]]
-  - [[wiki/concepts/resistance-to-change.md]]
-  - [[wiki/concepts/tension-system.md]]
+  - "[[wiki/concepts/life-space.md]]"
+  - "[[wiki/concepts/resistance-to-change.md]]"
+  - "[[wiki/concepts/tension-system.md]]"
 related_frameworks:
-  - [[wiki/frameworks/lewin-field-theory.md]]
-  - [[wiki/frameworks/group-dynamics.md]]
-  - [[wiki/frameworks/kotter-eight-step-change.md]]
-  - [[wiki/frameworks/planned-change-model.md]]
-  - [[wiki/frameworks/kotter-8-step-change-model.md]]
-  - [[wiki/frameworks/schein-change-management-model.md]]
-  - [[wiki/frameworks/force-field-analysis.md]]
+  - "[[wiki/frameworks/lewin-field-theory.md]]"
+  - "[[wiki/frameworks/group-dynamics.md]]"
+  - "[[wiki/frameworks/kotter-eight-step-change.md]]"
+  - "[[wiki/frameworks/planned-change-model.md]]"
+  - "[[wiki/frameworks/kotter-8-step-change-model.md]]"
+  - "[[wiki/frameworks/schein-change-management-model.md]]"
+  - "[[wiki/frameworks/force-field-analysis.md]]"
 related_cases:
-  - [[wiki/cases/lippitt-white-experiment.md]]
-  - [[wiki/cases/bavelas-factory-experiment.md]]
+  - "[[wiki/cases/lippitt-white-experiment.md]]"
+  - "[[wiki/cases/bavelas-factory-experiment.md]]"
 related_playbooks:
-- [[wiki/playbooks/change-management-process.md]]
+- "[[wiki/playbooks/change-management-process.md]]"
 ---
 # Lewin 变革过程模型
 

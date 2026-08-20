@@ -30,9 +30,9 @@ status: draft
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:
-  - [[wiki/concepts/crucial-conversations.md]]
-  - [[wiki/concepts/f-a-e-complex.md]]
-  - [[wiki/concepts/perception-and-attribution.md]]
+  - "[[wiki/concepts/crucial-conversations.md]]"
+  - "[[wiki/concepts/f-a-e-complex.md]]"
+  - "[[wiki/concepts/perception-and-attribution.md]]"
 ---
 
 # 汉隆剃刀 (Hanlon's Razor)

@@ -24,13 +24,13 @@ status: draft
 created: 2026-07-03
 updated: 2026-07-03
 related_concepts:
-  - [[wiki/concepts/conflict-negotiation.md]]
-  - [[wiki/concepts/hr-change-champion.md]]
-  - [[wiki/concepts/leadership-theories.md]]
-  - [[wiki/concepts/od-practitioner.md]]
-  - [[wiki/concepts/organizational-change-stress.md]]
-  - [[wiki/concepts/paradox-navigator.md]]
-  - [[wiki/concepts/system-sight.md]]
+  - "[[wiki/concepts/conflict-negotiation.md]]"
+  - "[[wiki/concepts/hr-change-champion.md]]"
+  - "[[wiki/concepts/leadership-theories.md]]"
+  - "[[wiki/concepts/od-practitioner.md]]"
+  - "[[wiki/concepts/organizational-change-stress.md]]"
+  - "[[wiki/concepts/paradox-navigator.md]]"
+  - "[[wiki/concepts/system-sight.md]]"
 related_frameworks:
   - "[[wiki/frameworks/appreciative-inquiry.md]]"
 ---

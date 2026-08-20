@@ -31,8 +31,6 @@ related_frameworks:
 related_templates:
   - "[[wiki/templates/porter-lawler-need-satisfaction-survey.md]]"
 related_cases:
-  - 18479
-  - 16261
 ---
 # Motivation: From Theory to Practice
 ## 共识定义

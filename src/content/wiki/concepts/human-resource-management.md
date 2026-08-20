@@ -28,8 +28,6 @@ related_metrics:
   - "[[wiki/metrics/revenue-per-employee.md]]"
 related_cases:
   - ''
-  - 395
-  - 2127
 ---
 
 # Human Resource Management (HRM)

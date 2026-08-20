@@ -28,10 +28,10 @@ status: draft
 created: 2026-07-08
 updated: 2026-07-08
 related_concepts:
-  - wiki/concepts/decision-making-competence.md
-  - wiki/concepts/learning-culture.md
-  - wiki/concepts/organizational-learning.md
-  - wiki/concepts/problem-solving.md
+  - "wiki/concepts/decision-making-competence.md"
+  - "wiki/concepts/learning-culture.md"
+  - "wiki/concepts/organizational-learning.md"
+  - "wiki/concepts/problem-solving.md"
 related_frameworks:
   - "wiki/frameworks/design-thinking.md"
 ---

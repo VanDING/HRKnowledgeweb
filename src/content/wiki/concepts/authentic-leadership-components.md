@@ -22,12 +22,12 @@ related_concepts:
   - "[[wiki/concepts/ethical-leadership.md]]"
   - "[[wiki/concepts/servant-leadership.md]]"
 related_playbooks:
-  - [[wiki/playbooks/psychological-safety-toolkit.md]]
-  - [[wiki/playbooks/succession-process.md]]
+  - "[[wiki/playbooks/psychological-safety-toolkit.md]]"
+  - "[[wiki/playbooks/succession-process.md]]"
 related_templates:
-  - [[wiki/templates/multifactor-leadership-questionnaire.md]]
+  - "[[wiki/templates/multifactor-leadership-questionnaire.md]]"
 related_cases:
-  - [[wiki/cases/northouse-reluctant-first-lady.md]]
+  - "[[wiki/cases/northouse-reluctant-first-lady.md]]"
 ---
 
 # 真实型领导的四成分模型

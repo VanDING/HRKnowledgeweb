@@ -10,7 +10,7 @@ domains:
 sources:
   - "Zimmerman (2002); Pintrich (2000)"
 related_concepts:
-  - [[wiki/concepts/metacognition.md]]
+  - "[[wiki/concepts/metacognition.md]]"
 status: draft
 created: 2026-07-09
 updated: 2026-07-09

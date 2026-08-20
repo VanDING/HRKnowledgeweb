@@ -21,21 +21,21 @@ status: draft
 created: 2026-07-04
 updated: 2026-07-08
 related_concepts:
-  - [[wiki/concepts/action-research.md]]
-  - [[wiki/concepts/hr-change-champion.md]]
-  - [[wiki/concepts/od-practitioner.md]]
-  - [[wiki/concepts/organizational-change-stress.md]]
-  - [[wiki/concepts/organizational-culture-ob.md]]
+  - "[[wiki/concepts/action-research.md]]"
+  - "[[wiki/concepts/hr-change-champion.md]]"
+  - "[[wiki/concepts/od-practitioner.md]]"
+  - "[[wiki/concepts/organizational-change-stress.md]]"
+  - "[[wiki/concepts/organizational-culture-ob.md]]"
 related_frameworks:
-  - [[wiki/frameworks/planned-change-model.md]]
-  - [[wiki/frameworks/lewin-change-process.md]]
-  - [[wiki/frameworks/organizational-diagnosis.md]]
-  - [[wiki/frameworks/force-field-analysis.md]]
-  - [[wiki/frameworks/gap-analysis.md]]
+  - "[[wiki/frameworks/planned-change-model.md]]"
+  - "[[wiki/frameworks/lewin-change-process.md]]"
+  - "[[wiki/frameworks/organizational-diagnosis.md]]"
+  - "[[wiki/frameworks/force-field-analysis.md]]"
+  - "[[wiki/frameworks/gap-analysis.md]]"
 related_cases:
-  - [[wiki/cases/alegent-health.md]]
-  - [[wiki/cases/harwood-manufacturing.md]]
-  - [[wiki/cases/san-diego-county-airport.md]]
+  - "[[wiki/cases/alegent-health.md]]"
+  - "[[wiki/cases/harwood-manufacturing.md]]"
+  - "[[wiki/cases/san-diego-county-airport.md]]"
 
 has_evidence: true
 related_evidence:

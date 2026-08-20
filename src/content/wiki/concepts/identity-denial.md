@@ -23,11 +23,11 @@ status: draft
 created: 2026-07-09
 updated: 2026-07-09
 related_concepts:
-  - [[wiki/concepts/stereotype-threat.md]]
-  - [[wiki/concepts/acculturation.md]]
-  - [[wiki/concepts/frame-switching.md]]
-  - [[wiki/concepts/managing-diversity.md]]
-  - [[wiki/concepts/perception-and-attribution.md]]
+  - "[[wiki/concepts/stereotype-threat.md]]"
+  - "[[wiki/concepts/acculturation.md]]"
+  - "[[wiki/concepts/frame-switching.md]]"
+  - "[[wiki/concepts/managing-diversity.md]]"
+  - "[[wiki/concepts/perception-and-attribution.md]]"
 ---
 
 # 身份否认

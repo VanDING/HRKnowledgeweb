@@ -22,11 +22,11 @@ status: draft
 created: 2026-07-07
 updated: 2026-07-07
 related_concepts:
-  - [[wiki/concepts/anxiety-disorders.md]]
-  - [[wiki/concepts/evolutionary-psychiatry.md]]
-  - [[wiki/concepts/amygdala-emotional-hijack.md]]
-  - [[wiki/concepts/dominance-hierarchy.md]]
-  - [[wiki/concepts/social-status.md]]
+  - "[[wiki/concepts/anxiety-disorders.md]]"
+  - "[[wiki/concepts/evolutionary-psychiatry.md]]"
+  - "[[wiki/concepts/amygdala-emotional-hijack.md]]"
+  - "[[wiki/concepts/dominance-hierarchy.md]]"
+  - "[[wiki/concepts/social-status.md]]"
 ---
 # 社交焦虑障碍
 

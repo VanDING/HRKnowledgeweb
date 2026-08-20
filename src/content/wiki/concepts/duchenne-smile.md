@@ -19,11 +19,11 @@ status: draft
 created: 2026-07-07
 updated: 2026-07-07
 related_concepts:
-  - [[wiki/concepts/basic-emotions.md]]
-  - [[wiki/concepts/cultural-display-rules.md]]
-  - [[wiki/frameworks/emotional-labor.md]]
-  - [[wiki/concepts/affect-heuristic.md]]
-  - [[wiki/concepts/emotions-moods.md]]
+  - "[[wiki/concepts/basic-emotions.md]]"
+  - "[[wiki/concepts/cultural-display-rules.md]]"
+  - "[[wiki/frameworks/emotional-labor.md]]"
+  - "[[wiki/concepts/affect-heuristic.md]]"
+  - "[[wiki/concepts/emotions-moods.md]]"
 ---
 # 杜兴微笑
 

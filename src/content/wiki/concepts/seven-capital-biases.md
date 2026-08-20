@@ -30,8 +30,6 @@ related_concepts:
   - "[[wiki/concepts/triune-brain.md]]"
 related_frameworks:
   - "[[wiki/frameworks/creative-leadership-model.md]]"
-  - 4096
-  - 4622
   - "[[wiki/frameworks/scarf-model.md]]"
 ---
 

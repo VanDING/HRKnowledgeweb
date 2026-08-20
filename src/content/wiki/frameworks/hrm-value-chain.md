@@ -17,24 +17,24 @@ status: draft
 created: 2026-07-03
 updated: 2026-07-03
 related_concepts:
-  - [[wiki/concepts/compensation.md]]
-  - [[wiki/concepts/employee-relations.md]]
-  - [[wiki/concepts/hrm-functions.md]]
-  - [[wiki/concepts/human-resource-management.md]]
-  - [[wiki/concepts/international-hrm.md]]
-  - [[wiki/concepts/job-analysis.md]]
-  - [[wiki/concepts/job-description.md]]
-  - [[wiki/concepts/performance-management.md]]
-  - [[wiki/concepts/recruiting.md]]
-  - [[wiki/concepts/selection.md]]
-  - [[wiki/concepts/small-business-hrm.md]]
-  - [[wiki/concepts/strategic-hrm.md]]
-  - [[wiki/concepts/talent-management.md]]
-  - [[wiki/concepts/training-and-development.md]]
+  - "[[wiki/concepts/compensation.md]]"
+  - "[[wiki/concepts/employee-relations.md]]"
+  - "[[wiki/concepts/hrm-functions.md]]"
+  - "[[wiki/concepts/human-resource-management.md]]"
+  - "[[wiki/concepts/international-hrm.md]]"
+  - "[[wiki/concepts/job-analysis.md]]"
+  - "[[wiki/concepts/job-description.md]]"
+  - "[[wiki/concepts/performance-management.md]]"
+  - "[[wiki/concepts/recruiting.md]]"
+  - "[[wiki/concepts/selection.md]]"
+  - "[[wiki/concepts/small-business-hrm.md]]"
+  - "[[wiki/concepts/strategic-hrm.md]]"
+  - "[[wiki/concepts/talent-management.md]]"
+  - "[[wiki/concepts/training-and-development.md]]"
 related_frameworks:
   - "[[wiki/frameworks/hr-scorecard.md]]"
   - "[[wiki/frameworks/kirkpatrick-model.md]]"
-  - [[wiki/frameworks/strategy-map.md]]
+  - "[[wiki/frameworks/strategy-map.md]]"
 ---
 
 # HRM 价值链 (HR Value Chain)

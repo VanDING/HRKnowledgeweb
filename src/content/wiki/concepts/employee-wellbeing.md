@@ -58,8 +58,6 @@ related_playbooks:
   - "[[wiki/playbooks/hr-compliance-review.md]]"
   - "[[wiki/playbooks/layoff-implementation.md]]"
 related_cases:
-  - 10291
-  - 10076
 source_lines: 
 - [10076, 10291]
 ---

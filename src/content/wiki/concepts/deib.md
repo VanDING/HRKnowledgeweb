@@ -25,26 +25,26 @@ status: draft
 created: 2026-07-08
 updated: 2026-07-08
 related_concepts:
-  - [[wiki/concepts/managing-diversity.md]]
-  - [[wiki/concepts/team-diversity.md]]
-  - [[wiki/frameworks/social-identity-theory.md]]
-  - [[wiki/concepts/discrimination-law.md]]
-  - [[wiki/concepts/adverse-impact.md]]
-  - [[wiki/concepts/equal-employment-opportunity.md]]
-  - [[wiki/concepts/psychological-safety.md]]
-  - [[wiki/concepts/stereotype-threat.md]]
-  - [[wiki/concepts/gender-and-leadership.md]]
-  - [[wiki/concepts/cross-cultural-management.md]]
-  - [[wiki/frameworks/equity-theory.md]]
+  - "[[wiki/concepts/managing-diversity.md]]"
+  - "[[wiki/concepts/team-diversity.md]]"
+  - "[[wiki/frameworks/social-identity-theory.md]]"
+  - "[[wiki/concepts/discrimination-law.md]]"
+  - "[[wiki/concepts/adverse-impact.md]]"
+  - "[[wiki/concepts/equal-employment-opportunity.md]]"
+  - "[[wiki/concepts/psychological-safety.md]]"
+  - "[[wiki/concepts/stereotype-threat.md]]"
+  - "[[wiki/concepts/gender-and-leadership.md]]"
+  - "[[wiki/concepts/cross-cultural-management.md]]"
+  - "[[wiki/frameworks/equity-theory.md]]"
 related_frameworks:
-  - [[wiki/frameworks/diversity-equity-and-inclusion.md]]
-  - [[wiki/frameworks/inclusive-leadership.md]]
-  - [[wiki/frameworks/eeo-compliance-framework.md]]
+  - "[[wiki/frameworks/diversity-equity-and-inclusion.md]]"
+  - "[[wiki/frameworks/inclusive-leadership.md]]"
+  - "[[wiki/frameworks/eeo-compliance-framework.md]]"
 related_playbooks:
-  - [[wiki/playbooks/sexual-harassment-investigation.md]]
+  - "[[wiki/playbooks/sexual-harassment-investigation.md]]"
 related_metrics:
-  - [[wiki/metrics/adverse-impact-ratio.md]]
-  - [[wiki/metrics/eeo-complaint-rate.md]]
+  - "[[wiki/metrics/adverse-impact-ratio.md]]"
+  - "[[wiki/metrics/eeo-complaint-rate.md]]"
 has_evidence: true
 related_evidence:
   - "[[wiki/evidence/bezrukova-2016-diversity-training.md]]"

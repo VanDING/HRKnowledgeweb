@@ -14,10 +14,10 @@ sources:
   - "Locke & Latham (2013): Chapter 5"
   - "Locke & Latham (2013): Chapter 31"
 related_concepts:
-  - [[wiki/concepts/feedback-seeking.md]]
-  - [[wiki/concepts/negativity-dominance.md]]
-  - [[wiki/concepts/goal-setting-theory-2013.md]]
-  - [[wiki/concepts/cross-cultural-goal-setting.md]]
+  - "[[wiki/concepts/feedback-seeking.md]]"
+  - "[[wiki/concepts/negativity-dominance.md]]"
+  - "[[wiki/concepts/goal-setting-theory-2013.md]]"
+  - "[[wiki/concepts/cross-cultural-goal-setting.md]]"
 status: draft
 created: 2026-07-09
 updated: 2026-07-09

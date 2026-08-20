@@ -36,8 +36,6 @@ related_metrics:
   - "[[wiki/metrics/selection-ratio.md]]"
 related_cases:
   - "[[wiki/cases/peacock-plumage.md]]"
-  - 636
-  - 700
 ---
 
 # 性选择

@@ -26,7 +26,7 @@ status: draft
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:
-  - [[wiki/frameworks/cognitive-bias-codex.md]]
+  - "[[wiki/frameworks/cognitive-bias-codex.md]]"
 ---
 # 权威偏见 (Authority Bias)
 ## 共识定义

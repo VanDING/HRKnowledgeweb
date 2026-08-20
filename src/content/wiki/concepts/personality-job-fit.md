@@ -12,10 +12,10 @@ domains:
 sources:
   - "Wikipedia, Trait Activation Theory"
 related_concepts:
-  - [[wiki/frameworks/trait-activation-theory.md]]
-  - [[wiki/concepts/person-organization-fit.md]]
-  - [[wiki/concepts/personality-testing.md]]
-  - [[wiki/concepts/holland-career-typology.md]]
+  - "[[wiki/frameworks/trait-activation-theory.md]]"
+  - "[[wiki/concepts/person-organization-fit.md]]"
+  - "[[wiki/concepts/personality-testing.md]]"
+  - "[[wiki/concepts/holland-career-typology.md]]"
 status: draft
 created: 2026-07-09
 updated: 2026-07-09

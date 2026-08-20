@@ -31,10 +31,10 @@ status: draft
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:
-  - [[wiki/concepts/availability-heuristic.md]]
-  - [[wiki/concepts/dual-process-theory.md]]
-  - [[wiki/concepts/halo-effect.md]]
-  - [[wiki/concepts/heuristics.md]]
+  - "[[wiki/concepts/availability-heuristic.md]]"
+  - "[[wiki/concepts/dual-process-theory.md]]"
+  - "[[wiki/concepts/halo-effect.md]]"
+  - "[[wiki/concepts/heuristics.md]]"
 ---
 # 情感启发 (Affect Heuristic)
 ## 共识定义

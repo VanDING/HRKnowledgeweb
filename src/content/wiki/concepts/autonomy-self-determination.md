@@ -23,16 +23,16 @@ status: draft
 created: 2026-07-07
 updated: 2026-07-07
 related_concepts:
-  - [[wiki/concepts/autonomy-support.md]]
-  - [[wiki/frameworks/employee-engagement.md]]
-  - [[wiki/concepts/flow-experience.md]]
-  - [[wiki/concepts/intrinsic-extrinsic-motivation.md]]
-  - [[wiki/frameworks/self-determination-theory.md]]
-  - [[wiki/concepts/self-determination-theory.md]]
+  - "[[wiki/concepts/autonomy-support.md]]"
+  - "[[wiki/frameworks/employee-engagement.md]]"
+  - "[[wiki/concepts/flow-experience.md]]"
+  - "[[wiki/concepts/intrinsic-extrinsic-motivation.md]]"
+  - "[[wiki/frameworks/self-determination-theory.md]]"
+  - "[[wiki/concepts/self-determination-theory.md]]"
 related_frameworks:
-  - [[wiki/frameworks/self-determination-framework.md]]
-  - [[wiki/frameworks/job-characteristics-model.md]]
-  - [[wiki/frameworks/self-determination-theory.md]]
+  - "[[wiki/frameworks/self-determination-framework.md]]"
+  - "[[wiki/frameworks/job-characteristics-model.md]]"
+  - "[[wiki/frameworks/self-determination-theory.md]]"
 ---
 
 # 自主与自我决定

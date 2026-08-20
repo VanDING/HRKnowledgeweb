@@ -20,14 +20,14 @@ status: draft
 created: 2026-07-09
 updated: 2026-07-09
 related_concepts:
-  - [[wiki/concepts/employee-induction.md]]
-  - [[wiki/concepts/employee-relations.md]]
-  - [[wiki/concepts/strategic-hrm.md]]
-  - [[wiki/concepts/human-capital-management.md]]
+  - "[[wiki/concepts/employee-induction.md]]"
+  - "[[wiki/concepts/employee-relations.md]]"
+  - "[[wiki/concepts/strategic-hrm.md]]"
+  - "[[wiki/concepts/human-capital-management.md]]"
 related_frameworks:
-  - [[wiki/concepts/employer-branding.md]]
+  - "[[wiki/concepts/employer-branding.md]]"
 related_cases:
-  - [[wiki/cases/bandura-aswan-dam.md]]
+  - "[[wiki/cases/bandura-aswan-dam.md]]"
 ---
 
 # 员工价值主张(Employee Value Proposition)

@@ -39,8 +39,6 @@ related_templates:
 related_cases:
   - "[[wiki/cases/rusk-state-department.md]]"
   - "[[wiki/cases/royal-dutch-shell.md]]"
-  - 1919
-  - 2030
 ---
 
 # 第二型理论使用——生产性推理 (Model II Theory-in-Use)
