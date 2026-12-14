@@ -1,97 +1,47 @@
 ---
-import { getCollection } from "astro:content";
 import BaseLayout from "@layouts/BaseLayout.astro";
-import { DOMAINS, CARD_TYPE_MAP, TYPE_TO_DIR, matchesDomain } from "@lib/domains";
-import { isCardEntry } from "@lib/content";
-
-export async function getStaticPaths() {
-  return DOMAINS.map((d) => ({ params: { slug: d.slug } }));
+import Text from "@components/Text.astro";
+import Icon from "@components/Icon.astro";
+import ItemLine from "@components/ItemLine.astro";
+import {DOMAINS,DOMAIN_BY_SLUG,CARD_TYPES,domainIntro} from "@lib/domains";
+import {library,searchUrl} from "@lib/library";
+import {safeStrings} from "@lib/content";
+export function getStaticPaths(){
+  return DOMAINS.map(d=>({params:{slug:d.slug}}));
 }
-
-const metaBySlug = Object.fromEntries(DOMAINS.map((d) => [d.slug, d]));
-
-const { slug } = Astro.params;
-const meta = metaBySlug[slug as string];
-if (!meta) {
-  return Astro.redirect("/domains/");
-}
-
-const allEntries = (await getCollection("wiki")).filter(isCardEntry);
-const relatedEntries = allEntries.filter((e) => matchesDomain(e, meta));
-
-// Group by card type (use consistent ordering from shared module)
-const typeOrder = ["concept", "framework", "playbook", "metric", "template", "case", "evidence", "reference"];
-
-const grouped = typeOrder
-  .map((t) => ({
-    type: t,
-    info: CARD_TYPE_MAP[t],
-    entries: relatedEntries
-      .filter((e) => e.data.type === t)
-      .sort((a, b) => (a.data.title || "").localeCompare(b.data.title || "")),
-  }))
-  .filter((g) => g.entries.length > 0);
-
-const totalCards = relatedEntries.length;
-
-function getCleanSlug(entry: any): string {
-  const slug = (entry as any).slug || (entry as any).id || "";
-  return slug.split("/").pop() || slug;
-}
+const d=DOMAIN_BY_SLUG.get(Astro.params.slug!)!;
+const {cards,guides,byId}=await library();
+const entries=cards.filter(item=>item.domains.includes(d.slug));
+const groups=CARD_TYPES.map(info=>({info,items:entries.filter(i=>i.type===info.type)})).filter(g=>g.items.length);
+const guide=guides.find(item=>item.type==="domain" && item.domains[0]===d.slug);
+const featured=safeStrings(guide?.entry.data.wiki_related).map(path=>byId.get(path.toLowerCase().replace(/^wiki\//,"").replace(/\.md$/,""))).filter(i=>i!==undefined).slice(0,5);
+const related=guides.filter(item=>item.type!=="domain" && item.domains.includes(d.slug)).sort((a,b)=>Number(b.slug.includes(d.slug))-Number(a.slug.includes(d.slug))).slice(0,4);
 ---
-
-<BaseLayout title={meta.en}>
-  <div style="background:var(--color-paper-light);">
-  <div class="page-wrap page-wrap--tight">
-
-    <!-- Breadcrumb -->
-    <nav class="reading-breadcrumb">
-      <a href="/"><span data-i18n="crumb.home">Home</span></a>
-      <span>/</span>
-      <a href="/domains/"><span data-i18n="crumb.domains">Domains</span></a>
-      <span>/</span>
-      <span>{meta.en}</span>
-    </nav>
-
-    <!-- Header -->
+<BaseLayout title={d.zh} titleEn={d.en} description={d.desc}>
+  <div class="domain-detail"><div class="page-wrap page-wrap--tight">
+    <nav class="reading-breadcrumb"><a href="/"><Text zh="首页" en="Home"/></a><Icon name="next" size={14}/><a href="/domains/"><Text zh="知识领域" en="Domains"/></a></nav>
     <header class="page-header">
-      <h1 class="page-h1 page-h1--sm">{meta.en}</h1>
-      <div style="margin-top:0.25rem;font-size:1.125rem;font-weight:400;color:var(--color-ink-muted);">{meta.zh}</div>
-      <p class="page-subtitle" style="max-width:60ch;line-height:1.6;">{meta.desc}</p>
-      <p style="margin-top:0.75rem;font-size:0.8125rem;color:var(--color-ink-subtle);">{totalCards} <span data-i18n="stats.cards-across">cards across</span> {grouped.length} <span data-i18n="stats.types">types</span></p>
+      <h1 class="page-h1 page-h1--sm"><Text zh={d.zh} en={d.en}/></h1>
+      <p class="page-subtitle"><Text zh={d.desc} en={domainIntro(d)}/></p>
+      <a href={searchUrl(d.slug,"wiki")} class="more"><Text zh={`查看全部 ${entries.length} 张卡片`} en={`All ${entries.length} cards`}/><Icon name="arrow" size={16}/></a>
     </header>
-
-    <!-- Cards by Type -->
-    {grouped.map((group) => (
-      <section style="margin-bottom:3rem;">
-        <div class="group-header">
-          <span class="group-header__symbol">{group.info.symbol}</span>
-          <h2 class="group-header__title">{group.info.label}s</h2>
-          <span class="group-header__count">({group.entries.length})</span>
+    {guide && <section class="guide-band">
+      <div><h2><Text zh="领域导读" en="Domain guide"/></h2>
+        <p><Text zh={guide.description || d.desc} en={`Explore the main concepts, frameworks and applications in ${d.en.toLowerCase()}.`}/></p>
+        <a class="more" href={guide.url}><Text zh="阅读完整导读" en="Read guide"/><Icon name="arrow" size={18}/></a>
+      </div>
+      <div><h3><Text zh="从这些条目开始" en="Start here"/></h3><div class="starter-links">{featured.map(item=><a href={item.url+(item.domains.includes(d.slug)&&item.domains[0]!==d.slug?"?domain="+d.slug:"")}><Text zh={item.title} en={item.en}/></a>)}</div></div>
+    </section>}
+    <nav class="jump-links">{groups.map(({info,items})=><a href={"#"+info.dir}><Text zh={info.labelZh} en={info.label}/> <span>{items.length}</span></a>)}</nav>
+    <div class="catalog-groups">
+      {groups.map(({info,items})=><section class="shelf" id={info.dir}>
+        <div class="section-top"><h2>{info.symbol} <Text zh={info.labelZh} en={info.label}/></h2>
+          <a href={searchUrl(d.slug,info.type)} class="more"><Text zh={`查看全部 ${items.length} 项`} en={`View all (${items.length})`}/><Icon name="arrow" size={16}/></a>
         </div>
-        <div style="border-top:1px solid var(--color-border);">
-          {group.entries.slice(0, 10).map((entry) => {
-            const cleanSlug = getCleanSlug(entry);
-            const title = entry.data.title || cleanSlug;
-            return (
-              <a href={`/${group.info.dir}/${cleanSlug}/`} class="showcase-row" style="padding:0.75rem 0;">
-                <span class="num" style="align-self:start;margin-top:2px;">{group.info.symbol}</span>
-                <div>
-                  <h3 style="font-size:0.9375rem;font-weight:500;letter-spacing:-0.01em;color:var(--color-ink-deep);line-height:1.4;">{title}</h3>
-                </div>
-                <span class="arrow" style="align-self:start;margin-top:2px;">→</span>
-              </a>
-            );
-          })}
-          {group.entries.length > 10 && (
-            <a href={`/${group.info.dir}/`} class="view-all-link">
-              View all {group.entries.length} {group.info.label.toLowerCase()}s →
-            </a>
-          )}
-        </div>
-      </section>
-    ))}
-
-  </div>
-  </div>
+        {items.slice(0,10).map(i=><ItemLine short item={i} domain={d.slug}/>)}
+      </section>)}
+      {related.length>0 && <section class="shelf"><div class="section-top"><h2><Text zh="相关指南" en="Related guides"/></h2></div>
+        {related.map(i=><ItemLine short item={i} showType/>)}</section>}
+    </div>
+  </div></div>
 </BaseLayout>

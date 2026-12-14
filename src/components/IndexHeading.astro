@@ -1,0 +1,12 @@
+---
+import Text from "./Text.astro";
+import {CARD_TYPE_MAP,VIEW_TYPE_MAP} from "@lib/domains";
+interface Props { zh:string; en:string; total?:number; variant?:string }
+const {zh,en,total,variant=""}=Astro.props;
+const symbol=(CARD_TYPE_MAP[variant] || VIEW_TYPE_MAP[variant])?.symbol;
+---
+<header class="page-header">
+  <h1 class="page-h1">{symbol && <span class="page-symbol" aria-hidden="true">{symbol}</span>}<Text {zh} {en}/></h1>
+  {Astro.slots.has("default") && <div class="page-subtitle"><slot/></div>}
+  {total!=null && <p class="page-subtitle"><Text zh={`共 ${total.toLocaleString("en")} 项`} en={`${total.toLocaleString("en")} entries`}/></p>}
+</header>

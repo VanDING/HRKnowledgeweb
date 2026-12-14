@@ -1,31 +1,27 @@
-import { getCollection } from "astro:content";
-import { TYPE_TO_DIR } from "@lib/domains";
+import { library } from "@lib/library";
 import type { APIRoute } from "astro";
-
-export const GET: APIRoute = async () => {
-  const siteUrl = "https://hrknowledge.dev";
-
-  // Collect wiki entries with valid dates
-  const entries = await getCollection("wiki");
-  const items = entries
-    .filter((e) => {
-      const slug = ((e as any).slug || (e as any).id || "") as string;
-      return slug.trim() && e.data.type && TYPE_TO_DIR[e.data.type as string];
+const cdata = (s: string) => s.replaceAll("]]>", "]]]]><![CDATA[>");
+export const GET: APIRoute = async ({ site }) => {
+  if (!site) throw new Error("RSS requires a configured site");
+  const siteUrl = site.origin;
+  const { cards } = await library();
+  const items = cards
+    .flatMap((item) => {
+      const value = item.entry.data.created;
+      if (!value || item.pending) return [];
+      const created = new Date(value as string | Date).getTime();
+      if (!Number.isFinite(created)) return [];
+      return [
+        {
+          title: cdata(item.title),
+          desc: cdata(item.description),
+          url: new URL(item.url, site).href,
+          created,
+        },
+      ];
     })
-    .map((entry) => {
-      const fullSlug = ((entry as any).slug || (entry as any).id || "") as string;
-      const dir = TYPE_TO_DIR[entry.data.type as string];
-      const cleanSlug = fullSlug.split("/").pop() || fullSlug;
-      const title = entry.data.title || cleanSlug;
-      const desc = entry.data.description || "";
-      const created = entry.data.created
-        ? typeof entry.data.created === "string" ? entry.data.created : new Date(entry.data.created as Date).toISOString()
-        : new Date().toISOString();
-      const url = `${siteUrl}${dir}/${cleanSlug}/`;
-      return { title, desc, created, url };
-    })
-    .sort((a, b) => new Date(b.created).getTime() - new Date(a.created).getTime())
-    .slice(0, 100); // latest 100 items
+    .sort((a, b) => b.created - a.created || a.url.localeCompare(b.url))
+    .slice(0, 100);
 
   const feed = `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
@@ -36,14 +32,18 @@ export const GET: APIRoute = async () => {
     <language>zh-cn</language>
     <lastBuildDate>${new Date().toUTCString()}</lastBuildDate>
     <atom:link href="${siteUrl}/feed.xml" rel="self" type="application/rss+xml"/>
-    ${items.map((item) => `
+    ${items
+      .map(
+        (item) => `
     <item>
       <title><![CDATA[${item.title}]]></title>
       <description><![CDATA[${item.desc}]]></description>
       <link>${item.url}</link>
       <guid>${item.url}</guid>
       <pubDate>${new Date(item.created).toUTCString()}</pubDate>
-    </item>`).join("")}
+    </item>`,
+      )
+      .join("")}
   </channel>
 </rss>`;
 

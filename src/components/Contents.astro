@@ -1,0 +1,31 @@
+---
+import Text from "./Text.astro";
+interface Props {items:{id:string;name:string}[]}
+const {items}=Astro.props;
+---
+<nav class="contents" aria-label="本文目录" data-label-zh="本文目录" data-label-en="On this page">
+  <h2><Text zh="本文目录" en="On this page"/></h2>
+  {items.map(({id,name})=><a href={"#"+id}>{id==="findings" ? <Text zh="关键发现" en="Key findings"/> : id==="sources" ? <Text zh="资料来源" en="Sources"/> : name}</a>)}
+</nav>
+<script>
+  const sections=[...document.querySelectorAll<HTMLElement>(".reading-article h2[id]")];
+  const links=document.querySelectorAll<HTMLAnchorElement>(".contents a");
+  let current:string|undefined;
+  function update(){
+    const id=sections.filter(section=>section.getBoundingClientRect().top<150).at(-1)?.id||sections[0]?.id;
+    if(current===id)return;
+    current=id;
+    for(const a of links){
+      if(a.hash==="#"+id){
+        a.setAttribute("aria-current","location");
+        const nav=a.parentElement!;
+        if(a.offsetTop<nav.scrollTop || a.offsetTop+a.offsetHeight>nav.scrollTop+nav.clientHeight)
+          nav.scrollTop=a.offsetTop-nav.clientHeight/3;
+      }
+      else a.removeAttribute("aria-current");
+    }
+  }
+  document.addEventListener("scroll",update,{passive:true});
+  document.addEventListener("library:reading",update);
+  update();
+</script>

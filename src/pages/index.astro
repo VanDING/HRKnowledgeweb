@@ -1,33 +1,23 @@
 ---
-import { getCollection } from "astro:content";
+import {library} from "@lib/library";
+import Icon from "@components/Icon.astro";
+import Text from "@components/Text.astro";
 import BaseLayout from "@layouts/BaseLayout.astro";
 import StatsStrip from "@components/layout/StatsStrip.astro";
 import { DOMAINS, CARD_TYPES } from "@lib/domains";
-import { isCardEntry } from "@lib/content";
-
-const allEntries = (await getCollection("wiki")).filter(isCardEntry);
-const allViews = await getCollection("views");
-const totalCards = allEntries.length;
+const {cards,guides} = await library();
+const totalCards = cards.length;
 const totalDomains = DOMAINS.length;
 const totalCardTypes = CARD_TYPES.length;
-const totalViews = allViews.length;
-
-// ── Insights: top evidence cards ──
-const allEvidence = allEntries.filter((e) => e.data.type === "evidence");
-const topEvidence = allEvidence
-  .filter((e) => e.data.key_findings && e.data.key_findings.length > 0)
-  .sort((a, b) => (b.data.year || 0) - (a.data.year || 0))
-  .slice(0, 5);
-
-function evidenceSlug(entry: any): string {
-  const slug = (entry as any).slug || (entry as any).id || "";
-  return slug.split("/").pop() || slug;
-}
+const totalViews = guides.length;
+const topEvidence = cards
+  .filter(item => item.type === "evidence" && item.findings.length)
+  .sort((a, b) => Number(b.year || 0) - Number(a.year || 0)).slice(0, 5);
 ---
 
 <BaseLayout title="Human Resource Knowledge">
   <!-- ════════════ HERO ════════════ -->
-  <section style="position:relative;min-height:85dvh;display:flex;flex-direction:column;justify-content:center;padding:6rem 0 3rem;overflow:hidden;">
+  <section class="home-hero" style="position:relative;min-height:85dvh;display:flex;flex-direction:column;justify-content:center;padding:6rem 0 3rem;overflow:hidden;">
 
     <!-- Vitruvian Man watermark (fixed position relative to content) -->
     <div style="position:absolute;inset:0;user-select:none;pointer-events:none;">
@@ -45,7 +35,7 @@ function evidenceSlug(entry: any): string {
     </div>
 
     <!-- Subtle background pattern: card type symbols, very faint -->
-    <div style="position:absolute;inset:0;user-select:none;pointer-events:none;display:flex;flex-direction:column;justify-content:center;gap:clamp(0.5rem,1.5vw,1.25rem);padding:2rem 0;opacity:0.035;">
+    <div class="hero-pattern" aria-hidden="true" style="position:absolute;inset:0;user-select:none;pointer-events:none;display:flex;flex-direction:column;justify-content:center;gap:clamp(0.5rem,1.5vw,1.25rem);padding:2rem 0;opacity:0.023;">
       <div style="display:flex;white-space:nowrap;gap:clamp(1rem,3vw,3rem);font-size:clamp(1.5rem,3vw,3rem);font-weight:800;color:var(--color-ink-deep);letter-spacing:0.04em;transform:translateX(-5%);">
         <span>◈</span><span>◆</span><span>▶</span><span>◇</span><span>□</span><span>○</span><span>△</span>
         <span>◈</span><span>◆</span><span>▶</span><span>◇</span><span>□</span><span>○</span><span>△</span>
@@ -76,22 +66,21 @@ function evidenceSlug(entry: any): string {
     <div style="position:relative;z-index:10;max-width:var(--max-width-content);margin:0 auto;width:100%;padding:0 var(--spacing-page-pad);">
 
       <!-- Title -->
-      <h1 style="font-size:clamp(2.5rem,10vw,5.5rem);font-weight:800;line-height:0.92;letter-spacing:-0.03em;color:var(--color-ink-deep);">HUMAN RESOURCE</h1>
-      <h1 style="font-size:clamp(3rem,6vw,4rem);font-weight:800;line-height:0.92;letter-spacing:-0.02em;color:var(--color-ink-deep);">KNOWLEDGE</h1>
+      <h1 class="hero-title" lang="en">HUMAN RESOURCE <span>KNOWLEDGE</span></h1>
 
       <!-- Byline -->
       <p style="margin-top:1.5rem;font-size:0.875rem;font-weight:400;color:var(--color-ink-subtle);letter-spacing:0.06em;text-transform:uppercase;">by VanDING</p>
 
       <!-- Intro -->
       <p style="margin-top:2rem;font-size:1.0625rem;line-height:1.7;color:var(--color-ink-muted);max-width:56ch;" data-i18n="home.hero-desc">
-        从管理原典与教材出发，提炼两千余张知识卡片，生长出的专业知识库。
+        从管理原典、法规、研究与案例出发，提炼两千六百余张知识卡片，生长出的专业知识库。
       </p>
 
       <!-- Divider -->
       <div style="width:2rem;height:1px;background:var(--color-ink-faint);margin:2.5rem 0;"></div>
 
       <!-- Anchor Quote — the signature element -->
-      <blockquote style="margin:0;padding:0 0 0 1.5rem;border-left:2px solid var(--color-seal);background:none;max-width:56ch;font-style:normal;">
+      <blockquote lang="en" style="margin:0;padding:0 0 0 1.5rem;border-left:2px solid var(--color-seal);background:none;max-width:56ch;font-style:normal;">
         <p style="font-size:1.125rem;line-height:1.7;color:var(--color-ink-muted);margin-bottom:0;">
           The ultimate question for HR is not &ldquo;Are we doing things right?&rdquo; but &ldquo;Are the things we do contributing to business goals?&rdquo;
         </p>
@@ -105,12 +94,19 @@ function evidenceSlug(entry: any): string {
   <section style="max-width:var(--max-width-content);margin:0 auto 5rem;padding:0 var(--spacing-page-pad);">
     <StatsStrip
       items={[
-        { value: totalCards.toLocaleString(), label: "Cards", i18nKey: "stats.cards" },
-        { value: totalDomains, label: "Domains", i18nKey: "stats.domains" },
-        { value: totalCardTypes, label: "Card Types", i18nKey: "stats.card-types" },
-        { value: totalViews, label: "Works", i18nKey: "stats.works" },
+        { value: totalCards.toLocaleString("en"), href: "/search/?type=wiki", label: "Cards", i18nKey: "stats.cards" },
+        { value: totalDomains, href: "/domains/", label: "Domains", i18nKey: "stats.domains" },
+        { value: totalCardTypes, href: "/types/", label: "Card Types", i18nKey: "stats.card-types" },
+        { value: totalViews, href: "/explore/", label: "Guides", i18nKey: "stats.works" },
       ]}
     />
+    <form class="library-lookup" action="/search/" method="get" role="search">
+      <Icon name="search" size={18}/>
+      <input type="search" name="q" aria-keyshortcuts="/" aria-label="搜索知识库"
+        data-label-zh="搜索知识库" data-label-en="Search the library"
+        data-i18n-placeholder="search.placeholder" placeholder="检索概念、案例与研究"/>
+      <button type="submit"><Text zh="搜索" en="Search"/><Icon name="arrow" size={17}/></button>
+    </form>
   </section>
 
   <!-- ════════════ INSIGHTS ════════════ -->
@@ -122,25 +118,24 @@ function evidenceSlug(entry: any): string {
 
     <div style="display:flex;flex-direction:column;gap:1px;border-top:1px solid var(--color-ink-faint);border-bottom:1px solid var(--color-ink-faint);">
       {topEvidence.map((ev) => {
-        const findings = ev.data.key_findings || [];
-        const topFinding = Array.isArray(findings) ? findings[0] : findings;
-        const cred = ev.data.credibility_level || "";
+        const topFinding = ev.findings[0];
+        const cred = ev.credibility || "";
         const credLabel: Record<string, string> = { A: "高", B: "中", C: "低" };
         const credColor: Record<string, string> = { A: "var(--color-ink-deep)", B: "var(--color-ink-muted)", C: "var(--color-ink-faint)" };
-        const slug = evidenceSlug(ev);
+
         return (
-          <a href={"/evidence/" + slug + "/"} class="insight-row">
+          <a href={ev.url} class="insight-row">
             <div style="display:flex;align-items:baseline;gap:0.75rem;margin-bottom:0.25rem;">
-              <span style="font-size:0.8125rem;font-weight:600;color:var(--color-ink-deep);">{(ev.data as any).source || ""}</span>
-              {ev.data.year && <span style="font-size:0.6875rem;color:var(--color-ink-faint);">{ev.data.year}</span>}
+              <span style="font-size:0.8125rem;font-weight:600;color:var(--color-ink-deep);">{ev.sources[0] || ""}</span>
+              {ev.year && <span style="font-size:0.6875rem;color:var(--color-ink-faint);">{ev.year}</span>}
               {cred && (
                 <span style="font-size:0.625rem;font-weight:600;color:var(--color-ink-light);border:1px solid var(--color-border-light);padding:1px 6px;letter-spacing:0.04em;">
-                  可信度 {credLabel[cred] || cred}
+                  <Text zh={"可信度 " + (credLabel[cred] || cred)} en={"Rating " + cred}/>
                 </span>
               )}
             </div>
             <p style="margin:0;font-size:0.875rem;color:var(--color-ink-muted);line-height:1.6;">
-              {topFinding?.replace?.(/^[""']|[""']$/g, "") || topFinding || ""}
+              <Text zh={topFinding} en={ev.findingsEn[0]}/>
             </p>
           </a>
         );
@@ -167,33 +162,33 @@ function evidenceSlug(entry: any): string {
       <a href="/domains/" class="masonry-card">
         <div class="mc-watermark">◈</div>
         <div class="mc-symbol">◈</div>
-        <div class="mc-en">Domain</div>
-        <div class="mc-zh">按领域浏览</div>
-        <div class="mc-desc">26 个 HR 职能领域，每个领域涵盖多种卡片类型。从战略 HRM 到 CSR & ESG，系统化知识集群。</div>
+        <div class="mc-en"><Text zh="按领域浏览" en="Domain"/></div>
+
+        <div class="mc-desc"><Text zh="26 个 HR 职能领域，每个领域涵盖多种卡片类型。从战略 HRM 到 CSR & ESG，系统化知识集群。" en="Explore the HR knowledge base by function, from strategic HR management to corporate responsibility."/></div>
       </a>
 
       <a href="/paths/" class="masonry-card">
         <div class="mc-watermark">▶</div>
         <div class="mc-symbol">▶</div>
-        <div class="mc-en">Learning Paths</div>
-        <div class="mc-zh">学习路径</div>
-        <div class="mc-desc">为不同角色设计的系统性学习路线。每条路径包含多个阶段，从入门到进阶，混合概念、框架、案例与操作手册。</div>
+        <div class="mc-en"><Text zh="学习路径" en="Learning Paths"/></div>
+
+        <div class="mc-desc"><Text zh="为不同角色设计的系统性学习路线。每条路径包含多个阶段，从入门到进阶，混合概念、框架、案例与操作手册。" en="Follow a sequence of concepts, frameworks, cases and playbooks tailored to your role."/></div>
       </a>
 
       <a href="/topics/" class="masonry-card">
         <div class="mc-watermark">◈</div>
         <div class="mc-symbol">◈</div>
-        <div class="mc-en">Topics</div>
-        <div class="mc-zh">专题分析</div>
-        <div class="mc-desc">跨领域的全景式专题分析。每个专题连接多个领域的深层议题，提供系统性视角。</div>
+        <div class="mc-en"><Text zh="专题分析" en="Topics"/></div>
+
+        <div class="mc-desc"><Text zh="跨领域的全景式专题分析。每个专题连接多个领域的深层议题，提供系统性视角。" en="Explore a question across several areas of human resources."/></div>
       </a>
 
       <a href="/types/" class="masonry-card">
         <div class="mc-watermark">◆</div>
         <div class="mc-symbol">◆</div>
-        <div class="mc-en">Knowledge Types</div>
-        <div class="mc-zh">知识类型</div>
-        <div class="mc-desc">8 种卡片类型 + 决策指南 + 行动手册。概念、框架、操作手册、指标、模板、案例、证据、参考实现 — 每种回答知识的不同面向。</div>
+        <div class="mc-en"><Text zh="知识类型" en="Knowledge Types"/></div>
+
+        <div class="mc-desc"><Text zh="8 种卡片类型 + 决策指南 + 行动手册。概念、框架、操作手册、指标、模板、案例、证据、参考实现 — 每种回答知识的不同面向。" en="Find concepts, frameworks, playbooks, metrics, templates, cases, evidence and reference implementations."/></div>
       </a>
 
     </div>

@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 
-import { access, readdir, readFile } from "node:fs/promises";
+import { readdir, readFile } from "node:fs/promises";
 import path from "node:path";
 import process from "node:process";
 import { fileURLToPath } from "node:url";
@@ -12,12 +12,15 @@ const allowlistPath = path.join(projectRoot, "scripts", "link-check-allowlist.js
 async function loadAllowlist() {
   try {
     const values = JSON.parse(await readFile(allowlistPath, "utf8"));
-    if (!Array.isArray(values) || values.some((value) => typeof value !== "string")) {
-      throw new TypeError("expected an array of route strings");
+    const known = new Map();
+    for (const [target, record] of Object.entries(values)) {
+      if (!target.startsWith("/") || !record.zh || !record.en || !Array.isArray(record.from) || !record.from.length)
+        throw new TypeError("missing citation names or source routes for " + target);
+      known.set(target, new Set(record.from));
     }
-    return new Set(values);
+    return known;
   } catch (error) {
-    if (error?.code === "ENOENT") return new Set();
+    if (error?.code === "ENOENT") return new Map();
     throw new Error(`Cannot read ${allowlistPath}: ${error.message}`);
   }
 }
@@ -27,19 +30,10 @@ async function walk(directory) {
   const files = [];
   for (const entry of entries) {
     const target = path.join(directory, entry.name);
-    if (entry.isDirectory()) files.push(...await walk(target));
+    if (entry.isDirectory()) files.push(...(await walk(target)));
     else files.push(target);
   }
   return files;
-}
-
-async function exists(target) {
-  try {
-    await access(target);
-    return true;
-  } catch {
-    return false;
-  }
 }
 
 function routeForFile(file) {
@@ -49,71 +43,88 @@ function routeForFile(file) {
   return `/${relative}`;
 }
 
-async function resolvesToBuiltFile(pathname) {
-  let decoded;
-  try {
-    decoded = decodeURIComponent(pathname);
-  } catch {
-    return false;
-  }
-  const relative = decoded.replace(/^\/+/, "");
-  const direct = path.join(distRoot, relative);
-  const candidates = decoded.endsWith("/")
-    ? [path.join(direct, "index.html")]
-    : [direct, `${direct}.html`, path.join(direct, "index.html")];
-  for (const candidate of candidates) {
-    if (await exists(candidate)) return true;
-  }
-  return false;
-}
-
 const files = await walk(distRoot);
 const htmlFiles = files.filter((file) => file.endsWith(".html"));
-const missing = new Map();
+const routes = new Set(files.map(routeForFile));
 const allowlist = await loadAllowlist();
+const missing = new Map();
+const gaps = new Map();
+const ids = new Map();
+const anchors = [];
 let checked = 0;
+let references = 0;
 
+function record(map, target, route) {
+  const sources = map.get(target) || new Set();
+  sources.add(route);
+  map.set(target, sources);
+}
 for (const file of htmlFiles) {
   const route = routeForFile(file);
   const html = await readFile(file, "utf8");
-  const staticHtml = html.replace(/<script\b[^>]*>[\s\S]*?<\/script>/gi, "");
-  const hrefs = [...staticHtml.matchAll(/\bhref=["']([^"']+)["']/gi)].map((match) => match[1]);
-  for (const href of hrefs) {
-    if (!href || href.startsWith("#") || /^(mailto:|tel:|data:|javascript:)/i.test(href)) continue;
-    let url;
-    try {
-      url = new URL(href, `https://local.invalid${route}`);
-    } catch {
+  const markup = html.replace(/<script\b[^>]*>[\s\S]*?<\/script>/gi, "");
+  ids.set(route, new Set([...markup.matchAll(/\sid=["']([^"']+)["']/gi)].map((m) => m[1])));
+  for (const [, target] of markup.matchAll(/\sdata-unavailable="([^"]+)"/gi)) {
+    record(gaps, target, route);
+    references++;
+  }
+  for (const [, raw] of markup.matchAll(/\shref=["']([^"']*)["']/gi)) {
+    const href = raw.trim().replaceAll("&amp;", "&");
+    if (!href || href === "#") {
+      record(missing, href || "(empty href)", route);
       continue;
     }
-    if (url.origin !== "https://local.invalid") continue;
-    checked += 1;
-    if (await resolvesToBuiltFile(url.pathname)) continue;
-    const sources = missing.get(url.pathname) || new Set();
-    sources.add(route);
-    missing.set(url.pathname, sources);
+    let url, pathname;
+    try {
+      url = new URL(href, "https://hrknowledge.dev" + route);
+      if (url.origin !== "https://hrknowledge.dev") continue;
+      pathname = decodeURIComponent(url.pathname);
+    } catch {
+      record(missing, href, route);
+      continue;
+    }
+    checked++;
+    const target = routes.has(pathname) ? pathname : pathname + "/";
+    if (!routes.has(target)) record(missing, pathname, route);
+    else if (url.hash && target.endsWith("/")) anchors.push({ route, target, hash: url.hash });
   }
 }
+for (const { route, target, hash } of anchors) {
+  let name;
+  try {
+    name = decodeURIComponent(hash.slice(1));
+  } catch {
+    name = "";
+  }
+  if (!ids.get(target)?.has(name)) record(missing, target + hash, route);
+}
 
-const unexpected = new Map([...missing].filter(([target]) => !allowlist.has(target)));
-const knownSourceGaps = new Map([...missing].filter(([target]) => allowlist.has(target)));
-const staleAllowlist = [...allowlist].filter((target) => !missing.has(target));
-
-if (unexpected.size > 0) {
-  console.error(`broken internal routes: ${unexpected.size} unexpected, ${knownSourceGaps.size} known source gaps (${checked} links checked)`);
-  for (const [target, sources] of [...unexpected.entries()].slice(0, 100)) {
+// A known content gap is allowed only as non-interactive text. No dead href is excused.
+const unexpected = new Map();
+for (const [target, origins] of gaps) {
+  for (const origin of origins) {
+    if (routes.has(target) || routes.has(target + "/") || !allowlist.get(target)?.has(origin))
+      record(unexpected, target, origin);
+  }
+}
+const stale = [...allowlist.keys()].filter((target) => routes.has(target) || routes.has(target + "/"));
+for (const [type, failures] of [
+  ["broken internal links", missing],
+  ["new unresolved sources", unexpected],
+]) {
+  if (failures.size === 0) continue;
+  console.error(`${failures.size} ${type}`);
+  for (const [target, sources] of [...failures].slice(0, 30)) {
     console.error(`  ${target} <- ${[...sources].slice(0, 3).join(", ")}`);
   }
-  if (unexpected.size > 100) console.error(`  ... and ${unexpected.size - 100} more`);
-  process.exit(1);
+  process.exitCode = 1;
 }
-
-if (staleAllowlist.length > 0) {
-  console.warn(`link allowlist has ${staleAllowlist.length} resolved route(s); remove them from scripts/link-check-allowlist.json`);
-  for (const target of staleAllowlist) console.warn(`  ${target}`);
+if (stale.length) console.warn("Resolved source gaps to remove from the list:", stale);
+if (!process.exitCode) {
+  console.log(
+    `Built links passed: ${checked} internal links across ${htmlFiles.length} pages, including ${anchors.length} anchors.`,
+  );
+  console.log(
+    `Non-clickable citations: ${references} references to ${gaps.size} known missing targets.`,
+  );
 }
-
-console.log(
-  `built-link check passed: ${checked} internal links across ${htmlFiles.length} pages` +
-  (knownSourceGaps.size ? `; ${knownSourceGaps.size} known source gaps allowlisted` : "")
-);

@@ -1,0 +1,8 @@
+---
+import { english, localChinese, translate } from "@lib/translations";
+// A finding or synopsis outside Markdown still participates in "View original".
+interface Props { raw: string; zh?: string; en?: string }
+const {raw,zh=localChinese(translate(raw,"zh")||raw),en=english(raw)||raw}=Astro.props;
+const source=raw===zh ? undefined : raw===en ? "en" : raw;
+---
+{zh===en && raw===zh ? raw : <span data-reading-en={en} data-origin={source}>{zh}</span>}

@@ -1,10 +1,13 @@
 ---
 import { getCollection } from "astro:content";
-import { Marked } from "marked";
+import { article } from "@lib/article";
+import { localizeArticle } from "@lib/reading";
+import { english } from "@lib/translations";
+import { library } from "@lib/library";
+import Text from "@components/Text.astro";
+import ReaderOptions from "@components/ReaderOptions.astro";
 import BaseLayout from "@layouts/BaseLayout.astro";
-import { transformWikilinks } from "@lib/content";
-
-const marked = new Marked({ gfm: true });
+import {getContentIndex} from "@lib/content-index";
 
 export async function getStaticPaths() {
   const posts = await getCollection("blog");
@@ -26,13 +29,14 @@ const date = new Date(data.date);
 const dateStr = `${date.getFullYear()}/${String(date.getMonth() + 1).padStart(2, "0")}/${String(date.getDate()).padStart(2, "0")}`;
 const tags: string[] = data.tags || [];
 
-const bodyHtml = body
-  ? transformWikilinks(marked.parse(body, { async: false }) as string)
-  : "";
+const {resolveContentLink}=await getContentIndex();
+const {html:source}=article(body||"",resolveContentLink);
+const {byUrl}=await library();
+const {html:bodyHtml}=localizeArticle(source,byUrl);
 ---
 
-<BaseLayout title={title} description={description}>
-  <div style="background:var(--color-paper-light);">
+<BaseLayout title={title} titleEn={english(title)} description={description} mermaid={bodyHtml.includes('class="mermaid"')}>
+  <div class="reading-page" style="background:var(--color-paper-light);">
   <div style="max-width:var(--max-width-content);margin:0 auto;padding:3rem var(--spacing-page-pad) 7.5rem;">
 
     <!-- Breadcrumb -->
@@ -41,23 +45,24 @@ const bodyHtml = body
       <span>/</span>
       <a href="/blog/"><span data-i18n="nav.blog">Blog</span></a>
       <span>/</span>
-      <span>{title}</span>
+      <span><Text zh={title} en={english(title)}/></span>
     </nav>
 
     <!-- Header -->
     <header style="margin-bottom:2.5rem;padding-bottom:1.5rem;border-bottom:1px solid var(--color-border);">
-      <h1 style="font-size:clamp(1.5rem,3vw,2.25rem);font-weight:700;line-height:1.15;letter-spacing:-0.02em;color:var(--color-ink-deep);">{title}</h1>
+      <h1 style="font-size:clamp(1.5rem,3vw,2.25rem);font-weight:700;line-height:1.15;letter-spacing:-0.02em;color:var(--color-ink-deep);"><Text zh={title} en={english(title)}/></h1>
       <div style="margin-top:0.75rem;display:flex;flex-wrap:wrap;gap:0.75rem;align-items:center;">
         <span style="font-size:0.8125rem;color:var(--color-ink-subtle);">{dateStr}</span>
         {tags.length > 0 && tags.map((tag) => (
-          <span style="font-size:0.6875rem;padding:2px 8px;border:1px solid var(--color-border-light);color:var(--color-ink-subtle);">{tag}</span>
+          <span style="font-size:0.6875rem;padding:2px 8px;border:1px solid var(--color-border-light);color:var(--color-ink-subtle);"><Text zh={tag} en={english(tag)}/></span>
         ))}
+        <ReaderOptions/>
       </div>
     </header>
 
     <!-- Content -->
     {bodyHtml ? (
-      <div class="card-body" set:html={bodyHtml} />
+      <div class="card-body" id="reader-body" lang="zh-CN" data-source-lang="zh-CN" set:html={bodyHtml} />
     ) : (
       <p style="color:var(--color-ink-faint);" data-i18n="blog.empty">No content</p>
     )}

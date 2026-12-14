@@ -31,12 +31,9 @@ export interface ViewTypeInfo {
 }
 
 // ── All 26 Domains ──
-// Keywords use exact-match via equals() in matchesDomain().
-// Compound phrases only — avoid single-word broad tokens.
+// A canonical slug takes precedence over any historical keyword.
 
 export const DOMAINS: DomainMeta[] = [
-  // NOTE: With exact matching (equals/token) these single-word keywords are SAFE —
-  // they only match when the card's domain label is an exact match, not a substring.
   { slug: "strategic-hrm", en: "Strategic Human Resource Management", zh: "战略人力资源管理", desc: "HR 与组织战略对齐、国际化与跨文化管理", keywords: ["strategic-hrm", "strategic-hr", "hr-strategy", "strategy", "global-hr"] },
   { slug: "strategy", en: "Strategy & Business Thinking", zh: "战略与商业思维", desc: "竞争战略、产业分析、组织能力与战略执行", keywords: ["strategy", "strategic", "business-strategy", "competitive-strategy", "corporate-strategy"] },
   { slug: "hrm-foundation", en: "HRM Foundation", zh: "HRM 基础", desc: "HR 的学科定位、核心职能框架与历史演进", keywords: ["hrm-foundation", "hrm", "hr-management", "hr", "management", "entrepreneurship", "planning", "finance", "public-administration"] },
@@ -114,7 +111,8 @@ export const VIEW_TYPES: ViewTypeInfo[] = [
   { type: "path",     label: "Learning Path",   labelZh: "学习路径", symbol: "▶" },
   { type: "decision", label: "Decision Guide",  labelZh: "决策指南", symbol: "◇" },
   { type: "topic",    label: "Topic",           labelZh: "专题",     symbol: "◈" },
-  { type: "action",   label: "Action Playbook", labelZh: "行动手册", symbol: "⚡" },
+  { type: "action",   label: "Action Playbook", labelZh: "行动手册", symbol: "▷" },
+  { type: "domain", label: "Domain Guide", labelZh: "领域导读", symbol: "◉" },
 ];
 
 export const VIEW_TYPE_MAP: Record<string, ViewTypeInfo> = Object.fromEntries(
@@ -123,47 +121,78 @@ export const VIEW_TYPE_MAP: Record<string, ViewTypeInfo> = Object.fromEntries(
 
 // ── Helpers ──
 
-/** Normalize a label for comparison: lowercase, strip whitespace, convert separators */
-function normalize(s: string): string {
-  return s.toLowerCase().replace(/[\s_-]+/g, '-').replace(/^[-]+|[-]+$/g, '').trim();
+
+export const DOMAIN_BY_SLUG = new Map(DOMAINS.map(d => [d.slug, d]));
+const aliases = new Map<string, string>();
+const normalize = (value: string) => value.trim().toLowerCase().replace(/[\s_-]+/g, "-");
+for (const domain of DOMAINS) {
+  for (const key of [...domain.keywords, domain.en, domain.zh]) {
+    const normalized = normalize(key);
+    if (!aliases.has(normalized)) aliases.set(normalized, domain.slug);
+  }
 }
 
-/**
- * Count cards in a domain by keyword matching against entry.domains field.
- *
- * Uses strict equality matching (tiered):
- * 1. Exact match against domain slug
- * 2. Exact match against any domain keyword
- * 3. Token-level match: if card label is compound (e.g. "performance-compensation"),
- *    individual tokens are checked against slug and keywords
- */
-export function matchesDomain(entry: any, domain: DomainMeta): boolean {
-  const cardDomains = entry.data.domains;
-  if (!cardDomains) return false;
-  const values = Array.isArray(cardDomains) ? cardDomains : [cardDomains].filter(Boolean);
-
-  return values.some((v: string) => {
-    const nv = normalize(v);
-    if (!nv) return false;
-
-    // Tier 1: exact match on slug
-    if (nv === domain.slug) return true;
-
-    // Tier 2: exact match on any keyword
-    if (domain.keywords.some((kw) => nv === normalize(kw))) return true;
-
-    // Tier 3: token-level exact match (for compound labels like "performance-compensation")
-    const tokens = nv.split('-').filter(Boolean);
-    if (tokens.length >= 2) {
-      if (tokens.some((t) => t === domain.slug)) return true;
-      if (domain.keywords.some((kw) => tokens.includes(normalize(kw)))) return true;
-    }
-
-    return false;
-  });
+// Whole labels only. Never split hr-analytics into "hr" and "analytics".
+const additional: Record<string,string[]> = {
+  "technology-management": ["hr-technology","ai","project-theory","software-engineering","software-architecture"],
+  "strategic-hrm": ["global","international-hrm","global-management"],
+  "hrm-foundation": ["hr-operations","hr-function"],
+  "organization-development": ["organizational-design","organization-design","organizational-structure","quality","quality-management"],
+  "change-management": ["organizational-change"],
+  "talent-acquisition": ["recruiting"],
+  talent: ["competency-management"],
+  "decision-making": ["problem-solving","judgment"],
+  "hr-analytics": ["survey-methodology","analytics"],
+  "psychology-foundation": ["neuroscience","clinical-psychology","personality","emotions","emotion"],
+  "employee-relations": ["employee-experience","attendance","engagement"],
+  compensation: ["benefits-administration","reward"],
+  wellbeing: ["well-being","safety-health","health-safety","stress"],
+  "hr-compliance": ["safety","legal-compliance"],
+  "performance-management": ["goal-setting"],
+  "csr-esg": ["corporate-social-responsibility","sustainability"],
+  leadership: ["team-effectiveness","team-building","teamwork","teams"],
+  deib: ["dei"],
+  "training-development": ["l&d","hr-development"],
+};
+for (const [slug, labels] of Object.entries(additional)) {
+  for (const label of labels) aliases.set(label,slug);
+}
+export function resolveDomain(value: unknown): string | undefined {
+  if (typeof value !== "string") return;
+  const key = normalize(value);
+  return DOMAIN_BY_SLUG.has(key) ? key : aliases.get(key);
+}
+export function domainSlugs(values: unknown): string[] {
+  return [...new Set((Array.isArray(values) ? values : [values])
+    .map(resolveDomain).filter((s): s is string => Boolean(s)))];
 }
 
-/** Count cards for a domain from an entries array */
-export function countCardsForDomain(entries: any[], domain: DomainMeta): number {
-  return entries.filter((e) => matchesDomain(e, domain)).length;
-}
+const descriptions: Record<string, string> = {
+  "strategic-hrm":"HR strategy, international management and cross-cultural work",
+  strategy:"Competition, industry analysis and strategy execution",
+  "hrm-foundation":"The history, purpose and core functions of HR",
+  "organizational-behavior":"Individual, group and organizational behavior",
+  "performance-management":"Goals, evaluation, feedback and continuous improvement",
+  compensation:"Total rewards, incentive design and employee benefits",
+  "talent-acquisition":"Sourcing, selection and person–job fit",
+  "training-development":"Competencies, training and career development",
+  learning:"Learning theories, cognition and organizational learning",
+  "organization-development":"Organizational diagnosis, interventions and improvement",
+  leadership:"Leadership, team dynamics and executive development",
+  "hr-analytics":"People data, predictive models and workforce decisions",
+  "organizational-culture":"Culture assessment, values and change",
+  "legal-ethics":"Employment law and ethical decisions in HR",
+  "hr-compliance":"Compliance frameworks, regulations and risk management",
+  "change-management":"Diagnosing, planning and implementing change",
+  "employee-relations":"Labor relations, participation and psychological contracts",
+  deib:"Practices for diversity, equity, inclusion and belonging",
+  wellbeing:"Health, employee assistance and work–life balance",
+  "psychology-foundation":"Foundations of organizational and work psychology",
+  "decision-making":"Management decisions and structured problem solving",
+  communication:"Organizational communication, feedback and teamwork",
+  "technology-management":"HR systems, AI and digital maturity",
+  "csr-esg":"The role of HR in corporate responsibility and sustainability",
+  motivation:"Motivation theories, intrinsic and extrinsic drivers",
+  talent:"Identifying, developing and retaining talent",
+};
+export const domainIntro = (d: DomainMeta) => descriptions[d.slug] || d.en;

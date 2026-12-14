@@ -1,22 +1,125 @@
-[
-  "/concepts/stakeholder-management/",
-  "/playbooks/hr-transformation-playbook/",
-  "/concepts/organizational-lifecycle/",
-  "/frameworks/complex-adaptive-systems/",
-  "/cases/goal-setting-intervention/",
-  "/concepts/training-effectiveness/",
-  "/concepts/job-quality/",
-  "/concepts/training-motivation/",
-  "/concepts/job-performance/",
-  "/concepts/diversity-programs/",
-  "/concepts/team-training/",
-  "/concepts/team-development/",
-  "/explore/decisions/od-intervention-choice",
-  "/frameworks/cybernetics/",
-  "/frameworks/systems-theory/",
-  "/cases/frontier-communications-transformation/",
-  "/cases/ge-workout-change/",
-  "/metrics/team-effectiveness-score/",
-  "/concepts/workplace-equity/",
-  "/concepts/digital-hrm/"
-]
+{
+  "/concepts/stakeholder-management/": {
+    "zh": "利益相关者管理",
+    "en": "Stakeholder management",
+    "from": [
+      "/templates/communication-plan-template/",
+      "/metrics/csr-sustainability-score/",
+      "/cases/patagonia-csr/",
+      "/explore/domains/csr-esg/"
+    ],
+    "related": "/frameworks/stakeholder-hr/"
+  },
+  "/metrics/team-effectiveness-score/": {
+    "zh": "团队效能评分",
+    "en": "Team effectiveness score",
+    "from": [
+      "/metrics/communication-effectiveness-index/",
+      "/metrics/leadership-effectiveness-index/"
+    ],
+    "related": "/frameworks/team-effectiveness/"
+  },
+  "/frameworks/complex-adaptive-systems/": {
+    "zh": "复杂适应系统",
+    "en": "Complex adaptive systems",
+    "from": [
+      "/frameworks/project-ontology/",
+      "/frameworks/project-dynamics/",
+      "/concepts/project-configurations/"
+    ],
+    "related": "/frameworks/systems-thinking/"
+  },
+  "/concepts/organizational-lifecycle/": {
+    "zh": "组织生命周期",
+    "en": "Organizational life cycle",
+    "from": [
+      "/concepts/project-configurations/"
+    ]
+  },
+  "/concepts/job-quality/": {
+    "zh": "工作质量",
+    "en": "Job quality",
+    "from": [
+      "/evidence/cipd-2024-good-work-index/"
+    ]
+  },
+  "/cases/frontier-communications-transformation/": {
+    "zh": "Frontier 通信公司转型案例",
+    "en": "Frontier Communications transformation",
+    "from": [
+      "/frameworks/ulrich-hr-roles/"
+    ]
+  },
+  "/cases/ge-workout-change/": {
+    "zh": "通用电气 Work-Out 变革案例",
+    "en": "GE Work-Out change initiative",
+    "from": [
+      "/frameworks/ulrich-hr-roles/"
+    ]
+  },
+  "/cases/goal-setting-intervention/": {
+    "zh": "目标设定干预案例",
+    "en": "Goal-setting intervention",
+    "from": [
+      "/concepts/self-regulation/"
+    ]
+  },
+  "/frameworks/cybernetics/": {
+    "zh": "控制论",
+    "en": "Cybernetics",
+    "from": [
+      "/frameworks/project-governance/"
+    ],
+    "related": "/frameworks/systems-thinking/"
+  },
+  "/concepts/workplace-equity/": {
+    "zh": "职场公平",
+    "en": "Workplace equity",
+    "from": [
+      "/metrics/deib-diversity-score/"
+    ],
+    "related": "/frameworks/diversity-equity-and-inclusion/"
+  },
+  "/playbooks/hr-transformation-playbook/": {
+    "zh": "人力资源转型手册",
+    "en": "HR transformation playbook",
+    "from": [
+      "/concepts/hr-for-hr/"
+    ],
+    "related": "/explore/paths/ai-hr-transformation-path/"
+  },
+  "/concepts/diversity-programs/": {
+    "zh": "多元化项目",
+    "en": "Diversity programs",
+    "from": [
+      "/evidence/kalev-2006-diversity-interventions/"
+    ],
+    "related": "/concepts/managing-diversity/"
+  },
+  "/concepts/team-training/": {
+    "zh": "团队培训",
+    "en": "Team training",
+    "from": [
+      "/evidence/salas-2008-team-training/"
+    ]
+  },
+  "/frameworks/baldwin-ford-transfer-model/": {
+    "zh": "Baldwin 与 Ford 培训迁移模型",
+    "en": "Baldwin and Ford’s model of training transfer",
+    "from": [
+      "/concepts/training-transfer-intervention/",
+      "/concepts/training-systems-perspective/",
+      "/concepts/transfer-climate/",
+      "/frameworks/t-d-research-framework-bell-2017/"
+    ],
+    "related": "/evidence/bell-2017-100-years-td/"
+  },
+  "/concepts/goal-setting-in-training/": {
+    "zh": "培训中的目标设定",
+    "en": "Goal setting in training",
+    "from": [
+      "/concepts/mastery-training/"
+    ],
+    "related": "/concepts/training-transfer-intervention/"
+  }
+}

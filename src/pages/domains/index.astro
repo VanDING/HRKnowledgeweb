@@ -1,20 +1,27 @@
 ---
-import { getCollection } from "astro:content";
+import { library } from "@lib/library";
+import Text from "@components/Text.astro";
 import BaseLayout from "@layouts/BaseLayout.astro";
 import StatsStrip from "@components/layout/StatsStrip.astro";
-import { DOMAINS, matchesDomain, CARD_TYPE_MAP, CARD_TYPES } from "@lib/domains";
-import { isCardEntry } from "@lib/content";
+import { DOMAINS, domainIntro, CARD_TYPE_MAP, CARD_TYPES } from "@lib/domains";
 
-const allEntries = (await getCollection("wiki")).filter(isCardEntry);
+const {cards: allEntries} = await library();
 const totalCards = allEntries.length;
 const domainCount = DOMAINS.length;
 
+const groups: [string,string,string[]][] = [
+  ["人力资源实践","HR practice",["talent-acquisition","performance-management","compensation","training-development","talent","employee-relations"]],
+  ["组织与领导力","Organizations and leadership",["organization-development","organizational-culture","change-management","leadership","communication","deib"]],
+  ["行为与心理","Behavior and psychology",["organizational-behavior","psychology-foundation","motivation","learning","decision-making","wellbeing"]],
+  ["战略与技术","Strategy and technology",["hrm-foundation","strategic-hrm","strategy","hr-analytics","technology-management"]],
+  ["法律、合规与责任","Law, compliance and responsibility",["legal-ethics","hr-compliance","csr-esg"]],
+];
 const enrichedDomains = DOMAINS.map((d) => {
-  const matches = allEntries.filter((e) => matchesDomain(e, d));
+  const matches = allEntries.filter((e) => e.domains.includes(d.slug));
   const count = matches.length;
   const typeBreakdown: { type: string; symbol: string; labelZh: string; count: number }[] = [];
   for (const [typeKey, info] of Object.entries(CARD_TYPE_MAP)) {
-    const typeCount = matches.filter((e) => e.data.type === typeKey).length;
+    const typeCount = matches.filter((e) => e.type === typeKey).length;
     if (typeCount > 0) typeBreakdown.push({ type: typeKey, symbol: info.symbol, labelZh: info.labelZh, count: typeCount });
   }
   typeBreakdown.sort((a, b) => b.count - a.count);
@@ -25,7 +32,7 @@ const sorted = enrichedDomains.filter((d) => d.count > 0).sort((a, b) => b.count
 const maxTypeCount = Math.max(...sorted.flatMap(d => d.typeBreakdown.map(tb => tb.count)), 1);
 ---
 
-<BaseLayout title="Domains">
+<BaseLayout title="知识领域" titleEn="Domains">
   <div style="max-width:var(--max-width-content);margin:0 auto;padding:5rem var(--spacing-page-pad) 5rem;">
 
     <header style="margin-bottom:3rem;border-bottom:1px solid var(--color-ink-faint);padding-bottom:2rem;">
@@ -36,7 +43,27 @@ const maxTypeCount = Math.max(...sorted.flatMap(d => d.typeBreakdown.map(tb => t
       <p style="margin-top:0.75rem;font-size:1rem;color:var(--color-ink-muted);max-width:60ch;" data-i18n="domain.desc">
         Domains of knowledge organized by HR function, with cards distributed across card types.
       </p>
-      <p style="margin-top:0.5rem;font-size:0.9375rem;color:var(--color-ink-light);"><strong style="color:var(--color-ink-muted);">{totalCards}</strong> <span data-i18n="stats.cards">Cards</span> · <strong style="color:var(--color-ink-muted);">{domainCount}</strong> <span data-i18n="stats.domains">Domains</span></p>
+      <label class="domain-jump">
+        <span><Text zh="快速定位" en="Jump to"/></span>
+        <select id="domain-jump">
+          <option value="" data-zh="选择领域" data-en="Choose a domain">选择领域</option>
+          {groups.map(([zh,en,slugs])=><optgroup label={zh} data-group-zh={zh} data-group-en={en}>
+            {slugs.map(slug=>sorted.find(d=>d.slug===slug)).map(d=>d && (
+              <option value={d.slug} data-zh={d.zh} data-en={d.en}>{d.zh}</option>
+            ))}
+          </optgroup>)}
+        </select>
+      </label>
+      <script>
+        const select = document.querySelector<HTMLSelectElement>("#domain-jump")!;
+        select.addEventListener("change", () => {
+          const target = document.getElementById(select.value);
+          if (!target) return;
+          location.hash = target.id;
+          target.focus({ preventScroll: true });
+          select.value = "";
+        });
+      </script>
     </header>
 
     <StatsStrip
@@ -55,21 +82,21 @@ const maxTypeCount = Math.max(...sorted.flatMap(d => d.typeBreakdown.map(tb => t
         // ═══ HERO: full-width bar chart ═══
         if (i === 0) {
           return (
-            <a href={`/domains/${d.slug}/`} class="masonry-card masonry-card--hero">
+            <a id={d.slug} href={`/domains/${d.slug}/`} class="masonry-card masonry-card--hero">
               <div class="mc-watermark">◈</div>
               <div class="mc-hero-left">
                 <div class="mc-symbol">◈</div>
-                <div class="mc-en">{d.en}</div>
-                <div class="mc-zh">{d.zh}</div>
-                <div class="mc-desc">{d.desc}。从经典教材中提取的最丰富知识集群。</div>
+                <div class="mc-en"><Text zh={d.zh} en={d.en}/></div>
+
+                <div class="mc-desc"><Text zh={d.desc} en={domainIntro(d)}/></div>
                 <div class="mc-count">{d.count}</div>
-                <div class="mc-count-label">Knowledge Cards</div>
+                <div class="mc-count-label" data-i18n="stats.knowledge-cards">知识卡片</div>
               </div>
               <div>
                 <div class="mc-bars">
                   {d.typeBreakdown.map((tb) => (
                     <div class="mc-bar-row">
-                      <span class="mc-bar-label">{tb.symbol} {tb.labelZh}</span>
+                      <span class="mc-bar-label">{tb.symbol} <Text zh={tb.labelZh} en={CARD_TYPE_MAP[tb.type].label}/></span>
                       <div class="mc-bar-track">
                         <div class="mc-bar-fill" style={`width:${Math.max((tb.count / maxTypeCount) * 100, 3)}%`}></div>
                       </div>
@@ -95,20 +122,20 @@ const maxTypeCount = Math.max(...sorted.flatMap(d => d.typeBreakdown.map(tb => t
         ].filter(Boolean).join(' ');
 
         return (
-          <a href={`/domains/${d.slug}/`} class={cardClass}>
+          <a id={d.slug} href={`/domains/${d.slug}/`} class={cardClass}>
             <div class="mc-watermark">◈</div>
             <div class="mc-symbol">◈</div>
-            <div class="mc-en">{d.en}</div>
-            <div class="mc-zh">{d.zh}</div>
-            {!isShort && <div class="mc-desc">{d.desc}</div>}
+            <div class="mc-en"><Text zh={d.zh} en={d.en}/></div>
+
+            {!isShort && <div class="mc-desc"><Text zh={d.desc} en={domainIntro(d)}/></div>}
             <div class="mc-types">
               {d.typeBreakdown.map((tb) => (
-                <span class="mc-type-tag">{tb.symbol} {tb.labelZh} {tb.count}</span>
+                <span class="mc-type-tag">{tb.symbol} <Text zh={tb.labelZh} en={CARD_TYPE_MAP[tb.type].label}/> {tb.count}</span>
               ))}
             </div>
             {isTall && (
               <div class="mc-extra">
-                {d.count} cards · {d.typeBreakdown.length} types · {d.typeBreakdown.map(tb => tb.labelZh).slice(0, 3).join(' / ')}
+                <Text zh={`${d.count} 张卡片 · ${d.typeBreakdown.length} 种类型`} en={`${d.count} cards · ${d.typeBreakdown.length} types`}/>
               </div>
             )}
           </a>

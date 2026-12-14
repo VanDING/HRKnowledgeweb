@@ -1,0 +1,39 @@
+---
+import Text from "./Text.astro";
+import {DOMAIN_BY_SLUG} from "@lib/domains";
+import {statusLabel} from "@lib/content";
+import { CARD_TYPE_MAP, VIEW_TYPE_MAP } from "@lib/domains";
+import type {Item} from "@lib/library";
+interface Props { item:Item; domain?:string; short?:boolean; showType?:boolean }
+const {item,domain,short=false,showType=false}=Astro.props;
+const info = CARD_TYPE_MAP[item.type] || VIEW_TYPE_MAP[item.type];
+const url=item.url+(domain && domain!==item.domains[0]?"?domain="+domain:"");
+const evidence=item.type==="evidence";
+const guide=item.dir==="explore";
+---
+{short ? (
+  <a class="showcase-row" href={url}>
+    <span class="num">{info.symbol}</span>
+    <div>{showType && <small><Text zh={info.labelZh} en={info.label}/></small>}
+      <h3><Text zh={item.title} en={item.en}/></h3>
+    </div>
+    <span class="arrow" aria-hidden="true">→</span>
+  </a>
+) : (
+  <a href={url} class:list={["masonry-card",{"topic-entry":evidence}]}>
+    {!evidence && <div class="mc-watermark" aria-hidden="true">{info.symbol}</div>}
+    <div class="mc-symbol" aria-hidden="true">{info.symbol}</div>
+    <h2 class="mc-en"><Text zh={item.title} en={item.en}/></h2>
+    {evidence && <div class="mc-zh">{[item.sources[0],item.year,item.credibility].filter(Boolean).join(" · ")}</div>}
+    {item.description && <div class="mc-desc"><Text zh={item.description} en={item.descriptionEn}/></div>}
+    {!evidence && <div class="mc-types">
+      {item.domains.slice(0,3).map(slug=>{
+        const d=DOMAIN_BY_SLUG.get(slug)!;
+        return <span class="mc-type-tag"><Text zh={d.zh} en={d.en}/></span>;
+      })}
+      {!guide && item.sources.slice(0,2).map(source=><span class="mc-type-tag">{source}</span>)}
+      {item.pending ? <span class="mc-type-tag"><Text zh="正文待补充" en="Content pending"/></span> :
+        !guide && item.status && <span class="mc-type-tag"><Text zh={statusLabel(item.status)} en={item.status[0].toUpperCase()+item.status.slice(1)}/></span>}
+    </div>}
+  </a>
+)}

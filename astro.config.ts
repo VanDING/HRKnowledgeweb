@@ -5,7 +5,8 @@ import path from "node:path";
 
 export default defineConfig({
   site: "https://hrknowledge.dev",
-  trailingSlash: "always",
+  // Dynamic JSON endpoints have a file extension. Page links still use a trailing slash.
+  trailingSlash: "ignore",
   markdown: {
     shikiConfig: {
       theme: "github-light",
@@ -16,7 +17,6 @@ export default defineConfig({
       filter: (page) => !page.includes("/404/"),
       changefreq: "weekly",
       priority: 0.7,
-      lastmod: new Date(),
     }),
   ],
   vite: {

@@ -1,0 +1,52 @@
+---
+import BaseLayout from "@layouts/BaseLayout.astro";
+import {library} from "@lib/library";
+import IndexHeading from "./IndexHeading.astro";
+import Text from "./Text.astro";
+import {VIEW_TYPE_MAP} from "@lib/domains";
+import {guideMeta} from "@lib/guide";
+import {english} from "@lib/translations";
+import {t} from "@lib/i18n";
+interface Props { type:"action"|"decision"|"path"|"topic" }
+const {type}=Astro.props;
+const {symbol}=VIEW_TYPE_MAP[type];
+const keys={action:["types.action-playbooks","explore.desc-action"],decision:["types.decision-guides","explore.desc-decision"],path:["paths.title","paths.desc"],topic:["topics.title","topics.desc"]}[type];
+const [title,desc]=keys;
+const levelNames:Record<string,[string,string]>={beginner:["入门","Beginner"],intermediate:["进阶","Intermediate"],advanced:["高级","Advanced"]};
+const {guides}=await library();
+const list=guides.filter(i=>i.type===type).sort((a,b)=>{
+  const levels=["beginner","intermediate","advanced"];
+  return levels.indexOf(String(a.entry.data.path_level))-levels.indexOf(String(b.entry.data.path_level)) || a.title.localeCompare(b.title,"zh-CN");
+});
+---
+<BaseLayout title={t(title,"zh")} titleEn={t(title,"en")}>
+  <div class="page-wrap">
+    <IndexHeading zh={t(title,"zh")} en={t(title,"en")} total={list.length} variant={type}>
+      <Text zh={t(desc,"zh")} en={t(desc,"en")}/>
+    </IndexHeading>
+    <div class={type==="topic"?"topic-list":"masonry"}>
+      {list.map((item)=>{
+        const data=item.entry.data as Record<string,any>;
+        const level=levelNames[data.path_level];
+        const time=String(data.path_estimated_time||data.action_duration||"");
+        const en=guideMeta(item.slug,time);
+        const context=data.path_target_role||data.action_owner||data.decision_target;
+        const n=Array.isArray(data.wiki_related)?data.wiki_related.length:0;
+        return <a href={item.url} class:list={["masonry-card",{"topic-entry":type==="topic"}]}>
+          {type!=="topic" && <div class="mc-watermark" aria-hidden="true">{symbol}</div>}
+          <div class="mc-symbol" aria-hidden="true">{symbol}</div>
+          <h2 class="mc-en"><Text zh={item.title} en={item.en}/></h2>
+          <div class="mc-desc"><Text zh={item.description} en={item.descriptionEn}/></div>
+          <div class="mc-types">
+            {context && <span class="mc-type-tag"><Text zh={context} en={en.role}/></span>}
+            {level && <span class="mc-type-tag"><Text zh={level[0]} en={level[1]}/></span>}
+            {time && <span class="mc-type-tag"><Text zh={time} en={en.duration}/></span>}
+            {data.action_output && <span class="mc-type-tag"><Text zh={data.action_output} en={en.output}/></span>}
+            {n>0 && <span class="mc-type-tag"><Text zh={n+" 张卡片"} en={n+" cards"}/></span>}
+            {type==="topic" && item.tags.slice(0,5).map(tag=><span class="mc-type-tag"><Text zh={tag} en={english(tag)}/></span>)}
+          </div>
+        </a>
+      })}
+    </div>
+  </div>
+</BaseLayout>

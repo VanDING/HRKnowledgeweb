@@ -11,8 +11,13 @@
     "sync:content": "python3 scripts/sync-content.py",
     "sync:content:dry-run": "python3 scripts/sync-content.py --dry-run",
     "sync:content:check": "python3 scripts/sync-content.py --check",
+    "check:snapshot": "python3 scripts/sync-content.py --check-snapshot",
     "check:links": "node scripts/check-built-links.mjs",
-    "verify": "npm run sync:content:check && npm run build && npm run check:links"
+    "check:library": "node --experimental-strip-types scripts/check-library.mjs",
+    "check:reading": "node scripts/check-reading.mjs",
+    "check:types": "tsc --noEmit",
+    "verify:web": "npm run build && npm run check:types && npm run check:links && npm run check:library",
+    "verify": "npm run sync:content:check && npm run verify:web"
   },
   "keywords": [
     "hr",
@@ -28,8 +33,12 @@
     "autoprefixer": "^10.5.2",
     "marked": "^18.0.6",
     "minisearch": "^7.2.0",
+    "parse5": "7.3.0",
     "postcss": "^8.5.17",
     "tailwindcss": "^4.3.2",
     "typescript": "^7.0.2"
+  },
+  "devDependencies": {
+    "js-yaml": "^4.3.0"
   }
 }

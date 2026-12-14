@@ -39,7 +39,8 @@
   --color-pattern:       rgba(0, 0, 0, 0.04);
 
   /* ── Typography ── */
-  --font-sans: 'Inter', 'Helvetica Neue', 'PingFang SC', Arial, sans-serif;
+  --font-mono: 'Geist Mono', 'Cascadia Mono', Consolas, 'PingFang SC', 'Microsoft YaHei', monospace;
+  --font-sans: 'Inter', 'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', sans-serif;
 
   /* ── Type Scale ── */
   --text-display: clamp(2.5rem, 10vw, 5.5rem);

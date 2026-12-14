@@ -1,0 +1,13 @@
+---
+import TypeIndex from "@components/TypeIndex.astro";
+import {CARD_TYPES} from "@lib/domains";
+import {library} from "@lib/library";
+export async function getStaticPaths(){
+  const {cards}=await library();
+  return CARD_TYPES.flatMap(({type,dir})=>{
+    const pages=Math.ceil(cards.filter(i=>i.type===type).length/30);
+    return Array.from({length:Math.max(0,pages-1)},(_,i)=>({params:{type:dir,page:String(i+2)}}));
+  });
+}
+---
+<TypeIndex dir={Astro.params.type!} page={Number(Astro.params.page)}/>

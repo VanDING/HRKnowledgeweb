@@ -14,7 +14,7 @@ function entrySlug(entry: any): string {
 }
 
 export function getContentIndex(): Promise<ContentIndex> {
-  if (!cachedIndex) {
+  if (!cachedIndex || import.meta.env.DEV) {
     cachedIndex = Promise.all([
       getCollection("wiki"),
       getCollection("views"),

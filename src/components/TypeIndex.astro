@@ -1,0 +1,33 @@
+---
+import BaseLayout from "@layouts/BaseLayout.astro";
+import {library,searchUrl} from "@lib/library";
+import {CARD_TYPE_DIR_MAP} from "@lib/domains";
+import IndexHeading from "./IndexHeading.astro";
+import ItemLine from "./ItemLine.astro";
+import Text from "./Text.astro";
+import Icon from "./Icon.astro";
+interface Props { dir:string; page?:number }
+const {dir,page=1}=Astro.props;
+const info=CARD_TYPE_DIR_MAP[dir];
+const {cards}=await library();
+const items=cards.filter(item=>item.type===info.type);
+if(dir==="evidence") items.sort((a,b)=>Number(b.year)-Number(a.year));
+const pages=Math.ceil(items.length/30);
+const url=(n:number)=>n===1?`/${dir}/`:`/${dir}/page/${n}/`;
+---
+<BaseLayout title={info.labelZh+(page>1?" · "+page:"")} titleEn={info.label+(page>1?" · "+page:"")}>
+  <div class="page-wrap list-page">
+    <nav class="reading-breadcrumb"><a href="/types/"><Text zh="知识类型" en="Knowledge types"/></a><Icon name="next" size={14}/><Text zh={info.labelZh} en={info.label}/></nav>
+    <IndexHeading zh={info.labelZh} en={info.label} total={items.length} variant={info.type}>
+      <a class="more" href={searchUrl("",info.type)}><Icon name="search" size={17}/><Text zh="在此类型内搜索" en="Search this type"/></a>
+    </IndexHeading>
+    <div class={dir==="evidence"?"topic-list":"masonry"}>
+      {items.slice((page-1)*30,page*30).map(item=><ItemLine {item}/>)}
+    </div>
+    {pages>1 && <nav class="pager" aria-label="分页" data-label-zh="分页" data-label-en="Pages">
+      {page>1 && <a href={url(page-1)} rel="prev"><Text zh="上一页" en="Previous"/></a>}
+      <span>{page} / {pages}</span>
+      {page<pages && <a href={url(page+1)} rel="next"><Text zh="下一页" en="Next"/></a>}
+    </nav>}
+  </div>
+</BaseLayout>

@@ -13,6 +13,7 @@ import argparse
 import hashlib
 import json
 import os
+import re
 import shutil
 import subprocess
 import sys
@@ -50,6 +51,11 @@ def parse_args() -> argparse.Namespace:
         action="store_true",
         help="exit with status 1 when the Web content is out of sync",
     )
+    mode.add_argument(
+        "--check-snapshot",
+        action="store_true",
+        help="check local Web files against the saved manifest without reading the upstream checkout",
+    )
     return parser.parse_args()
 
 
@@ -64,6 +70,32 @@ def sha256(content: bytes) -> str:
     return hashlib.sha256(content).hexdigest()
 
 
+def valid_frontmatter(files: dict[str, ManagedFile]) -> bool:
+    headers = {}
+    for key, item in files.items():
+        if not key.endswith(".md") or item.source.name.startswith("_"):
+            continue
+        raw = item.content.decode("utf-8-sig")
+        if not raw.startswith("---\n"):
+            continue
+        parts = re.split(r"(?m)^---[ \t]*$", raw[4:], maxsplit=1)
+        if len(parts) != 2:
+            print(f"Unclosed frontmatter in {key}", file=sys.stderr)
+            return False
+        headers[key] = parts[0]
+    check = PROJECT_ROOT / "scripts" / "check-frontmatter.mjs"
+    try:
+        result = subprocess.run(
+            ["node", "--experimental-strip-types", str(check)],
+            input=json.dumps(headers).encode("utf-8"),
+            cwd=PROJECT_ROOT,
+        )
+    except OSError as error:
+        print(f"Cannot run metadata check: {error}", file=sys.stderr)
+        return False
+    return result.returncode == 0
+
+
 def collect_tree(
     source: Path,
     target: Path,
@@ -75,6 +107,9 @@ def collect_tree(
 
     for source_path in sorted(source.rglob("*")):
         if not source_path.is_file() or source_path.name == ".DS_Store":
+            continue
+
+        if re.search(r"(?:\.bak(?:[-.].*)?|\.tmp|~)$", source_path.name, re.I):
             continue
 
         relative = source_path.relative_to(source)
@@ -151,21 +186,40 @@ def remove_empty_directories(root: Path) -> None:
             pass
 
 
+def check_snapshot(files: dict[str, ManagedFile], manifest: dict) -> int:
+    previous = manifest["files"]
+    if not previous:
+        print("No managed snapshot in the sync manifest.", file=sys.stderr)
+        return 2
+    added = sorted(files.keys() - previous.keys())
+    missing = sorted(previous.keys() - files.keys())
+    changed = sorted(key for key in files.keys() & previous.keys()
+                     if files[key].digest != previous[key])
+    print(f"Web snapshot: {len(files)} managed, {len(added)} added, "
+          f"{len(changed)} modified, {len(missing)} missing")
+    print_paths("added", added)
+    print_paths("modified", changed)
+    print_paths("missing", missing)
+    valid = valid_frontmatter(files)
+    return 1 if added or changed or missing or not valid else 0
+
+
 def main() -> int:
     args = parse_args()
-    if not SOURCE_ROOT.is_dir():
-        print(f"HRKnowledge source not found: {SOURCE_ROOT}", file=sys.stderr)
+    source_root = PROJECT_ROOT / "src/content" if args.check_snapshot else SOURCE_ROOT
+    if not source_root.is_dir():
+        print(f"HRKnowledge source not found: {source_root}", file=sys.stderr)
         return 2
 
     trees = [
         (
-            SOURCE_ROOT / "wiki",
+            source_root / "wiki",
             PROJECT_ROOT / "src/content/wiki",
             "wiki",
             set(),
         ),
         (
-            SOURCE_ROOT / "views",
+            source_root / "views",
             PROJECT_ROOT / "src/content/views",
             "views",
             {Path("README.md"), Path("_README.md")},
@@ -184,6 +238,9 @@ def main() -> int:
     except RuntimeError as error:
         print(error, file=sys.stderr)
         return 2
+
+    if args.check_snapshot:
+        return check_snapshot(desired, previous_manifest)
 
     previous_files: dict[str, str] = previous_manifest.get("files", {})
     added: list[str] = []
@@ -233,6 +290,9 @@ def main() -> int:
     print_paths("removed", removable)
     print_paths("protected local files", protected)
 
+    sys.stdout.flush()
+    if not valid_frontmatter(desired):
+        return 1
     if args.check:
         return 1 if drift_count else 0
     if args.dry_run:

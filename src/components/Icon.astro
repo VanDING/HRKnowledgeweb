@@ -1,0 +1,29 @@
+---
+interface Props { name:string; size?:number }
+const {name,size=20}=Astro.props;
+const paths:Record<string,string>={
+  search:"M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0M15.2 15.2 21 21",
+  arrow:"M4 12h16m-6-6 6 6-6 6",
+  next:"m9 6 6 6-6 6",
+  menu:"M3 6h18M3 12h18M3 18h18",
+  close:"m5 5 14 14M19 5 5 19",
+  moon:"M21 13.2A9.1 9.1 0 0 1 10.8 3 9.1 9.1 0 1 0 21 13.2Z",
+  sun:"M16 12a4 4 0 1 1-8 0 4 4 0 1 1 8 0M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5",
+  book:"M12 6Q8 3 2 4v15q6-1 10 2 4-3 10-2V4q-6-1-10 2v15",
+  "performance-management":"M21 12a9 9 0 1 1-9-9m5 9a5 5 0 1 1-5-5m0 5 6-6V4l3-2v3h2l-3 3h-4",
+  "talent-acquisition":"M13 7a4 4 0 1 1-8 0 4 4 0 1 1 8 0M2 21v-1a7 7 0 0 1 9-6.7M20 16a3.5 3.5 0 1 1-7 0 3.5 3.5 0 1 1 7 0m-1 2.5 3 3",
+  "training-development":"m2 8 10-5 10 5-10 5L2 8Zm4 2v6q6 5 12 0v-6m4-2v9",
+  "hr-analytics":"M3 3v18h19M7 17v-5m5 5V8m5 9V4m4 13v-7",
+  "organization-development":"M9 2h6v5H9zM12 7v5M5 16v-4h14v4M2 16h6v5H2zM16 16h6v5h-6zM12 12v8",
+  "organizational-behavior":"M10 8a3.5 3.5 0 1 1-7 0 3.5 3.5 0 1 1 7 0M17 15a3.5 3.5 0 1 1-7 0 3.5 3.5 0 1 1 7 0M22 6a3 3 0 1 1-6 0 3 3 0 1 1 6 0M9 10l2 2m4 0 2-3M10 7l6-1",
+  "employee-relations":"M11 15H8l-5 4V5a2 2 0 0 1 2-2h11a2 2 0 0 1 2 2v3m-8 2h12v11l-4-3h-8z",
+  compensation:"M15 6a6 3 0 1 1-12 0 6 3 0 1 1 12 0M3 6v12q0 3 8 3M3 10q0 3 7 3m-7 1q0 3 6 3m6-11v3M22 16a5 5 0 1 1-10 0 5 5 0 1 1 10 0M17 14v4",
+  "strategic-hrm":"M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0M16 8l-3 5-5 3 3-5 5-3z",
+  leadership:"M5 22V3q4-2 8 0t8 0v10q-4 2-8 0t-8 0",
+  talent:"M12 21V11m0 3C5 14 2 10 2 5c6 0 10 3 10 9m0-4c0-5 4-8 10-8 0 6-4 9-10 9",
+  "legal-ethics":"M12 3v18m-6 0h12M2 6h20M6 6 2 15h8L6 6zm12 0-4 9h8l-4-9z",
+  grid:"M3 3h7v7H3zm11 0h7v7h-7zM3 14h7v7H3zm11 0h7v7h-7z",
+  clock:"M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0M12 7v5l3 2",
+};
+---
+<svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d={paths[name]||paths.book}/></svg>

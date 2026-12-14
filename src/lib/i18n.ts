@@ -1,16 +1,8 @@
 /**
  * Internationalization Dictionary — UI Layer
  *
- * All user-facing UI strings in one place.
- * Content (card body text) is intentionally excluded — it is bilingual by design.
- *
- * Usage:
- *   import { t, T } from "@lib/i18n";
- *   <span data-i18n="nav.domain">{T.en["nav.domain"]}</span>
- *
- * Client-side toggle (in BaseLayout inline script):
- *   Reads `data-lang` from <html>, then swaps textContent of [data-i18n] elements
- *   using the dictionary inlined as window.__i18n.
+ * Shared labels are keyed here. Page-specific text uses Text.astro.
+ * LangToggle updates the interface and notifies the article reader of locale changes.
  */
 
 export type Lang = "zh" | "en";
@@ -39,7 +31,7 @@ export const DICT: Record<string, { zh: string; en: string }> = {
   "stats.cards":      { zh: "卡片",      en: "Cards" },
   "stats.domains":    { zh: "领域",      en: "Domains" },
   "stats.card-types": { zh: "卡片类型",  en: "Card Types" },
-  "stats.works":      { zh: "作品",      en: "Works" },
+  "stats.works":      { zh: "导读与指南", en: "guides" },
   "stats.knowledge-cards": { zh: "知识卡片", en: "Knowledge Cards" },
   "stats.cards-across":   { zh: "张卡片，涵盖", en: "cards across" },
   "stats.types":          { zh: "种类型",     en: "types" },
@@ -70,7 +62,7 @@ export const DICT: Record<string, { zh: string; en: string }> = {
     en: "Follow a structured path to master a domain — from foundation to advanced.",
   },
   "explore.desc-decision": {
-    zh: "面对 HR 关键抉择时的框架化分析——该选哪个？凭什么？",
+    zh: "比较备选方案的适用条件、成本与局限。",
     en: "Framed analysis for critical HR decisions — which option, and why?",
   },
   "explore.desc-topic": {
@@ -78,21 +70,21 @@ export const DICT: Record<string, { zh: string; en: string }> = {
     en: "Cross-domain panoramic analysis — connecting deep issues across fields.",
   },
   "explore.desc-action": {
-    zh: "可执行的步骤式操作指南——遇到问题，按此执行。",
-    en: "Executable step-by-step guides — run this when you face the situation.",
+    zh: "按任务查阅负责人、所需时间、执行步骤与交付物。",
+    en: "Find the owner, timeline, steps and expected output for each task.",
   },
 
   // ── Topics Page ──
   "topics.title": { zh: "专题", en: "Topics" },
   "topics.desc":  {
-    zh: "跨领域的全景式专题分析。每个专题连接多个领域的深层议题，提供系统性视角。",
+    zh: "围绕一个问题，串联不同领域的概念、案例与研究。",
     en: "Cross-domain panoramic analysis. Each topic connects deep issues across multiple fields, providing a systemic perspective.",
   },
 
   // ── Paths Page ──
   "paths.title": { zh: "学习路径", en: "Learning Paths" },
   "paths.desc":  {
-    zh: "为不同角色设计的系统性学习路线。每条路径包含多个阶段，从入门到进阶，混合概念、框架、操作手册与案例。",
+    zh: "按岗位、经验和可用时间选择路线，分阶段学习概念、方法与案例。",
     en: "Systematic learning routes designed for different roles. Each path progresses from beginner to advanced.",
   },
 
@@ -132,7 +124,8 @@ export const DICT: Record<string, { zh: string; en: string }> = {
   "404.back":  { zh: "返回", en: "Go Back" },
 
   // ── Search ──
-  "search.placeholder": { zh: "搜索知识库...", en: "Search knowledge..." },
+  "search.placeholder": { zh: "检索概念、案例与研究", en: "Search the archive" },
+  "search.filter-wiki": { zh: "全部知识卡片", en: "All cards" },
   "search.filter-all":  { zh: "全部",         en: "All" },
   "search.no-results":  { zh: "无匹配结果",   en: "No results" },
 
@@ -171,7 +164,7 @@ export const DICT: Record<string, { zh: string; en: string }> = {
   "sources.stat-legal":   { zh: "部法规",           en: "Legal" },
   "sources.stat-reports": { zh: "份报告",           en: "Reports" },
   "sources.stat-tools":   { zh: "工具与理论",       en: "Tools & Theories" },
-  "sources.ack-title":    { zh: "Acknowledgments — 致谢", en: "Acknowledgments" },
+  "sources.ack-title":    { zh: "致谢", en: "Acknowledgments" },
   "sources.ack-desc": {
     zh: "这个知识库建立在前人的研究与创作之上，向以下机构与个人致以诚挚的感谢：",
     en: "This knowledge base stands on the research and work of many others. We thank the following institutions and individuals:",
@@ -200,7 +193,7 @@ export const DICT: Record<string, { zh: string; en: string }> = {
     zh: "各学术期刊与作者 —— 元分析与实证研究（JAP、Personnel Psychology、AMJ、Psychological Bulletin 等）",
     en: "Academic journals and authors — meta-analyses and empirical studies (JAP, Personnel Psychology, AMJ, Psychological Bulletin, etc.)",
   },
-  "sources.books-title": { zh: "Books — 书籍", en: "Books" },
+  "sources.books-title": { zh: "书籍", en: "Books" },
   "sources.books-desc": {
     zh: "经典教材、学术专著与组织实践——含 1911 年至今的管理原典，按出版年份排序。",
     en: "Textbooks, scholarly monographs, and organizational practice — including management classics from 1911 to today, sorted by year.",
@@ -209,12 +202,12 @@ export const DICT: Record<string, { zh: string; en: string }> = {
   "sources.col-author":   { zh: "作者",   en: "Author(s)" },
   "sources.col-year":     { zh: "年份",   en: "Year" },
   "sources.col-publisher":{ zh: "出版社", en: "Publisher" },
-  "sources.legal-title":  { zh: "Legal — 法律法规", en: "Legal" },
+  "sources.legal-title":  { zh: "法律法规", en: "Legal" },
   "sources.legal-desc": {
     zh: "法律法规均来自中国官方发布（全国人大/国务院/人社部/最高法的官方网页与数据库），非商业出版物。",
     en: "All legal texts come from official Chinese government releases (NPC, State Council, MOHRSS, SPC websites and databases), not commercial publications.",
   },
-  "sources.legal-hk-title": { zh: "Hong Kong Legal — 香港法例", en: "Hong Kong Ordinances" },
+  "sources.legal-hk-title": { zh: "香港法例", en: "Hong Kong Ordinances" },
   "sources.legal-hk-desc": {
     zh: "香港特别行政区与人力资源管理相关的 25 部官方合并版法例，保留繁体原文、Cap 编号与合并版日期。",
     en: "25 official consolidated Hong Kong ordinances relevant to HR management, with Cap numbers and consolidation dates.",
@@ -222,24 +215,24 @@ export const DICT: Record<string, { zh: string; en: string }> = {
   "sources.col-cap": { zh: "Cap 编号", en: "Cap" },
   "sources.col-date": { zh: "合并版日期", en: "Consolidated" },
   "sources.col-sections": { zh: "条数", en: "Sections" },
-  "sources.legal-statutes":   { zh: "法律 (Statutes)",   en: "Statutes" },
-  "sources.legal-regulations":{ zh: "行政法规 (Regulations)", en: "Regulations" },
-  "sources.legal-rules":      { zh: "部门规章 (Rules)", en: "Rules" },
-  "sources.legal-judicial":   { zh: "司法解释 (Judicial)", en: "Judicial Interpretations" },
+  "sources.legal-statutes":   { zh: "法律",   en: "Statutes" },
+  "sources.legal-regulations":{ zh: "行政法规", en: "Regulations" },
+  "sources.legal-rules":      { zh: "部门规章", en: "Rules" },
+  "sources.legal-judicial":   { zh: "司法解释", en: "Judicial Interpretations" },
   "sources.legal-cases-label": { zh: "案例库：", en: "Case library: " },
   "sources.legal-cases-unit":  { zh: "例",     en: "cases" },
   "sources.legal-cases-detail": {
     zh: "——最高人民法院指导性案例及典型劳动争议案例，来源：中国裁判文书网/国家案例库",
     en: "— SPC guiding cases and typical labor dispute cases, sourced from China Judgments Online / national case databases.",
   },
-  "sources.reports-title": { zh: "Reports — 研究报告", en: "Reports" },
+  "sources.reports-title": { zh: "研究报告", en: "Reports" },
   "sources.reports-desc": {
     zh: "国际知名咨询与研究机构的公开行业报告。",
     en: "Public industry reports from leading consulting and research institutions.",
   },
   "sources.col-org":    { zh: "机构", en: "Institution" },
   "sources.col-report": { zh: "报告", en: "Report(s)" },
-  "sources.studies-title": { zh: "Studies — 实证研究", en: "Studies" },
+  "sources.studies-title": { zh: "实证研究", en: "Studies" },
   "sources.studies-desc": {
     zh: "发表于主流学术期刊的元分析与实证研究（JAP / AMJ / Psychological Bulletin 等）。",
     en: "Meta-analyses and empirical studies published in leading academic journals (JAP / AMJ / Psychological Bulletin, etc.).",
@@ -256,7 +249,7 @@ export const DICT: Record<string, { zh: string; en: string }> = {
   "sources.study.7":  { zh: "公正与信任", en: "Justice & Trust" },
   "sources.study.8":  { zh: "多样性",   en: "Diversity" },
   "sources.study.9":  { zh: "离职与健康", en: "Turnover & Wellbeing" },
-  "sources.tools-title":{ zh: "Tools & Theories — 工具与理论", en: "Tools & Theories" },
+  "sources.tools-title":{ zh: "工具与理论", en: "Tools & Theories" },
   "sources.tools-desc": { zh: "方法论工具箱与学习科学资源。", en: "A methodology toolbox and learning-science resources." },
   "sources.tools-source":{ zh: "来源：", en: "Source: " },
   "sources.tools-unit": { zh: "个管理工具", en: "management tools" },

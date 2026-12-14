@@ -1,121 +1,181 @@
 ---
-import BaseLayout from "@layouts/BaseLayout.astro";
-import type { CardType } from "@lib/content";
-import { cardTypeLabel, statusLabel, safePlainStrings } from "@lib/content";
-import { DOMAINS } from "@lib/domains";
-
-export interface Props {
-  title: string;
-  titleZh?: string;
-  type: string;
-  domains?: string[];
-  sources?: string[];
-  description?: string;
-  status?: string;
-  created?: string;
-  updated?: string;
-  hasSidebar?: boolean;
+import BaseLayout from "./BaseLayout.astro";
+import ReaderOptions from "@components/ReaderOptions.astro";
+import Passage from "@components/Passage.astro";
+import {localizeArticle} from "@lib/reading";
+import {english} from "@lib/translations";
+import Text from "@components/Text.astro";
+import Icon from "@components/Icon.astro";
+import Contents from "@components/Contents.astro";
+import {guideMeta} from "@lib/guide";
+import {getContentIndex} from "@lib/content-index";
+import {article,relatedTarget,dateOnly} from "@lib/article";
+import {sourceLanguage} from "@lib/labels";
+import {library,searchUrl,type Item} from "@lib/library";
+import {CARD_TYPE_MAP,VIEW_TYPE_MAP,CARD_TYPES,DOMAIN_BY_SLUG} from "@lib/domains";
+import {safeStrings,statusLabel} from "@lib/content";
+interface Props {item:Item}
+const {item}=Astro.props;
+const data=item.entry.data as Record<string,any>;
+const {resolveContentLink:resolve}=await getContentIndex();
+const {byUrl}=await library();
+const {html:source,toc,citations}=article(item.entry.body||"",resolve,item.entry.collection+"/"+item.entry.id);
+const {html,headings}=localizeArticle(source,byUrl);
+const rawFindings=safeStrings(data.key_findings);
+const scope=Object.values(data.applicability||{}).filter(v=>typeof v==="string").join(" · ");
+const lang=sourceLanguage(item.entry.body||"",data.language);
+const view=item.dir==="explore";
+const info=CARD_TYPE_MAP[item.type]||VIEW_TYPE_MAP[item.type];
+const created=dateOnly(data.created),updated=dateOnly(data.updated);
+const domain=DOMAIN_BY_SLUG.get(item.domains[0]);
+const isGuide=item.type==="domain" && domain;
+const parents:Record<string,string>={path:"/paths/",action:"/types/actions/",decision:"/types/decisions/",topic:"/topics/",domain:"/domains/"};
+const groups:{zh:string;en:string;links:{name:string;en?:string;url?:string;missing?:string;desc?:string;related?:Item}[]}[]=[];
+const seen=new Set([item.url]);
+function add(zh:string,en:string,dir:string,values:string[],notes:Record<string,string>={}){
+  const links=values.filter(s=>s.trim() && s.trim()!=="[]").map(raw=>{
+    const link=relatedTarget(raw,dir,resolve);
+    const target=link.url && byUrl.get(link.url);
+    const related=link.related ? byUrl.get(link.related) : undefined;
+    return {...link,en:target?target.en:link.en,related,desc:notes[raw]};
+  }).filter(link=>{
+    const key=link.url||link.missing!;
+    if(seen.has(key))return false;
+    seen.add(key);return true;
+  });
+  if(links.length)groups.push({zh,en,links});
 }
-
-const {
-  title: pageTitle,
-  titleZh,
-  type: dirName,
-  domains = [],
-  sources: rawSources = [],
-  description,
-  status,
-  created,
-  updated,
-  hasSidebar = false,
-} = Astro.props;
-
-// Filter sources: drop wikilinks and non-string values (they belong in related cards)
-const sources = safePlainStrings(rawSources);
-
-// Resolve first domain to a known slug (card label may be a keyword/alias, not the slug)
-function resolveDomainSlug(label: string): string | null {
-  const nl = label.toLowerCase().replace(/[\s_-]+/g, '-').trim();
-  for (const d of DOMAINS) {
-    if (nl === d.slug) return d.slug;
-    if (d.keywords.some(kw => nl === kw.toLowerCase().replace(/[\s_-]+/g, '-').trim())) return d.slug;
+if(view){
+  add("相关卡片","Related cards","concepts",safeStrings(data.wiki_related));
+  if(data.views_related)add("延伸阅读","Related guides","views",Object.keys(data.views_related),data.views_related);
+}else{
+  for (const ct of CARD_TYPES){
+    const list=safeStrings(data["related_"+ct.dir]);
+    if(ct.type==="evidence")list.push(...citations);
+    if(ct.type==="concept")list.push(...safeStrings(data.supported_concepts));
+    add(ct.labelZh,ct.label,ct.dir,list);
   }
-  return null;
 }
-const firstDomainSlug = domains.length > 0 ? resolveDomainSlug(domains[0]) : null;
-const firstDomainMeta = firstDomainSlug ? DOMAINS.find(d => d.slug === firstDomainSlug) : null;
-
-const typeLabelZh = cardTypeLabel(dirName);
-const cardTypeSymbol: Record<string, string> = {
-  concepts: "◈",
-  frameworks: "◆",
-  playbooks: "▶",
-  metrics: "◇",
-  templates: "□",
-  cases: "○",
-  evidence: "△",
-  references: "✺",
-};
-const symbol = cardTypeSymbol[dirName] || "◈";
-const statusText = status ? statusLabel(status) : "";
+// Incomplete concept pages may already have a usable template or a published study.
+const template=item.pending && item.type==="concept" ? byUrl.get("/templates/"+item.slug+"/") : undefined;
+const study=item.pending ? safeStrings(data.related_evidence)
+  .map(raw=>byUrl.get(relatedTarget(raw,"evidence",resolve).url||""))
+  .find(entry=>entry?.type==="evidence" && entry.findings.length && !entry.pending) : undefined;
+const schema=JSON.stringify({
+  "@context":"https://schema.org","@type":"Article",headline:item.title,
+  description:item.description,dateCreated:created||undefined,dateModified:updated||undefined,
+  inLanguage:lang,keywords:[...item.domains,...item.tags].join(","),
+  about:domain?{"@type":"Thing",name:domain.zh}:undefined,
+  isPartOf:{"@type":"CollectionPage",name:"Human Resource Knowledge"},
+});
+const outline=[...(item.findings.length?[{id:"findings",name:"关键发现"}]:[]),...toc.map(section=>({...section,name:headings.get(section.id)?.zh||section.name})),...(item.sources.length?[{id:"sources",name:"资料来源"}]:[])];
+const levels:Record<string,[string,string]>={beginner:["入门","Beginner"],intermediate:["进阶","Intermediate"],advanced:["高级","Advanced"]};
+const level=levels[data.path_level];
+const duration=String(data.path_estimated_time||data.action_duration||"");
+const guide=guideMeta(item.slug,duration);
+const statusEN:Record<string,string>={draft:"Draft",review:"In review",stable:"Stable",extracted:"Extracted"};
+const external=[data.url,data.source_kb_url].find(s=>typeof s==="string" && /^https?:\/\//.test(s));
 ---
-
-<BaseLayout title={pageTitle} description={description}>
-  <div style="background:var(--color-paper-light);">
-  <div style="max-width:var(--max-width-content);margin:0 auto;padding:2.5rem var(--spacing-page-pad) 7.5rem;">
-
-    <!-- Breadcrumb -->
-    <nav class="reading-breadcrumb">
-      <a href="/"><span data-i18n="crumb.home">Home</span></a>
-      <span>/</span>
-      {
-        firstDomainMeta && (
-          <>
-            <a href="/domains/"><span data-i18n="crumb.domains">Domains</span></a>
-            <span>/</span>
-            <a href={`/domains/${firstDomainSlug}/`}>{firstDomainMeta.en}</a>
-            <span>/</span>
-          </>
-        )
-      }
-      <span>{pageTitle}</span>
-    </nav>
-
-    <!-- Content + Sidebar (responsive reading layout) -->
-    <div class:list={["reading-layout", hasSidebar && "reading-layout--with-sidebar"]}>
-
-      <!-- Article (full width) -->
-      <article style="min-width:0;">
-
-        <!-- Card Header -->
-        <header style="margin-bottom:2rem;padding-bottom:1.5rem;border-bottom:1px solid var(--color-border);">
-          <div class="card-type-badge" style="margin-bottom:0.75rem;">{symbol} {typeLabelZh}</div>
-          <h1 style="font-size:clamp(1.5rem,3vw,2.25rem);font-weight:700;line-height:1.15;letter-spacing:-0.02em;">{pageTitle}</h1>
-          {titleZh && <div style="margin-top:0.25rem;font-size:1.125rem;font-weight:400;color:var(--color-ink-muted);">{titleZh}</div>}
-          <div style="margin-top:0.75rem;display:flex;flex-wrap:wrap;gap:1rem;font-size:var(--text-caption);color:var(--color-ink-subtle);">
-            {description && <span class="card-description">{description}</span>}
-            {sources.length > 0 && <span class="card-sources">{sources.join(" · ")}</span>}
-            {created && <span><span data-i18n="meta.created">Created</span> {created}</span>}
-            {updated && updated !== created && <span><span data-i18n="meta.updated">Updated</span> {updated}</span>}
-            {statusText && <span class="card-status" data-status={status}>{statusText}</span>}
-          </div>
-        </header>
-
-        <!-- Card Body -->
-        <div class="card-body">
-          <slot />
-        </div>
-
-      </article>
-
-      {hasSidebar && (
-      <aside class="reading-sidebar">
-        <div class="sidebar-label" data-i18n="sidebar.related-cards">关联卡片</div>
-        <slot name="sidebar" />
-      </aside>
-      )}
-
+<BaseLayout title={item.title} titleEn={item.en} description={item.description||undefined} schema={schema} mermaid={html.includes('class="mermaid"')}>
+  <div class="reading-page">
+    <div class="read-progress" aria-hidden="true"></div>
+    <div class="page-wrap page-wrap--tight">
+      <nav class="reading-breadcrumb crumb">
+        <a href="/"><Text zh="首页" en="Home"/></a><span>/</span>
+        {view ? <a href={parents[item.type]||"/explore/"}><Text zh={info.labelZh} en={info.label}/></a> :
+        domain ? <a id="read-domain" href={`/domains/${domain.slug}/`}><Text zh={domain.zh} en={domain.en}/></a> :
+        <a href="/types/"><Text zh="知识类型" en="Types"/></a>}
+        {!view && <><span>/</span><a id="read-type" href={domain?searchUrl(domain.slug,item.type):"/"+item.dir+"/"}><Text zh={info.labelZh} en={info.label}/></a></>}
+        {isGuide && <><span>/</span><a href={`/domains/${domain!.slug}/`}><Text zh={domain!.zh} en={domain!.en}/></a></>}
+      </nav>
+      <div class:list={["reading-layout",{"reading-layout--with-sidebar":groups.length>0 || outline.length>2}]}>
+        <article class="reading-article">
+          <header class="read-head">
+            <div class="card-type-badge">{info.symbol} <Text zh={info.labelZh} en={info.label}/></div>
+            <h1><Text zh={item.title} en={item.en}/></h1>
+            {item.description && (data.description || data.description_zh) && !item.findings.length && <p class="synopsis"><Passage raw={data.description||data.description_zh||item.description} zh={item.description} en={item.descriptionEn||item.description}/></p>}
+            <div class="read-meta">
+              {item.year && <span>{item.year}</span>}
+              {item.credibility && <span><Text zh="可信度" en="Rating"/> {item.credibility}</span>}
+              {data.report_type && <span><Passage raw={String(data.report_type)}/></span>}
+              {level && <span><Text zh={level[0]} en={level[1]}/></span>}
+              {duration && <span><Text zh={duration} en={guide.duration}/></span>}
+              {(updated||created) && <span><Text zh={updated?"更新于":"创建于"} en={updated?"Updated":"Created"}/> {updated||created}</span>}
+              {item.status && !view && <span class="card-status" data-status={item.status}><Text zh={statusLabel(item.status)} en={statusEN[item.status]||item.status}/></span>}
+              {item.sources.length>0 && <a href="#sources"><Text zh={`${item.sources.length} 项来源`} en={`${item.sources.length} ${item.sources.length===1?"source":"sources"}`}/></a>}
+              {!item.pending && <ReaderOptions/>}
+            </div>
+            {view && <div class="view-details">{[data.path_target_role,data.action_owner,data.decision_target].filter(Boolean).map(v=><p><Text zh={v} en={guide.role}/></p>)}{data.action_output && <p><Text zh={data.action_output} en={guide.output}/></p>}</div>}
+            {isGuide && <a class="more" href={`/domains/${domain!.slug}/`}><Text zh="浏览本领域全部卡片" en="Browse all cards in this domain"/><Icon name="arrow" size={16}/></a>}
+          </header>
+          {outline.length>2 && <details class="compact-toc"><summary><Text zh="本文目录" en="On this page"/></summary><Contents items={outline}/></details>}
+          {item.pending && <div class="notice">
+            <Text zh="概念正文待补充。" en="The full article is in progress."/>
+            {template && !template.pending && <a class="more" href={template.url}><Text zh={"查看"+template.title+"模板"} en={"Open the "+(template.en||item.en||template.title)+" template"}/><Icon name="arrow" size={16}/></a>}
+          </div>}
+          {study && <section class="findings study-excerpt">
+            <h2><Text zh="相关研究" en="Related research"/></h2>
+            <ul>{study.findings.slice(0,2).map((f,i)=><li><Text zh={f} en={study.findingsEn[i]}/></li>)}</ul>
+            <a class="more" href={study.url}><Text zh={study.title} en={study.en}/><Icon name="arrow" size={16}/></a>
+          </section>}
+          {item.findings.length>0 && <section class="findings">
+            <h2 id="findings"><Text zh="关键发现" en="Key findings"/></h2>
+            <ul>{item.findings.map((f,i)=><li><Passage raw={rawFindings[i]||f} zh={f} en={item.findingsEn[i]||f}/></li>)}</ul>
+            {item.methodology && <p><strong><Text zh="研究方法" en="Methodology"/></strong>　<Passage raw={item.methodology}/></p>}
+            {scope && <p><strong><Text zh="适用范围" en="Scope"/></strong>　<Passage raw={scope}/></p>}
+          </section>}
+          {!item.pending && <div class="card-body" id="reader-body" lang="zh-CN" data-source-lang={lang} set:html={html}/>}
+          {item.sources.length>0 && <section class="source-list">
+            <h2 id="sources"><Text zh="资料来源" en="Sources"/></h2>
+            <ol>{item.sources.map(source=><li>{source}</li>)}</ol>
+            {external && <a class="more" href={external} target="_blank" rel="noopener noreferrer"><Text zh="查阅原文" en="Open source"/><Icon name="arrow" size={16}/></a>}
+          </section>}
+          {item.domains.length>0 && <div class="starter-links read-domains">{item.domains.map(slug=>{
+            const meta=DOMAIN_BY_SLUG.get(slug)!;
+            return <a data-domain={slug} href={`/domains/${slug}/`}><Text zh={meta.zh} en={meta.en}/></a>;
+          })}</div>}
+        </article>
+        {(groups.length>0 || outline.length>2) && <aside class="reading-sidebar reading-rail">
+          {outline.length>2 && <Contents items={outline}/>}
+          {groups.length>0 && <section class="connections">
+            <h2><Text zh="关联阅读" en="Related reading"/></h2>
+            {groups.map(group=><div class="sidebar-group connections-group">
+              <h3 class="sidebar-group-title"><Text zh={group.zh} en={group.en}/></h3>
+              {group.links.map(link=><div>
+                {link.url ? <a class="sidebar-link" href={link.url}><Text zh={link.name} en={link.en}/></a> : <span class="source-ref" data-unavailable={link.missing}><Text zh={link.name} en={link.en}/><small><Text zh="未收录" en="Unpublished"/></small></span>}
+                {link.related && !seen.has(link.related.url) && <p><Text zh="另见" en="See also"/> <a href={link.related.url}><Text zh={link.related.title} en={link.related.en}/></a></p>}
+                {link.desc && <p><Text zh={link.desc} en={english(link.desc)}/></p>}
+              </div>)}
+            </div>)}
+          </section>}
+        </aside>}
+      </div>
     </div>
   </div>
-  </div>
+  <script>
+    // A card can be filed under multiple domains. Only accept its published labels.
+    const context=new URLSearchParams(location.search).get("domain");
+    const domain=document.querySelector<HTMLAnchorElement>("#read-domain");
+    const type=document.querySelector<HTMLAnchorElement>("#read-type");
+    if(context && domain && type) {
+      const entry=[...document.querySelectorAll<HTMLAnchorElement>(".read-domains [data-domain]")].find(a=>a.dataset.domain===context);
+      if(entry){
+        domain.href=entry.href;
+        domain.replaceChildren(...[...entry.childNodes].map(n=>n.cloneNode(true)));
+        const target=new URL(type.href);
+        target.searchParams.set("domain",context);
+        type.href=target.href;
+      }
+    }
+    const progress=document.querySelector<HTMLElement>(".read-progress")!;
+    const article=document.querySelector<HTMLElement>(".reading-article")!;
+    function readProgress(){
+      const end=article.offsetTop+article.offsetHeight-window.innerHeight;
+      progress.style.transform="scaleX("+Math.min(1,window.scrollY/Math.max(end,1))+")";
+    }
+    readProgress();
+    document.addEventListener("scroll",readProgress,{passive:true});
+    window.addEventListener("resize",readProgress);
+    document.addEventListener("library:reading",readProgress);
+  </script>
 </BaseLayout>

@@ -1,266 +1,56 @@
 ---
-import { getCollection } from "astro:content";
 import BaseLayout from "@layouts/BaseLayout.astro";
+import Text from "@components/Text.astro";
+import Icon from "@components/Icon.astro";
 import SearchFilterBar from "@components/search/SearchFilterBar.astro";
-import { CARD_TYPES, VIEW_TYPES } from "@lib/domains";
-
-const [allEntries, allViews] = await Promise.all([
-  getCollection("wiki"),
-  getCollection("views"),
-]);
-const searchableWiki = allEntries.filter(e => CARD_TYPES.some(ct => ct.type === e.data.type));
-const searchableViews = allViews.filter(e => e.data.view_type);
-const searchableCount = searchableWiki.length + searchableViews.length;
-
-const cardTypes = [
-  { type: "", label: "All Types", i18nKey: "search.filter-all" },
-  ...CARD_TYPES.map((ct) => ({ type: ct.type, label: ct.label + "s", i18nKey: "cardtype." + ct.type })),
-  ...VIEW_TYPES.map((vt) => ({ type: vt.type, label: vt.label, i18nKey: "viewtype." + vt.type })),
-  { type: "domain", label: "Domain Views", i18nKey: "viewtype.domain" },
+import {CARD_TYPES,DOMAINS,VIEW_TYPES} from "@lib/domains";
+import {library} from "@lib/library";
+const {all}=await library();
+const options = [
+  {type:"",label:"全部",i18nKey:"search.filter-all"},
+  {type:"wiki",label:"全部知识卡片",i18nKey:"search.filter-wiki"},
+  ...CARD_TYPES.map(ct=>({type:ct.type,label:ct.labelZh,i18nKey:"cardtype."+ct.type})),
+  ...VIEW_TYPES.map(v=>({type:v.type,label:v.labelZh,i18nKey:"viewtype."+v.type})),
 ];
-
-// Search index loaded via async JSON endpoint at /search/index.json
 ---
-
-<BaseLayout title="Search">
-  <div class="page-wrap">
-
-    <!-- Search Header -->
+<BaseLayout title="搜索" titleEn="Search">
+  <div class="page-wrap search-page">
     <header class="page-header">
-      <h1 class="page-h1" data-i18n="nav.search">Search</h1>
-      <p class="page-subtitle">{searchableCount} searchable entries across cards and views</p>
+      <h1 class="page-h1" data-i18n="nav.search">搜索</h1>
+      <p class="page-subtitle"><Text zh={`可搜索 ${all.length.toLocaleString("en")} 条知识卡片与指南`} en={`${all.length.toLocaleString("en")} searchable entries across cards and guides`}/></p>
     </header>
-
-    <!-- Search Bar -->
-    <div style="margin-bottom:1.5rem;">
-      <label for="search-input" class="sr-only">Search cards</label>
-      <div class="search-bar-wrap">
-        <input type="search" id="search-input" class="search-input" data-i18n-placeholder="search.placeholder" placeholder="Search by title, description, domain..." autofocus />
-        <span id="result-count" class="search-result-count">Loading…</span>
-      </div>
+    <form id="find" class="search-bar-wrap" role="search" action="/search/">
+      <input type="search" name="q" aria-label="搜索知识库" data-label-zh="搜索知识库" data-label-en="Search the library" id="search-input" class="search-input" autofocus placeholder="检索概念、案例与研究" data-i18n-placeholder="search.placeholder"/>
+      <span id="result-count" class="search-result-count" role="status"><Text zh="加载中…" en="Loading…"/></span>
+    </form>
+    <SearchFilterBar {options}/>
+    <div class="filters">
+      <label><span class="filter-label"><Text zh="知识领域" en="Domain"/></span>
+        <select id="domain-filter"><option value="" data-zh="全部领域" data-en="All domains">全部领域</option>
+          {DOMAINS.map(d=><option value={d.slug} data-zh={d.zh} data-en={d.en}>{d.zh}</option>)}
+        </select>
+      </label>
+      <label class="type-select"><span class="filter-label"><Text zh="知识类型" en="Type"/></span>
+        <select id="type-filter"><option value="" data-zh="全部类型" data-en="All types">全部类型</option>
+          <option value="wiki" data-zh="全部知识卡片" data-en="All knowledge cards">全部知识卡片</option>
+          {[...CARD_TYPES,...VIEW_TYPES].map(info=><option value={info.type} data-zh={info.labelZh} data-en={info.label}>{info.labelZh}</option>)}
+        </select>
+      </label>
+      <label class="check"><input type="checkbox" id="include-body"/><Text zh="包含正文" en="Include full text"/></label>
+      <button type="button" id="reset"><Text zh="重置" en="Reset"/></button>
     </div>
-
-    <!-- Type Filters -->
-    <SearchFilterBar options={cardTypes} />
-
-    <!-- Results -->
-    <div id="results" style="border-top:1px solid var(--color-border);">
-      <!-- Results rendered by JavaScript -->
+    <div class="search-results">
+    <div id="results"></div>
+    <div id="empty-state" hidden>
+      <h2><Text zh="未找到匹配条目" en="No results found"/></h2>
+      <p><Text zh="尝试更短的关键词、扩大筛选范围，或勾选「包含正文」。" en="Try fewer words, change the filters or include full text."/></p>
+      <a class="more" href="/domains/"><Text zh="按领域浏览" en="Browse domains"/><Icon name="arrow"/></a>
     </div>
-
-    <!-- Empty state -->
-    <div id="empty-state" style="display:none;padding:3rem 0;text-align:center;">
-      <p style="font-size:1rem;color:var(--color-ink-muted);margin-bottom:0.5rem;" data-i18n="search.no-results">No cards match your search.</p>
-      <p style="font-size:0.875rem;color:var(--color-ink-subtle);"><span data-i18n="empty.extracting">Try a different term</span>, or <a href="/domains/" style="color:var(--color-seal);">browse by domain →</a></p>
+    <nav id="pager" class="pager" aria-label="搜索结果分页" data-label-zh="搜索结果分页" data-label-en="Search results pages"></nav>
     </div>
-
+    <noscript><a href="/types/">按类型浏览知识库</a></noscript>
   </div>
-
-  <!-- Search data: lazy-loaded from JSON endpoint -->
-  <div id="search-data-container" data-url="/search/index.json" style="display:none"></div>
-
-  <!-- Search: dynamic MiniSearch load + inline logic -->
-  <script is:inline>
-    var searchData = [];
-    var miniSearch = null;
-    var loading = false;
-
-    // Load MiniSearch from CDN, then init
-    function loadMiniSearch(callback) {
-      if (typeof MiniSearch !== 'undefined') { callback(); return; }
-      var s = document.createElement('script');
-      s.src = 'https://cdn.jsdelivr.net/npm/minisearch@7.2.0/dist/umd/index.min.js';
-      s.onload = callback;
-      s.onerror = function() { document.getElementById('result-count').textContent = 'Search unavailable'; };
-      document.head.appendChild(s);
-    }
-
-    async function loadSearchIndex() {
-      if (searchData.length > 0 || loading) return;
-      loading = true;
-      try {
-        const res = await fetch('/search/index.json');
-        const rawData = await res.json();
-        searchData = rawData.map(function(item) {
-          return {
-            id: item.id,
-            title: item.title,
-            description: (item.description || '').slice(0, 300),
-            type: item.type,
-            typeLabel: item.typeLabel,
-            symbol: item.symbol || '◈',
-            dir: item.dir,
-            slug: item.slug,
-            domains: item.domains || [],
-            sources: item.sources || [],
-            status: item.status || '',
-            aliasesText: (item.aliases || []).join(' '),
-            tagsText: (item.tags || []).join(' '),
-            domainsText: (item.domains || []).join(' '),
-            sourcesText: (item.sources || []).join(' '),
-            url: item.url,
-          };
-        });
-        miniSearch = new MiniSearch({
-          fields: ['title', 'description', 'aliasesText', 'tagsText', 'domainsText', 'typeLabel', 'sourcesText'],
-          storeFields: ['id', 'title', 'description', 'type', 'typeLabel', 'symbol', 'dir', 'slug', 'url', 'domains', 'sources', 'status'],
-          searchOptions: {
-            prefix: true,
-            fuzzy: 0.2,
-            boost: { title: 3, typeLabel: 1.5 },
-          },
-        });
-        miniSearch.addAll(searchData);
-        renderResults();
-      } catch (err) {
-        console.error('Search error:', err);
-        document.getElementById('result-count').textContent = 'Search unavailable';
-      } finally {
-        loading = false;
-      }
-    }
-
-    const input = document.getElementById('search-input');
-    const results = document.getElementById('results');
-    const emptyState = document.getElementById('empty-state');
-    const resultCount = document.getElementById('result-count');
-    const filters = document.querySelectorAll('.type-filter');
-    let activeFilter = '';
-
-    // Filter click handlers
-    filters.forEach(btn => {
-      btn.addEventListener('click', () => {
-        filters.forEach(b => {
-          b.classList.remove('is-active');
-          b.setAttribute('aria-pressed', 'false');
-        });
-        btn.classList.add('is-active');
-        btn.setAttribute('aria-pressed', 'true');
-        activeFilter = btn.getAttribute('data-type') || '';
-        renderResults();
-        syncURL();
-      });
-    });
-
-    function escapeHtml(text) {
-      if (!text) return '';
-      const div = document.createElement('div');
-      div.textContent = String(text);
-      return div.innerHTML;
-    }
-
-    function highlight(text, query) {
-      if (!query || !text) return escapeHtml(text);
-      const words = query.toLowerCase().split(/\s+/).filter(Boolean);
-      let result = escapeHtml(text);
-      words.forEach(word => {
-        const escaped = word.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-        result = result.replace(new RegExp('(' + escaped + ')', 'gi'), '<strong style="background:rgba(205,49,49,0.12);font-weight:600;">$1</strong>');
-      });
-      return result;
-    }
-
-    function matchesFilter(item) {
-      if (!activeFilter) return true;
-      return item.type === activeFilter;
-    }
-
-    function renderResults() {
-      if (searchData.length === 0) {
-        resultCount.textContent = 'Loading…';
-        return;
-      }
-      const query = input.value.trim();
-      var filtered;
-
-      if (query) {
-        var searchResults = miniSearch.search(query, { prefix: true, fuzzy: 0.2 });
-        filtered = searchResults
-          .map(function(r) { return searchData.find(function(d) { return d.id === r.id; }); })
-          .filter(Boolean)
-          .filter(function(item) { return matchesFilter(item); });
-      } else {
-        filtered = searchData.filter(function(item) { return matchesFilter(item); });
-      }
-
-      resultCount.textContent = query
-        ? (filtered.length === 1 ? '1 result' : filtered.length + ' results')
-        : searchData.length + ' cards';
-
-      if (filtered.length === 0) {
-        results.innerHTML = '';
-        emptyState.style.display = 'block';
-        return;
-      }
-      emptyState.style.display = 'none';
-
-      results.innerHTML = filtered.slice(0, 50).map((item, i) => {
-        const domains = item.domains || [];
-        const sources = item.sources || [];
-        const itemUrl = escapeHtml(item.url || ('/' + item.dir + '/' + item.slug + '/'));
-        return `
-          <a href="${itemUrl}" class="showcase-row" style="padding:1rem 0;">
-            <span class="num" style="align-self:start;margin-top:1px;">${(i + 1).toString().padStart(2, '0')}</span>
-            <div>
-              <div class="search-result-title-line">
-                <span class="search-result-sym">${item.symbol}</span>
-                <h3 class="search-result-title">${highlight(item.title, query)}</h3>
-              </div>
-              ${item.description ? `<p class="search-result-desc">${highlight(item.description, query)}</p>` : ''}
-              <div class="search-result-meta">
-                ${domains.slice(0, 2).map(d => `<span class="meta-tag">${escapeHtml(d)}</span>`).join('')}
-                ${sources.length ? `<span class="meta-tag">${escapeHtml(sources[0])}</span>` : ''}
-                ${item.status ? `<span class="meta-tag meta-tag--status">${item.status}</span>` : ''}
-              </div>
-            </div>
-            <span class="arrow" style="align-self:start;margin-top:1px;">→</span>
-          </a>
-        `;
-      }).join('');
-    }
-
-    // Debounced input handler
-    let debounceTimer;
-    input.addEventListener('input', () => {
-      clearTimeout(debounceTimer);
-      debounceTimer = setTimeout(() => { renderResults(); syncURL(); }, 150);
-    });
-
-    // Keyboard: Escape to clear
-    input.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape') {
-        input.value = '';
-        renderResults();
-        input.blur();
-      }
-    });
-
-    // URL state sync: read initial values from query params
-    const params = new URLSearchParams(window.location.search);
-    const urlQuery = params.get('q') || '';
-    const urlType = params.get('type') || '';
-    if (urlQuery) input.value = urlQuery;
-    if (urlType) {
-      activeFilter = urlType;
-      const activeBtn = document.querySelector(`[data-type="${urlType}"]`);
-      if (activeBtn) {
-        filters.forEach(b => b.classList.remove('is-active'));
-        activeBtn.classList.add('is-active');
-        activeBtn.setAttribute('aria-pressed', 'true');
-      }
-    }
-
-    function syncURL() {
-      const q = input.value.trim();
-      const params = new URLSearchParams();
-      if (q) params.set('q', q);
-      if (activeFilter) params.set('type', activeFilter);
-      const newURL = params.toString() ? '?' + params.toString() : window.location.pathname;
-      window.history.replaceState(null, '', newURL);
-    }
-
-    // Load on first interaction or after a short delay
-    loadMiniSearch(function() { loadSearchIndex(); });
-    input.addEventListener('focus', function() { loadMiniSearch(function() { loadSearchIndex(); }); }, { once: true });
-  </script>
 </BaseLayout>
+<script>
+  import "@lib/search-ui";
+</script>

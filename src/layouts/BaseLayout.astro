@@ -1,173 +1,89 @@
 ---
 import "@styles/global.css";
+import "@styles/library.css";
 import LangToggle from "@components/LangToggle.astro";
-import { DICT } from "@lib/i18n";
-
-// Build a raw script tag with the dictionary as valid JS
-const _dictHTML = '<script is:inline>window.__i18n=' + JSON.stringify(DICT) + '<\/script>';
-
+import Icon from "@components/Icon.astro";
+import Text from "@components/Text.astro";
+import { t } from "@lib/i18n";
 export interface Props {
-  title: string;
-  description?: string;
+  title: string; titleEn?:string; description?:string; mermaid?:boolean; schema?:string;
 }
-
-const { title, description } = Astro.props;
-const fullTitle = `${title} - Human Resource Knowledge`;
-const p = Astro.url.pathname;
-const isActive = (s: string) => s === "/" ? p === "/" : p.startsWith(s);
+const {title,titleEn,description="从管理原典、研究、法规与案例中查阅人力资源管理知识。",mermaid=false,schema} = Astro.props;
+const p=Astro.url.pathname;
+const notFound=p==="/404/" || p==="/404.html";
+const active = (url:string) => p.startsWith(url) || (url==="/domains/" && p.startsWith("/explore/domains/"))
+  || (url==="/paths/" && p.startsWith("/explore/paths/")) || (url==="/topics/" && p.startsWith("/explore/topics/"))
+  || (url==="/types/" && /^\/(concepts|frameworks|cases|templates|metrics|playbooks|evidence|references|explore\/(actions|decisions))\//.test(p));
+const fullTitle = p==="/" ? "人力资源知识库 · VanDING" : title+" · HR 知识库";
+const englishTitle = p==="/" ? "Human Resource Knowledge · VanDING" : (titleEn || title)+" · HR Knowledge";
 ---
-
 <!doctype html>
 <html lang="zh-CN" data-lang="zh">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-     <meta name="description" content={description || "Human Resource Knowledge Operating System - 从经典管理著作、法规、研究与案例中构建的专业知识库"} />
-    <meta property="og:title" content={fullTitle} />
-     <meta property="og:description" content={description || "Human Resource Knowledge Operating System - 从经典管理著作、法规、研究与案例中构建的专业知识库"} />
-    <meta property="og:type" content="website" />
-    <meta property="og:url" content={Astro.url.href} />
-    <meta property="og:site_name" content="Human Resource Knowledge" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://hrknowledge.dev/vitruvian-man.svg" />
-    <meta property="og:image:alt" content="Human Resource Knowledge Operating System" />
-    <link rel="canonical" href={Astro.url.href} />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
-    <noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" /></noscript>
-    <title>{fullTitle}</title>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <meta name="description" content={description}/>
+    <meta property="og:title" content={fullTitle}/>
+    <meta property="og:description" content={description}/>
+    <meta property="og:type" content={schema ? "article":"website"}/>
+    {!notFound && <meta property="og:url" content={Astro.url.href}/>}
+    <meta property="og:site_name" content="Human Resource Knowledge"/>
+    <meta property="og:locale" content="zh_CN"/>
+    <meta property="og:image" content={new URL("/vitruvian-man.svg",Astro.site)}/>
+    {notFound ? <meta name="robots" content="noindex"/> : <link rel="canonical" href={Astro.url.href}/>}
+    <link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin="anonymous"/>
+    <link rel="preload" href="/fonts/geist-mono-latin.woff2" as="font" type="font/woff2" crossorigin="anonymous"/>
+    <link rel="icon" type="image/svg+xml" href="/mark.svg"/>
+    <link rel="alternate" type="application/rss+xml" title="HR 知识库" href="/feed.xml"/>
+    <title data-zh={fullTitle} data-en={englishTitle}>{fullTitle}</title>
+    {schema && <script is:inline type="application/ld+json" set:html={schema.replaceAll("<","\\u003c")} />}
     <script is:inline>
-      (function() {
-        // 1. Dark mode (existing)
-        const stored = localStorage.getItem('theme');
-        const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
-        if (stored === 'dark' || (stored !== 'light' && prefersDark)) {
-          document.documentElement.classList.add('dark-theme');
-        }
-
-        // 2. Language preference (run before paint — no FOUC)
-        const lang = localStorage.getItem('lang') || 'zh';
-        document.documentElement.setAttribute('data-lang', lang);
-      })();
+      try {
+        const root = document.documentElement;
+        const theme = localStorage.getItem("theme");
+        root.classList.toggle("dark-theme",theme === "dark" || (!theme && matchMedia("(prefers-color-scheme: dark)").matches));
+        if(localStorage.getItem("lang")==="en"){root.dataset.lang="en";root.lang="en"}
+      } catch {}
     </script>
-    <Fragment set:html={_dictHTML} />
-    <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js" async></script>
-    <script is:inline>
-      function mermaidConfig(isDark) {
-        var vars = {
-          primaryColor: '#F5F2EE',
-          primaryBorderColor: '#6B6B6B',
-          primaryTextColor: '#333333',
-          lineColor: '#8A8A8A',
-          secondaryColor: '#FAF9F7',
-          tertiaryColor: '#EDE8E2',
-          fontFamily: 'Inter, Helvetica Neue, PingFang SC, sans-serif',
-          fontSize: '13px',
-          edgeLabelBackground: '#FAF9F7',
-          nodeBorder: '#6B6B6B',
-          clusterBkg: '#F5F2EE',
-          clusterBorder: '#8A8A8A',
-          titleColor: '#1A1A1A',
+    {mermaid && <script is:inline>
+      document.addEventListener("DOMContentLoaded",()=>{
+        const diagrams = [...document.querySelectorAll("pre.mermaid")];
+        if(!diagrams.length) return;
+        const source = diagrams.map(node=>node.textContent);
+        const script = document.createElement("script");
+        script.src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js";
+        script.onload=()=>{
+          async function render(){
+            window.mermaid.initialize({startOnLoad:false,theme:document.documentElement.classList.contains("dark-theme")?"dark":"neutral",securityLevel:"strict"});
+            diagrams.forEach((node,i)=>{node.removeAttribute("data-processed");node.textContent=source[i]});
+            await window.mermaid.run({nodes:diagrams,suppressErrors:true});
+          }
+          render();
+          document.addEventListener("library:theme",render);
         };
-        if (isDark) {
-          vars.primaryColor = '#2A2723';
-          vars.primaryBorderColor = '#6B655C';
-          vars.primaryTextColor = '#C4BFB5';
-          vars.lineColor = '#6B655C';
-          vars.secondaryColor = '#1C1A17';
-          vars.tertiaryColor = '#33302C';
-          vars.edgeLabelBackground = '#221F1B';
-          vars.clusterBkg = '#1C1A17';
-          vars.clusterBorder = '#4A4540';
-          vars.titleColor = '#E8E4DD';
-        }
-        return {
-          startOnLoad: true,
-          theme: 'base',
-          themeVariables: vars,
-          // Flowchart: straight lines, clean layout
-          flowchart: {
-            useMaxWidth: true,
-            htmlLabels: true,
-            curve: 'basis',
-            padding: 12,
-            nodeSpacing: 60,
-            rankSpacing: 80,
-          },
-          // Sequence diagram: compact
-          sequence: {
-            showSequenceNumbers: false,
-            actorFontSize: 13,
-            actorFontFamily: 'Inter, sans-serif',
-            noteFontSize: 12,
-            messageFontSize: 12,
-          },
-          // Class diagram
-          class: {
-            hideEmptyMembersBox: true,
-          },
-          // State diagram
-          state: {
-            dividerMargin: 8,
-            sizeUnit: 6,
-            padding: 12,
-          },
-          // Gantt
-          gantt: {
-            titleTopMargin: 16,
-            barHeight: 24,
-            barGap: 6,
-            topPadding: 12,
-            leftPadding: 60,
-            gridLineStartPadding: 30,
-            fontSize: 12,
-            fontFamily: 'Inter, sans-serif',
-            numberSectionStyles: 4,
-            axisFormat: '%Y-%m',
-          },
-        };
-      }
-
-      document.addEventListener('DOMContentLoaded', function() {
-        if (typeof mermaid !== 'undefined') {
-          mermaid.initialize(mermaidConfig(document.documentElement.classList.contains('dark-theme')));
-          // Re-run after initial render to fix any layout issues
-          setTimeout(function() {
-            mermaid.run({ querySelector: '.mermaid' });
-          }, 500);
-        }
+        document.head.append(script);
       });
-
-      // Re-render on theme toggle
-      var observer = new MutationObserver(function() {
-        if (typeof mermaid !== 'undefined') {
-          mermaid.initialize(mermaidConfig(document.documentElement.classList.contains('dark-theme')));
-        }
-      });
-      observer.observe(document.documentElement, { attributes: true, attributeFilter: ['class'] });
-    </script>
+    </script>}
   </head>
-  <body class="min-h-screen flex flex-col">
-    <!-- Skip to content (a11y) -->
-    <a href="#main-content" class="skip-link">Skip to content</a>
-
+  <body id="top" class="min-h-screen flex flex-col">
+    <a href="#main-content" class="skip-link"><Text zh="跳至正文" en="Skip to content"/></a>
     <!-- Navigation -->
-    <nav aria-label="Main navigation" class="sticky top-0 z-[var(--z-nav)] nav-bar">
-      <a href="/" class="nav-logo" aria-label="Home">
+    <nav aria-label="Main navigation" class="sticky top-0 z-[var(--z-nav)] nav-bar" data-label-zh="主导航" data-label-en="Main navigation">
+      <a href="/" class="nav-logo" aria-label="首页" data-label-zh="首页" data-label-en="Home">
         <span class="nav-logo-dot"></span>
-        <span class="nav-logo-text">Human Resource Knowledge</span>
+        <span class="nav-logo-text">Human Resource Knowledge</span><span class="nav-short">HRK</span>
       </a>
       <div class="nav-links">
-        <a href="/domains/" class:list={["nav-link", { active: isActive("/domains/") }]}><span data-i18n="nav.domain">Domain</span></a>
-        <a href="/paths/" class:list={["nav-link", { active: isActive("/paths/") }]}><span data-i18n="nav.learning">Learning</span></a>
-        <a href="/topics/" class:list={["nav-link", { active: isActive("/topics/") }]}><span data-i18n="nav.topics">Topics</span></a>
-        <a href="/types/" class:list={["nav-link", { active: isActive("/types/") }]}><span data-i18n="nav.types">Types</span></a>
-        <a href="/blog/" class:list={["nav-link", { active: isActive("/blog/") }]}><span data-i18n="nav.blog">Blog</span></a>
-        <a href="/sources/" class:list={["nav-link", { active: isActive("/sources/") }]}><span data-i18n="nav.sources">Sources</span></a>
-        <!-- Language toggle -->
+        <div id="primary" class="nav-pages">
+        <a href="/domains/" aria-current={active("/domains/")?"page":undefined} class:list={["nav-link", { active: active("/domains/") }]}><span data-i18n="nav.domain">{t("nav.domain","zh")}</span></a>
+        <a href="/paths/" aria-current={active("/paths/")?"page":undefined} class:list={["nav-link", { active: active("/paths/") }]}><span data-i18n="nav.learning">{t("nav.learning","zh")}</span></a>
+        <a href="/topics/" aria-current={active("/topics/")?"page":undefined} class:list={["nav-link", { active: active("/topics/") }]}><span data-i18n="nav.topics">{t("nav.topics","zh")}</span></a>
+        <a href="/types/" aria-current={active("/types/")?"page":undefined} class:list={["nav-link", { active: active("/types/") }]}><span data-i18n="nav.types">{t("nav.types","zh")}</span></a>
+        <a href="/blog/" aria-current={active("/blog/")?"page":undefined} class:list={["nav-link", { active: active("/blog/") }]}><span data-i18n="nav.blog">{t("nav.blog","zh")}</span></a>
+        <a href="/sources/" aria-current={active("/sources/")?"page":undefined} class:list={["nav-link", { active: active("/sources/") }]}><span data-i18n="nav.sources">{t("nav.sources","zh")}</span></a>
+        </div>
         <!-- Search button -->
-        <a href="/search/" class="search-link" aria-label="Search">
+        <a href="/search/" class="search-link" aria-label="搜索" data-label-zh="搜索" data-label-en="Search">
           <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
             <circle cx="11" cy="11" r="8"/>
             <line x1="21" y1="21" x2="16.65" y2="16.65"/>
@@ -175,7 +91,7 @@ const isActive = (s: string) => s === "/" ? p === "/" : p.startsWith(s);
         </a>
         <LangToggle />
         <!-- Dark mode toggle (inside nav-links so it stays on the right) -->
-        <button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark mode">
+        <button id="theme-toggle" class="theme-toggle" aria-label="深色模式" data-label-zh="深色模式" data-label-en="Dark mode">
           <svg class="theme-icon-sun" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
             <circle cx="8" cy="8" r="3"/>
             <line x1="8" y1="1" x2="8" y2="2.5"/>
@@ -187,7 +103,7 @@ const isActive = (s: string) => s === "/" ? p === "/" : p.startsWith(s);
             <line x1="2.9" y1="13.1" x2="4" y2="12"/>
             <line x1="12" y1="4" x2="13.1" y2="2.9"/>
           </svg>
-          <svg class="theme-icon-moon" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" style="display:none">
+          <svg class="theme-icon-moon" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" >
             <path d="M13 10.5A6 6 0 0 1 5.5 3a6 6 0 1 0 7.5 7.5z"/>
           </svg>
         </button>
@@ -197,41 +113,39 @@ const isActive = (s: string) => s === "/" ? p === "/" : p.startsWith(s);
             <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/>
           </svg>
         </a>
+        <button id="menu-toggle" aria-label="菜单" data-label-zh="菜单" data-label-en="Menu" aria-expanded="false" aria-controls="primary" class="theme-toggle"><Icon name="menu" size={17}/><Icon name="close" size={17}/></button>
       </div>
     </nav>
 
-    <main id="main-content" class="flex-1">
-      <slot />
-    </main>
-
-    <script is:inline>
-      document.getElementById('theme-toggle')?.addEventListener('click', function() {
-        const html = document.documentElement;
-        const isDark = html.classList.contains('dark-theme');
-        const sun = this.querySelector('.theme-icon-sun');
-        const moon = this.querySelector('.theme-icon-moon');
-        if (isDark) {
-          html.classList.remove('dark-theme');
-          localStorage.setItem('theme', 'light');
-          sun.style.display = '';
-          moon.style.display = 'none';
-        } else {
-          html.classList.add('dark-theme');
-          localStorage.setItem('theme', 'dark');
-          sun.style.display = 'none';
-          moon.style.display = '';
+    <main id="main-content" class="flex-1"><slot/></main>
+    <script>
+      const root = document.documentElement;
+      const theme = document.querySelector<HTMLButtonElement>("#theme-toggle")!;
+      theme.ariaPressed=String(root.classList.contains("dark-theme"));
+      theme.onclick=()=>{
+        const dark=root.classList.toggle("dark-theme");
+        theme.ariaPressed=String(dark);
+        try{localStorage.setItem("theme",dark?"dark":"light")}catch{}
+        document.dispatchEvent(new Event("library:theme"));
+      };
+      const menu=document.querySelector<HTMLButtonElement>("#menu-toggle")!;
+      const mast=document.querySelector(".nav-bar")!;
+      function toggle(open:boolean){
+        menu.setAttribute("aria-expanded",String(open));
+        mast.classList.toggle("menu-open",open);
+        if(open)mast.querySelector<HTMLAnchorElement>("#primary a")?.focus({preventScroll:true});
+      }
+      menu.onclick=()=>toggle(!mast.classList.contains("menu-open"));
+      document.addEventListener("click", e=>{if(!mast.contains(e.target as Node))toggle(false)});
+      document.addEventListener("focusin", e=>{if(!mast.contains(e.target as Node))toggle(false)});
+      document.addEventListener("keydown", e=>{
+        if(e.key==="Escape" && mast.classList.contains("menu-open")){toggle(false);menu.focus()}
+        if(e.key==="/"&&!e.metaKey&&!e.ctrlKey&&!e.altKey&&!(e.target as HTMLElement)?.closest("input,textarea,select,[contenteditable]")){
+          e.preventDefault();
+          const field=document.querySelector<HTMLInputElement>("input[type=search]");
+          if(field)field.focus();else location.href="/search/";
         }
       });
-      // Sync icon on load
-      (function() {
-        const html = document.documentElement;
-        const sun = document.querySelector('.theme-icon-sun');
-        const moon = document.querySelector('.theme-icon-moon');
-        if (html.classList.contains('dark-theme')) {
-          sun.style.display = 'none';
-          moon.style.display = '';
-        }
-      })();
     </script>
   </body>
 </html>

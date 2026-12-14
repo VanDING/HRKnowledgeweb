@@ -2,7 +2,7 @@
 import BaseLayout from "@layouts/BaseLayout.astro";
 ---
 
-<BaseLayout title="Page Not Found">
+<BaseLayout title="未找到页面" titleEn="Page Not Found">
   <div style="max-width:var(--max-width-content);margin:0 auto;padding:8rem var(--spacing-page-pad);text-align:center;">
 
     <div style="font-size:5rem;font-weight:800;line-height:1;letter-spacing:-0.03em;color:var(--color-ink-faint);margin-bottom:1rem;">404</div>
@@ -16,10 +16,10 @@ import BaseLayout from "@layouts/BaseLayout.astro";
     </p>
 
     <div style="display:flex;justify-content:center;gap:1rem;flex-wrap:wrap;">
-      <a href="javascript:history.back()" style="display:inline-flex;align-items:center;gap:0.5rem;padding:0.625rem 1.25rem;border:1px solid var(--color-ink-deep);color:var(--color-ink-deep);font-size:0.9375rem;font-weight:500;text-decoration:none;transition:background 0.15s;"
+      <a href="/search/" style="display:inline-flex;align-items:center;gap:0.5rem;padding:0.625rem 1.25rem;border:1px solid var(--color-ink-deep);color:var(--color-ink-deep);font-size:0.9375rem;font-weight:500;text-decoration:none;transition:background 0.15s;"
          onmouseover="this.style.background='var(--color-ink-deep)';this.style.color='var(--color-paper)'"
          onmouseout="this.style.background='transparent';this.style.color='var(--color-ink-deep)'">
-        ← <span data-i18n="404.back">返回</span>
+        ← <span data-i18n="nav.search">搜索</span>
       </a>
       <a href="/" style="display:inline-flex;align-items:center;gap:0.5rem;padding:0.625rem 1.25rem;border:1px solid var(--color-border-light);color:var(--color-ink-muted);font-size:0.9375rem;font-weight:500;text-decoration:none;transition:border-color 0.15s;"
          onmouseover="this.style.borderColor='var(--color-ink-deep)'"

@@ -1,5 +1,6 @@
 ---
 import { getCollection } from "astro:content";
+import Text from "@components/Text.astro";
 import BaseLayout from "@layouts/BaseLayout.astro";
 import { CARD_TYPES } from "@lib/domains";
 import { isCardEntry } from "@lib/content";
@@ -17,6 +18,12 @@ const actionCount = allViews.filter(v => v.data.view_type === "action").length;
 
 const totalCards = allWiki.length;
 
+const english:Record<string,string>={
+  concept:"Definitions and distinctions between core terms.", framework:"Models for analyzing organizational problems.",
+  playbook:"Step-by-step processes for recurring HR tasks.",metric:"How to define and measure outcomes.",
+  template:"Forms, checklists and working documents.",case:"Decisions and outcomes in real organizations.",
+  evidence:"Research findings, methods and sources.",reference:"Implementation guides and system architecture.",
+};
 const typeDescriptions: Record<string, string> = {
   concept: "核心术语和理论概念的定义与辨析。回答「这是什么」——知识体系的原子单位。",
   framework: "分析框架和思维模型。回答「怎么理解」——将复杂现象结构化的认知工具。",
@@ -29,7 +36,7 @@ const typeDescriptions: Record<string, string> = {
 };
 ---
 
-<BaseLayout title="Knowledge Types">
+<BaseLayout title="知识类型" titleEn="Knowledge Types">
   <div style="max-width:var(--max-width-content);margin:0 auto;padding:5rem var(--spacing-page-pad) 7.5rem;">
 
     <header style="margin-bottom:3rem;border-bottom:1px solid var(--color-ink-faint);padding-bottom:2rem;">
@@ -49,11 +56,11 @@ const typeDescriptions: Record<string, string> = {
           <a href={`/${ct.dir}/`} class="masonry-card">
             <div class="mc-watermark">{ct.symbol}</div>
             <div class="mc-symbol">{ct.symbol}</div>
-            <div class="mc-en">{ct.label}s</div>
-            <div class="mc-zh">{ct.labelZh}</div>
-            <div class="mc-desc">{typeDescriptions[ct.type] || ""}</div>
+            <div class="mc-en"><Text zh={ct.labelZh} en={ct.label}/></div>
+
+            <div class="mc-desc"><Text zh={typeDescriptions[ct.type]} en={english[ct.type]}/></div>
             <div class="mc-types">
-              <span class="mc-type-tag">{typeCounts[ct.type] || 0} cards</span>
+              <span class="mc-type-tag">{typeCounts[ct.type] || 0} <Text zh="张卡片" en="cards"/></span>
             </div>
           </a>
         ))}
@@ -68,21 +75,21 @@ const typeDescriptions: Record<string, string> = {
           <div class="mc-watermark">◇</div>
           <div class="mc-symbol">◇</div>
           <div class="mc-en"><span data-i18n="types.decision-guides">Decision Guides</span></div>
-          <div class="mc-zh"><span data-i18n="types.decision-guides">决策指南</span></div>
-          <div class="mc-desc">面对 HR 关键抉择时的框架化分析 — 该选哪个？凭什么？每个决策场景提供多方案比较与选择逻辑。</div>
+
+          <div class="mc-desc" data-i18n="explore.desc-decision">面对 HR 关键抉择时的框架化分析 — 该选哪个？凭什么？每个决策场景提供多方案比较与选择逻辑。</div>
           <div class="mc-types">
-            <span class="mc-type-tag">{decisionCount} guides</span>
+            <span class="mc-type-tag">{decisionCount} <Text zh="篇指南" en="guides"/></span>
           </div>
         </a>
 
         <a href="/types/actions/" class="masonry-card">
-          <div class="mc-watermark">⚡</div>
-          <div class="mc-symbol">⚡</div>
+          <div class="mc-watermark">▷</div>
+          <div class="mc-symbol">▷</div>
           <div class="mc-en"><span data-i18n="types.action-playbooks">Action Playbooks</span></div>
-          <div class="mc-zh"><span data-i18n="types.action-playbooks">行动手册</span></div>
-          <div class="mc-desc">可执行的步骤式操作指南 — 遇到问题，按此执行。每本手册包含具体步骤、负责人、产出物和时间周期。</div>
+
+          <div class="mc-desc" data-i18n="explore.desc-action">可执行的步骤式操作指南 — 遇到问题，按此执行。每本手册包含具体步骤、负责人、产出物和时间周期。</div>
           <div class="mc-types">
-            <span class="mc-type-tag">{actionCount} playbooks</span>
+            <span class="mc-type-tag">{actionCount} <Text zh="篇手册" en="playbooks"/></span>
           </div>
         </a>
 
