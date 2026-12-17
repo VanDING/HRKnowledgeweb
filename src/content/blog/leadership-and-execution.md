@@ -6,8 +6,6 @@ tags: ["领导力", "执行力", "组织行为学"]
 draft: false
 ---
 
-<article lang="zh-CN" translate="no">
-
 **——一种"巨婴型领导"的组织行为学解剖**
 
 ## 一、每个人最终都会被提拔到自己不能胜任的位置
@@ -180,5 +178,3 @@ AI 最擅长语言，不负责判断。方案落不了地，AI 不背锅，背�
 ---
 
 <small>（本文分析框架出自 Bennis《成为领导者》、McClelland 权力动机理论、Vroom 期望理论、Locke & Latham 目标设定理论、Edmondson《无畏的组织》、Padilla/Hogan/Kaiser"毒性三角"研究及 Gallup《2026 年全球工作场所状况》报告。）</small>
-
-</article>
