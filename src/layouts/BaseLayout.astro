@@ -11,6 +11,7 @@ export interface Props {
 const {title,titleEn,description="从管理原典、研究、法规与案例中查阅人力资源管理知识。",mermaid=false,schema} = Astro.props;
 const p=Astro.url.pathname;
 const notFound=p==="/404/" || p==="/404.html";
+const canonical=new URL(p,Astro.site).href;
 const active = (url:string) => p.startsWith(url) || (url==="/domains/" && p.startsWith("/explore/domains/"))
   || (url==="/paths/" && p.startsWith("/explore/paths/")) || (url==="/topics/" && p.startsWith("/explore/topics/"))
   || (url==="/types/" && /^\/(concepts|frameworks|cases|templates|metrics|playbooks|evidence|references|explore\/(actions|decisions))\//.test(p));
@@ -26,11 +27,12 @@ const englishTitle = p==="/" ? "Human Resource Knowledge · VanDING" : (titleEn 
     <meta property="og:title" content={fullTitle}/>
     <meta property="og:description" content={description}/>
     <meta property="og:type" content={schema ? "article":"website"}/>
-    {!notFound && <meta property="og:url" content={Astro.url.href}/>}
+    {!notFound && <meta property="og:url" content={canonical}/>}
     <meta property="og:site_name" content="Human Resource Knowledge"/>
     <meta property="og:locale" content="zh_CN"/>
     <meta property="og:image" content={new URL("/vitruvian-man.svg",Astro.site)}/>
-    {notFound ? <meta name="robots" content="noindex"/> : <link rel="canonical" href={Astro.url.href}/>}
+    {notFound ? <meta name="robots" content="noindex"/> : <link rel="canonical" href={canonical}/>}
+    <link rel="sitemap" href="/sitemap-index.xml"/>
     <link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin="anonymous"/>
     <link rel="preload" href="/fonts/geist-mono-latin.woff2" as="font" type="font/woff2" crossorigin="anonymous"/>
     <link rel="icon" type="image/svg+xml" href="/mark.svg"/>

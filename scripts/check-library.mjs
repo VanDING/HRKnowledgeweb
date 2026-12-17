@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import { existsSync, readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { load } from "js-yaml";
+import { SITE_ORIGIN } from "../src/lib/site.mjs";
 import { makeSearch } from "../src/lib/search.ts";
 import { CARD_TYPES, DOMAINS, DOMAIN_BY_SLUG, VIEW_TYPES, resolveDomain } from "../src/lib/domains.ts";
 
@@ -106,13 +107,16 @@ for (const row of evidence) {
   );
 }
 const rss = read("dist/feed.xml");
+assert.equal(rss.match(/<link>(.*?)<\/link>/)?.[1], SITE_ORIGIN, "RSS channel URL");
+assert.equal(rss.match(/<atom:link href="([^"]+)"/)?.[1], SITE_ORIGIN + "/feed.xml", "RSS self URL");
 const entries = [...rss.matchAll(/<item>([\s\S]*?)<\/item>/g)];
 const seen = new Set();
 let last = Infinity;
 assert.ok(entries.length && entries.length <= 100, "Invalid feed length");
 for (const [, entry] of entries) {
   const url = new URL(entry.match(/<link>(.*?)<\/link>/)[1]);
-  assert.equal(url.origin, "https://hrknowledge.dev");
+  assert.equal(url.origin, SITE_ORIGIN);
+  assert.equal(entry.match(/<guid>(.*?)<\/guid>/)?.[1], url.href, "RSS GUID: " + url);
   const item = byURL.get(decodeURIComponent(url.pathname));
   assert.ok(item && !item.pending && !seen.has(item.id), "Invalid feed link: " + url);
   seen.add(item.id);

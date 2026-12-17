@@ -15,6 +15,7 @@ const views = defineCollection({
 const blogEntrySchema = z.object({
   title: z.string(),
   date: z.date(),
+  updated: z.date().optional(),
   description: z.string().optional(),
   tags: z.array(z.string()).optional(),
   draft: z.boolean().optional(),

@@ -63,6 +63,7 @@ const study=item.pending ? safeStrings(data.related_evidence)
   .find(entry=>entry?.type==="evidence" && entry.findings.length && !entry.pending) : undefined;
 const schema=JSON.stringify({
   "@context":"https://schema.org","@type":"Article",headline:item.title,
+  url:new URL(item.url,Astro.site).href,
   description:item.description,dateCreated:created||undefined,dateModified:updated||undefined,
   inLanguage:lang,keywords:[...item.domains,...item.tags].join(","),
   about:domain?{"@type":"Thing",name:domain.zh}:undefined,
