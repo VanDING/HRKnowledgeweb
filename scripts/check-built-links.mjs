@@ -65,6 +65,12 @@ function checkPageMetadata(route, html) {
     .map((node) => Object.fromEntries(node.attrs.map(({ name, value }) => [name, value])));
   const canonical = tags.filter((tag) => tag.rel === "canonical").map((tag) => tag.href);
   const robots = tags.find((tag) => tag.name === "robots")?.content ?? "";
+  if (route === "/") {
+    for (const name of ["google-site-verification", "msvalidate.01"]) {
+      const matches = tags.filter((tag) => tag.name === name);
+      assert.ok(matches.length === 1 && matches[0].content?.trim(), "Homepage verification: " + name);
+    }
+  }
   if (route === "/404.html") {
     assert.match(robots, /\bnoindex\b/i, route);
     assert.equal(canonical.length, 0, route);
