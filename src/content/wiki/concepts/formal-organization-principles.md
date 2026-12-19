@@ -24,7 +24,7 @@ source_lines:
   - "[[wiki/concepts/organization-structure.md]]"
   - "[[wiki/concepts/person-job-crisis.md]]"
   # 待创建
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:

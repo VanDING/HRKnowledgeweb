@@ -17,7 +17,7 @@ related_concepts:
   - "[[wiki/concepts/employer-branding.md]]"
 related_frameworks:
   - "[[wiki/frameworks/business-model-canvas.md]]"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

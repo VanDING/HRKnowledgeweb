@@ -18,7 +18,7 @@ tags:
 sources:
   - "Shore, L. M. et al. (2011). Inclusive leadership. In The Oxford Handbook of Leadership and Organizations."
   - "Nembhard, I. M. & Edmondson, A. C. (2006). Making it safe: The effects of leader inclusiveness and professional status on psychological safety. Journal of Organizational Behavior."
-status: draft
+status: stable
 created: 2026-07-08
 updated: 2026-07-08
 related_concepts:

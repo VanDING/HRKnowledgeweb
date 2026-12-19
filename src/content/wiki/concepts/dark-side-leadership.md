@@ -14,7 +14,7 @@ sources:
   - Northouse, Leadership 8e, Ch8
   - Northouse, Leadership 8e, Ch13
   - Padilla, Hogan & Kaiser, The Toxic Triangle, 2007
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 related_concepts:

@@ -16,7 +16,7 @@ related_concepts:
   - "[[wiki/frameworks/denison-culture-model.md]]"
   - "[[wiki/concepts/organizational-culture.md]]"
   - "[[wiki/frameworks/schein-culture-model.md]]"
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_frameworks:

@@ -12,7 +12,7 @@ sources:
 related_sources:
   - "raw/canonical/law/employment-promotion-2015/employment-promotion.md"
 source_lines: [33918, 33948]
-status: draft
+status: stable
 created: 2026-07-03
 updated: 2026-07-03
 related_concepts:

@@ -1,15 +1,16 @@
 import type { APIRoute } from "astro";
+import { SITE_NAME } from "@lib/site.mjs";
 
 export const GET: APIRoute = ({ site }) => {
   if (!site) throw new Error("llms.txt requires a configured site");
   const { origin } = site;
-  return new Response(`# Human Resource Knowledge OS
+  return new Response(`# ${SITE_NAME} OS
 
 > A professional HR knowledge base distilled from 63 books, official laws, research, and cases. Browse by domain, type, learning path or topic.
 
 ## About
 
-This website is a comprehensive HR (Human Resource) knowledge operating system. It contains structured knowledge cards extracted from authoritative management literature, organized by domain, concept type, and learning path. The content covers the full spectrum of HR management: from organizational behavior and psychology foundations to strategic HRM, talent management, compensation, and emerging topics like DEIB, HR analytics, and AI in HR.
+This website is a comprehensive HR (Human Resources) knowledge operating system. It contains structured knowledge cards extracted from authoritative management literature, organized by domain, concept type, and learning path. The content covers the full spectrum of HR management: from organizational behavior and psychology foundations to strategic HRM, talent management, compensation, and emerging topics like DEIB, HR analytics, and AI in HR.
 
 ## Core Pages
 

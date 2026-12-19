@@ -11,7 +11,7 @@ domains:
 sources:
   - "Senge, The Fifth Discipline (1990), Ch9"
 source_lines: [1791, 1810]
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 related_concepts:

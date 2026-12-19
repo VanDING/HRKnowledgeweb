@@ -52,7 +52,7 @@ wiki_related:
   - "wiki/concepts/halo-effect.md"
 created: 2026-07-09
 updated: 2026-07-09
-status: draft
+status: stable
 ---
 
 # 决策科学在 HR (Decision Science in HR)

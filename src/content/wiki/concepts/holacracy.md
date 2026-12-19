@@ -9,7 +9,7 @@ domains:
   - organization-development
 sources:
   - "Robertson (2015); Wikipedia, Holacracy"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

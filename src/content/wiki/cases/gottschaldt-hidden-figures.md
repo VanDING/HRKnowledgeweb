@@ -13,7 +13,7 @@ tags:
   - Gestalt
   - experiment
 source_lines: [1907, 1937]
-status: draft
+status: stable
 created: 2026-07-06
 sources:
   - "Koffka (1935), Ch4"

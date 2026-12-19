@@ -2,7 +2,7 @@
 type: case
 title: "Pullman罢工 (1894)"
 book_source: "Budd, Labor Relations: Striking a Balance 5e, Ch3"
-status: draft
+status: stable
 created: 2026-07-07
 description: 1894年Pullman罢工——Pullman Palace Car Company工人因工资削减和租金不变而罢工，演变为全国性铁路罢工，被联邦军队镇压
 domains:

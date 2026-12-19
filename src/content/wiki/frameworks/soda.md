@@ -7,7 +7,7 @@ domains:
   - decision-making
 sources:
   - "Cambridge IfM, Strategic Options Development and Analysis (SODA)"
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 related_concepts: []

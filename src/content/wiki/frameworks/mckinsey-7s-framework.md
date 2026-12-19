@@ -17,7 +17,7 @@ related_frameworks:
 related_concepts:
   - "[[wiki/concepts/organizational-culture.md]]"
   - "[[wiki/concepts/organizational-analysis.md]]"
-status: draft
+status: stable
 created: 2026-07-08
 updated: 2026-07-08
 ---

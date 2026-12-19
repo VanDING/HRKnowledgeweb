@@ -11,7 +11,7 @@ related_concepts:
   - "[[wiki/concepts/organizational-commitment.md]]"
   - "[[wiki/concepts/job-satisfaction.md]]"
   - "[[wiki/concepts/employee-turnover.md]]"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

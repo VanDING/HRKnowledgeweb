@@ -21,7 +21,7 @@ sources:
   - "Spector, I-O Psychology 7e, Ch9"
   - "Spector, I-O Psychology 7e, Ch10"
   - "Hackman & Oldham, Work Redesign, 1980"
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-09
 related_concepts:

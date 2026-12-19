@@ -19,7 +19,7 @@ related_concepts:
 related_frameworks:
   - "[[wiki/frameworks/blocked-practice.md]]"
   - "[[wiki/frameworks/forgetting-curve.md]]"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

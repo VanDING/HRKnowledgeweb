@@ -10,7 +10,7 @@ tags:
 sources:
   - "Mayo, The Human Problems of an Industrial Civilization, 1933"
   - "Roethlisberger & Dickson, Management and the Worker, 1939"
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 related_concepts:

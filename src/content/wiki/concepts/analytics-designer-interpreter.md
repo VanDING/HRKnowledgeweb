@@ -20,7 +20,7 @@ sources:
   - Ulrich et al., Victory Through Organization, 2017, Ch2 (Tables 2.7-2.12)
   - Ulrich et al., Victory Through Organization, 2017, Ch10 (Analytics Designer and Interpreter section, Shell case)
   - Edwards, Edwards & Jang, Predictive HR Analytics 3e, 2024, Ch11
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:

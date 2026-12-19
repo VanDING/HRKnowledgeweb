@@ -20,7 +20,7 @@ sources:
   - Warr (1987)
   - Walton (1974)
   - Spector, I-O Psychology 7e, Ch11
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-08
 has_misconceptions: true

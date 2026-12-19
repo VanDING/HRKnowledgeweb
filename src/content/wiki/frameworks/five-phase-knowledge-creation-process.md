@@ -20,7 +20,7 @@ sources:
   - "Polanyi, M. (1966). The Tacit Dimension. Doubleday（隐性知识的哲学基础）"
   - "Argyris, C. & Schön, D. (1978). Organizational Learning, Ch2（单环学习与双环学习）"
   - "Senge, P. (1990). The Fifth Discipline, Ch3（系统思考与学习型组织）"
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-07
 related_concepts:

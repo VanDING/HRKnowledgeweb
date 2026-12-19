@@ -26,7 +26,7 @@ related_concepts:
   - "[[wiki/concepts/deafness-claim-hk.md]]"
   - "[[wiki/concepts/work-injury-compensation-hk.md]]"
   - "[[wiki/concepts/continuous-contract-hk.md]]"
-status: draft
+status: stable
 created: 2026-08-05
 updated: 2026-08-05
 ---

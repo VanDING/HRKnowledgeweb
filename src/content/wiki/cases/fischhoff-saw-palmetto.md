@@ -3,7 +3,7 @@ type: case
 title: "锯棕榈补充剂标签——能力评估方法的政策分析案例"
 book_source: "Fischhoff (2012), Chapter 17"
 source_lines: [4179, 4378]
-status: draft
+status: stable
 created: 2026-07-05
 description: "背景"
 domains:

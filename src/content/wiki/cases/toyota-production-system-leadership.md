@@ -3,7 +3,7 @@ type: case
 title: 丰田生产系统 (Toyota Production System)
 book_source: "Teboul & Damier (2023), Ch6"
 source_lines: [2071, 2100]
-status: draft
+status: stable
 created: 2026-07-06
 description: "丰田生产系统 (Toyota Production System)"
 domains:

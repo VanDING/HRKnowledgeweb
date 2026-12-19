@@ -17,7 +17,7 @@ related_frameworks:
   - "[[wiki/frameworks/team-effectiveness.md]]"
 related_playbooks:
   - "[[wiki/playbooks/psychological-safety-building.md]]"
-status: draft
+status: stable
 created: 2026-07-08
 updated: 2026-07-08
 ---

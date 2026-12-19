@@ -12,7 +12,7 @@ related_concepts:
   - "[[wiki/concepts/negotiation-theory.md]]"
 related_cases:
   - "[[wiki/cases/cosmides-tooby-cheater-detection.md]]"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

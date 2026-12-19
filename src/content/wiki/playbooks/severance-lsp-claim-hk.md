@@ -51,7 +51,7 @@ related_playbooks:
   - "[[wiki/playbooks/termination-process-hk.md]]"
   - "[[wiki/playbooks/insolvency-claim-process-hk.md]]"
   - "[[wiki/playbooks/mpf-compliance-hk.md]]"
-status: draft
+status: stable
 created: 2026-08-05
 updated: 2026-08-05
 ---

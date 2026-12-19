@@ -3,7 +3,7 @@ type: case
 title: "尼克松访华——事后聪明偏差的自然情境验证"
 book_source: "Fischhoff (2012), Chapter 3"
 source_lines: [893, 1092]
-status: draft
+status: stable
 created: 2026-07-05
 description: "背景"
 domains:

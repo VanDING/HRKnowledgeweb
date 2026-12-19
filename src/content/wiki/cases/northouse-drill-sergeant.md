@@ -8,7 +8,7 @@ aliases:
 description: Northouse Behavioral Approach Case 4.1——Mark Young 从一个高度任务导向的领导者逐渐发展为更平衡风格的转变过程
 sources:
   - Northouse, Leadership 8e, Ch4, Case 4.1
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 source_lines:

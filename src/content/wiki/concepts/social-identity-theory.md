@@ -13,7 +13,7 @@ domains:
 sources:
   - "Robbins, Organizational Behavior 18e, Ch6"
   - "Tajfel & Turner, 1979"
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 related_concepts:

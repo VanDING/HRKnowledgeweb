@@ -18,7 +18,7 @@ related_concepts:
   - "[[wiki/concepts/core-self-evaluation.md]]"
   - "[[wiki/frameworks/self-determination-theory.md]]"
 source_lines: [12190, 12270]
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

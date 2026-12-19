@@ -11,7 +11,7 @@ tags:
 sources:
   - "Koffka (1935): Ch1, Ch2, Ch3, Ch4, Ch15"
   - "Wertheimer (1945): Ch1"
-status: draft
+status: stable
 created: 2026-07-03
 updated: 2026-07-06
 related_concepts:

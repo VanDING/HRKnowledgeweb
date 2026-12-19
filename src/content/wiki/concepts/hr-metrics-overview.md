@@ -11,7 +11,7 @@ domains:
   - analytics
 sources:
   - "Armstrong, Armstrong's Handbook of SHRM 8e, Ch17"
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 source_lines: [7424, 7450]

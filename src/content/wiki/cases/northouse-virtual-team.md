@@ -8,7 +8,7 @@ aliases:
 description: Northouse Team Leadership Case 14.1——Jim Towne 领导的新组建全球虚拟IT团队面临过度负荷、沟通障碍和团队形成困难
 sources:
   - Northouse, Leadership 8e, Ch14, Case 14.1
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 source_lines:

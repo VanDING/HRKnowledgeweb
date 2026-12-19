@@ -3,7 +3,7 @@ type: case
 title: DataQuest Drives 的深度汇谈修复
 book_source: "Senge, P.M. (1990), Chapter 11"
 source_lines: [2597, 2626]
-status: draft
+status: stable
 created: 2026-07-05
 description: "DataQuest Drives 的深度汇谈修复"
 domains:

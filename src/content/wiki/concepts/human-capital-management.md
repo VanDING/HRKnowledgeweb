@@ -18,7 +18,7 @@ sources:
   - 'Armstrong (2021): Chapter 17'
   - Nalbantian et al (2004)
   - Scarbrough and Elias (2002)
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-08
 related_concepts:

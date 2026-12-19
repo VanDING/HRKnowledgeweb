@@ -10,7 +10,7 @@ tags:
   - hr
 sources:
   - Kossek, E.E. & Michel, J.S. (2011). Work-Life Flexibility. APA Handbook
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:

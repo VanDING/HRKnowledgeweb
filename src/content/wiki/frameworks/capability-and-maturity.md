@@ -7,7 +7,7 @@ domains:
   - hrm-foundation
 sources:
   - "Cambridge IfM, Capability and Maturity (Hayes & Wheelwright's Four Stages)"
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 ---

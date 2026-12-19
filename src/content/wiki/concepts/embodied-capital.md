@@ -19,7 +19,7 @@ source_lines:
   - 5900
   - "[[wiki/frameworks/life-history-theory.md]]"
   - "[[wiki/frameworks/life-history-theory.md]]"
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 ---

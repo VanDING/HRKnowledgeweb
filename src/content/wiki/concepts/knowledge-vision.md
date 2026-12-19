@@ -17,7 +17,7 @@ sources:
   - 'Nonaka, I. & Takeuchi, H. (1995): Chapter 5'
   - 'Mintzberg, H., Ahlstrand, B. & Lampel, J. (1998). Strategy Safari: A Guided Tour Through the Wilds of Strategic Management. Free Press, Ch5 (the learning school).'
   - 'Collins, J. C. & Porras, J. I. (1994). Built to Last: Successful Habits of Visionary Companies. HarperBusiness, Ch3 (vision framework).'
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:

@@ -17,7 +17,7 @@ tags:
 sources:
   - "外部研究: Brickman, P., & Campbell, D. T. (1971). Hedonic Relativism and Planning the Good Society. In M. H. Appley (Ed.), Adaptation Level Theory: A Symposium (pp. 287-302). Academic Press."
   - "外部研究: Diener, E., Lucas, R. E., & Scollon, C. N. (2006). Beyond the Hedonic Treadmill: Revising the Adaptation Theory of Well-Being. American Psychologist, 61(4), 305-314."
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 related_concepts:

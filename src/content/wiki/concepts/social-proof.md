@@ -24,7 +24,7 @@ sources:
   - "[[wiki/concepts/resistance-to-change.md]]"
   - "[[wiki/concepts/organizational-culture-definition.md]]"
   - "[[wiki/frameworks/social-identity-theory.md]]"
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:

@@ -29,7 +29,7 @@ source_lines:
   - "[[wiki/concepts/communication.md]]"
   - "[[wiki/concepts/scientific-management.md]]"
   - "[[wiki/frameworks/hawthorne-experiments.md]]"
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:

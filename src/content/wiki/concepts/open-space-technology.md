@@ -20,7 +20,7 @@ sources:
   - "Owen, H., Open Space Technology: A User's Guide, 3rd edition, 2008"
   - "Brown, J. & Isaacs, D., The World Cafe: Shaping Our Futures Through Conversations That Matter, 2005"
   - "Cooperrider, D. L. & Whitney, D., Appreciative Inquiry: A Positive Revolution in Change, 2005"
-status: draft
+status: stable
 created: 2026-07-03
 updated: 2026-07-05
 related_concepts:

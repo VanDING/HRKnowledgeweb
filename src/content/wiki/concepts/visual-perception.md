@@ -11,7 +11,7 @@ tags: ["perception"]
 sources:
   - "Sternberg & Sternberg (2016): Ch3"
 source_lines: [4718, 4770]
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:

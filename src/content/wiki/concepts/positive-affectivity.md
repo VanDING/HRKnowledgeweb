@@ -16,7 +16,7 @@ related_concepts:
   - "[[wiki/concepts/positive-emotions.md]]"
   - "[[wiki/concepts/positive-psychology.md]]"
 source_lines: [2583, 2616]
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

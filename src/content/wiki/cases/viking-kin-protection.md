@@ -9,7 +9,7 @@ book_source: "Buss, Evolutionary Psychology 6e, Ch8; Buss (Ed.) The Handbook of 
 related_concepts:
   - "[[wiki/concepts/kin-selection.md]]"
   - "[[wiki/concepts/reciprocal-altruism.md]]"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

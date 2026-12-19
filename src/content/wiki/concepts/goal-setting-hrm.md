@@ -18,7 +18,7 @@ tags:
 sources:
   - "Locke, E. A. & Latham, G. P. (1990): Chapter 12"
 source_lines: [13179, 14296]
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:

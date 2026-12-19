@@ -22,7 +22,7 @@ source_lines:
   - "[[wiki/concepts/signature-strengths.md]]"
   - "[[wiki/concepts/eudaimonia.md]]"
   - "[[wiki/concepts/positive-psychology.md]]"
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:

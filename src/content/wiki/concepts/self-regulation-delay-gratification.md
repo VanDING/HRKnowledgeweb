@@ -16,7 +16,7 @@ sources:
   - "Bandura, Social Foundations of Thought and Action, 1986, Ch5"
   - "Duckworth, Grit, 2016, Ch6"
   - "Baumeister & Tierney, Willpower, 2011, Ch1"
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-07
 related_concepts:

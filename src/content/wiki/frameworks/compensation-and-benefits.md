@@ -7,7 +7,7 @@ domains:
   - total-rewards
 sources:
   - "Wikipedia, Compensation and benefits"
-status: draft
+status: stable
 created: 2026-07-08
 updated: 2026-07-08
 ---

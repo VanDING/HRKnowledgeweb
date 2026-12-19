@@ -19,7 +19,7 @@ sources:
   - "外部研究: Hayek, F. A. (1973). Law, Legislation and Liberty, Vol. 1: Rules and Order. University of Chicago Press."
   - "外部研究: Parsons, T. (1951). The Social System. Free Press."
   - "外部研究: Ostrom, E. (1990). Governing the Commons: The Evolution of Institutions for Collective Action. Cambridge University Press."
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 related_concepts:

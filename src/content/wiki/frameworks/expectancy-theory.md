@@ -13,7 +13,7 @@ has_failure_modes: true
 sources:
   - "Vroom (1964). Work and Motivation."
   - "Cambridge IfM, Vroom's Expectancy Theory"
-status: draft
+status: stable
 created: 2026-07-03
 updated: 2026-07-07
 related_concepts:

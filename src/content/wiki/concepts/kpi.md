@@ -17,7 +17,7 @@ sources:
   - "Dessler, HRM 16e, Ch9"
   - "Armstrong, M. & Taylor, S. (2014). Armstrong's Handbook of Human Resource Management Practice (13e). Kogan Page, Chapter 16"
   - "Noe, Strategic HRM 2ce, Ch.9"
-status: draft
+status: stable
 created: 2026-07-08
 updated: 2026-07-09
 related_concepts:

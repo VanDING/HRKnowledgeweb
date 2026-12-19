@@ -14,7 +14,7 @@ sources:
   - Rock (2009). Your Brain at Work.
   - Goleman & Boyatzis (2008). Social intelligence and the biology of leadership.
   - 'Teboul & Damier (2023): Introduction & Ch10'
-status: draft
+status: stable
 created: 2026-07-03
 updated: 2026-07-06
 related_concepts:

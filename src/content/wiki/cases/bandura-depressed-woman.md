@@ -11,7 +11,7 @@ related_concepts:
   - "[[wiki/concepts/self-regulation.md]]"
   - "[[wiki/frameworks/goal-setting.md]]"
   - "[[wiki/concepts/self-efficacy.md]]"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

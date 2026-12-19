@@ -14,7 +14,7 @@ sources:
   - "Cole (1996)"
   - "Nisbett (2003)"
   - "Shweder (1990)"
-status: draft
+status: stable
 created: 2026-07-03
 updated: 2026-07-06
 prerequisites:

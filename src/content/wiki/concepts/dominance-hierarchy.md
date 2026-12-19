@@ -19,7 +19,7 @@ tags:
 sources:
   - "van Vugt & Tybur (2016): Ch32"
   - "Buss, Evolutionary Psychology 6e, Ch12"
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:

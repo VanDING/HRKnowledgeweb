@@ -13,7 +13,7 @@ domains:
 sources:
   - "Armstrong (2021): Chapter 17"
 source_lines: [7151, 7525]
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:

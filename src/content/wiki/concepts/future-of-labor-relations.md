@@ -36,7 +36,7 @@ sources:
   # 案例待建
   - 24636
   - 24666
-status: draft
+status: stable
 created: 2026-07-04
 updated: 2026-07-05
 related_concepts:

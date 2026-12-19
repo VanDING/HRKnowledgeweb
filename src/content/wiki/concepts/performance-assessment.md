@@ -19,7 +19,7 @@ related_concepts:
   - "[[wiki/concepts/competency-assessment.md]]"
   - "[[wiki/concepts/learning-objectives.md]]"
   - "[[wiki/frameworks/kirkpatricks-four-levels.md]]"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

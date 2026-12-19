@@ -11,7 +11,7 @@ domains: ["training-development", "leadership-teams"]
 sources:
   - "Sternberg & Sternberg (2016): Ch10"
 source_lines: [19750, 20000]
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:

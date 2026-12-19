@@ -15,7 +15,7 @@ domains:
 sources:
   - "Rock, Your Brain at Work, 2009, Scene 6"
 source_lines: [777, 908]
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 prerequisites:

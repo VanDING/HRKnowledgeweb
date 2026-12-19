@@ -14,7 +14,7 @@ sources:
   - "[[wiki/concepts/conflict-negotiation.md]]"
   - "[[wiki/playbooks/collective-bargaining.md]]"
   - "[[wiki/concepts/conflict-resolution.md]]"
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 has_misconceptions: true

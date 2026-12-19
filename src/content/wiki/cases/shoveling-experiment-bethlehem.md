@@ -7,7 +7,7 @@ aliases:
   - 21磅铲装实验
 book_source: "Taylor, F.W. (1911): Chapter II"
 source_lines: [1255, 1284]
-status: draft
+status: stable
 created: 2026-07-04
 description: "Bethlehem Steel 铲装实验 (The Science of Shoveling)"
 domains:

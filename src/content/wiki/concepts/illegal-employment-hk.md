@@ -28,7 +28,7 @@ related_concepts:
   - "[[wiki/concepts/foreign-domestic-helper-hk.md]]"
   - "[[wiki/concepts/imported-worker-scheme-hk.md]]"
   - "[[wiki/concepts/employment-law.md]]"
-status: draft
+status: stable
 created: 2026-08-05
 updated: 2026-08-05
 ---

@@ -17,7 +17,7 @@ related_frameworks:
   - "[[wiki/frameworks/total-quality-management.md]]"
   - "[[wiki/frameworks/lean-management.md]]"
   - "[[wiki/frameworks/pdca.md]]"
-status: draft
+status: stable
 created: 2026-07-08
 updated: 2026-07-08
 ---

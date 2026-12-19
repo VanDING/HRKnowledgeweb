@@ -11,7 +11,7 @@ domains:
   - change-management
 sources:
   - "learning-theories.com, Foggy Decision Making"
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 related_concepts:

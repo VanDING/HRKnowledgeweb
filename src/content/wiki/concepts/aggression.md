@@ -12,7 +12,7 @@ sources:
   - "Burger (2008): Chapter 4, 6, 14"
   - "Buss (Ed.), The Handbook of EP, 2e"
   - "Buss, Evolutionary Psychology 6e, Ch10"
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-06
 related_concepts:

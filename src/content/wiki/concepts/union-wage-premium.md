@@ -17,7 +17,7 @@ tags:
 sources:
   - "Budd, Labor Relations: Striking a Balance 5e, Ch4"
   - "Budd, Labor Relations: Striking a Balance 5e, Ch2"
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-09
 related_concepts:

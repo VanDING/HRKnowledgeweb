@@ -13,7 +13,7 @@ related_concepts:
   - "[[wiki/concepts/group-incentives.md]]"
   - "[[wiki/concepts/team-based-pay.md]]"
   - "[[wiki/concepts/agency-theory.md]]"
-status: draft
+status: stable
 created: 2026-07-08
 updated: 2026-07-08
 ---

@@ -12,7 +12,7 @@ tags:
 sources:
   - "Heine (2020): Ch6"
   - "Markus & Kitayama (1991)"
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 prerequisites:

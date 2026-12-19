@@ -27,7 +27,7 @@ related_frameworks:
   - "[[wiki/frameworks/full-range-leadership-model.md]]"
   - "[[wiki/frameworks/transformational-leadership.md]]"
   - "[[wiki/frameworks/northouse-leadership-framework.md]]"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

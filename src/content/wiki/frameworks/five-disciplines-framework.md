@@ -19,7 +19,7 @@ tags:
 sources:
   - "Senge, P.M. (1990): Chapter 1, Chapter 5"
 source_lines: [207, 332, 866, 1122]
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 prerequisites:

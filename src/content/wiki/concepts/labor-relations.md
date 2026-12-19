@@ -19,7 +19,7 @@ sources:
   - "Budd, Labor Relations: Striking a Balance 5e, Ch1-Ch2"
   - "Dessler, Human Resource Management 16e, Ch15"
   - "Noe et al., Strategic HRM, Ch11"
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-08
 related_concepts:

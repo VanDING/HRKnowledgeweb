@@ -13,7 +13,7 @@ domains:
 sources:
   - "Burger (2008): Chapter 7"
 source_lines: [11120, 11149]
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-06
 related_concepts:

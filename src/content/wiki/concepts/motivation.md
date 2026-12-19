@@ -34,7 +34,7 @@ related_evidence:
   - "[[wiki/evidence/fried-ferris-1987-job-characteristics.md]]"
   - "[[wiki/evidence/webb-sheeran-2006-intention-behavior.md]]"
   - "[[wiki/evidence/cerasoli-2014-intrinsic-motivation.md]]"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

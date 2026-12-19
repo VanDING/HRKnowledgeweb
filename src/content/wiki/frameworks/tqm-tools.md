@@ -6,7 +6,7 @@ domains:
   - hrm-foundation
 sources:
   - "Cambridge IfM, TQM Tools (7 Basic Tools of Quality)"
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 related_concepts: []

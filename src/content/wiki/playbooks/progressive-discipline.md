@@ -11,7 +11,7 @@ sources:
 has_pitfalls: true
 related_playbooks:
   - "wiki/playbooks/employee-relations-incident.md"
-status: draft
+status: stable
 created: 2026-07-08
 updated: 2026-07-08
 

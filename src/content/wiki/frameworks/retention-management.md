@@ -7,7 +7,7 @@ domains:
   - employee-engagement
 sources:
   - "Wikipedia, Retention management"
-status: draft
+status: stable
 created: 2026-07-08
 updated: 2026-07-08
 ---

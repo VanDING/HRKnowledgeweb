@@ -17,7 +17,7 @@ related_concepts:
 related_playbooks:
   - "[[wiki/playbooks/progressive-discipline.md]]"
   - "[[wiki/playbooks/grievance-procedure.md]]"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

@@ -10,7 +10,7 @@ domains:
 sources:
   - "Becker, Huselid & Ulrich, The HR Scorecard, 2001"
 source_lines: [107, 109]
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 related_concepts:

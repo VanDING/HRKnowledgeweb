@@ -16,7 +16,7 @@ tags:
 sources:
   - "Skinner, Science and Human Behavior (1953): Ch19-Ch21"
 source_lines: [1819, 2010]
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:

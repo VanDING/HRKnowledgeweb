@@ -27,7 +27,7 @@ views_related:
   "views/paths/learning-development-path.md": "并行路径——L&D深度方向"
 created: 2026-07-09
 updated: 2026-07-09
-status: draft
+status: stable
 ---
 
 # 人才管理全流程路径

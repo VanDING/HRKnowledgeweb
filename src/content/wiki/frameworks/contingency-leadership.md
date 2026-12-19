@@ -7,7 +7,7 @@ domains: ["leadership"]
 sources:
   - "Northouse (2019): Chapter 6"
 source_lines: [4585, 5374]
-status: draft
+status: stable
 created: 2026-07-04
 updated: 2026-07-05
 related_concepts:

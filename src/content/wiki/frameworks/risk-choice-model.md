@@ -16,7 +16,7 @@ sources:
 source_lines:
   - 2300
   - 2420
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 prerequisites:

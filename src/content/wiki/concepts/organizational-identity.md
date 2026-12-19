@@ -22,7 +22,7 @@ source_lines:
   - 21698
   - 21727
 has_misconceptions: true
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-08
 related_concepts:

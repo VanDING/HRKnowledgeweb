@@ -16,7 +16,7 @@ tags:
 sources:
   - Murphy, K. R., & Cleveland, J. N. (1995). Understanding Performance Appraisal.
   - 'Tversky, A., & Kahneman, D. (1974). Judgment under uncertainty: Heuristics and biases.'
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-09
 related_concepts:

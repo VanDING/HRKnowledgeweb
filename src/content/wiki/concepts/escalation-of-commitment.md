@@ -18,7 +18,7 @@ tags:
 sources:
   - "Robbins & Judge, Organizational Behavior 18e, Ch6"
 source_lines: [10323, 10340]
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 has_evidence: true

@@ -12,7 +12,7 @@ sources:
   - "Wikipedia, Scientist-practitioner model"
 related_frameworks:
   - "[[wiki/frameworks/evidence-based-practice.md]]"
-status: draft
+status: stable
 created: 2026-07-08
 updated: 2026-07-08
 ---

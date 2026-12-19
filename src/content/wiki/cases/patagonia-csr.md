@@ -15,7 +15,7 @@ tags:
 sources:
   - "Chouinard, Yvon. Let My People Go Surfing, 2016"
   - "Wikipedia, Patagonia"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 related_concepts:

@@ -19,7 +19,7 @@ sources:
 - '外部研究: Ryan, R. M., & Deci, E. L. (2000). Self-Determination Theory and the Facilitation of Intrinsic Motivation, Social
   Development, and Well-Being. American Psychologist, 55(1), 68-78.'
 - '外部研究: Deci, E. L., & Ryan, R. M. (1985). Intrinsic Motivation and Self-Determination in Human Behavior. Plenum Press.'
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 related_concepts:

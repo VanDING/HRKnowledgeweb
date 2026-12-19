@@ -3,7 +3,7 @@ type: case
 title: "GE的延伸目标实践"
 book_source: "Locke & Latham (2013), Chapter 3"
 source_lines: [131, 330]
-status: draft
+status: stable
 created: 2026-07-05
 description: "GE的延伸目标实践"
 domains:

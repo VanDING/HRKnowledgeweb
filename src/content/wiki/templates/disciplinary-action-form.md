@@ -11,7 +11,7 @@ tags:
 sources:
   - "Dessler, HRM 16e, Ch14"
 source_lines: [27783, 29638]
-status: draft
+status: stable
 created: 2026-07-03
 updated: 2026-07-03
 related_concepts:

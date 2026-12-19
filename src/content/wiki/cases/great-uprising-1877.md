@@ -2,7 +2,7 @@
 type: case
 title: "1877大起义"
 book_source: "Budd, Labor Relations: Striking a Balance 5e, Ch3"
-status: draft
+status: stable
 created: 2026-07-07
 description: 1877年美国铁路工人大罢工——全国范围的劳工起义，从铁路工人抗议减薪开始，迅速演变为美国19世纪最大的劳工冲突
 domains:

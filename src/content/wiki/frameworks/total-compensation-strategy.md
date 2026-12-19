@@ -6,7 +6,7 @@ domains: ["compensation", "strategy"]
 sources:
   - "Milkovich, Newman & Gerhart (2014): Chapter 2"
 source_lines: [3335, 3400]
-status: draft
+status: stable
 created: 2026-07-04
 updated: 2026-07-05
 related_concepts:

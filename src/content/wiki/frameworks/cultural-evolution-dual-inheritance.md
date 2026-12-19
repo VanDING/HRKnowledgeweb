@@ -16,7 +16,7 @@ tags:
 sources:
   - "Chudek, Muthukrishna & Henrich (2016): Ch30"
 source_lines: [11708, 11900]
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 prerequisites:

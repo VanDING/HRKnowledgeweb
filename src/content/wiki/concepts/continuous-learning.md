@@ -19,7 +19,7 @@ related_concepts:
 related_frameworks:
   - "[[wiki/frameworks/communities-of-practice-cop.md]]"
   - "[[wiki/frameworks/70-20-10-model.md]]"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

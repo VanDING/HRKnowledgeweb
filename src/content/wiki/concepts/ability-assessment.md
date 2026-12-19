@@ -14,7 +14,7 @@ tags:
 sources:
   - "人力资源和社会保障部:劳动能力鉴定管理办法(2025)"
 source_lines: [15, 53]
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:

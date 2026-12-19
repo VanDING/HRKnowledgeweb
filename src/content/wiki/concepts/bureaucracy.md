@@ -12,7 +12,7 @@ sources:
   - Weber, M. (1922). Economy and Society
   - "[[wiki/concepts/organization-structure.md]]"
   - "[[wiki/concepts/span-of-control.md]]"
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:

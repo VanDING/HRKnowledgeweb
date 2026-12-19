@@ -16,7 +16,7 @@ tags:
 sources:
   - Northouse, Leadership 8e, Ch8
   - Bass & Steidlmeier, Ethics, Character, and Authentic Transformational Leadership, 1999
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 related_concepts:

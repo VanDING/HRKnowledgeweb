@@ -22,7 +22,7 @@ sources:
   - "[[wiki/concepts/strategic-hrm.md]]"
   - 395
   - 2127
-status: draft
+status: stable
 created: 2026-07-03
 updated: 2026-07-03
 related_concepts:

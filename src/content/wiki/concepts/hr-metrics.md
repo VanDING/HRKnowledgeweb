@@ -22,7 +22,7 @@ sources:
 source_lines:
   - 1706
   - 1735
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-08
 has_misconceptions: true

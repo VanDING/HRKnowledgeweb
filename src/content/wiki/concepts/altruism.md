@@ -11,7 +11,7 @@ domains:
 sources:
   - "Baron, Social Psychology 13e, Ch9"
   - "Buss, Evolutionary Psychology 6e, Ch9"
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 related_concepts:

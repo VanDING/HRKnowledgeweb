@@ -17,7 +17,7 @@ tags:
 sources:
   - "Dessler, Human Resource Management 16e, Ch14"
   - "Dessler, Human Resource Management 16e, Ch2"
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 related_concepts:

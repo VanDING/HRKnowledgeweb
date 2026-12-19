@@ -18,7 +18,7 @@ sources:
   - Dessler, G. (2020). Human Resource Management (16e). Pearson, Ch8.
   - Cummings & Worley (2009). Organization Development & Change (9e). Cengage, Ch2.
   - Kotter, J. (2012). Leading Change. Harvard Business Review Press, Ch2.
-status: draft
+status: stable
 created: 2026-07-03
 updated: 2026-07-05
 prerequisites:

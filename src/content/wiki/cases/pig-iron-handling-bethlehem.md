@@ -7,7 +7,7 @@ aliases:
   - Schmidt 实验
 book_source: "Taylor, F.W. (1911): Chapter II"
 source_lines: [1210, 1239]
-status: draft
+status: stable
 created: 2026-07-04
 description: "Bethlehem Steel 搬生铁实验 (Pig-Iron Handling)"
 domains:

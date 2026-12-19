@@ -8,7 +8,7 @@ aliases:
 description: Northouse LMX Theory Case 7.2——Jenny Hernandez 通过刻意公平对待所有员工来避免圈内-圈外分化的领导方式
 sources:
   - Northouse, Leadership 8e, Ch7, Case 7.2
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 source_lines:

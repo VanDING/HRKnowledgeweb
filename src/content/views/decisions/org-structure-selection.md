@@ -39,7 +39,7 @@ wiki_related:
   - "wiki/playbooks/job-analysis-process.md"
 created: 2026-07-09
 updated: 2026-07-09
-status: draft
+status: stable
 ---
 
 # 组织架构类型选择

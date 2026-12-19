@@ -13,7 +13,7 @@ tags:
 sources:
   - "人社部/发改委/交通部等:关于维护新就业形态劳动者劳动保障权益的指导意见(2021)"
 source_lines: [3, 67]
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:

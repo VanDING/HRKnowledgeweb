@@ -17,7 +17,7 @@ tags:
 sources:
   - "Mayo, E. (1933). The Human Problems of an Industrial Civilization, Ch5."
 source_lines: [3529, 4413]
-status: draft
+status: stable
 created: 2026-07-04
 updated: 2026-07-05
 related_concepts:

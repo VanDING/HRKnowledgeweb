@@ -20,7 +20,7 @@ related_concepts:
   - "[[wiki/concepts/recovery-from-work.md]]"
   - "[[wiki/concepts/workplace-mental-health.md]]"
   - "[[wiki/concepts/presenteeism.md]]"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 has_misconceptions: true

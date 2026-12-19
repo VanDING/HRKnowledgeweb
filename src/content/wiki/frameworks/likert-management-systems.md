@@ -16,7 +16,7 @@ sources:
 related_concepts:
   - "[[wiki/concepts/leadership-styles.md]]"
   - "[[wiki/concepts/participative-management.md]]"
-status: draft
+status: stable
 created: 2026-07-08
 updated: 2026-07-08
 ---

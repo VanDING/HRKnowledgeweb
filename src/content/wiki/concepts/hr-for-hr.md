@@ -27,7 +27,7 @@ related_frameworks:
   - "[[wiki/frameworks/hr-scorecard.md]]"
 related_playbooks:
   - "[[wiki/playbooks/hr-transformation-playbook.md]]"
-status: draft
+status: stable
 created: 2026-07-21
 updated: 2026-07-21
 ---

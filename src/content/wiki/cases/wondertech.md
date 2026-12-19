@@ -3,7 +3,7 @@ type: case
 title: WonderTech 增长与衰退
 book_source: "Senge, P.M. (1990), Chapter 6 & 7"
 source_lines: [1329, 1358]
-status: draft
+status: stable
 created: 2026-07-05
 description: "WonderTech 增长与衰退"
 domains:

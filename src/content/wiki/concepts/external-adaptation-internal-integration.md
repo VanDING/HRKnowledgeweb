@@ -18,7 +18,7 @@ sources:
   - "Schein, E.H. with Schein, P. (2017). Organizational Culture and Leadership, 5th ed. Wiley, Ch1."
   - "Schein, E.H. with Schein, P. (2017). Organizational Culture and Leadership, 5th ed. Wiley, Ch9."
   - "Organization and Environment: Managing Differentiation and Integration, Lawrence & Lorsch, 1967, Chapter 2 and Chapter 4"
-status: draft
+status: stable
 created: 2026-07-04
 updated: 2026-07-05
 related_concepts:

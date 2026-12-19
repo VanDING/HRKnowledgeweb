@@ -7,7 +7,7 @@ domains:
   - hrm-foundation
 sources:
   - "Wikipedia, Later Life Workplace Index"
-status: draft
+status: stable
 created: 2026-07-08
 updated: 2026-07-08
 ---

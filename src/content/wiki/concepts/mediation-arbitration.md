@@ -25,7 +25,7 @@ sources:
   - "[[wiki/playbooks/grievance-procedure.md]]"
 related_concepts:
   - "[[wiki/playbooks/grievance-procedure.md]]"
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-08
 ---

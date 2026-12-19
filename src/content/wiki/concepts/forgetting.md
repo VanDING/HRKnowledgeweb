@@ -17,7 +17,7 @@ tags:
 sources:
   - "Sternberg & Sternberg, Cognitive Psychology, 7e, Ch6"
   - "Ebbinghaus (1885), Über das Gedächtnis"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 related_concepts:

@@ -29,7 +29,7 @@ sources:
   - raw/canonical/law/hk/cap-608-minimum-wage-ordinance/cap-608-minimum-wage-ordinance.md
   - raw/canonical/law/hk/cap-115-immigration-ordinance/cap-115-immigration-ordinance.md
 source_lines: [348, 1332, 1426, 2812, 3122, 3262, 154, 361, 865, 2981]
-status: draft
+status: stable
 created: 2026-08-05
 updated: 2026-08-05
 related_concepts:

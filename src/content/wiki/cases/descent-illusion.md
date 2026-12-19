@@ -11,7 +11,7 @@ related_concepts:
   - "[[wiki/concepts/evolved-fears.md]]"
 related_frameworks:
   - "[[wiki/frameworks/error-management-theory.md]]"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

@@ -10,7 +10,7 @@ tags:
   - case-study
 sources:
   - Ulrich, D. et al. Victory Through Organization, Ch9
-status: draft
+status: stable
 source_lines:
   - 4098
   - 4539

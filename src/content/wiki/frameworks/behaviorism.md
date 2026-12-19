@@ -12,7 +12,7 @@ sources:
   - "Watson (1919). Psychology from the Standpoint of a Behaviorist."
   - "Skinner (1953). Science and Human Behavior."
   - "Bandura (1977). Social Learning Theory."
-status: draft
+status: stable
 created: 2026-07-03
 updated: 2026-07-06
 related_concepts:

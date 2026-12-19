@@ -20,7 +20,7 @@ sources:
   - 'Argyris, C. (1990): Chapter 4'
   - 436
   - 1431
-status: draft
+status: stable
 created: 2026-07-04
 updated: 2026-07-05
 prerequisites:

@@ -23,7 +23,7 @@ related_concepts:
   - "[[wiki/concepts/hr-analytics-ethics.md]]"
   - "[[wiki/concepts/people-analytics.md]]"
   - "[[wiki/concepts/ai-ethics.md]]"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

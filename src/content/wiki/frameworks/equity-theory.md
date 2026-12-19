@@ -15,7 +15,7 @@ sources:
   - "Adams & Freedman (1976). Equity theory revisited."
   - "Colquitt, J.A. (2001). On the dimensionality of organizational justice."
   - "Huseman, R.C. et al. (1987). A new perspective on equity theory."
-status: draft
+status: stable
 created: 2026-07-03
 updated: 2026-07-09
 related_concepts:

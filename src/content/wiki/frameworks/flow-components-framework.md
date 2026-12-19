@@ -16,7 +16,7 @@ related_concepts:
   - "[[wiki/concepts/flow-experience.md]]"
   - "[[wiki/concepts/intrinsic-extrinsic-motivation.md]]"
   - "[[wiki/concepts/optimal-experience.md]]"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

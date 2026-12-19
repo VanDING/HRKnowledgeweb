@@ -11,7 +11,7 @@ tags:
 sources:
   - "Doerr, Measure What Matters, 2018"
 source_lines: [1230, 1259]
-status: draft
+status: stable
 created: 2026-07-03
 updated: 2026-07-03
 related_concepts:

@@ -34,7 +34,7 @@ sources:
   - raw/canonical/law/hk/cap-059-factories-industrial-undertakings-ordinance/cap-059-factories-industrial-undertakings-ordinance.md
   - raw/canonical/law/hk/cap-282-employees-compensation-ordinance/cap-282-employees-compensation-ordinance.md
 source_lines: [208, 240, 262, 278, 312, 380, 418, 758, 766, 776, 896, 998, 1032]
-status: draft
+status: stable
 created: 2026-08-05
 updated: 2026-08-05
 related_concepts:

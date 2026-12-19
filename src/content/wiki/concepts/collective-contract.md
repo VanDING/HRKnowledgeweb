@@ -15,7 +15,7 @@ tags:
 sources:
   - "劳动和社会保障部:集体合同规定(2004)"
 source_lines: [15, 185]
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:

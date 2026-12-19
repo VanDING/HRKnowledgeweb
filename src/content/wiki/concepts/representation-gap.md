@@ -26,7 +26,7 @@ related_concepts:
   - "[[wiki/concepts/democratic-management.md]]"
 related_frameworks:
   - "[[wiki/frameworks/efficiency-equity-voice.md]]"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

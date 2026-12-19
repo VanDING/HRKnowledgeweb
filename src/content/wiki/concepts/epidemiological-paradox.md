@@ -14,7 +14,7 @@ tags:
 sources:
   - "Heine (2020): Ch13"
 source_lines: [20478, 20507]
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:

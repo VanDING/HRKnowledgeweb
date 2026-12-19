@@ -11,7 +11,7 @@ tags: ["decision-making"]
 sources:
   - "Sternberg & Sternberg (2016): Ch12"
 source_lines: [23000, 23350]
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:

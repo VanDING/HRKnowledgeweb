@@ -3,7 +3,7 @@ type: case
 title: SCI 殡葬行业的并购整合 (Service Corporation International)
 book_source: "Barney, J.B. & Hesterly, W.S. (2012), Strategic Management and Competitive Advantage (4e), Ch2, Ch10"
 source_lines: [3444, 3473]
-status: draft
+status: stable
 created: 2026-07-05
 description: "SCI 殡葬行业的并购整合 (Service Corporation International)"
 domains:

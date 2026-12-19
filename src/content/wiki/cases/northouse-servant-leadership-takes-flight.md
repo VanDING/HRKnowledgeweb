@@ -9,7 +9,7 @@ aliases:
 description: Northouse Servant Leadership Case 10.3——Herb Kelleher 和 Colleen Barrett 通过服务型领导创建西南航空独特的企业文化
 sources:
   - Northouse, Leadership 8e, Ch10, Case 10.3
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 source_lines:

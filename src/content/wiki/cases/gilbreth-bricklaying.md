@@ -7,7 +7,7 @@ aliases:
   - 砌砖动作研究
 book_source: "Taylor, F.W. (1911): Chapter II (citing Gilbreth, F.B.)"
 source_lines: [1496, 1525]
-status: draft
+status: stable
 created: 2026-07-04
 description: "Gilbreth 砌砖实验 (Bricklaying Motion Study)"
 domains:

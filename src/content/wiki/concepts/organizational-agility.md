@@ -19,7 +19,7 @@ tags:
 sources:
   - "外部研究: Teece, D. J., Peteraf, M., & Leih, S. (2016). Dynamic Capabilities and Organizational Agility: Risk, Uncertainty, and Strategy in the Innovation Economy. California Management Review, 58(4), 13-35."
   - "外部研究: Sull, D. (2009). How to Thrive in Turbulent Times. Harvard Business Review, 87(11), 78-88."
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 related_concepts:

@@ -11,7 +11,7 @@ domains:
 sources:
   - "国务院:住房公积金管理条例(2019修订)"
 source_lines: [4, 119]
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:

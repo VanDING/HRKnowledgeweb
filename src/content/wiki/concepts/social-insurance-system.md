@@ -14,7 +14,7 @@ sources:
   - "全国人大常委会:中华人民共和国社会保险法(2018修正)"
   - "国务院:社会保险费征缴暂行条例(2019)"
   - "国务院:社会保险经办条例(2023)"
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:

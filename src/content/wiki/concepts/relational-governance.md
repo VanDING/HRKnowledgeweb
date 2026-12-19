@@ -22,7 +22,7 @@ source_lines:
   - "[[wiki/concepts/soft-boundary-organizations.md]]"
   - "[[wiki/frameworks/appreciative-inquiry.md]]"
   - "[[wiki/frameworks/relational-leading.md]]"
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_playbooks:

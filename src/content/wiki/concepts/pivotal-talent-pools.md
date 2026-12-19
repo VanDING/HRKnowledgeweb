@@ -14,7 +14,7 @@ domains:
 sources:
   - "Cascio & Boudreau (2011): Chapter 4"
   - "Cascio & Boudreau (2011): Chapter 12"
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 share_link: https://share.note.sx/czk0sy1i#+bEko2VdADctPsrTpoopqQ

@@ -9,7 +9,7 @@ aliases:
 description: Northouse Authentic Leadership Case 9.2——Greg Mortenson 面对媒体对其慈善财务违规和书籍造假的质疑及调查
 sources:
   - Northouse, Leadership 8e, Ch9, Case 9.2
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 source_lines:

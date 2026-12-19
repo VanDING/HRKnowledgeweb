@@ -11,7 +11,7 @@ related_frameworks:
   - "[[wiki/frameworks/transformational-leadership.md]]"
   - "[[wiki/frameworks/agile-management.md]]"
   - "[[wiki/frameworks/situational-leadership.md]]"
-status: draft
+status: stable
 created: 2026-07-08
 updated: 2026-07-08
 ---

@@ -10,7 +10,7 @@ tags:
 sources:
   - "Kaplan, R.S. & Norton, D.P. (1996). The Balanced Scorecard."
   - "Kaplan, R.S. & Norton, D.P. (2001). The Strategy-Focused Organization."
-status: draft
+status: stable
 created: 2026-07-03
 updated: 2026-07-03
 related_concepts:

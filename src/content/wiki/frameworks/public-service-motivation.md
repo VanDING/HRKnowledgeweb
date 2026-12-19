@@ -7,7 +7,7 @@ domains:
   - public-sector-hr
 sources:
   - "Wikipedia, Public service motivation"
-status: draft
+status: stable
 created: 2026-07-08
 updated: 2026-07-08
 ---

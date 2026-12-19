@@ -7,7 +7,7 @@ aliases:
   - Duchenne Smile Study
 book_source: "Peterson (2006): Chapter 4"
 source_lines: [13002, 13032]
-status: draft
+status: stable
 created: 2026-07-05
 description: "Mills College 年册照片研究 (Mills College Yearbook Study)"
 domains:

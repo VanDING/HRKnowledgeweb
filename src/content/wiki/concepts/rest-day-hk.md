@@ -22,7 +22,7 @@ sources:
   - "香港法例第57章《僱傭條例》第21條"
   - "raw/canonical/law/hk/cap-057-employment-ordinance/cap-057-employment-ordinance.md"
 source_lines: [1332, 1380]
-status: draft
+status: stable
 created: 2026-08-05
 updated: 2026-08-05
 related_concepts:

@@ -18,7 +18,7 @@ tags:
 sources:
   - "Robbins, S.P. & Judge, T.A. (2019). Organizational Behavior (18e). Pearson, Chapters 2, 4, 16"
 source_lines: [16712, 16741]
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:

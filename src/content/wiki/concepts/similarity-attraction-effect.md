@@ -17,7 +17,7 @@ domains:
 sources:
   - "Baron & Branscombe, Social Psychology 13e, Ch7"
 source_lines: [13595, 13690]
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 related_concepts:

@@ -18,7 +18,7 @@ sources:
   - 'Burger (2008): Chapter 5'
   - 4878
   - 5080
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-06
 prerequisites:

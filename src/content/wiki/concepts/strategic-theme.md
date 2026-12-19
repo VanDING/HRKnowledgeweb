@@ -17,7 +17,7 @@ sources:
   - Kaplan & Norton, Strategy Maps, 2004, Ch12
   - Porter, M.E. (1996). What Is Strategy? HBR Nov-Dec（战略定位与运营效益的区别）
   - Mintzberg, H. (1994). The Rise and Fall of Strategic Planning, Ch4（战略规划的学派分歧）
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-07
 related_concepts:

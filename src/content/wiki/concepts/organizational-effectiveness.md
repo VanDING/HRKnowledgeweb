@@ -25,7 +25,7 @@ related_frameworks:
   - "[[wiki/frameworks/denison-culture-model.md]]"
   - "[[wiki/frameworks/schein-three-levels-of-culture.md]]"
   - "[[wiki/frameworks/schein-culture-model.md]]"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 has_evidence: true

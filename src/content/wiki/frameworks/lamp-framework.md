@@ -13,7 +13,7 @@ domains:
 sources:
   - "Cascio & Boudreau (2011): Chapter 1"
 source_lines: [108, 137]
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:

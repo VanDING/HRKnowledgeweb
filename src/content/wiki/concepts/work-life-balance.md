@@ -11,7 +11,7 @@ tags:
 sources:
   - Greenhaus, J.H. & Allen, T.D. (2011). Work-Family Balance. APA Handbook
   - "Wikipedia, Work–Life Balance"
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-18
 has_misconceptions: true

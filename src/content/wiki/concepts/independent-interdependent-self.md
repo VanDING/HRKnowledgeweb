@@ -26,7 +26,7 @@ sources:
   - "[[wiki/frameworks/cultural-psychology.md]]"
   - "[[wiki/frameworks/hofstede-cultural-dimensions.md]]"
   - "[[wiki/cases/olympic-gold-self-descriptions.md]]"
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:

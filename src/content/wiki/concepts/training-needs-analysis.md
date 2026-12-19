@@ -21,7 +21,7 @@ related_playbooks:
   - "[[wiki/playbooks/tna-process.md]]"
   - "[[wiki/playbooks/training-implementation.md]]"
 source_lines: [13910, 13930]
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

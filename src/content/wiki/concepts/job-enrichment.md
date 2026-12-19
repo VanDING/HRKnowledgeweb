@@ -20,7 +20,7 @@ sources:
   - "Herzberg, F. (1974). The wise old Turk. Harvard Business Review."
   - "Herzberg, F. (1993). Introduction to the Transaction Edition."
   - "Hackman, J. R. & Oldham, G. R. (1980). Work Redesign. Addison-Wesley, Ch3, Ch6."
-status: draft
+status: stable
 created: 2026-07-04
 updated: 2026-07-05
 related_concepts:

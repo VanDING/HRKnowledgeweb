@@ -21,7 +21,7 @@ sources:
   - 'Argyris, C. (2010): Chapter 5'
   - 'Argyris, C. (2010): Chapter 4'
   - Schein, E. H., Organizational Culture and Leadership, 3rd edition, 2004
-status: draft
+status: stable
 created: 2026-07-04
 updated: 2026-07-05
 related_concepts:

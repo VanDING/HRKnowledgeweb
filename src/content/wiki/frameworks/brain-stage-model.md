@@ -16,7 +16,7 @@ tags:
 sources:
   - "Rock, Your Brain at Work, 2009, Act I (Scene 1-6)"
 source_lines: [150, 908]
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 prerequisites:

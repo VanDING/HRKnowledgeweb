@@ -18,7 +18,7 @@ sources:
   - "Herzberg, F. (1966). Work and the Nature of Man."
   - "Windelband, W., History and Natural Science, 1894"
   - "Lewin, K., Field Theory in Social Science, 1951"
-status: draft
+status: stable
 created: 2026-07-04
 updated: 2026-07-05
 related_concepts:

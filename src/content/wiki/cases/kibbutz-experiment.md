@@ -8,7 +8,7 @@ aliases:
   - 基布兹实验
 book_source: "Buss (Ed.), The Handbook of EP, 2e; Buss (2019), Ch8"
 source_lines: [9745, 9944]
-status: draft
+status: stable
 created: 2026-07-06
 description: "以色列基布兹天然实验"
 domains:

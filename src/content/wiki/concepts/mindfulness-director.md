@@ -20,7 +20,7 @@ sources:
 source_lines:
   - 909
   - 993
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-08
 # Wikipedia Backfill: 2026-07-08

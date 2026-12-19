@@ -19,7 +19,7 @@ sources:
   - "Machungwa & Schmitt (1983). Work Motivation in a Developing Country. J. Applied Psychology, 68(1), 31-42."
   - "Backer, L. (1981). Journal of Labour Relations, 6(1), 49-65."
   - "Prakasam, R. (1982). Indian Journal of Social Work."
-status: draft
+status: stable
 created: 2026-07-04
 updated: 2026-07-05
 related_concepts:

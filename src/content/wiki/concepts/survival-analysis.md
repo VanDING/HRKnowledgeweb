@@ -10,7 +10,7 @@ tags:
   - hr
 sources:
   - Cox, D.R. (1972). Regression Models and Life-Tables. Journal of the Royal Statistical Society
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:

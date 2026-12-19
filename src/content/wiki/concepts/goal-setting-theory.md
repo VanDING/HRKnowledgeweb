@@ -12,7 +12,7 @@ domains:
 sources:
   - "Robbins, Organizational Behavior 18e, Ch7"
   - "Locke & Latham, A Theory of Goal Setting & Task Performance, 1990"
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 related_concepts:

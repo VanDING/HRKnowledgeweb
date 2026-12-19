@@ -14,7 +14,7 @@ sources:
   - "Tajfel & Turner (1986). The Social Identity Theory of Intergroup Behavior."
   - "Baron & Branscombe, Social Psychology 13e, Ch4"
   - "Baron & Branscombe, Social Psychology 13e, Ch6"
-status: draft
+status: stable
 created: 2026-07-03
 updated: 2026-07-05
 related_concepts: []

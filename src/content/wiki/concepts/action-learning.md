@@ -16,7 +16,7 @@ tags:
 sources:
   - "Robbins, S.P. & Judge, T.A. (2019). Organizational Behavior (18e). Pearson, Chapter 17 (OD methods), Chapter 16 (Training)"
 source_lines: [1927, 1957]
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:

@@ -18,7 +18,7 @@ related_concepts:
 related_frameworks:
   - "[[wiki/frameworks/trait-activation-theory.md]]"
   - "[[wiki/frameworks/big-five-personality-model.md]]"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

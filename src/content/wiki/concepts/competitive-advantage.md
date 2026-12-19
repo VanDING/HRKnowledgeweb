@@ -22,7 +22,7 @@ related_frameworks:
   - "[[wiki/frameworks/five-forces-framework.md]]"
   - "[[wiki/frameworks/resource-based-view.md]]"
   - "[[wiki/frameworks/value-proposition.md]]"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

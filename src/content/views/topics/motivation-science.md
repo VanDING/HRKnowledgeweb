@@ -50,7 +50,7 @@ wiki_related:
   - "wiki/metrics/motivating-potential-score.md"
 created: 2026-07-09
 updated: 2026-07-09
-status: draft
+status: stable
 ---
 
 # 动机科学 (Motivation Science)

@@ -7,7 +7,7 @@ domains:
   - talent-lifecycle
 sources:
   - "Wikipedia, Job sharing"
-status: draft
+status: stable
 created: 2026-07-08
 updated: 2026-07-08
 

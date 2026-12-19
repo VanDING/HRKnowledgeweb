@@ -11,7 +11,7 @@ domains:
   - metrics
 sources:
   - "Dessler, HRM 16e, Ch3"
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 source_lines: [4958, 4990]

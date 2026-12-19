@@ -22,7 +22,7 @@ related_concepts:
   - "[[wiki/frameworks/swot-analysis.md]]"
   - "[[wiki/concepts/competitive-advantage.md]]"
   - "[[wiki/frameworks/industry-structure-opportunities.md]]"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

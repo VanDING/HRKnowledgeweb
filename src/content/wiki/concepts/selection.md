@@ -31,7 +31,7 @@ related_evidence:
   - "[[wiki/evidence/lee-2019-honesty-humility-performance.md]]"
   - "[[wiki/evidence/mcdaniel-2007-situational-judgment.md]]"
   - "[[wiki/evidence/arthurs-day-2003-ac-dimensions.md]]"
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-08
 related_concepts:

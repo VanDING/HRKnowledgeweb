@@ -19,7 +19,7 @@ sources:
 
   - "Fischhoff (2012): Chapter 16"
 
-status: draft
+status: stable
 
 created: 2026-07-05
 

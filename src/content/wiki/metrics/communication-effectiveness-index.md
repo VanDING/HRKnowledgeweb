@@ -15,7 +15,7 @@ tags:
   - feedback
 sources:
   - "Robbins & Judge, Organizational Behavior 18e, Ch12"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 has_misinterpretations: true

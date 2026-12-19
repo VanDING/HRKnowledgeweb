@@ -19,7 +19,7 @@ tags:
 sources:
   - "Kahneman & Tversky, Judgment Under Uncertainty, 1982"
   - "Fischhoff, Judgment and Decision Making, 2012"
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 related_concepts:

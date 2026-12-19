@@ -10,7 +10,7 @@ tags: ["behavioral-economics"]
 sources:
   - "Kahneman, D., & Tversky, A. (1979). Prospect theory. Econometrica."
   - "Thaler, R. H. (2015). Misbehaving: The Making of Behavioral Economics. W. W. Norton, Ch2, Ch4"
-status: draft
+status: stable
 has_misconceptions: true
 created: 2026-07-05
 updated: 2026-07-05

@@ -3,7 +3,7 @@ type: case
 title: 头痛的支付意愿——条件价值评估中的价值观不稳定性
 book_source: Fischhoff (2012), Chapter 12
 source_lines: [3655, 3659]
-status: draft
+status: stable
 description: 通过臭氧健康影响（头痛）的支付意愿调查，揭示条件价值评估（Contingent Valuation）中价值观的不稳定性——"为消除最后一天的疲乏感"与"为每月消除所有症状"之间的支付意愿相差8.5倍
 domains:
   - decision-making

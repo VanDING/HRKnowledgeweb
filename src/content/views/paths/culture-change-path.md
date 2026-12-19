@@ -64,7 +64,7 @@ wiki_related:
   - "wiki/templates/psychological-safety-survey.md"
 created: 2026-07-09
 updated: 2026-07-09
-status: draft
+status: stable
 ---
 
 # 组织文化与变革路径

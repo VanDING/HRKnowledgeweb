@@ -3,7 +3,7 @@ type: case
 title: "Ciba-Geigy Company — 汽巴-嘉基公司文化案例"
 book_source: "Schein, E.H. with Schein, P. (2017). Organizational Culture and Leadership, 5th ed. Wiley, Ch4, Ch8, Ch10, Ch15."
 source_lines: [65, 94]
-status: draft
+status: stable
 created: 2026-07-05
 description: "Ciba-Geigy Company — 汽巴-嘉基公司文化案例"
 domains:

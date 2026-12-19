@@ -17,7 +17,7 @@ sources:
   - Colquitt, J. A., Scott, B. A., & LePine, J. A. (2007). Trust, trustworthiness, and trust propensity. JAP
   - "[[wiki/concepts/ethical-leadership.md]]"
   - "[[wiki/concepts/leader-member-exchange.md]]"
-status: draft
+status: stable
 created: 2026-07-18
 updated: 2026-07-18
 has_evidence: true

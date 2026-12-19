@@ -15,7 +15,7 @@ sources:
   - "[[wiki/playbooks/data-privacy-hr.md]]"
   - "[[wiki/concepts/employee-privacy-rights.md]]"
   - "[[wiki/concepts/ethics-in-hr.md]]"
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:

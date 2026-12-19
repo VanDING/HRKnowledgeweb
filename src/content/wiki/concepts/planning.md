@@ -20,7 +20,7 @@ related_concepts:
 related_frameworks:
   - "[[wiki/frameworks/critical-path-analysis.md]]"
   - "[[wiki/frameworks/pdca.md]]"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

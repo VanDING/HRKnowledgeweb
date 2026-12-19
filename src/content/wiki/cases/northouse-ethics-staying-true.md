@@ -9,7 +9,7 @@ aliases:
 description: Northouse Leadership Ethics Case 13.3——PEO公司在发现给少数族裔客户的合同报价过高后，面临重塑合同还是维持原议的伦理抉择
 sources:
   - Northouse, Leadership 8e, Ch13, Case 13.3
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 source_lines:

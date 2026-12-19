@@ -15,7 +15,7 @@ tags:
 sources:
   - "Noe (2023): Chapter 9"
   - "Noe et al. (2016): Chapter 6"
-status: draft
+status: stable
 created: 2026-07-04
 updated: 2026-07-05
 related_concepts:

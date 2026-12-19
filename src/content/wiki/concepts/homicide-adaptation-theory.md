@@ -13,7 +13,7 @@ tags:
 sources:
   - "Duntley, The Handbook of EP, 2e, Ch10"
 source_lines: [13806, 15201]
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:

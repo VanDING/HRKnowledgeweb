@@ -17,7 +17,7 @@ tags:
 sources:
   - "Nicholson (2016): Ch51"
 source_lines: [49548, 50200]
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:

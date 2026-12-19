@@ -7,7 +7,7 @@ aliases:
   - 组织认同的注意力偏差
 book_source: "Simon, Administrative Behavior (4th ed), 1947/1997, ChX"
 source_lines: [3319, 3338]
-status: draft
+status: stable
 created: 2026-07-05
 description: "密尔沃基游乐场争议——组织认同与注意力聚焦"
 domains:

@@ -15,7 +15,7 @@ related_concepts:
   - "[[wiki/concepts/financial-wellbeing.md]]"
 related_playbooks:
   - "[[wiki/playbooks/mental-health-first-aid.md]]"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 has_pitfalls: true

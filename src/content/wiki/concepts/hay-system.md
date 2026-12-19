@@ -11,7 +11,7 @@ tags:
 sources:
   - "Hay Group; Milkovich, G.T. et al. (2014). Compensation (11e)"
 source_lines: [46, 75]
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:

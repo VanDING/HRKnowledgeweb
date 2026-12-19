@@ -12,7 +12,7 @@ related_concepts:
   - "[[wiki/concepts/human-agency.md]]"
   - "[[wiki/concepts/reciprocal-determinism.md]]"
   - "[[wiki/concepts/social-influence.md]]"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

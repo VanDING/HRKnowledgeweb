@@ -3,7 +3,7 @@ type: case
 title: 脏弹疏散——公民在放射性恐怖袭击中的自愿决策能力
 book_source: Fischhoff (2012), Chapter 17
 source_lines: [5645, 5677]
-status: draft
+status: stable
 description: 通过放射性扩散装置（RDD/"脏弹"）袭击情景，评估公民是否具备在紧急情况下自主决定疏散或就地避难的能力，以及自愿遵从政策相对于戒严令的优越性
 domains:
   - decision-making

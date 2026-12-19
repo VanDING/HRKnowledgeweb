@@ -18,7 +18,7 @@ sources:
   - "Dessler, Human Resource Management 16e, Ch4-Ch7"
   - "Budd, Labor Relations: Striking a Balance 5e, Ch5"
 has_misconceptions: true
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-08
 related_concepts:

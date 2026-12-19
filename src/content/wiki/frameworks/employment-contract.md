@@ -9,7 +9,7 @@ sources:
   - "Wikipedia, Employment contract"
 related_frameworks:
   - "[[wiki/frameworks/at-will-employment.md]]"
-status: draft
+status: stable
 created: 2026-07-08
 updated: 2026-07-08
 ---

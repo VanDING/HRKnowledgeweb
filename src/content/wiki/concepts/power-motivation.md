@@ -24,7 +24,7 @@ source_lines:
   - "[[wiki/concepts/achievement-motivation.md]]"
   - "[[wiki/frameworks/field-theory-lewin.md]]"
   # 案例待建
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:

@@ -16,7 +16,7 @@ sources:
   - 'Teboul & Damier (2023): Ch10'
   - 1493
   - 1970
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 prerequisites:

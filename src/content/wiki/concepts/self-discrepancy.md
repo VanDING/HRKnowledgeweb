@@ -25,7 +25,7 @@ source_lines:
   - "[[wiki/frameworks/cognitive-dissonance.md]]"
   - "[[wiki/frameworks/cognitive-psychology.md]]"
   - "[[wiki/frameworks/erikson-psychosocial-stages.md]]"
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:

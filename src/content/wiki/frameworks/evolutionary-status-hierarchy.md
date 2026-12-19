@@ -18,7 +18,7 @@ tags:
 sources:
   - "van Vugt & Tybur (2016): Ch32"
 source_lines: [15324, 16200]
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 prerequisites:

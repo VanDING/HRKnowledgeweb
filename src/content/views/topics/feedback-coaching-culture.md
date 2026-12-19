@@ -22,7 +22,7 @@ views_related:
   "views/domains/psychology-foundation.md": "接受的心理学——人们如何接收和处理反馈"
   "views/topics/employee-experience.md": "反馈体验是员工体验旅程中的高频触点"
   "views/paths/learning-development-path.md": "教练文化是 T&D 体系的成熟形态"
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 ---

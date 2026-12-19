@@ -15,7 +15,7 @@ sources:
   (3e). Jossey-Bass.
 - Ulrich, D. et al. (2022). Victory Through Organization. McGraw Hill.
 has_failure_modes: true
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-09
 related_concepts:

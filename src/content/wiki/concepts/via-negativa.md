@@ -23,7 +23,7 @@ related_concepts:
   - "[[wiki/concepts/pareto-principle.md]]"
 related_frameworks:
   - "[[wiki/frameworks/antifragility.md]]"
-status: draft
+status: stable
 updated: 2026-07-18
 ---
 

@@ -18,7 +18,7 @@ tags:
 sources:
   - "Haselton, Nettle & Murray (2016): Ch41"
 source_lines: [32106, 32500]
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 prerequisites:

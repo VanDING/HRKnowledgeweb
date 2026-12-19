@@ -35,7 +35,7 @@ sources:
   - "[[wiki/cases/staples-omnichannel-paradox.md]]"
   - "[[wiki/frameworks/hrcs-competency-model.md]]"
   - "[[wiki/concepts/paradox-navigator.md]]"
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:

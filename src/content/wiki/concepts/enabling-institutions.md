@@ -16,7 +16,7 @@ tags:
 sources:
   - "Peterson (2006): Chapter 11"
 source_lines: [11404, 12653]
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:

@@ -17,7 +17,7 @@ tags:
 sources:
   - "Nyberg, Ulrich et al., The Age of HR, 2026, Ch56"
   - "Cascio, Investing in People 2e, Ch5"
-status: draft
+status: stable
 created: 2026-07-03
 updated: 2026-07-03
 related_concepts:

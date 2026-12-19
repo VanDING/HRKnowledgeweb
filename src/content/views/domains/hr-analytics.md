@@ -50,7 +50,7 @@ wiki_related:
   - "wiki/frameworks/training-roi-multi-level.md"
 created: 2026-07-06
 updated: 2026-07-08
-status: draft
+status: stable
 ---
 
 # HR 分析学 (HR Analytics)

@@ -15,7 +15,7 @@ related_concepts:
   - "[[wiki/concepts/knowledge-management.md]]"
 related_frameworks:
   - "[[wiki/frameworks/team-effectiveness-models.md]]"
-status: draft
+status: stable
 created: 2026-07-08
 updated: 2026-07-08
 ---

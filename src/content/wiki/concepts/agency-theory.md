@@ -18,7 +18,7 @@ tags:
 sources:
   - "Barney & Hesterly, Strategic Management and Competitive Advantage 4e, Ch8"
   - "Jensen & Meckling, Theory of the Firm, 1976"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 related_concepts:

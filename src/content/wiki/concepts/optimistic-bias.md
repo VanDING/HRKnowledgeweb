@@ -13,7 +13,7 @@ sources:
   - "Burger (2008): Chapter 8"
   - "Malmendier, U., & Tate, G. (2005). CEO overconfidence and corporate investment."
   - "Peterson (2006): Chapter 5"
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:

@@ -24,7 +24,7 @@ related_frameworks:
   - "[[wiki/frameworks/gallery-walk.md]]"
   - "[[wiki/frameworks/world-cafe.md]]"
   - "[[wiki/frameworks/experiential-learning-cycle.md]]"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

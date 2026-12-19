@@ -12,7 +12,7 @@ domains:
 sources:
   - "Rock, Quiet Leadership (2006), Step 5"
 source_lines: [6307, 7161]
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 prerequisites:

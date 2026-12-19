@@ -15,7 +15,7 @@ tags:
 sources:
   - "Dessler, HRM 16e, Ch8"
   - "Noe, Employee Training and Development, 9e"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 related_concepts:

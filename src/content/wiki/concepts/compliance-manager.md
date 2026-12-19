@@ -28,7 +28,7 @@ sources:
   - "[[wiki/concepts/compliance.md]]"
   - "[[wiki/cases/singapore-psd-compliance.md]]"
   - "[[wiki/frameworks/hrcs-competency-model.md]]"
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:

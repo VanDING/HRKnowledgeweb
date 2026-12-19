@@ -5,7 +5,7 @@ aliases:
   - Cognitive Development Information Processing
   - 信息加工发展
 description: 儿童中期的信息加工能力显著提升——注意力的选择性, 计划性, 执行功能(抑制控制, 工作记忆, 认知灵活性)均得到改善,支持更高效的阅读,
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 ---

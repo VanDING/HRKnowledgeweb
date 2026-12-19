@@ -31,7 +31,7 @@ wiki_related:
   - "wiki/templates/change-readiness-assessment.md"
 created: 2026-07-07
 updated: 2026-07-07
-status: draft
+status: stable
 ---
 
 # 组织变革沟通计划

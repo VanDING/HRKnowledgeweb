@@ -19,7 +19,7 @@ sources:
   - "Maslow (1970). Motivation and Personality, 2nd ed, Ch3-Ch4"
   - "Robbins & Judge (2019): Chapter 7"
   - "Spector, I-O Psychology 7e, Ch8"
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 prerequisites:

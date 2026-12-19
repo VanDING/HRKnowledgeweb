@@ -6,7 +6,7 @@ aliases:
   - Buss 1989 cross-cultural study
 book_source: "Buss (Ed.), The Handbook of EP, 2e; Buss (2019), Ch4"
 source_lines: [2083, 2282]
-status: draft
+status: stable
 created: 2026-07-06
 description: "Buss跨文化择偶偏好研究(37种文化)"
 domains:

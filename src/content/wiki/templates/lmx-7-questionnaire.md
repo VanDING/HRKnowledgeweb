@@ -9,7 +9,7 @@ domains:
   - decision-making
 sources:
   - "来源待补充"
-status: draft
+status: stable
 related_concepts:
   - "[[wiki/frameworks/leader-member-exchange.md]]"
 ---

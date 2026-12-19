@@ -2,7 +2,7 @@
 type: index
 title: Skills — AI技能函数(Placeholder)
 description: 封装好的原子化AI能力——可被Agent调用, Playbook编排, Prompt引用
-status: draft
+status: stable
 ---
 
 # Skills — AI技能函数

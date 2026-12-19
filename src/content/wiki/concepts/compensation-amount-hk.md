@@ -26,7 +26,7 @@ sources:
 source_lines:
   [869, 1137]
 status:
-  draft
+  stable
 created:
   2026-08-05
 updated:

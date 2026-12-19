@@ -21,7 +21,7 @@ sources:
 source_lines:
   - 29172
   - 29178
-status: draft
+status: stable
 created: 2026-07-04
 updated: 2026-07-04
 related_concepts:

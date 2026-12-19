@@ -26,7 +26,7 @@ related_concepts:
 related_frameworks:
   - "[[wiki/frameworks/smart-knowledge-base.md]]"
   - "[[wiki/frameworks/competency-star-map.md]]"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

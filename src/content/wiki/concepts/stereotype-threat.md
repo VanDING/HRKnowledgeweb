@@ -17,7 +17,7 @@ sources:
   - Baron & Branscombe, Social Psychology 13e, Ch4
   - Berk, Development Through the Lifespan 6e, Ch11
   - 'Heine (2020): Ch7'
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-06
 related_concepts:

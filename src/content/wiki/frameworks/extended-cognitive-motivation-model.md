@@ -18,7 +18,7 @@ related_frameworks:
   - "[[wiki/frameworks/motivation-diagnosis-framework.md]]"
   - "[[wiki/frameworks/rubicon-model.md]]"
   - "[[wiki/frameworks/flow-components-framework.md]]"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

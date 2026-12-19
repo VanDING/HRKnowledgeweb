@@ -14,7 +14,7 @@ related_sources:
   - "raw/canonical/law/work-injury-insurance-2010/work-injury-insurance.md"
   - "raw/canonical/law/medical-period-1994/medical-period.md"
 source_lines: [31502, 34301]
-status: draft
+status: stable
 created: 2026-07-03
 updated: 2026-07-03
 related_concepts:

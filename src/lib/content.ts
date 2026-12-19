@@ -440,7 +440,6 @@ export function cardTypeClass(dirName: string): string {
 
 export function statusLabel(status: string): string {
   const map: Record<string, string> = {
-    draft: "草稿",
     review: "待审核",
     stable: "稳定",
     extracted: "已提取",
@@ -450,7 +449,6 @@ export function statusLabel(status: string): string {
 
 export function statusColor(status: string): string {
   const map: Record<string, string> = {
-    draft: "bg-amber-100 text-amber-800",
     review: "bg-blue-100 text-blue-800",
     stable: "bg-emerald-100 text-emerald-800",
     extracted: "bg-purple-100 text-purple-800",

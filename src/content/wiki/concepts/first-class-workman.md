@@ -16,7 +16,7 @@ tags:
 sources:
   - "Taylor, F.W. (1911): Chapter I, Chapter II"
 source_lines: [82, 870]
-status: draft
+status: stable
 created: 2026-07-04
 updated: 2026-07-04
 related_concepts:

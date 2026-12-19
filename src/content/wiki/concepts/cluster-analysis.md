@@ -10,7 +10,7 @@ tags:
   - hr
 sources:
   - Hair, J.F. et al. (2019). Multivariate Data Analysis (8e). Cengage
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:

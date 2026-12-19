@@ -13,7 +13,7 @@ sources:
   - "[[wiki/concepts/recruiting.md]]"
   - "[[wiki/metrics/cost-per-hire.md]]"
   - "[[wiki/metrics/quality-of-hire.md]]"
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:

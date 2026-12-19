@@ -44,7 +44,7 @@ wiki_related:
   - "wiki/templates/strategy-map-canvas.md"
 created: 2026-07-06
 updated: 2026-07-06
-status: draft
+status: stable
 ---
 
 # HRBP 成长路径

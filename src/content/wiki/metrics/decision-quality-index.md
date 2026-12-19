@@ -18,7 +18,7 @@ sources:
   - "Robbins & Judge, OB 18e, Ch5"
   - "Fischhoff, Judgment and Decision Making, 2012"
   - "Simon, Administrative Behavior, 1947"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 related_concepts:

@@ -18,7 +18,7 @@ related_concepts:
   - "[[wiki/concepts/union-contract.md]]"
   - "[[wiki/concepts/collective-contract.md]]"
   - "[[wiki/concepts/employee-voice.md]]"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

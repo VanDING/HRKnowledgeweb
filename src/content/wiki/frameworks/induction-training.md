@@ -9,7 +9,7 @@ sources:
   - "Wikipedia, Induction training"
 related_concepts:
   - "[[wiki/frameworks/employee-engagement.md]]"
-status: draft
+status: stable
 created: 2026-07-08
 updated: 2026-07-08
 ---

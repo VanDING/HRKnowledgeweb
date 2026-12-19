@@ -25,7 +25,7 @@ related_concepts:
 related_frameworks:
   - "[[wiki/frameworks/employee-voice-framework.md]]"
   - "[[wiki/playbooks/grievance-procedure.md]]"
-status: draft
+status: stable
 created: 2026-07-08
 updated: 2026-07-08
 ---

@@ -16,7 +16,7 @@ tags:
 sources:
   - "Rock, Quiet Leadership (2006), Step 3"
 source_lines: [3710, 4341]
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:

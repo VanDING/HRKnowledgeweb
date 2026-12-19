@@ -47,7 +47,7 @@ related_concepts:
   - "[[wiki/concepts/legal-issues-in-hr.md]]"
   - "[[wiki/concepts/equal-pay.md]]"
   - "[[wiki/concepts/employer-sponsor-duty-hk.md]]"
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-08
 related_frameworks:

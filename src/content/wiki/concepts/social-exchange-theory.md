@@ -15,7 +15,7 @@ tags:
 sources:
   - "Cosmides & Tooby (2016): Ch25"
 source_lines: [531, 1000]
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:

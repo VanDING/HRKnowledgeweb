@@ -10,7 +10,7 @@ related_frameworks:
   - "[[wiki/frameworks/theory-x.md]]"
   - "[[wiki/frameworks/theory-y.md]]"
   - "[[wiki/frameworks/situational-leadership.md]]"
-status: draft
+status: stable
 created: 2026-07-08
 updated: 2026-07-08
 ---

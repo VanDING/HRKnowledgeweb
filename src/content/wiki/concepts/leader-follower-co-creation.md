@@ -11,7 +11,7 @@ domains:
 sources:
   - Northouse, Leadership 8e, Ch12
   - Uhl-Bien et al., Followership Theory, 2014
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 related_concepts:

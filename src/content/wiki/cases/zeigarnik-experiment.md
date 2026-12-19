@@ -12,7 +12,7 @@ tags:
 sources:
   - "Lewin, K. (1951). Field Theory in Social Science, Ch1"
 source_lines: [232, 261]
-status: draft
+status: stable
 related_concepts:
   - "[[wiki/concepts/tension-system.md]]"
   - "[[wiki/concepts/life-space.md]]"

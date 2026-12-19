@@ -3,7 +3,7 @@ type: case
 title: 光速测量——物理学专家判断中的过度自信与偏差
 book_source: Fischhoff (2012), Chapter 9
 source_lines: [2647, 2751]
-status: draft
+status: stable
 description: 通过分析物理常数（特别是光速）的历史测量数据，发现物理学家们对其测量不确定性的评估存在系统性的过度自信，这与心理学实验室研究中发现的偏差模式高度一致
 domains:
   - decision-making

@@ -13,7 +13,7 @@ sources:
 - Spector, Industrial-Organizational Psychology 7e, Ch4
 source_lines:
 - 'Spector, Industrial-Organizational Psychology 7e, Ch4: 4332-4346'
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:

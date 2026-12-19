@@ -3,7 +3,7 @@ type: case
 title: Virginia Mason 医疗中心转型
 book_source: "Teboul & Damier (2023), Ch6"
 source_lines: [184, 213]
-status: draft
+status: stable
 created: 2026-07-06
 description: "Virginia Mason 医疗中心转型"
 domains:

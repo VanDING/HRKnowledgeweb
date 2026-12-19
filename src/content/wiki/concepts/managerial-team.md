@@ -17,7 +17,7 @@ tags:
 sources:
   - "McGregor, The Human Side of Enterprise, 1960, Ch16"
 source_lines: [10939, 11560]
-status: draft
+status: stable
 created: 2026-07-04
 updated: 2026-07-05
 related_concepts:

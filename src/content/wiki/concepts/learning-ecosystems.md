@@ -18,7 +18,7 @@ tags:
 sources:
   - "Nyberg, Ulrich et al., The Age of HR, 2026, Ch19"
 source_lines: [2866, 3002]
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:

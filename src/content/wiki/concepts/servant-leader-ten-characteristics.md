@@ -11,7 +11,7 @@ domains:
 sources:
   - Northouse, Leadership 8e, Ch10
   - Greenleaf, Servant Leadership, 1977
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 related_concepts:

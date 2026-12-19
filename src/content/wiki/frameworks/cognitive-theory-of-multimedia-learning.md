@@ -6,7 +6,7 @@ domains:
   - training-development
 sources:
   - "learning-theories.com, Cognitive Theory of Multimedia Learning"
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 related_concepts:

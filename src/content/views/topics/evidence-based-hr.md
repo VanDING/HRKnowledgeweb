@@ -19,7 +19,7 @@ views_related:
   "views/domains/legal-ethics.md": "证据使用的伦理边界"
   "views/domains/hr-compliance.md": "数据分析中的隐私合规操作"
   "views/topics/ai-transformation.md": "AI 增强 HR 的数据分析能力"
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 ---

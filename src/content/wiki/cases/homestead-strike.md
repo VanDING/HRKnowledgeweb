@@ -2,7 +2,7 @@
 type: case
 title: "Homestead罢工 (1892)"
 book_source: "Budd, Labor Relations: Striking a Balance 5e, Ch3"
-status: draft
+status: stable
 created: 2026-07-07
 description: 1892年宾夕法尼亚州Homestead钢铁厂罢工——卡内基钢铁公司与工会之间的暴力冲突，美国劳工史上最著名的劳资对抗事件之一
 domains:

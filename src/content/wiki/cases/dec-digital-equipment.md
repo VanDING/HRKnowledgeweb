@@ -3,7 +3,7 @@ type: case
 title: "Digital Equipment Corporation (DEC) — 数字设备公司文化案例"
 book_source: "Schein, E.H. with Schein, P. (2017). Organizational Culture and Leadership, 5th ed. Wiley, Ch3, Ch8, Ch15, Ch16."
 source_lines: [61, 90]
-status: draft
+status: stable
 created: 2026-07-05
 description: "DEC — 数字设备公司文化案例"
 domains:

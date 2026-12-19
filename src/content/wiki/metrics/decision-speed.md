@@ -20,7 +20,7 @@ sources:
   - "Robbins & Judge, OB 18e, Ch5"
   - "Simon, Administrative Behavior, 1947"
   - "Kahneman, Thinking Fast and Slow, 2011"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 related_concepts:

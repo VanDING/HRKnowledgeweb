@@ -13,7 +13,7 @@ sources:
   - "Buss (2019). Evolutionary Psychology (6e)."
   - "Burger (2008): Chapter 9"
   - "Buss (Ed., 2016). The Handbook of Evolutionary Psychology (2e)."
-status: draft
+status: stable
 created: 2026-07-03
 updated: 2026-07-03
 related_concepts:

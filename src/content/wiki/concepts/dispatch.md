@@ -13,7 +13,7 @@ tags:
 sources:
   - "人力资源和社会保障部:劳务派遣暂行规定(2014)"
 source_lines: [15, 115]
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:

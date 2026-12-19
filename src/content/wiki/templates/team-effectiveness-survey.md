@@ -7,7 +7,7 @@ domains: ["OB", "HR", "management"]
 sources:
   - "Robbins & Judge (2019): Chapter 10"
 source_lines: [11480, 11510]
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:

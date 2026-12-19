@@ -12,7 +12,7 @@ tags:
 sources:
   - "Budd, J. Labor Relations: Striking a Balance, 5e, Ch1"
   - "Dessler, G. Human Resource Management, 16e, Ch6"
-status: draft
+status: stable
 related_concepts:
   - "[[wiki/concepts/labor-relations.md]]"
   - "[[wiki/concepts/hiring-practices.md]]"

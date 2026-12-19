@@ -18,7 +18,7 @@ sources:
   - Heifetz, Leadership Without Easy Answers, 1994
   - 9737
   - 9795
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 related_concepts:

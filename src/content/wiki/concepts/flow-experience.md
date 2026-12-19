@@ -22,7 +22,7 @@ sources:
   - "[[wiki/concepts/sensation-seeking.md]]"
   - "[[wiki/frameworks/extended-cognitive-motivation-model.md]]"
   - "[[wiki/concepts/flow-experience.md]]"
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:

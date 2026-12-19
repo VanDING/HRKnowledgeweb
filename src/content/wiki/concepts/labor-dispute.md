@@ -29,7 +29,7 @@ related_concepts:
 related_frameworks:
 related_playbooks:
   - "[[wiki/playbooks/minor-claims-board-claim-hk.md]]"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 

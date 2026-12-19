@@ -13,7 +13,7 @@ tags:
 sources:
   - "Porter, Competitive Strategy (1980), Ch12"
 source_lines: [3502, 3784]
-status: draft
+status: stable
 created: 2026-07-04
 updated: 2026-07-05
 related_concepts:

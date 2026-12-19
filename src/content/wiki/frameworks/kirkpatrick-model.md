@@ -20,7 +20,7 @@ sources:
   - "Noe, Employee Training & Development 9e, Ch6"
   - "learning-theories.com, Kirkpatrick Model"
 has_failure_modes: true
-status: draft
+status: stable
 created: 2026-07-03
 updated: 2026-07-08
 related_concepts:

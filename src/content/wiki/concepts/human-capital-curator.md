@@ -23,7 +23,7 @@ sources:
   - "Ulrich et al., Victory Through Organization, 2017, Ch9 (Human Capital Curator section, Westinghouse case)"
   - "Becker, G.S. (1964). Human Capital: A Theoretical and Empirical Analysis. University of Chicago Press, Ch2."
   - "Cappelli, P. (2008). Talent on Demand: Managing Talent in an Age of Uncertainty. Harvard Business Press, Ch3."
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:

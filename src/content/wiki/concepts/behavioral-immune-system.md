@@ -16,7 +16,7 @@ tags:
 sources:
   - "Schaller, The Handbook of EP, 2e, Ch7"
 source_lines: [10908, 11865]
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:

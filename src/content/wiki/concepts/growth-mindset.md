@@ -11,7 +11,7 @@ tags:
 sources:
   - "Dweck (2006). Mindset: The New Psychology of Success."
   - "Dweck & Leggett (1988). A social-cognitive approach to motivation and personality."
-status: draft
+status: stable
 created: 2026-07-03
 updated: 2026-07-03
 related_concepts:

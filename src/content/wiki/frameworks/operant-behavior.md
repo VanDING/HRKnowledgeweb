@@ -15,7 +15,7 @@ tags:
 sources:
   - "Skinner, Science and Human Behavior (1953): Ch5-Ch7"
 source_lines: [459, 846]
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 prerequisites:

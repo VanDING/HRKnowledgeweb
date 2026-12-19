@@ -16,7 +16,7 @@ court: "最高人民法院"
 judgment_year: 2021
 keywords: "民事 确认劳动关系 新业态用工 承揽、合作协议 实际履行 情况 劳动管理"
 source_pdf: "[[raw/canonical/law/cases/指导性案例237号：郎溪某服务外包有限公司诉徐某申确认劳动关系纠纷案.pdf]]"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

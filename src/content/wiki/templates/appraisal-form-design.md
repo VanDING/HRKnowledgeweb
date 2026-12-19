@@ -12,7 +12,7 @@ tags:
 sources:
   - "Aguinis, Performance Management 3e, Ch6"
 source_lines: [5859, 6058]
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-08
 has_common_errors: true

@@ -20,7 +20,7 @@ sources:
   - "Vroom, V.H. (1964). Work and Motivation. Wiley, Ch2（期望理论中的效价）"
   - "Atkinson, J.W. (1957). Motivational determinants of risk-taking behavior. Psychological Review, 64（成就动机理论中的效价）"
   - "Heckhausen, H. (1991). Motivation and Action. Springer, Ch3（Rubicon 模型中的效价与期望）"
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 related_concepts:

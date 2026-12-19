@@ -52,7 +52,7 @@ wiki_related:
   - "wiki/metrics/hr-roi.md"
 created: 2026-07-09
 updated: 2026-07-09
-status: draft
+status: stable
 ---
 
 # 绩效管理专业路径

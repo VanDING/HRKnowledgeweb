@@ -22,9 +22,10 @@ button, input, a, select { touch-action: manipulation; }
 #menu-toggle, .nav-short, #menu-toggle svg:last-child, .menu-open #menu-toggle svg:first-child,
 html:not(.dark-theme) .theme-icon-moon, .dark-theme .theme-icon-sun { display: none; }
 .menu-open #menu-toggle svg:last-child { display: block; }
+.hero-content { container-type: inline-size; }
 .hero-title {
   color: var(--color-ink-deep);
-  font-size: clamp(2rem, 9vw, 5.5rem);
+  font-size: min(9vw, 10cqi, 5.5rem);
   font-weight: 800;
   line-height: .92;
   letter-spacing: -.03em;
@@ -79,7 +80,7 @@ html:not(.dark-theme) .theme-icon-moon, .dark-theme .theme-icon-sun { display: n
     background-size: auto min(92vw, 95%) !important;
     opacity: .14 !important;
   }
-  .hero-title { line-height: 1; font-size: 9.5vw; }
+  .hero-title { line-height: 1; font-size: min(9.5vw, 10cqi); }
   .hero-title span { font-size: 7.6vw; }
   .home-hero .hero-pattern { opacity: .013 !important; }
   .home-hero .hero-title + p { margin-top: 1.25rem !important; font-size: .75rem !important; }

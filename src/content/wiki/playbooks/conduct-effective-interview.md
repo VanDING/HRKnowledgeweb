@@ -10,7 +10,7 @@ sources:
   - "Dessler, HRM 16e, Ch7"
 source_lines: [12082, 13697]
 has_pitfalls: true
-status: draft
+status: stable
 created: 2026-07-03
 updated: 2026-07-08
 related_concepts:

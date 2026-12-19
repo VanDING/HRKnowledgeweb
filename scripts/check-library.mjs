@@ -2,12 +2,16 @@ import assert from "node:assert/strict";
 import { existsSync, readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { load } from "js-yaml";
-import { SITE_ORIGIN } from "../src/lib/site.mjs";
+import { SITE_NAME, SITE_ORIGIN } from "../src/lib/site.mjs";
 import { makeSearch } from "../src/lib/search.ts";
 import { CARD_TYPES, DOMAINS, DOMAIN_BY_SLUG, VIEW_TYPES, resolveDomain } from "../src/lib/domains.ts";
 
 const root = fileURLToPath(new URL("../", import.meta.url));
 const read = (file) => readFileSync(root + file, "utf8");
+const home = read("dist/index.html");
+assert.ok(home.includes("HUMAN RESOURCES <span>KNOWLEDGE</span>"), "Homepage heading");
+assert.ok(home.includes(`<meta property="og:site_name" content="${SITE_NAME}">`), "Site name");
+assert.ok(read("dist/llms.txt").startsWith(`# ${SITE_NAME} OS`), "llms.txt site name");
 const items = JSON.parse(read("dist/search/index.json"));
 const search = makeSearch(items);
 const cards = items.filter((item) => item.dir !== "explore");
@@ -17,6 +21,7 @@ assert.equal(byURL.size, items.length, "Duplicate route");
 assert.equal(new Set(items.map((item) => item.id)).size, items.length, "Duplicate ID");
 const han = /\p{Script=Han}/u;
 for (const item of items) {
+  assert.notEqual(item.status, "draft", "Draft in public index: " + item.id);
   assert.match(item.title, han, "Missing Chinese title: " + item.id);
   if (!item.pending) assert.match(item.description, han, "Missing Chinese synopsis: " + item.id);
   assert.ok(
@@ -107,6 +112,7 @@ for (const row of evidence) {
   );
 }
 const rss = read("dist/feed.xml");
+assert.ok(rss.includes(`<title>${SITE_NAME}</title>`), "RSS channel name");
 assert.equal(rss.match(/<link>(.*?)<\/link>/)?.[1], SITE_ORIGIN, "RSS channel URL");
 assert.equal(rss.match(/<atom:link href="([^"]+)"/)?.[1], SITE_ORIGIN + "/feed.xml", "RSS self URL");
 const entries = [...rss.matchAll(/<item>([\s\S]*?)<\/item>/g)];

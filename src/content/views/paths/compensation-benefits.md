@@ -48,7 +48,7 @@ wiki_related:
   - "wiki/templates/okr-template.md"
 created: 2026-07-06
 updated: 2026-07-06
-status: draft
+status: stable
 ---
 
 # C&B 专业路径

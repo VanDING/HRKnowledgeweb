@@ -14,7 +14,7 @@ tags:
 sources:
   - "劳动部:企业职工患病或非因工负伤医疗期规定(1994)"
 source_lines: [11, 25]
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:

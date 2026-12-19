@@ -27,7 +27,7 @@ source_lines: [1448, 1770]
 related_playbooks:
   - "[[wiki/playbooks/mpf-compliance-hk.md]]"
   - "[[wiki/playbooks/severance-lsp-claim-hk.md]]"
-status: draft
+status: stable
 created: 2026-08-05
 updated: 2026-08-05
 related_concepts:

@@ -16,7 +16,7 @@ sources:
 related_concepts:
   - "[[wiki/concepts/group-incentives.md]]"
 source_lines: [24735, 24740]
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

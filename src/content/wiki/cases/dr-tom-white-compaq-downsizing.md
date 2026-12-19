@@ -12,7 +12,7 @@ related_concepts:
   - "[[wiki/concepts/employee-wellbeing.md]]"
 related_frameworks:
   - "[[wiki/frameworks/organizational-development.md]]"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

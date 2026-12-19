@@ -19,7 +19,7 @@ tags:
 sources:
   - "Cummings & Worley, Organization Development & Change 9e, Ch10"
 source_lines: [9611, 9710]
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:

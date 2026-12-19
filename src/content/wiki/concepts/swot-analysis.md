@@ -13,7 +13,7 @@ sources:
   - "[[wiki/playbooks/strategic-planning-process.md]]"
   - "[[wiki/concepts/competitive-advantage.md]]"
   - "[[wiki/concepts/porter-five-forces.md]]"
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:

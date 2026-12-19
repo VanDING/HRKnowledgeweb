@@ -18,7 +18,7 @@ tags:
 sources:
   - "Burger (2008): Chapter 6"
   - "Rock, Your Brain at Work, 2009, Scene 7-8"
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:

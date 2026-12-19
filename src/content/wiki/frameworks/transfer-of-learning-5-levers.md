@@ -7,7 +7,7 @@ domains:
   - performance-compensation
 sources:
   - "learning-theories.com, Five Levers of Transfer of Learning"
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 related_concepts:

@@ -18,7 +18,7 @@ tags:
 sources:
   - "Spector, I-O Psychology 7e, Ch6"
 source_lines: [7000, 7030]
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:

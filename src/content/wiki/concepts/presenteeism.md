@@ -14,7 +14,7 @@ sources:
   - "Armstrong, Armstrong's Handbook of Strategic HRM 8e, Ch27"
   - "Spector, I-O Psychology 7e, Ch11"
   - "Robbins & Judge, Organizational Behavior 18e, Ch17"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 has_misconceptions: true

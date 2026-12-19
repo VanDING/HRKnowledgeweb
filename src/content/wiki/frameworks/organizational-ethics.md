@@ -13,7 +13,7 @@ related_concepts:
   - "[[wiki/concepts/code-of-conduct.md]]"
   - "[[wiki/concepts/ethics-and-corporate-culture.md]]"
   - "[[wiki/concepts/compliance.md]]"
-status: draft
+status: stable
 created: 2026-07-08
 updated: 2026-07-08
 ---

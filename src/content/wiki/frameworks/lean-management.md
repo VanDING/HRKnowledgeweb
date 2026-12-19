@@ -21,7 +21,7 @@ related_frameworks:
   - "wiki/frameworks/design-thinking.md"
   - "wiki/frameworks/systems-thinking.md"
   - "wiki/frameworks/facilitation.md"
-status: draft
+status: stable
 created: 2026-07-08
 updated: 2026-07-08
 ---

@@ -3,7 +3,7 @@ type: case
 title: "Samuelson 的赌注"
 book_source: "Thaler, R. H. (2015). Misbehaving: The Making of Behavioral Economics. W. W. Norton, Ch20"
 source_lines: [1622, 1651]
-status: draft
+status: stable
 created: 2026-07-05
 description: "Samuelson 的赌注"
 domains:

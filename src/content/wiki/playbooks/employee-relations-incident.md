@@ -15,7 +15,7 @@ sources:
 related_sources:
   - "raw/canonical/law/contract-law-2012/contract-law.md"
   - "raw/canonical/law/labor-law-2018/labor-law.md"
-status: draft
+status: stable
 created: 2026-07-03
 updated: 2026-07-03
 related_concepts:

@@ -8,7 +8,7 @@ aliases:
 description: Northouse Path-Goal Theory Case 6.1——Brako工厂三位主管的不同领导风格对三班次员工动机和生产力的影响
 sources:
   - Northouse, Leadership 8e, Ch6, Case 6.1
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 source_lines:

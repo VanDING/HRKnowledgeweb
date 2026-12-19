@@ -10,7 +10,7 @@ domains: ["psychology", "developmental-psychology"]
 sources:
   - "Berk, Development Through the Lifespan 6e, Ch3"
 source_lines: [7046, 7140]
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:

@@ -14,7 +14,7 @@ sources:
 related_concepts:
   - "[[wiki/concepts/economies-of-scope.md]]"
 source_lines: [2775, 2795]
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

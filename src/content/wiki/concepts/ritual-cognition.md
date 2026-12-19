@@ -16,7 +16,7 @@ tags:
 sources:
   - "Legare & Watson-Jones (2016): Ch34"
 source_lines: [19193, 19800]
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:

@@ -3,7 +3,7 @@ type: case
 title: "BP Deepwater Horizon Safety Failure"
 book_source: "Dessler (2020), Chapter 16"
 source_lines: [33476, 33506]
-status: draft
+status: stable
 created: 2026-07-05
 description: "BP Deepwater Horizon Safety Failure"
 domains:

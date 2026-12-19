@@ -18,7 +18,7 @@ tags:
 sources:
   - "Simon(1947/1997): Chapter I, Chapter VII, Chapter VIII, Chapter IX, Chapter X"
 source_lines: [251, 280]
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 prerequisites:

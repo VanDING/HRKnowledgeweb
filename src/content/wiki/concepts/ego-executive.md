@@ -24,7 +24,7 @@ source_lines:
   - "[[wiki/concepts/emotion-gestalt.md]]"
   - "[[wiki/frameworks/gestalt-psychology.md]]"
   - "[[wiki/frameworks/behaviour-environment-model.md]]"
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:

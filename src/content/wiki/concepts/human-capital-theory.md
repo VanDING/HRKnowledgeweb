@@ -18,7 +18,7 @@ sources:
   - "Maslow, 1954/1970. Motivation and Personality. Harper & Row."
   - "Armstrong, SHRM Handbook 8e, Ch1, Ch7"
 has_misconceptions: true
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-08
 related_concepts:

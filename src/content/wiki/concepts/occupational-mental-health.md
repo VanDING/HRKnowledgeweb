@@ -21,7 +21,7 @@ sources:
   - "Spector, I-O Psychology 7e, Ch11"
   - "Warr, P. (1987). Work, Unemployment, and Mental Health. Oxford University Press."
   - "Walton, R. E. (1974). Quality of Working Life: What Is It? Sloan Management Review, 15(1), 11-21."
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 related_concepts:

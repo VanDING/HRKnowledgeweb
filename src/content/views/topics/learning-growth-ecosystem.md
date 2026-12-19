@@ -60,7 +60,7 @@ wiki_related:
   - "wiki/metrics/training-roi.md"
 created: 2026-07-09
 updated: 2026-07-09
-status: draft
+status: stable
 ---
 
 # 学习与成长生态 (Learning & Growth Ecosystem)

@@ -31,7 +31,7 @@ wiki_related:
   - "wiki/templates/team-effectiveness-survey.md"
 created: 2026-07-07
 updated: 2026-07-07
-status: draft
+status: stable
 ---
 
 # 员工敬业度调查

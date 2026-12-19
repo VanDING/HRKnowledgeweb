@@ -17,7 +17,7 @@ court: "最高人民法院"
 judgment_year: 2022
 keywords: "民事 劳动争议 确认劳动关系 新业态用工 网络主播 经纪 合同 不存在劳动关系"
 source_pdf: "[[raw/canonical/law/cases/指导性案例239号：王某诉北京某文化传媒有限公司劳动争议案.pdf]]"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

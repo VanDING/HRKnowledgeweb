@@ -11,7 +11,7 @@ domains:
 sources:
   - "Noe, Employee Training & Development, 8e, Ch2"
 source_lines: [1152, 1210]
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 related_concepts:

@@ -6,7 +6,7 @@ aliases:
   - The Rock Obstacle
 book_source: "Kotter, Leading Change (2012), Ch1"
 source_lines: [191, 220]
-status: draft
+status: stable
 created: 2026-07-05
 description: "Ralph 「The Rock「 / Financial Services — 关键主管如何扼杀变革"
 domains:

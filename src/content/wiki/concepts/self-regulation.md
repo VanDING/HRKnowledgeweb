@@ -15,7 +15,7 @@ tags:
 sources:
   - 'Bandura (1986): Chapter 8'
   - 'Burger (2008): Chapter 15'
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-09
 related_concepts:

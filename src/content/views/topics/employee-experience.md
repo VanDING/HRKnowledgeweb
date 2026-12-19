@@ -22,7 +22,7 @@ views_related:
   "views/domains/change-management.md": "变革中的员工体验管理"
   "views/topics/ob-psychology.md": "心理学基础是理解'人在组织中的感受'的理论根"
   "views/topics/talent-lifecycle.md": "人才全生命周期——EX 的过程框架"
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 ---

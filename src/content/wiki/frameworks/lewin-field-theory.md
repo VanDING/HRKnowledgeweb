@@ -19,7 +19,7 @@ sources:
   - "Lewin, K. (1936). Principles of Topological Psychology. McGraw-Hill."
   - "Lewin, K. (1938). The Conceptual Representation and the Measurement of Psychological Forces."
   - "Bourdieu & Wacquant, An Invitation to Reflexive Sociology, 1992, Ch1"
-status: draft
+status: stable
 created: 2026-07-04
 updated: 2026-07-05
 prerequisites: []

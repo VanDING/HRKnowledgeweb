@@ -36,7 +36,7 @@ wiki_related:
   - "wiki/concepts/employers-liability-insurance-hk.md"
 created: 2026-07-08
 updated: 2026-07-08
-status: draft
+status: stable
 ---
 
 # 人力资源合规 (HR Compliance)

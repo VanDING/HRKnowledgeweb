@@ -21,7 +21,7 @@ sources:
   - "Becker, Huselid & Ulrich, The HR Scorecard, Ch8"
   - "Dessler, HRM 16e, Ch3"
   - "Kaplan & Norton, Strategy Maps, 2004, Ch2"
-status: draft
+status: stable
 created: 2026-07-03
 updated: 2026-07-05
 related_concepts:

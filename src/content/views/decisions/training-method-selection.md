@@ -32,7 +32,7 @@ wiki_related:
   - "wiki/playbooks/training-transfer.md"
 created: 2026-07-09
 updated: 2026-07-09
-status: draft
+status: stable
 ---
 
 # 培训方式选择

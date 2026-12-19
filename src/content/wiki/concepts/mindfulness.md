@@ -19,7 +19,7 @@ related_concepts:
   - "wiki/concepts/stress-management.md"
   - "wiki/concepts/attention-density.md"
   - "wiki/concepts/emotional-intelligence.md"
-status: draft
+status: stable
 created: 2026-07-08
 updated: 2026-07-08
 ---

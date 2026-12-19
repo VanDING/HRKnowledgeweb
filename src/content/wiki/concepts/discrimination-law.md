@@ -31,7 +31,7 @@ related_concepts:
   - "[[wiki/concepts/eeo-compliance.md]]"
   - "[[wiki/concepts/equal-employment-opportunity.md]]"
   - "[[wiki/concepts/sex-discrimination-hk.md]]"
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 has_misconceptions:

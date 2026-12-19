@@ -10,7 +10,7 @@ book_source: "Spector, I-O Psychology 7e, Ch10"
 related_concepts:
   - "[[wiki/concepts/employee-turnover.md]]"
   - "[[wiki/concepts/job-satisfaction.md]]"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

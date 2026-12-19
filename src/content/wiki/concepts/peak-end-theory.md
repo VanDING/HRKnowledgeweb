@@ -22,7 +22,7 @@ source_lines:
   # 待创建
   - "[[wiki/metrics/hedonic-value.md]]"
   - "[[wiki/concepts/subjective-well-being.md]]"
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 ---

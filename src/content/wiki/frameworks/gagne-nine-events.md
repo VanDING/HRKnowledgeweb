@@ -16,7 +16,7 @@ sources:
   - "Gagné, R.M., Briggs, L.J. & Wager, W.W. (1992). Principles of Instructional Design 4e, Ch4-Ch7（教学设计原理：九大事件的操作化）"
   - "Merrill, M.D. (2002). First Principles of Instruction. ETR&D, 50(3)（首要教学原理与加涅的对比）"
   - "Bloom, B.S. (1956). Taxonomy of Educational Objectives, Ch1-Ch2（教育目标分类学与加涅的互补）"
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 related_concepts:

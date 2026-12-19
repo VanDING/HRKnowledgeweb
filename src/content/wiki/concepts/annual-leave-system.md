@@ -13,7 +13,7 @@ tags:
 sources:
   - "国务院:职工带薪年休假条例(2007)"
   - "人力资源和社会保障部:企业职工带薪年休假实施办法(2008)"
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:

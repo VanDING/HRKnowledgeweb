@@ -7,7 +7,7 @@ aliases:
   - 行政谚语案例
 book_source: "Simon, Administrative Behavior (4th ed), 1947/1997, ChII"
 source_lines: [501, 520]
-status: draft
+status: stable
 created: 2026-07-05
 description: "卫生局组织设计争议——行政谚语的经典例证"
 domains:

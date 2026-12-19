@@ -7,7 +7,7 @@ aliases:
   - Harvard Grant Study
 book_source: "Peterson (2006): Chapter 5"
 source_lines: [13738, 13768]
-status: draft
+status: stable
 created: 2026-07-05
 description: "Harvard Grant Study 乐观性编码研究"
 domains:

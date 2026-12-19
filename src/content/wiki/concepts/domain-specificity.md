@@ -18,7 +18,7 @@ sources:
   - 5310
   - "[[wiki/concepts/evolved-psychological-mechanism.md]]"
   - "[[wiki/frameworks/standard-social-science-model.md]]"
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:

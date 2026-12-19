@@ -37,7 +37,7 @@ wiki_related:
   - "wiki/concepts/employee-involvement.md"
 created: 2026-07-06
 updated: 2026-07-08
-status: draft
+status: stable
 ---
 
 # 员工关系 (Employee Relations)

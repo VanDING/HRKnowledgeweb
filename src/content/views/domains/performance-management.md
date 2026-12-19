@@ -54,7 +54,7 @@ wiki_related:
   - "wiki/cases/omega-inc-pm-failure.md"
 created: 2026-07-09
 updated: 2026-07-09
-status: draft
+status: stable
 ---
 
 # 绩效管理 (Performance Management)

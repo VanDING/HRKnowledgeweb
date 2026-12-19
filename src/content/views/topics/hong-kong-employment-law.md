@@ -28,7 +28,7 @@ wiki_related:
   - "wiki/playbooks/termination-process-hk.md"
 created: 2026-08-20
 updated: 2026-08-20
-status: draft
+status: stable
 ---
 
 # 香港雇佣法律 (Hong Kong Employment Law)

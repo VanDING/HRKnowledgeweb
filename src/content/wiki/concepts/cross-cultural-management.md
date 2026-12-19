@@ -16,7 +16,7 @@ sources:
   - "Schein, 2017. Organizational Culture and Leadership (5th ed.). Wiley, Ch6, Ch7."
 source_lines: [84, 113]
 has_misconceptions: true
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-08
 related_concepts:

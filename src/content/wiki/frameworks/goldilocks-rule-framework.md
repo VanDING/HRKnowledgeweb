@@ -14,7 +14,7 @@ source_kb_url: https://github.com/deepkanwal/mentalmodelsbox-data
 confidence: confirmed
 mining_date: 2026-07-05
 validated_against: Csikszentmihalyi 1990
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-09
 related_concepts:

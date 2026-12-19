@@ -58,7 +58,7 @@ wiki_related:
   - "wiki/templates/career-development-plan.md"
 created: 2026-07-06
 updated: 2026-07-06
-status: draft
+status: stable
 ---
 
 # 领导力发展路径

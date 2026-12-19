@@ -8,7 +8,7 @@ domains:
 sources:
   - "Dessler, HRM 16e, Ch13"
   - "Dessler, HRM 16e, Ch3"
-status: draft
+status: stable
 created: 2026-07-03
 updated: 2026-07-03
 related_concepts:

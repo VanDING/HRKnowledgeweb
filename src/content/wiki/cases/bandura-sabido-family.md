@@ -12,7 +12,7 @@ related_concepts:
   - "[[wiki/concepts/social-diffusion-innovation.md]]"
   - "[[wiki/frameworks/observational-learning.md]]"
   - "[[wiki/concepts/vicarious-learning.md]]"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

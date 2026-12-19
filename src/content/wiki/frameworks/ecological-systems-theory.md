@@ -16,7 +16,7 @@ domains:
 sources:
   - "Berk, Development Through the Lifespan 6e, Ch1"
 source_lines: [2338, 2400]
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:

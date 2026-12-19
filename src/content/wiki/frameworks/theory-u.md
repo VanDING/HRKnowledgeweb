@@ -21,7 +21,7 @@ related_frameworks:
 related_concepts:
   - "[[wiki/concepts/organizational-learning.md]]"
   - "[[wiki/concepts/sensemaking.md]]"
-status: draft
+status: stable
 created: 2026-07-08
 updated: 2026-07-08
 ---

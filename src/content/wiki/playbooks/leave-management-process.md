@@ -13,7 +13,7 @@ related_sources:
   - "raw/canonical/law/annual-leave-implementation-2008/annual-leave-implementation.md"
   - "raw/canonical/law/labor-law-2018/labor-law.md"
 source_lines: [25695, 27782]
-status: draft
+status: stable
 created: 2026-07-03
 updated: 2026-07-03
 related_concepts:

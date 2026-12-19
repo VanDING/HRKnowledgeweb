@@ -16,7 +16,7 @@ sources:
   - House et al., Culture, Leadership, and Organizations, 2004
   - 15758
   - 15763
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 related_concepts:

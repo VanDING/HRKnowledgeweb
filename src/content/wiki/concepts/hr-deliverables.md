@@ -25,7 +25,7 @@ source_lines:
   - "Becker, Huselid & Ulrich, The HR Scorecard, Ch3"
   - "Fitz-enz, J. (2009). The ROI of Human Capital: Measuring the Economic Value of Employee Performance. AMACOM, Ch1."
   - "Kaplan, R.S. & Norton, D.P. (1996). The Balanced Scorecard. Harvard Business School Press, Ch2."
-status: draft
+status: stable
 created: 2026-07-03
 updated: 2026-07-21
 related_concepts:

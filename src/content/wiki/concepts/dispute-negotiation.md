@@ -20,7 +20,7 @@ tags:
 sources:
   - "Budd, Labor Relations: Striking a Balance 5e, Ch8"
   - "人力资源和社会保障部:企业劳动争议协商调解规定(2011)"
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-08
 related_concepts:

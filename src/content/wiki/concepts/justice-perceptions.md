@@ -11,7 +11,7 @@ sources:
   - "Colquitt et al. (2001); Greenberg (1990)"
 related_concepts:
   - "wiki/concepts/equity-theory.md"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 

@@ -17,7 +17,7 @@ tags:
 sources:
   - "外部研究: Atkinson, J. W. (1957). Motivational Determinants of Risk-Taking Behavior. Psychological Review, 64(6), 359-372."
   - "外部研究: McClelland, D. C., Atkinson, J. W., Clark, R. A., & Lowell, E. L. (1953). The Achievement Motive. Appleton-Century-Crofts."
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 related_concepts:

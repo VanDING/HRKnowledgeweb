@@ -14,7 +14,7 @@ tags:
 sources:
   - 'Sternberg & Sternberg (2016): Ch1'
   - 'Burger (2008): Ch15, Ch16'
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:

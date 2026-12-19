@@ -3,7 +3,7 @@ type: case
 title: 赌博游戏实验——过度自信偏差的行为经济学验证
 book_source: Fischhoff (2012), Chapter 7
 source_lines: [2125, 2191]
-status: draft
+status: stable
 description: 通过精心设计的赌博游戏实验，实证验证被试对自身知识准确度的过度自信：被试愿意接受对自己极为不利的赌注，因为他们高估了自己答案的正确概率
 domains:
   - decision-making

@@ -22,7 +22,7 @@ sources:
   - Kaplan & Norton, Strategy Maps, 2004, Ch8
   - Kaplan & Norton, Strategy Maps, 2004, Ch9
   - Kaplan & Norton, Strategy Maps, 2004, Ch10
-status: draft
+status: stable
 created: 2026-07-03
 updated: 2026-07-05
 related_concepts:

@@ -15,7 +15,7 @@ tags:
 sources:
   - "Noe (2023): Chapter 1"
 source_lines: [1015, 1110]
-status: draft
+status: stable
 created: 2026-07-04
 updated: 2026-07-05
 prerequisites:

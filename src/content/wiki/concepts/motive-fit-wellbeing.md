@@ -18,7 +18,7 @@ tags:
 sources:
   - "外部研究: Hofer, J., & Busch, H. (2011). When the Needs for Affiliation and for Power Are Satisfied: The Relationship between the Implicit Power Motive and Subjective Well-Being. Journal of Personality, 79(5), 1015-1046."
   - "外部研究: Schüler, J., Job, V., Fröhlich, S. M., & Brandstätter, V. (2008). A High Implicit Affiliation Motive Does Not Always Make You Happy: A Test of the Motive Fit Model. Motivation and Emotion, 32(3), 231-242."
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 related_concepts:

@@ -18,7 +18,7 @@ sources:
   - "[[wiki/frameworks/ulrich-hr-roles.md]]"
   - 395
   - 800
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 ---

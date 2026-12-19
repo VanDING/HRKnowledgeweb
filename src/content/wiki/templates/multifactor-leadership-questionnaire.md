@@ -11,7 +11,7 @@ domains:
   - performance-management
 sources:
   - "来源待补充"
-status: draft
+status: stable
 related_concepts:
   - "[[wiki/concepts/transformational-leadership-northouse.md]]"
 ---

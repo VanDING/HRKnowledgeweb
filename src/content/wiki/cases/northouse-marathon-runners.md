@@ -8,7 +8,7 @@ aliases:
 description: Northouse Situational Approach Case 5.1——David Abruzzo 作为马拉松教练面对三组不同准备度的跑者，需要根据每组的发展水平调整领导风格
 sources:
   - Northouse, Leadership 8e, Ch5, Case 5.1
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 source_lines:

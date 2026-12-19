@@ -2,7 +2,7 @@
 type: case
 title: "Mother Jones (1837-1930)"
 book_source: "Budd, Labor Relations: Striking a Balance 5e, Ch3"
-status: draft
+status: stable
 created: 2026-07-07
 description: "美国劳工运动史上最具标志性的女性组织者——Mother Jones（琼斯母亲），被称为'美国最危险的女人'"
 domains:

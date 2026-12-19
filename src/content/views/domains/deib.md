@@ -54,7 +54,7 @@ wiki_related:
   - "wiki/frameworks/equity-theory.md"
 created: 2026-07-08
 updated: 2026-07-08
-status: draft
+status: stable
 ---
 
 # 多元、公平、包容与归属 (DEIB)

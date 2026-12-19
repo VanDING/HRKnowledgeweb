@@ -41,7 +41,7 @@ related_concepts:
   - "[[wiki/concepts/rest-day-hk.md]]"
   - "[[wiki/concepts/sickness-allowance-hk.md]]"
   - "[[wiki/concepts/maternity-protection-hk.md]]"
-status: draft
+status: stable
 created: 2026-08-05
 updated: 2026-08-05
 related_playbooks:

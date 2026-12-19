@@ -20,7 +20,7 @@ tags:
 sources:
   - "Simon(1947/1997): Chapter IV"
   - "March & Simon(1958): Organizations"
-status: draft
+status: stable
 created: 2026-07-04
 updated: 2026-07-05
 prerequisites:

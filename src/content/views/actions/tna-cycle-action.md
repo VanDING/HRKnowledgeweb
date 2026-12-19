@@ -36,7 +36,7 @@ wiki_related:
   - "wiki/templates/training-needs-assessment.md"
 created: 2026-07-09
 updated: 2026-07-09
-status: draft
+status: stable
 ---
 
 # 培训需求分析与年度规划指南

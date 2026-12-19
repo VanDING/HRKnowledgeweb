@@ -17,7 +17,7 @@ tags:
 sources:
   - "Maslow (1970). Motivation and Personality, 2nd ed, Ch5, Ch16"
 source_lines: [3589, 3615]
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:

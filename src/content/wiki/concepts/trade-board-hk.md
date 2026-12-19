@@ -22,7 +22,7 @@ sources:
   - "香港法例第63章《行業委員會條例》第4條"
   - raw/canonical/law/hk/cap-063-trade-boards-ordinance/cap-063-trade-boards-ordinance.md
 source_lines: [11, 44]
-status: draft
+status: stable
 created: 2026-08-05
 updated: 2026-08-05
 related_concepts:

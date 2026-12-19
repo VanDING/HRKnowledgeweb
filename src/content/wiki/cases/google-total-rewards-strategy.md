@@ -3,7 +3,7 @@ type: case
 title: "Google Total Rewards Strategy"
 book_source: "Dessler (2020), Chapter 13"
 source_lines: [18314, 18344]
-status: draft
+status: stable
 created: 2026-07-05
 description: "Google Total Rewards Strategy"
 domains:

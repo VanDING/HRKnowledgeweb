@@ -10,7 +10,7 @@ tags:
 sources:
   - "Heine (2020): Ch1"
   - "Herdt (1981)"
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts: []

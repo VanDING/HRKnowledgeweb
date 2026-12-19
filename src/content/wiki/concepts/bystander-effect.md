@@ -11,7 +11,7 @@ domains:
 sources:
   - Baron & Branscombe, Social Psychology 13e, Ch9
   - Darley & Latané (1968). Journal of Personality and Social Psychology
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:

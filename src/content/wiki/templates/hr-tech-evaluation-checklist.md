@@ -13,7 +13,7 @@ domains:
 sources:
   - "Dessler, HRM 16e, Ch3"
   - "Armstrong, Armstrong's Handbook of Strategic HRM 8e, Ch28 (Digital HRM)"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 has_pitfalls: true

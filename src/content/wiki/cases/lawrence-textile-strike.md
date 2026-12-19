@@ -2,7 +2,7 @@
 type: case
 title: "Lawrence纺织罢工 (1912)"
 book_source: "Budd, Labor Relations: Striking a Balance 5e, Ch3"
-status: draft
+status: stable
 created: 2026-07-07
 description: 1912年马萨诸塞州Lawrence纺织工人罢工——IWW（世界产业工人联盟）的最大胜利，2万名工人跨民族团结，成功抵制减薪
 domains:

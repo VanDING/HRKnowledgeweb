@@ -23,7 +23,7 @@ sources:
   - "Edmondson, The Fearless Organization, 2018, Intro"
   - "Humble Inquiry: The Gentle Art of Asking Instead of Telling, Edgar H. Schein, 2013"
   - "The Five Keys to a Successful Google Team, Google re:Work, 2015"
-status: draft
+status: stable
 created: 2026-07-03
 updated: 2026-07-05
 leadsto:

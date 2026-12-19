@@ -16,7 +16,7 @@ tags:
 sources:
   - "Koffka (1935): Ch2"
 source_lines: [407, 412]
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 prerequisites:

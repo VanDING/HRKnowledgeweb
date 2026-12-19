@@ -102,7 +102,7 @@ wiki_related:
   - "wiki/metrics/absenteeism-rate.md"
 created: 2026-07-09
 updated: 2026-07-09
-status: draft
+status: stable
 ---
 
 # 组织行为学 (Organizational Behavior)

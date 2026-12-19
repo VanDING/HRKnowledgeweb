@@ -12,7 +12,7 @@ domains:
   - hr-analytics
 sources:
   - "Armstrong, Armstrong's Handbook of Strategic HRM 8e, Ch27"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 has_misinterpretations: true

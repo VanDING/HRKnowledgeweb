@@ -17,7 +17,7 @@ tags:
 sources:
   - Kahneman, D., Knetsch, J. L., & Thaler, R. H. (1990). Experimental tests of the endowment effect and the Coase theorem. Journal of Political Economy, 98(6), 1325-1348.
   - Thaler, R. (1980). Toward a positive theory of consumer choice. Journal of Economic Behavior & Organization, 1(1), 39-60.
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:

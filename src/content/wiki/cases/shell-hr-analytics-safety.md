@@ -12,7 +12,7 @@ tags:
   - leadership
 sources:
   - Ulrich, D. et al. Victory Through Organization, Ch10
-status: draft
+status: stable
 source_lines:
   - 4540
   - 5054

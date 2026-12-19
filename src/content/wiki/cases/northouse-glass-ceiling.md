@@ -8,7 +8,7 @@ aliases:
 description: Northouse Gender and Leadership Case 15.1——Lisa Weber 在华尔街公司面临的隐性性别屏障，尽管业绩突出却被拒绝合伙人地位
 sources:
   - Northouse, Leadership 8e, Ch15, Case 15.1
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 source_lines:

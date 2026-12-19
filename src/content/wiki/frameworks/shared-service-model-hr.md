@@ -12,7 +12,7 @@ domains:
 sources:
   - "Armstrong, Armstrong's Handbook of SHRM 8e, Ch12"
   - "Noe, Strategic HRM, Ch2"
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 related_concepts:

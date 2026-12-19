@@ -9,7 +9,7 @@ sources:
   - "Wikipedia, Organizational storytelling"
 related_frameworks:
   - "[[wiki/concepts/organizational-culture.md]]"
-status: draft
+status: stable
 created: 2026-07-08
 updated: 2026-07-08
 ---

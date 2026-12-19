@@ -15,7 +15,7 @@ related_concepts:
 related_frameworks:
   - "[[wiki/frameworks/big-five-personality-model.md]]"
   - "[[wiki/frameworks/situational-strength.md]]"
-status: draft
+status: stable
 created: 2026-07-08
 updated: 2026-07-08
 ---

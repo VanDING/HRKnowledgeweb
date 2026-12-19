@@ -23,7 +23,7 @@ source_lines:
   - "[[wiki/concepts/individualism.md]]"
   - "[[wiki/concepts/acculturation.md]]"
   - "[[wiki/frameworks/berry-acculturation-strategies.md]]"
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:

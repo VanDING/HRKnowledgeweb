@@ -15,7 +15,7 @@ confidence: confirmed
 mining_date: 2026-07-05
 related_frameworks:
   - "[[wiki/frameworks/cognitive-bias-codex.md]]"
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 domains:

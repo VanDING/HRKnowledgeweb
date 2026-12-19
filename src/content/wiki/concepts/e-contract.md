@@ -14,7 +14,7 @@ tags:
 sources:
   - "人力资源和社会保障部:电子劳动合同订立指引(2021)"
 source_lines: [15, 67]
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:

@@ -16,7 +16,7 @@ tags:
 sources:
   - "Rozin & Todd, The Handbook of EP, 2e, Ch6"
 source_lines: [10448, 10472]
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 related_concepts:

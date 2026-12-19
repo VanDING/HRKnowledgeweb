@@ -38,7 +38,7 @@ wiki_related:
   - "wiki/templates/performance-appraisal-form.md"
 created: 2026-07-09
 updated: 2026-07-09
-status: draft
+status: stable
 ---
 
 # 绩效面谈实施指南

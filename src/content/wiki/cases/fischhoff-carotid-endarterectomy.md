@@ -3,7 +3,7 @@ type: case
 title: 颈动脉内膜切除术——医疗知情同意中的信息重要性排序
 book_source: Fischhoff (2012), Chapter 13 & Chapter 17
 source_lines: [5603, 5671]
-status: draft
+status: stable
 description: 通过颈动脉内膜切除术的知情同意问题，展示"重要性标准"（materiality standard）如何通过规范分析确定哪些风险信息是患者决策所必需的
 domains:
   - decision-making

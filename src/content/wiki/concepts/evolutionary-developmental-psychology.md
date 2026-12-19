@@ -25,7 +25,7 @@ source_lines:
   - "[[wiki/concepts/adaptation.md]]"
   # 待创建
   - "[[wiki/frameworks/life-history-theory.md]]"
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_playbooks:

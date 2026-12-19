@@ -12,7 +12,7 @@ domains:
 sources:
   - "Campbell (2016): Ch27"
 source_lines: [5983, 5995]
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:

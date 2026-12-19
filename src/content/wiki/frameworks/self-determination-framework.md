@@ -19,7 +19,7 @@ related_concepts:
   - "[[wiki/frameworks/self-determination-theory.md]]"
 related_frameworks:
   - "[[wiki/frameworks/flow-components-framework.md]]"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

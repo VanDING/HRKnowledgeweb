@@ -8,7 +8,7 @@ tags: ["problem-solving"]
 sources:
   - "Sternberg & Sternberg (2016): Ch11"
 source_lines: [20960, 21020]
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:

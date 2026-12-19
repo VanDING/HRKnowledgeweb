@@ -11,7 +11,7 @@ tags:
 sources:
   - "Carter, The Change Champion's Field Guide, 2013"
 source_lines: [1949, 1970]
-status: draft
+status: stable
 created: 2026-07-03
 updated: 2026-07-03
 related_concepts:

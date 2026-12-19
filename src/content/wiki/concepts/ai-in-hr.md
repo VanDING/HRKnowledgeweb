@@ -32,7 +32,7 @@ related_frameworks:
   - "[[wiki/frameworks/human-in-the-loop-protocol.md]]"
 related_cases:
   - "[[wiki/cases/bandura-aswan-dam.md]]"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 

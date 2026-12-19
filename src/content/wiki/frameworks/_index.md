@@ -2,7 +2,7 @@
 type: index
 title: 框架卡索引
 description: 全部 48 张框架卡
-status: draft
+status: stable
 ---
 
 # 框架卡索引

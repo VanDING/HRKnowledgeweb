@@ -14,7 +14,7 @@ related_frameworks:
   - "[[wiki/frameworks/force-field-analysis.md]]"
 related_concepts:
   - "[[wiki/concepts/change-management.md]]"
-status: draft
+status: stable
 created: 2026-07-08
 updated: 2026-07-08
 ---

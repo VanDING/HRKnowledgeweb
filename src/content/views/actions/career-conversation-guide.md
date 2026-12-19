@@ -26,7 +26,7 @@ wiki_related:
   - "wiki/templates/performance-appraisal-form.md"
 created: 2026-07-07
 updated: 2026-07-07
-status: draft
+status: stable
 ---
 
 # 职业发展对话指南

@@ -12,7 +12,7 @@ sources:
   - "Northouse, Leadership 8e, 全书综合"
   - "Yukl, Leadership in Organizations 9e, 2018, Ch1-Ch4"
   - "Robbins & Judge, Organizational Behavior 18e, Ch12"
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 related_concepts:

@@ -22,7 +22,7 @@ source_lines:
   - "[[wiki/frameworks/hofstede-cultural-dimensions.md]]"
   - "[[wiki/frameworks/cultural-psychology.md]]"
   # 案例待建
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:

@@ -18,7 +18,7 @@ tags:
 sources:
   - "Hackman, J. R. & Oldham, G. R. (1980). Work Redesign. Addison-Wesley, Ch7."
 source_lines: [6295, 7001]
-status: draft
+status: stable
 created: 2026-07-04
 updated: 2026-07-05
 related_concepts:

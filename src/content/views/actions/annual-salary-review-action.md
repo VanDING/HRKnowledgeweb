@@ -36,7 +36,7 @@ wiki_related:
   - "wiki/metrics/labor-cost-per-fte.md"
 created: 2026-07-09
 updated: 2026-07-09
-status: draft
+status: stable
 ---
 
 # 年度调薪实施指南

@@ -10,7 +10,7 @@ tags:
   - hr
 sources:
   - Kram, K.E. (1985). Mentoring at Work. Scott Foresman
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:

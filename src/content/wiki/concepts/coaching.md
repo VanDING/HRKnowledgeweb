@@ -12,7 +12,7 @@ sources:
   - "Wikipedia, Coaching"
   - International Coaching Federation (ICF); Whitmore, J. (2017). Coaching for Performance
   - "Wikipedia, Coaching"
-status: draft
+status: stable
 created: 2026-07-08
 updated: 2026-07-08
 related_concepts:

@@ -24,7 +24,7 @@ wiki_related:
   - "wiki/templates/okr-template.md"
 created: 2026-07-07
 updated: 2026-07-07
-status: draft
+status: stable
 ---
 
 # OKR vs KPI — 选择与融合

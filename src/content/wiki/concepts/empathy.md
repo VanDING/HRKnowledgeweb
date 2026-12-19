@@ -17,7 +17,7 @@ related_concepts:
   - "[[wiki/concepts/perspective-taking.md]]"
   - "[[wiki/concepts/empathy-trust-leadership.md]]"
   - "[[wiki/concepts/emotional-intelligence.md]]"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

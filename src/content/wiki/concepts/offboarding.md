@@ -13,7 +13,7 @@ sources:
   - "[[wiki/concepts/employee-turnover.md]]"
   - "[[wiki/templates/exit-interview-form.md]]"
   - "[[wiki/concepts/talent-lifecycle.md]]"
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:

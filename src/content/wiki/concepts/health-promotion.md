@@ -10,7 +10,7 @@ tags:
 - hr
 sources:
 - WHO Healthy Workplace Framework; NIOSH Total Worker Health
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-08
 has_misconceptions: true

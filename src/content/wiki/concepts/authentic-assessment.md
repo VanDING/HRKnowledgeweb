@@ -21,7 +21,7 @@ related_frameworks:
   - "[[wiki/frameworks/grasps-model.md]]"
   - "[[wiki/frameworks/backward-design.md]]"
   - "[[wiki/frameworks/understanding-by-design-ubd.md]]"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

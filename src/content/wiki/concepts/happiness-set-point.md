@@ -20,7 +20,7 @@ source_lines:
   - 3614
   - "[[wiki/concepts/subjective-well-being.md]]"
   - "[[wiki/metrics/hedonic-value.md]]"
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 ---

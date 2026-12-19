@@ -17,7 +17,7 @@ sources:
   - "Gergen, An Invitation to Social Construction 4e, Ch8"
   - "Northouse, Leadership: Theory and Practice 8e, 2019, Ch1"
   - "Uhl-Bien, Relational Leadership Theory: Exploring the Social Processes of Leadership, 2006"
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 prerequisites:

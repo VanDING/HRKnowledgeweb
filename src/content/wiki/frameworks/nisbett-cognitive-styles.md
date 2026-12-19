@@ -11,7 +11,7 @@ tags:
 sources:
   - "Heine (2020): Ch9"
   - "Nisbett (2003)"
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 prerequisites:

@@ -16,7 +16,7 @@ tags:
   - expatriate
 sources:
   - "Heine, Cultural Psychology, 3e, Ch2"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 related_concepts:

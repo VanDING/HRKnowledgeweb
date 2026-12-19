@@ -20,7 +20,7 @@ related_concepts:
   - "[[wiki/concepts/healthy-work-environment.md]]"
   - "[[wiki/concepts/workplace-mental-health.md]]"
 source_lines: [10106, 10121]
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 has_misconceptions: true

@@ -22,7 +22,7 @@ source_lines:
   - [368, 1309]
   - Cummings, T.G. & Worley, C.G. (2014). Organization Development & Change (9e), Cengage Learning
   - Senge, P.M. (1990). The Fifth Discipline
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-21
 related_concepts:

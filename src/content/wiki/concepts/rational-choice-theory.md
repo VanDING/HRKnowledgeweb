@@ -13,7 +13,7 @@ domains:
 sources:
   - "Thaler, 2015. Misbehaving: The Making of Behavioral Economics. W.W. Norton."
   - "Simon, 1947/2013. Administrative Behavior (4th ed.). Free Press."
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:

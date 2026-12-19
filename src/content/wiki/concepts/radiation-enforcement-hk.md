@@ -30,7 +30,7 @@ related_concepts:
   - "[[wiki/concepts/radiation-licensing-hk.md]]"
   - "[[wiki/concepts/radiation-worker-protection-hk.md]]"
   - "[[wiki/concepts/minimum-wage-enforcement-hk.md]]"
-status: draft
+status: stable
 created: 2026-08-05
 updated: 2026-08-05
 ---

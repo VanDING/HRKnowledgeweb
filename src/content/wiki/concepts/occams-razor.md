@@ -21,7 +21,7 @@ sources:
   - [[wiki/concepts/evidence-based-hrm.md]]
   - [[wiki/concepts/hanlons-razor.md]]
   - [[wiki/frameworks/bounded-rationality.md]]
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:

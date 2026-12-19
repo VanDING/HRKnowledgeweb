@@ -18,7 +18,7 @@ sources:
   - Rogers, E.M. (2003). Diffusion of Innovations 5e, Ch4-Ch5（创新扩散渠道）
   - 2200
   - 2350
-status: draft
+status: stable
 created: 2026-07-04
 updated: 2026-07-07
 related_concepts:

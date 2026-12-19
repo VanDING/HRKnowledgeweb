@@ -24,7 +24,7 @@ source_lines:
   - "[[wiki/concepts/authority-in-organizations.md]]"
   - "[[wiki/frameworks/life-history-theory.md]]"
   - "[[wiki/frameworks/cultural-evolution-dual-inheritance.md]]"
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 ---

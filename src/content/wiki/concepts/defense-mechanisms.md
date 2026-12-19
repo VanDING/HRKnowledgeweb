@@ -22,7 +22,7 @@ source_lines:
   - "[[wiki/concepts/defense-mechanisms.md]]"
   - "[[wiki/concepts/coping-strategies.md]]"
   - "[[wiki/frameworks/structural-model-idegosuperego.md]]"
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:

@@ -15,7 +15,7 @@ tags:
 sources:
   - "Buss, Evolutionary Psychology 6e, Ch1"
   - "Buss (Ed.), The Handbook of EP, 2e"
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 prerequisites:

@@ -15,7 +15,7 @@ tags:
 sources:
   - "Koffka (1935): Ch10, Ch11"
 source_lines: [3536, 4474]
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 prerequisites:

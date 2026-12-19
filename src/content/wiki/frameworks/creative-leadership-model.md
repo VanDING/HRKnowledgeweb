@@ -18,7 +18,7 @@ sources:
   - "Teboul & Damier (2023): Ch8"
   - "Teboul & Damier (2023): Ch9"
   - "Teboul & Damier (2023): Ch11"
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 prerequisites:

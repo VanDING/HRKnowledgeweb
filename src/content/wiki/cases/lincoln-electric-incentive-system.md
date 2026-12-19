@@ -3,7 +3,7 @@ type: case
 title: "Lincoln Electric Incentive System"
 book_source: "Dessler (2020), Chapter 12"
 source_lines: [12060, 12090]
-status: draft
+status: stable
 created: 2026-07-05
 description: "Lincoln Electric Incentive System"
 domains:

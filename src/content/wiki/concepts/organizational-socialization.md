@@ -25,7 +25,7 @@ related_concepts:
   - "wiki/concepts/new-hire-orientation.md"
 related_playbooks:
   - "wiki/playbooks/onboarding-process.md"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 

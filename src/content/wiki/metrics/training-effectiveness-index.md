@@ -18,7 +18,7 @@ sources:
   - "Noe, Employee Training & Development 9e, Ch6"
   - "Edwards & Edwards, Predictive HR Analytics 3e, Ch7"
   - "Armstrong, Armstrong's Handbook of SHRM 8e, Ch39"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 related_concepts:

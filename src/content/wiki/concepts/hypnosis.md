@@ -13,7 +13,7 @@ domains:
 sources:
   - "Burger (2008): Chapter 4"
 source_lines: [139, 168]
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 related_frameworks:

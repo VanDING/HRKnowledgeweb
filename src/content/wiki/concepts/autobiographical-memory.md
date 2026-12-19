@@ -13,7 +13,7 @@ tags: ["memory"]
 sources:
   - "Sternberg & Sternberg (2016): Ch6"
 source_lines: [12410, 12550]
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:

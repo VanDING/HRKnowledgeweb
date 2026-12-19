@@ -11,7 +11,7 @@ domains:
 sources:
   - "Dessler, Human Resource Management 16e, Ch5–6"
 source_lines: [7893, 8300]
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 related_concepts:

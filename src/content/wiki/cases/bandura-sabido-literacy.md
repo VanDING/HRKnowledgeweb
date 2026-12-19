@@ -11,7 +11,7 @@ book_source: "Bandura (1986), Social Foundations of Thought and Action, Ch4"
 related_concepts:
   - "[[wiki/concepts/social-diffusion-innovation.md]]"
   - "[[wiki/frameworks/observational-learning.md]]"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

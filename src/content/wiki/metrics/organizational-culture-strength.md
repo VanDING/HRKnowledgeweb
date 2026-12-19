@@ -13,7 +13,7 @@ domains:
 sources:
   - "Robbins & Judge, Organizational Behavior 18e, Ch16"
   - "Schein, Organizational Culture and Leadership, 2017"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 related_concepts:

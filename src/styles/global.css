@@ -1,7 +1,7 @@
 @import "tailwindcss";
 
 /*
- * Human Resource Knowledge OS — Design Tokens
+ * Human Resources Knowledge OS — Design Tokens
  * Ink Wash Palette + Dual Mode (Showcase / Reading)
  * TW4 CSS-first configuration
  *
@@ -543,11 +543,9 @@ hr {
   line-height: 1.4;
   letter-spacing: 0.03em;
 }
-.card-status[data-status="draft"] { color: #8a5a00; }
 .card-status[data-status="review"] { color: #315f86; }
 .card-status[data-status="stable"] { color: #2d6a4f; }
 .card-status[data-status="extracted"] { color: #6941a5; }
-.dark-theme .card-status[data-status="draft"] { color: #e0ad56; }
 .dark-theme .card-status[data-status="review"] { color: #8bb8df; }
 .dark-theme .card-status[data-status="stable"] { color: #8ac7a8; }
 .dark-theme .card-status[data-status="extracted"] { color: #c2a1ed; }

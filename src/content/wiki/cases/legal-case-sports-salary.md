@@ -11,7 +11,7 @@ related_concepts:
 court: "最高人民法院"
 keywords: "民事 劳动报酬纠纷 工资欠条 受案范围"
 source_pdf: "[[raw/canonical/law/cases/李某诉某足球俱乐部有限公司追索劳动报酬纠纷案.pdf]]"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

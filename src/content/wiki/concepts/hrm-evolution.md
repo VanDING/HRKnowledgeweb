@@ -20,7 +20,7 @@ sources:
   - Beer et al (1984)
   - Fombrun et al (1984)
   - 'Ulrich et al. (2012): Chapter 1'
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-08
 related_concepts:

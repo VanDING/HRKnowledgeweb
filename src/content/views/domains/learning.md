@@ -94,7 +94,7 @@ wiki_related:
 categories: [adult-learning, organizational-learning, knowledge-management]
 created: 2026-07-09
 updated: 2026-07-09
-status: draft
+status: stable
 ---
 
 # 学习与认知 (Learning & Cognition)

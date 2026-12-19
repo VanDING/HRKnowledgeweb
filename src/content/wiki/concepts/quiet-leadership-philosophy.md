@@ -15,7 +15,7 @@ tags:
 sources:
   - "Rock, Quiet Leadership (2006), Introduction & About the Six Steps"
 source_lines: [257, 667]
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:

@@ -12,7 +12,7 @@ tags:
 sources:
   - "Baron & Branscombe, Social Psychology 13e, Ch4"
   - "Festinger (1954). A theory of social comparison processes."
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-09
 ---

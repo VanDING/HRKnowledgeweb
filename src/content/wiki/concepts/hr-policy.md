@@ -15,7 +15,7 @@ tags:
 sources:
   - "Dessler, G. (2020). Human Resource Management (16e). Pearson, Chapters 1, 14"
 source_lines: [2634, 2663]
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:

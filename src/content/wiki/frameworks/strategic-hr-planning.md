@@ -11,7 +11,7 @@ related_frameworks:
   - "[[wiki/concepts/workforce-planning.md]]"
 related_concepts:
   - "[[wiki/concepts/human-resource-management.md]]"
-status: draft
+status: stable
 created: 2026-07-08
 updated: 2026-07-08
 ---

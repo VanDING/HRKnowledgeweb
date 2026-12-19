@@ -11,7 +11,7 @@ domains:
 tags:
   - "Gestalt"
 source_lines: [335, 349]
-status: draft
+status: stable
 created: 2026-07-06
 sources:
   - "Koffka (1935), Ch2"

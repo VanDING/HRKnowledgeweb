@@ -16,7 +16,7 @@ tags:
 sources:
   - "Ericsson, Cambridge Handbook of Expertise and Expert Performance, 2006"
   - "Dreyfus & Dreyfus, Mind Over Machine, 1986"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 related_concepts:

@@ -19,7 +19,7 @@ sources:
   - "Carter et al., The Change Champion's Field Guide 1e, Ch9"
   - "Carter et al., The Change Champion's Field Guide 1e, Ch39"
   - "Gergen, An Invitation to Social Construction 4e, Ch8"
-status: draft
+status: stable
 created: 2026-07-03
 updated: 2026-07-06
 related_concepts:

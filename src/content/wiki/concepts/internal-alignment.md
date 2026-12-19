@@ -12,7 +12,7 @@ tags: ["compensation"]
 sources:
   - "Milkovich, Newman & Gerhart (2014): Chapter 3"
 source_lines: [2738, 2768]
-status: draft
+status: stable
 created: 2026-07-04
 updated: 2026-07-05
 related_concepts:

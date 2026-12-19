@@ -3,7 +3,7 @@ type: case
 title: "Singapore Economic Development Board (EDB) — 新加坡经济发展局文化案例"
 book_source: "Schein, E.H. with Schein, P. (2017). Organizational Culture and Leadership, 5th ed. Wiley, Ch5, Ch15."
 source_lines: [69, 98]
-status: draft
+status: stable
 created: 2026-07-05
 description: "Singapore Economic Development Board (EDB) — 新加坡经济发展局文化案例"
 domains:

@@ -20,7 +20,7 @@ related_concepts:
   - "[[wiki/concepts/power-motivation.md]]"
   - "[[wiki/concepts/psychological-testing-selection.md]]"
 source_lines: [1281, 1500]
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

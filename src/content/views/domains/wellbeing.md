@@ -57,7 +57,7 @@ wiki_related:
   - "wiki/cases/japan-karoshi-prevention.md"
 created: 2026-07-06
 updated: 2026-07-09
-status: draft
+status: stable
 ---
 
 # 员工健康与福祉 (Employee Wellbeing)

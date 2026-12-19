@@ -3,7 +3,7 @@ type: case
 title: 研究生录取委员会判断——简单模型 vs 专家直觉
 book_source: Fischhoff (2012), Chapter 1
 source_lines: [407, 606]
-status: draft
+status: stable
 created: 2026-07-05
 description: 背景
 domains:

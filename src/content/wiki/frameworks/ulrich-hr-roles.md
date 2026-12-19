@@ -17,7 +17,7 @@ sources:
   - "Dyer and Holder (1988)"
 source_lines:
   - [1309, 2397]
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-21
 prerequisites:

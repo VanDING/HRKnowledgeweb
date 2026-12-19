@@ -22,7 +22,7 @@ sources:
   - "Ulrich et al., HR from the Outside In 1e, Ch7"
   - "Cappelli, P. (2008). Talent on Demand: Managing Talent in an Age of Uncertainty. Harvard Business Press, Ch1."
   - "Becker, G.S. (1964). Human Capital: A Theoretical and Empirical Analysis. University of Chicago Press, Ch2."
-status: draft
+status: stable
 created: 2026-07-03
 updated: 2026-07-03
 related_concepts:

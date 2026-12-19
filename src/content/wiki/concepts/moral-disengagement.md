@@ -17,7 +17,7 @@ tags:
 sources:
   - "Bandura (1986): Chapter 8"
 source_lines: [25851, 27554]
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:

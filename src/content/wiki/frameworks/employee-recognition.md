@@ -11,7 +11,7 @@ related_frameworks:
   - "[[wiki/frameworks/total-rewards.md]]"
   - "[[wiki/frameworks/herzberg-motivation-hygiene-theory.md]]"
   - "[[wiki/frameworks/expectancy-theory.md]]"
-status: draft
+status: stable
 created: 2026-07-08
 updated: 2026-07-08
 ---

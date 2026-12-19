@@ -19,7 +19,7 @@ has_misconceptions: true
 source_lines:
   - 2886
   - 3020
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 related_frameworks:

@@ -12,7 +12,7 @@ domains: ["leadership", "organization-development"]
 sources:
   - "Northouse (2019): Chapter 8"
 source_lines: [6177, 7363]
-status: draft
+status: stable
 created: 2026-07-04
 updated: 2026-07-05
 related_concepts:

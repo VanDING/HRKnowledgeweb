@@ -2,7 +2,7 @@
 type: case
 title: "通用汽车静坐罢工 (1936-1937)"
 book_source: "Budd, Labor Relations: Striking a Balance 5e, Ch3"
-status: draft
+status: stable
 created: 2026-07-07
 description: 1936-1937年通用汽车弗林特工厂静坐罢工——CIO工业工会主义的历史性胜利，迫使通用汽车承认联合汽车工人工会(UAW)
 domains:

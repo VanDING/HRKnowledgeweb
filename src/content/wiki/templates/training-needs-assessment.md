@@ -10,7 +10,7 @@ tags:
 sources:
   - "Armstrong, SHRM Handbook 8e, Ch39"
   - "Noe, Strategic HRM 2ce, Ch6"
-status: draft
+status: stable
 created: 2026-07-03
 updated: 2026-07-03
 related_concepts:

@@ -46,7 +46,7 @@ wiki_related:
   - "wiki/frameworks/dreyfus-model.md"
 created: 2026-07-07
 updated: 2026-07-07
-status: draft
+status: stable
 ---
 
 # 培训与发展（T&D / L&D）专业路径

@@ -18,7 +18,7 @@ related_concepts:
   - "[[wiki/concepts/mate-guarding.md]]"
   - "[[wiki/concepts/womens-mate-preferences.md]]"
   - "[[wiki/frameworks/intrasexual-intersexual-selection.md]]"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

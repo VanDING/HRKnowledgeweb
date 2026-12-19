@@ -11,7 +11,7 @@ related_concepts:
   - "[[wiki/concepts/leadership.md]]"
 related_frameworks:
   - "[[wiki/frameworks/situational-leadership.md]]"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

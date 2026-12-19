@@ -20,7 +20,7 @@ related_sources:
 source_lines: [3071, 3100]
 related_playbooks:
   - "[[wiki/playbooks/discrimination-complaint-hk.md]]"
-status: draft
+status: stable
 created: 2026-07-03
 updated: 2026-07-08
 related_concepts:

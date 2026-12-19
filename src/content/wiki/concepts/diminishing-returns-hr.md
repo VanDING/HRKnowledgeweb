@@ -18,7 +18,7 @@ tags:
   - productivity
 sources:
   - Samuelson, P. A., & Nordhaus, W. D. (2010). Economics (19th ed.).
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:

@@ -3,7 +3,7 @@ type: case
 title: "IBM的Win-Execute-Team组织转型"
 book_source: "Locke & Latham (2013), Chapter 17"
 source_lines: [4550, 4580]
-status: draft
+status: stable
 created: 2026-07-05
 description: "IBM的Win-Execute-Team组织转型"
 domains:

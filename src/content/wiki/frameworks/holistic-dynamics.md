@@ -17,7 +17,7 @@ tags:
 sources:
   - "Maslow (1970). Motivation and Personality, 2nd ed, Appendix B"
 source_lines: [13000, 14699]
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 prerequisites:

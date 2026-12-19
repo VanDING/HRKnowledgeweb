@@ -17,7 +17,7 @@ tags:
   - decision-making
 sources:
   - Tversky, A., & Kahneman, D. (1983). Extensional versus intuitive reasoning. Psychological Review, 90(4), 293-315.
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:

@@ -3,7 +3,7 @@ type: case
 title: 幸福感调查不一致——价值观稳定性与问卷情境效应
 book_source: Fischhoff (2012), Chapter 12
 source_lines: [3639, 3653]
-status: draft
+status: stable
 description: 两家权威调查机构使用几乎相同的幸福感受问题却得出显著不同的结果，揭示了价值观表达的语境依赖性以及"表达价值观"与"构建价值观"两种研究哲学的根本分歧
 domains:
   - decision-making

@@ -3,7 +3,7 @@ type: case
 title: Netflix 创意文化 (Netflix Culture)
 book_source: "Teboul & Damier (2023), Ch11"
 source_lines: [195, 224]
-status: draft
+status: stable
 created: 2026-07-06
 description: "Netflix 创意文化 (Netflix Culture)"
 domains:

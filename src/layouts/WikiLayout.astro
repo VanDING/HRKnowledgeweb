@@ -14,6 +14,7 @@ import {sourceLanguage} from "@lib/labels";
 import {library,searchUrl,type Item} from "@lib/library";
 import {CARD_TYPE_MAP,VIEW_TYPE_MAP,CARD_TYPES,DOMAIN_BY_SLUG} from "@lib/domains";
 import {safeStrings,statusLabel} from "@lib/content";
+import {SITE_NAME} from "@lib/site.mjs";
 interface Props {item:Item}
 const {item}=Astro.props;
 const data=item.entry.data as Record<string,any>;
@@ -67,14 +68,14 @@ const schema=JSON.stringify({
   description:item.description,dateCreated:created||undefined,dateModified:updated||undefined,
   inLanguage:lang,keywords:[...item.domains,...item.tags].join(","),
   about:domain?{"@type":"Thing",name:domain.zh}:undefined,
-  isPartOf:{"@type":"CollectionPage",name:"Human Resource Knowledge"},
+  isPartOf:{"@type":"CollectionPage",name:SITE_NAME},
 });
 const outline=[...(item.findings.length?[{id:"findings",name:"关键发现"}]:[]),...toc.map(section=>({...section,name:headings.get(section.id)?.zh||section.name})),...(item.sources.length?[{id:"sources",name:"资料来源"}]:[])];
 const levels:Record<string,[string,string]>={beginner:["入门","Beginner"],intermediate:["进阶","Intermediate"],advanced:["高级","Advanced"]};
 const level=levels[data.path_level];
 const duration=String(data.path_estimated_time||data.action_duration||"");
 const guide=guideMeta(item.slug,duration);
-const statusEN:Record<string,string>={draft:"Draft",review:"In review",stable:"Stable",extracted:"Extracted"};
+const statusEN:Record<string,string>={review:"In review",stable:"Stable",extracted:"Extracted"};
 const external=[data.url,data.source_kb_url].find(s=>typeof s==="string" && /^https?:\/\//.test(s));
 ---
 <BaseLayout title={item.title} titleEn={item.en} description={item.description||undefined} schema={schema} mermaid={html.includes('class="mermaid"')}>
@@ -102,7 +103,7 @@ const external=[data.url,data.source_kb_url].find(s=>typeof s==="string" && /^ht
               {level && <span><Text zh={level[0]} en={level[1]}/></span>}
               {duration && <span><Text zh={duration} en={guide.duration}/></span>}
               {(updated||created) && <span><Text zh={updated?"更新于":"创建于"} en={updated?"Updated":"Created"}/> {updated||created}</span>}
-              {item.status && !view && <span class="card-status" data-status={item.status}><Text zh={statusLabel(item.status)} en={statusEN[item.status]||item.status}/></span>}
+              {item.status && !view && !item.pending && <span class="card-status" data-status={item.status}><Text zh={statusLabel(item.status)} en={statusEN[item.status]||item.status}/></span>}
               {item.sources.length>0 && <a href="#sources"><Text zh={`${item.sources.length} 项来源`} en={`${item.sources.length} ${item.sources.length===1?"source":"sources"}`}/></a>}
               {!item.pending && <ReaderOptions/>}
             </div>

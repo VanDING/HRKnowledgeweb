@@ -10,7 +10,7 @@ domains:
 sources:
   - "Milkovich, Compensation 11e, Ch11"
   - "Aguinis, Performance Management 4e, Ch3"
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 related_concepts:

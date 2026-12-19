@@ -22,7 +22,7 @@ sources:
   - Berk, Development Through the Lifespan 6e, Ch9
   - 'Robbins & Judge (2019): Chapter 6'
   - 'Teboul & Damier (2023): Ch4'
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-06
 related_concepts:

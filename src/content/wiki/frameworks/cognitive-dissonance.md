@@ -9,7 +9,7 @@ has_failure_modes: true
 sources:
   - "Festinger (1957). A Theory of Cognitive Dissonance."
   - "Festinger & Carlsmith (1959). Cognitive consequences of forced compliance."
-status: draft
+status: stable
 created: 2026-07-03
 updated: 2026-07-03
 related_concepts:

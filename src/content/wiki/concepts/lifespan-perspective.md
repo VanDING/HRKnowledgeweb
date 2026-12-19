@@ -17,7 +17,7 @@ tags:
 sources:
   - "Berk, Development Through the Lifespan 6e, Ch1"
 source_lines: [1930, 1980]
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:

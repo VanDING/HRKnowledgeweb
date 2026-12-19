@@ -12,7 +12,7 @@ sources:
   - "Noe et al., Strategic HRM 2ce, Ch5"
 related_sources:
   - "raw/canonical/law/labor-law-2018/labor-law.md"
-status: draft
+status: stable
 created: 2026-07-03
 updated: 2026-07-03
 related_concepts:

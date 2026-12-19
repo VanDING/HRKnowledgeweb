@@ -17,7 +17,7 @@ sources:
   - "Heine (2020): Ch2"
   - "Tennie, Call & Tomasello (2009)"
   - "Chudek, Muthukrishna & Henrich (2016): Ch30"
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:

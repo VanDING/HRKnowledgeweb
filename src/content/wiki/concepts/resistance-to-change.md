@@ -15,7 +15,7 @@ tags:
 sources:
   - Lewin, K. (1951). Field Theory in Social Science. Harper & Brothers, Ch9.
   - Lewin, K. (1947). Frontiers in Group Dynamics. Human Relations, 1, 2-38.
-status: draft
+status: stable
 has_misconceptions: true
 created: 2026-07-04
 updated: 2026-07-05

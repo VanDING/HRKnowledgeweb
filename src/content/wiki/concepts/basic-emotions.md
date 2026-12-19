@@ -16,7 +16,7 @@ sources:
   - Ekman & Friesen (1971)
   - 15633
   - 15640
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:

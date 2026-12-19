@@ -20,7 +20,7 @@ sources:
   - Ulrich et al., HR from the Outside In 1e, Ch9
   - Boxall, P., & Purcell, J., Strategy and Human Resource Management, 3rd edition, 2011
   - Wright, P. M., & McMahan, G. C., 'Theoretical Perspectives for Strategic Human Resource Management', Journal of Management, 1992
-status: draft
+status: stable
 created: 2026-07-03
 updated: 2026-07-03
 related_concepts:

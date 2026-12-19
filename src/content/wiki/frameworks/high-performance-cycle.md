@@ -19,7 +19,7 @@ prerequisites:
   - "goals-affect"
 leads_to: []
 source_lines: [12397, 13178]
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:

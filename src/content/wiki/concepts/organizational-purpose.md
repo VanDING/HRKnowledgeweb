@@ -19,7 +19,7 @@ sources:
   - "Ulrich, Victory Through Organization, Ch3-4"
 related_concepts:
 related_frameworks:
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

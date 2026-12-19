@@ -16,7 +16,7 @@ related_frameworks:
   - "[[wiki/frameworks/pdca.md]]"
   - "[[wiki/frameworks/total-quality-management.md]]"
   - "[[wiki/frameworks/balanced-scorecard.md]]"
-status: draft
+status: stable
 created: 2026-07-08
 updated: 2026-07-08
 ---

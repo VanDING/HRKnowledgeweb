@@ -19,7 +19,7 @@ sources:
   - "Porter, Competitive Advantage: Creating and Sustaining Superior Performance, 1985, Ch2-Ch4"
   - "Mintzberg, Ahlstrand & Lampel, Strategy Safari 2e, 2009, Ch2, Ch10"
   - "Chandler, Strategy and Structure, 1962"
-status: draft
+status: stable
 created: 2026-07-03
 updated: 2026-07-09
 related_concepts:

@@ -20,7 +20,7 @@ sources:
   - Kahneman, D., Thinking, Fast and Slow, 2011, Ch1-Ch3
   - 'Behavioural Insights Team, EAST: Four Simple Ways to Apply Behavioural Insights, 2014'
   - Bovens, L., The Ethics of Nudge, in Preference Change, 2008
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:

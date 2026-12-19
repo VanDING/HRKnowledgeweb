@@ -12,7 +12,7 @@ related_frameworks:
 related_concepts:
   - "[[wiki/concepts/job-enrichment.md]]"
   - "[[wiki/concepts/job-analysis.md]]"
-status: draft
+status: stable
 created: 2026-07-08
 updated: 2026-07-08
 ---

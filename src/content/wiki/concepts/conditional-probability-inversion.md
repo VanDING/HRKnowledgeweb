@@ -16,7 +16,7 @@ tags:
 sources:
   - "外部研究: Kahneman, D. (2011). Thinking, Fast and Slow. Farrar, Straus and Giroux."
   - "外部研究: Mlodinow, L. (2008). The Drunkard's Walk: How Randomness Rules Our Lives. Pantheon."
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 related_concepts:

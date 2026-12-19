@@ -21,7 +21,7 @@ source_lines:
   - "[[wiki/concepts/employee-wellbeing.md]]"
   - "[[wiki/concepts/counterproductive-work-behavior.md]]"
   - "[[wiki/metrics/employee-turnover-rate.md]]"
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:

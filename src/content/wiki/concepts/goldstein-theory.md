@@ -9,7 +9,7 @@ domains:
   - training-development
 sources:
   - "learning-theories.com, Goldstein's Three-Level Training Needs Analysis Model"
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 related_concepts:

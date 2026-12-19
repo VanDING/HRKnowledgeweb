@@ -43,7 +43,7 @@ wiki_related:
   - "wiki/metrics/eeo-complaint-rate.md"
 created: 2026-07-07
 updated: 2026-07-07
-status: draft
+status: stable
 ---
 
 # 劳动关系与法务专项路径

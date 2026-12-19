@@ -55,7 +55,7 @@ sources:
   - "[[wiki/playbooks/data-privacy-hr.md]]"
   - 1159
   - 10434
-status: draft
+status: stable
 created: 2026-07-03
 updated: 2026-07-07
 related_concepts:

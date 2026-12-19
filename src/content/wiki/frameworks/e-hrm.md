@@ -10,7 +10,7 @@ sources:
   - "Wikipedia, E-HRM"
 related_frameworks:
   - "[[wiki/frameworks/algorithmic-management.md]]"
-status: draft
+status: stable
 created: 2026-07-08
 updated: 2026-07-08
 ---

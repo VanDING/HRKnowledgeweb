@@ -86,7 +86,7 @@ related_concepts:
   - "[[wiki/concepts/ec-dispute-resolution-hk.md]]"
   - "[[wiki/concepts/ec-insurance-levy-hk.md]]"
   - "[[wiki/concepts/pneumoconiosis-compensation-hk.md]]"
-status: draft
+status: stable
 created: 2026-08-05
 updated: 2026-08-05
 related_playbooks:

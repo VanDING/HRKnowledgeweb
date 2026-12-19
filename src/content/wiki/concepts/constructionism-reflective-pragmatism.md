@@ -15,7 +15,7 @@ tags:
 sources:
   - "Gergen, An Invitation to Social Construction 4e, Ch3"
 source_lines: [2917, 2943]
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:

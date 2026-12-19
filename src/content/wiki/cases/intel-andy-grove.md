@@ -8,7 +8,7 @@ aliases:
   - 英特尔案例
 book_source: "Argyris, C. (2010): Chapter 1, Chapter 3, Chapter 4"
 source_lines: [1751, 1950]
-status: draft
+status: stable
 created: 2026-07-05
 description: "安迪·格鲁夫与英特尔——高绩效文化中的组织陷阱"
 domains:

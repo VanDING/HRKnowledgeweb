@@ -13,7 +13,7 @@ tags:
 sources:
   - "全国人大:中华人民共和国民法典(2020)"
 source_lines: [6, 2657]
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:

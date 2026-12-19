@@ -19,7 +19,7 @@ sources:
   - "[[wiki/playbooks/data-privacy-hr.md]]"
   - "[[wiki/playbooks/data-privacy-hr.md]]"
   - raw/canonical/law/personal-information-2021/personal-information.md
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 ---

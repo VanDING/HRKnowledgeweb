@@ -23,7 +23,7 @@ sources:
   - "Doerr, Measure What Matters 1e, R1"
   - "Drucker, The Practice of Management, 1954, Ch11 — Management by Objectives"
   - "Locke & Latham, Goal Setting: A Motivational Technique That Works, 1984"
-status: draft
+status: stable
 created: 2026-07-03
 updated: 2026-07-08
 related_concepts:

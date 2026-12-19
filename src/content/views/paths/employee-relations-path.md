@@ -58,7 +58,7 @@ wiki_related:
   - "wiki/metrics/employee-turnover-rate.md"
 created: 2026-07-09
 updated: 2026-07-09
-status: draft
+status: stable
 ---
 
 # 员工关系管理路径

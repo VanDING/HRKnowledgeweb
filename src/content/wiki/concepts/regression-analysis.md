@@ -10,7 +10,7 @@ tags:
   - hr
 sources:
   - Field, A. (2018). Discovering Statistics Using IBM SPSS Statistics (5e). Sage
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:

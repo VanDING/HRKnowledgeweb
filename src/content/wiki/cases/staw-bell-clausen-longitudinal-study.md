@@ -13,7 +13,7 @@ related_concepts:
   - "[[wiki/concepts/personality.md]]"
 related_frameworks:
   - "[[wiki/frameworks/affective-events-theory.md]]"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

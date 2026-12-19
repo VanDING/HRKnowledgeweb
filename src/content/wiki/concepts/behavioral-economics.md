@@ -12,7 +12,7 @@ sources:
   - Thaler (2015). Misbehaving.
   - Kahneman (2011). Thinking, Fast and Slow.
   - Ariely (2008). Predictably Irrational.
-status: draft
+status: stable
 created: 2026-07-03
 updated: 2026-07-09
 related_concepts:

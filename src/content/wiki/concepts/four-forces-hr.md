@@ -23,7 +23,7 @@ sources:
   - "[[wiki/frameworks/ulrich-hr-roles.md]]"
   - "[[wiki/frameworks/pestel-analysis.md]]"
   - "[[wiki/concepts/swot-analysis.md]]"
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:

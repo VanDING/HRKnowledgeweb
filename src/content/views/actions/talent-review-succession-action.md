@@ -40,7 +40,7 @@ wiki_related:
   - "wiki/templates/career-development-plan.md"
 created: 2026-07-09
 updated: 2026-07-09
-status: draft
+status: stable
 ---
 
 # 人才盘点与继任规划实施指南

@@ -19,7 +19,7 @@ domains:
   - hrm-foundation
 sources:
   - "Ulrich et al., HR from the Outside In 1e, Ch2-Ch8"
-status: draft
+status: stable
 created: 2026-07-03
 updated: 2026-07-03
 related_concepts:

@@ -19,7 +19,7 @@ tags:
 sources:
   - "外部研究: Carver, C. S., & Scheier, M. F. (1998). On the Self-Regulation of Behavior. Cambridge University Press."
   - "外部研究: Kanfer, R. (1990). Motivation Theory and Industrial and Organizational Psychology. In M. D. Dunnette & L. M. Hough (Eds.), Handbook of Industrial and Organizational Psychology (2nd ed., Vol. 1, pp. 75-170). Consulting Psychologists Press."
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-09
 related_concepts:

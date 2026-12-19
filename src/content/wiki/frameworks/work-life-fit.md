@@ -13,7 +13,7 @@ domains:
 sources:
   - "Cascio & Boudreau (2011): Chapter 7"
 source_lines: [6707, 6736]
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:

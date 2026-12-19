@@ -11,7 +11,7 @@ domains:
 sources:
   - "Dessler, G. (2020). Human Resource Management (16e). Pearson, Chapter 7"
 source_lines: [6450, 6479]
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:

@@ -11,7 +11,7 @@ domains:
   - compensation
 sources:
   - Milkovich, Compensation 11e, Ch9
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 source_lines:

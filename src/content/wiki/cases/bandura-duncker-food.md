@@ -11,7 +11,7 @@ related_concepts:
   - "[[wiki/concepts/vicarious-motivators.md]]"
   - "[[wiki/frameworks/observational-learning.md]]"
   - "[[wiki/concepts/modeling.md]]"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

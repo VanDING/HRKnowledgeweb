@@ -19,7 +19,7 @@ has_failure_modes: true
 sources:
   - "Locke & Latham (1990): A Theory of Goal Setting and Task Performance"
   - "Locke & Latham (2013): Chapter 1, 37"
-status: draft
+status: stable
 created: 2026-07-03
 updated: 2026-07-09
 related_concepts:

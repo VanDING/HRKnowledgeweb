@@ -16,7 +16,7 @@ related_concepts:
   - "[[wiki/concepts/cognitive-development-midlife.md]]"
   - "[[wiki/frameworks/piaget-cognitive-development.md]]"
   - "[[wiki/concepts/schema-theory.md]]"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

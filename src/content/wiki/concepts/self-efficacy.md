@@ -24,7 +24,7 @@ sources:
   - 'Bandura (1986): Chapter 9'
   - 'Locke, E. A. & Latham, G. P. (1990): Chapter 3'
   - 'Burger (2008): Chapter 13'
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:

@@ -1,4 +1,5 @@
 import { library } from "@lib/library";
+import { SITE_NAME } from "@lib/site.mjs";
 import type { APIRoute } from "astro";
 const cdata = (s: string) => s.replaceAll("]]>", "]]]]><![CDATA[>");
 export const GET: APIRoute = async ({ site }) => {
@@ -26,8 +27,8 @@ export const GET: APIRoute = async ({ site }) => {
   const feed = `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
-    <title>Human Resource Knowledge</title>
-   <description>Human Resource Knowledge Operating System - 从经典管理著作、法规、研究与案例中构建的专业知识库</description>
+    <title>${SITE_NAME}</title>
+    <description>${SITE_NAME} Operating System - 从经典管理著作、法规、研究与案例中构建的专业知识库</description>
     <link>${siteUrl}</link>
     <language>zh-cn</language>
     <lastBuildDate>${new Date().toUTCString()}</lastBuildDate>

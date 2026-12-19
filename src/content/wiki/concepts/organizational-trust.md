@@ -21,7 +21,7 @@ tags:
 sources:
   - "Robbins & Judge, Organizational Behavior 18e, Ch13"
   - "Robbins & Judge, Organizational Behavior 18e, Ch10"
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 related_concepts:

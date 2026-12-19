@@ -15,7 +15,7 @@ sources:
   - "Dessler, HRM 16e, Ch10"
   - "Robbins & Judge, OB 18e, Ch11"
   - "Stone & Heen, Thanks for the Feedback, 2014"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 related_concepts:

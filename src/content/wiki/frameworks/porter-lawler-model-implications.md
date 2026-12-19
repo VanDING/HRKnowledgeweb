@@ -18,7 +18,7 @@ sources:
   - "Porter & Lawler (1968). Managerial Attitudes and Performance, Ch8"
   - "Porter & Lawler (1968). Managerial Attitudes and Performance, Ch9"
 has_failure_modes: true
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-09
 related_concepts:

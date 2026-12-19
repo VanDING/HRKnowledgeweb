@@ -12,7 +12,7 @@ tags:
 sources:
   - OECD Principles of Corporate Governance
   - "Wikipedia, Corporate Governance"
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-08
 related_concepts:

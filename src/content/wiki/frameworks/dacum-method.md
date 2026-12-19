@@ -8,7 +8,7 @@ domains:
   - hrm-foundation
 sources:
   - "learning-theories.com, DACUM"
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 related_concepts:

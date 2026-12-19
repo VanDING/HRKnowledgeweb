@@ -23,7 +23,7 @@ source_lines:
   - 'Ulrich et al. (2012): Chapter 6'
   - 'Carter et al. (2013): The Change Champion''s Field Guide 1e, Ch4'
   - 'Carter et al. (2013): The Change Champion''s Field Guide 1e, Ch23'
-status: draft
+status: stable
 has_misconceptions: true
 created: 2026-07-05
 updated: 2026-07-05

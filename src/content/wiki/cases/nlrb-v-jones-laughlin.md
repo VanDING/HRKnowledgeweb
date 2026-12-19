@@ -2,7 +2,7 @@
 type: case
 title: "NLRB v. Jones & Laughlin Steel (1937)"
 book_source: "Budd, Labor Relations: Striking a Balance 5e, Ch4"
-status: draft
+status: stable
 created: 2026-07-07
 description: 1937年最高法院里程碑案件——确认Wagner Act（国家劳动关系法）的合宪性，奠定了美国现代劳动法的法律基础
 domains:

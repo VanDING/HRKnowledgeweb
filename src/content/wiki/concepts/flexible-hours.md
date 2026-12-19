@@ -14,7 +14,7 @@ tags:
 sources:
   - "劳动部:关于企业实行不定时工作制和综合计算工时工作制的审批办法(1994)"
 source_lines: [15, 43]
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:

@@ -7,7 +7,7 @@ tags: ["compensation"]
 sources:
   - "Milkovich, Newman & Gerhart (2014): Chapter 1"
 source_lines: [1889, 1960]
-status: draft
+status: stable
 created: 2026-07-04
 updated: 2026-07-05
 related_concepts:

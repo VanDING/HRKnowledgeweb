@@ -17,7 +17,7 @@ sources:
   - "Buss, Evolutionary Psychology (Vol 2), Ch20"
 related_concepts:
   - "[[wiki/frameworks/evolutionary-psychology.md]]"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

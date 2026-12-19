@@ -59,7 +59,7 @@ wiki_related:
   - "wiki/metrics/engagement-score.md"
 created: 2026-07-06
 updated: 2026-07-06
-status: draft
+status: stable
 ---
 
 # OD 实践路径

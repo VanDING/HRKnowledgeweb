@@ -25,7 +25,7 @@ related_playbooks:
 related_evidence:
   - "[[wiki/evidence/hoffman-2002-person-organization-fit.md]]"
 has_evidence: true
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

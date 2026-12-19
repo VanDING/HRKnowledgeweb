@@ -20,7 +20,7 @@ sources:
   - "外部研究: Gollwitzer, P. M., & Sheeran, P. (2006). Implementation Intentions and Goal Achievement: A Meta-Analysis of Effects and Processes. Advances in Experimental Social Psychology, 38, 69-119."
   - "Locke, E. A. & Latham, G. P. (2002). Building a Practically Useful Theory of Goal Setting and Task Motivation. American Psychologist, 57(9), 705-717."
   - "Frese, M. & Zapf, D. (1994). Action as the Core of Work Psychology. In H. C. Triandis et al. (Eds.), Handbook of Industrial and Organizational Psychology (Vol. 4), 271-340."
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 related_concepts:

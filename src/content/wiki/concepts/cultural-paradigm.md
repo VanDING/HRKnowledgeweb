@@ -18,7 +18,7 @@ sources:
   - Schein, E.H. with Schein, P. (2017). Organizational Culture and Leadership, 5th ed. Wiley, Ch5.
   - Cultures Consequences, 2nd ed., Hofstede, 2001
   - Diagnosing and Changing Organizational Culture, 3rd ed., Cameron & Quinn, 2011, Chapters 2-3
-status: draft
+status: stable
 created: 2026-07-04
 updated: 2026-07-05
 related_concepts:

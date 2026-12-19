@@ -21,7 +21,7 @@ sources:
   - "Becker, Huselid & Ulrich, The HR Scorecard, Ch2"
   - "Doerr, Measure What Matters 1e, Ch4"
   - "Kaplan & Norton, Strategy Maps, 2004, Ch2"
-status: draft
+status: stable
 created: 2026-07-03
 updated: 2026-07-08
 related_concepts:

@@ -25,7 +25,7 @@ source_lines:
   - 'Robbins & Judge (2019): Chapter 3'
   - 'Robbins & Judge (2019): Chapter 7'
   - 'Ulrich et al. (2012): Chapter 5'
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-21
 related_concepts:

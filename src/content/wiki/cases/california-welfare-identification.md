@@ -7,7 +7,7 @@ aliases:
   - 组织认同冲突案例
 book_source: "Simon, Administrative Behavior (4th ed), 1947/1997, ChX"
 source_lines: [201, 220]
-status: draft
+status: stable
 created: 2026-07-05
 description: "加州福利机构冲突——组织认同的负面效应"
 domains:

@@ -10,7 +10,7 @@ tags:
   - hr
 sources:
   - CIPD High-potential Identification; Corporate Leadership Council Research
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:

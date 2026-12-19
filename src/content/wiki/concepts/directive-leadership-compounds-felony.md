@@ -25,7 +25,7 @@ source_lines:
   - "[[wiki/concepts/reality-centered-leadership.md]]"
   - "[[wiki/concepts/organizational-traps.md]]"
   - "[[wiki/concepts/foreman-dilemma.md]]"
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:

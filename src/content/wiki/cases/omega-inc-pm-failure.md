@@ -9,7 +9,7 @@ tags:
   - case-study
 sources:
   - Aguinis, H. Performance Management, 4e
-status: draft
+status: stable
 source_lines:
   - 100
   - 14229

@@ -12,7 +12,7 @@ domains:
 sources:
   - "Buss, Evolutionary Psychology 6e, Ch2"
 source_lines: [2100, 2270]
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 related_concepts:

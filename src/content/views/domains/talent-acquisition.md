@@ -42,7 +42,7 @@ wiki_related:
   - "wiki/concepts/work-sample-test.md"
 created: 2026-07-06
 updated: 2026-07-08
-status: draft
+status: stable
 ---
 
 # 人才获取与配置 (Talent Acquisition)

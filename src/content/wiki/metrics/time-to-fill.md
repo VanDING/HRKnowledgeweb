@@ -17,7 +17,7 @@ tags:
 sources:
   - "Dessler, HRM 16e, Ch5"
   - "Armstrong, SHRM Handbook 8e, Ch41"
-status: draft
+status: stable
 created: 2026-07-03
 updated: 2026-07-03
 related_concepts:

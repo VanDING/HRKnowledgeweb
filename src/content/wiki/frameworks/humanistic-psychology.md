@@ -11,7 +11,7 @@ sources:
   - "Burger (2008): Chapter 11"
   - "Rogers (1961). On Becoming a Person."
   - "Peterson (2006): Chapter 1"
-status: draft
+status: stable
 created: 2026-07-03
 updated: 2026-07-06
 related_concepts:

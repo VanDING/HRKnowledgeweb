@@ -24,7 +24,7 @@ related_evidence:
 source_lines:
   - 24388
   - 24406
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:

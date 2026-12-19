@@ -13,7 +13,7 @@ sources:
   - "Becker, Huselid & Ulrich, The HR Scorecard, Ch1"
   - "Kaplan & Norton, Strategy Maps, 2004"
 has_failure_modes: true
-status: draft
+status: stable
 created: 2026-07-03
 updated: 2026-07-03
 related_concepts:

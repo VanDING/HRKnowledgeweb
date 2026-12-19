@@ -20,7 +20,7 @@ related_concepts:
   - "[[wiki/concepts/amygdala-emotional-hijack.md]]"
   - "[[wiki/concepts/change-management.md]]"
   - "[[wiki/concepts/emotional-brain-rationality.md]]"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

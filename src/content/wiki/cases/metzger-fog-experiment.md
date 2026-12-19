@@ -14,7 +14,7 @@ tags:
   - perception
   - experiment
 source_lines: [5969, 5999]
-status: draft
+status: stable
 created: 2026-07-06
 sources:
   - "Koffka (1935), Ch4"

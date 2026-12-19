@@ -20,7 +20,7 @@ sources:
 source_lines:
   - 326
   - 355
-status: draft
+status: stable
 created: 2026-07-03
 updated: 2026-07-05
 related_concepts:

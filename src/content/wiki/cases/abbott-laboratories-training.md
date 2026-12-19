@@ -3,7 +3,7 @@ type: case
 title: Abbott Laboratories 多元化发展项目
 book_source: "Noe (2023), Chapter 1"
 source_lines: [923, 953]
-status: draft
+status: stable
 created: 2026-07-05
 description: "Abbott Laboratories 多元化发展项目"
 domains:

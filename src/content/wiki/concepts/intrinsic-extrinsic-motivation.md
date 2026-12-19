@@ -16,7 +16,7 @@ tags:
 sources:
   - "Rheinberg & Vollmeyer, Motivation 9e, Ch6"
 source_lines: [6600, 6800]
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:

@@ -19,7 +19,7 @@ source_lines:
   - Storey (1989)
   - Bowen and Ostroff (2004)
   - 'Noe et al. (2016): Chapter 1'
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-21
 related_concepts:

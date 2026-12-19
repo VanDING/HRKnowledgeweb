@@ -15,7 +15,7 @@ tags:
 sources:
   - "Peterson (2006): Chapter 9"
 source_lines: [9560, 9580]
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:

@@ -20,7 +20,7 @@ source_lines:
   - "[[wiki/concepts/self-esteem-burger.md]]"
   - "[[wiki/concepts/self-concept.md]]"
   - "[[wiki/frameworks/social-comparison-theory.md]]"
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:

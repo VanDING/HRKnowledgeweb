@@ -14,7 +14,7 @@ domains:
 sources:
   - Ulrich et al., Victory Through Organization, 2017, Ch8
 source_lines: [3707, 3736]
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:

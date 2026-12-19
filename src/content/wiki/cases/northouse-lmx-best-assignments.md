@@ -8,7 +8,7 @@ aliases:
 description: Northouse LMX Theory Case 7.1——Carly Peters 在广告公司创意部门中形成了明显的圈内和圈外团队关系
 sources:
   - Northouse, Leadership 8e, Ch7, Case 7.1
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 source_lines:

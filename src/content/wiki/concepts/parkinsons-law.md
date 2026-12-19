@@ -19,7 +19,7 @@ sources:
   - Locke, E. A., & Latham, G. P., A Theory of Goal Setting and Task Performance, 1990
   - Cyert, R. M., & March, J. G., A Behavioral Theory of the Firm, 1963
   - Schwaber, K., & Sutherland, J., The Scrum Guide, 2017
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:

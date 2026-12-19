@@ -18,7 +18,7 @@ sources:
   - 全国人大常委会:中华人民共和国社会保险法 (2018)
   - 全国人大常委会:中华人民共和国就业促进法 (2015)
   - 全国人大常委会:中华人民共和国劳动争议调解仲裁法 (2007)
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-08
 related_concepts:

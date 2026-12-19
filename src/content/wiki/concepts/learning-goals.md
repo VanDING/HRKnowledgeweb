@@ -12,7 +12,7 @@ domains:
 sources:
   - "Locke & Latham (2013): Chapter 13"
 source_lines: [76, 106]
-status: draft
+status: stable
 created: 2026-07-04
 updated: 2026-07-05
 related_concepts:

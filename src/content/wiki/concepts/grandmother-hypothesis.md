@@ -19,7 +19,7 @@ sources:
   - "[[wiki/concepts/kin-selection.md]]"
   - "[[wiki/concepts/inclusive-fitness.md]]"
   - "[[wiki/frameworks/life-history-theory.md]]"
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 ---

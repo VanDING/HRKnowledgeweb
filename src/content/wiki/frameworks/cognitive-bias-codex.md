@@ -26,7 +26,7 @@ source_kb: busterbenson.com/piles/cognitive-biases
 source_kb_url: https://busterbenson.com/piles/cognitive-biases
 confidence: confirmed
 mining_date: 2026-07-05
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-09
 related_concepts:

@@ -19,7 +19,7 @@ sources:
   - "Simon, Administrative Behavior, 1947"
   - "Dessler, HRM 16e, Ch3"
   - "Kahneman, Thinking Fast and Slow, 2011"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 related_concepts:

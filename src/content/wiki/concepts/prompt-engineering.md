@@ -13,7 +13,7 @@ domains:
   - technology-management
 sources:
   - 原创写作, AI人力资源转型模块 模块1：构建部门级专家AI提示词库
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 related_concepts:

@@ -12,7 +12,7 @@ tags: ["language"]
 sources:
   - "Sternberg & Sternberg (2016): Ch9"
 source_lines: [17861, 19109]
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:

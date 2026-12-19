@@ -10,7 +10,7 @@ sources:
   - "Wikipedia, Enterprise resource planning"
 related_frameworks:
   - "[[wiki/frameworks/e-hrm.md]]"
-status: draft
+status: stable
 created: 2026-07-08
 updated: 2026-07-08
 ---

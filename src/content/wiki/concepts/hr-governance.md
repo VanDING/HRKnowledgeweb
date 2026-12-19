@@ -11,7 +11,7 @@ domains:
 sources:
   - "Armstrong, Handbook of Strategic HRM, Ch4"
 source_lines: [1342, 1677]
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 related_concepts:

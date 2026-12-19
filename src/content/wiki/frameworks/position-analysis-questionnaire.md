@@ -7,7 +7,7 @@ domains:
   - assessment
 sources:
   - "Wikipedia, Position analysis questionnaire"
-status: draft
+status: stable
 created: 2026-07-08
 updated: 2026-07-08
 ---

@@ -8,7 +8,7 @@ tags: ["intelligence"]
 sources:
   - "Sternberg & Sternberg (2016): Ch13"
 source_lines: [25800, 26000]
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:

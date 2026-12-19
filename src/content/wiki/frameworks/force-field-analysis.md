@@ -8,7 +8,7 @@ domains:
 sources:
 - Cambridge IfM, Force Field Analysis
 has_failure_modes: true
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-08
 related_frameworks:

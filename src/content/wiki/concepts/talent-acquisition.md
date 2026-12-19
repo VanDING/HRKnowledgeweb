@@ -19,7 +19,7 @@ sources:
   - "Armstrong, M. & Taylor, S. (2014). Armstrong's Handbook of Human Resource Management Practice (13e). Kogan Page, Chapter 21"
 source_lines: [5181, 5210]
 has_misconceptions: true
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-08
 related_concepts:

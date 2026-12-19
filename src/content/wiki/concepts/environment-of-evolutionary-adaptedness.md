@@ -15,7 +15,7 @@ tags:
 sources:
   - "Buss, Evolutionary Psychology 6e, Ch2"
   - "Tooby & Cosmides, The Handbook of EP, 2e, Ch1"
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:

@@ -15,7 +15,7 @@ tags:
 sources:
   - "Rock, Quiet Leadership (2006), Part Three: Give Feedback"
 source_lines: [8223, 8778]
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 prerequisites:

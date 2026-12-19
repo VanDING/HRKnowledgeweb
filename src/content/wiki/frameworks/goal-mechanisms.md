@@ -18,7 +18,7 @@ leads_to:
   - "high-performance-cycle"
   - "goals-complex-tasks"
 source_lines: [4748, 5806]
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:

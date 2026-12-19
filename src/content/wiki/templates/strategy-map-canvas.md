@@ -9,7 +9,7 @@ tags:
 sources:
   - "Kaplan, R.S. & Norton, D.P. (2004). Strategy Maps."
 source_lines: [26, 45]
-status: draft
+status: stable
 created: 2026-07-03
 updated: 2026-07-03
 related_frameworks:

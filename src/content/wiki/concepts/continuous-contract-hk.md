@@ -37,7 +37,7 @@ related_playbooks:
   - "[[wiki/playbooks/foreign-domestic-worker-hk.md]]"
   - "[[wiki/playbooks/severance-lsp-claim-hk.md]]"
   - "[[wiki/playbooks/sick-leave-management-hk.md]]"
-status: draft
+status: stable
 created: 2026-08-05
 updated: 2026-08-05
 

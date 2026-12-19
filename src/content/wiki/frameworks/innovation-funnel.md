@@ -7,7 +7,7 @@ domains:
   - change-management
 sources:
   - "Cambridge IfM, Innovation Funnel"
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 related_frameworks: []

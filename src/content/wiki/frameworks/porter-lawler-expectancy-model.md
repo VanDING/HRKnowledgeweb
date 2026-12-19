@@ -17,7 +17,7 @@ tags:
 sources:
   - "Porter & Lawler (1968): Chapter 2"
 source_lines: [689, 1475]
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 prerequisites:

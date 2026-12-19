@@ -3,7 +3,7 @@ type: case
 title: "Palm / 3Com 套利失败案例"
 book_source: "Thaler, R. H. (2015). Misbehaving: The Making of Behavioral Economics. W. W. Norton, Ch24"
 source_lines: [8185, 8214]
-status: draft
+status: stable
 created: 2026-07-05
 description: "Palm / 3Com 套利失败案例"
 domains:

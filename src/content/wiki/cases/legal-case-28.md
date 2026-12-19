@@ -14,7 +14,7 @@ keywords: "刑事 拒不支付劳动报酬罪 不具备用工主体资格的单�
 legal_provisions:
   - "《中华人民共和国刑法》第二百七十六条"
 source_pdf: "[[raw/canonical/law/cases/指导案例28号：胡克金拒不支付劳动报酬案.pdf]]"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

@@ -15,7 +15,7 @@ related_frameworks:
 related_cases:
   - "[[wiki/cases/google-total-rewards-strategy.md]]"
   - "[[wiki/cases/netflix-culture-leadership.md]]"
-status: draft
+status: stable
 created: 2026-07-08
 updated: 2026-07-08
 ---

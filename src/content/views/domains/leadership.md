@@ -40,7 +40,7 @@ wiki_related:
   - "wiki/frameworks/expectancy-theory.md"
 created: 2026-07-07
 updated: 2026-07-06
-status: draft
+status: stable
 ---
 
 # 领导力与团队 (Leadership & Teams)

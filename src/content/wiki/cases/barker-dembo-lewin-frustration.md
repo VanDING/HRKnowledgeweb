@@ -12,7 +12,7 @@ tags:
 sources:
   - "Barker, Dembo & Lewin (1941). Frustration and Regression"
 source_lines: [167, 196]
-status: draft
+status: stable
 related_concepts:
   - "[[wiki/concepts/regression-retrogression.md]]"
   - "[[wiki/frameworks/conflict-analysis.md]]"

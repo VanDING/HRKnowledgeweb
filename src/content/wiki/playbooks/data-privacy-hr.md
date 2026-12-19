@@ -13,7 +13,7 @@ sources:
   - "中华人民共和国个人信息保护法"
 related_sources:
   - "raw/canonical/law/personal-information-2021/personal-information.md"
-status: draft
+status: stable
 created: 2026-07-03
 updated: 2026-07-03
 related_concepts:

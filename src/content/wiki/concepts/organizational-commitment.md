@@ -17,7 +17,7 @@ sources:
   - 'Meyer & Allen (1991): A three-component conceptualization'
   - 'Meyer & Allen (1997): Commitment in the Workplace'
   - Spector, I-O Psychology 7e, Ch9
-status: draft
+status: stable
 created: 2026-07-03
 updated: 2026-07-08
 related_concepts:

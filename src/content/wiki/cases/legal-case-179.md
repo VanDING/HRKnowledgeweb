@@ -16,7 +16,7 @@ keywords: "民事 确认劳动关系 合作经营 书面劳动合同"
 legal_provisions:
   - "《中华人民共和国劳动合同法》第10条"
 source_pdf: "[[raw/canonical/law/cases/指导案例179号：聂美兰诉北京林氏兄弟文化有限公司确认劳动关系案.pdf]]"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

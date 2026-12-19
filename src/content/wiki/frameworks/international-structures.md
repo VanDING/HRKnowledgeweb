@@ -16,7 +16,7 @@ tags:
 sources:
   - "Barney, J.B. & Hesterly, W.S. (2012). Strategic Management and Competitive Advantage (4e). Pearson. Ch11."
 source_lines: [17195, 18911]
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 prerequisites:

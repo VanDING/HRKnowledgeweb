@@ -21,7 +21,7 @@ sources:
   - "香港法例第55章《勞資關係條例》第11條"
   - raw/canonical/law/hk/cap-055-labour-relations-ordinance/cap-055-labour-relations-ordinance.md
 source_lines: [59, 187]
-status: draft
+status: stable
 created: 2026-08-05
 updated: 2026-08-05
 related_concepts:

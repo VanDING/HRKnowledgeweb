@@ -162,7 +162,7 @@ wiki_related:
   - "wiki/cases/lippitt-white-experiment.md"
 created: 2026-07-06
 updated: 2026-07-09
-status: draft
+status: stable
 ---
 
 # 心理学基础 (Psychology Foundation)

@@ -7,7 +7,7 @@ aliases:
   - 彩票与截瘫研究
 book_source: 'Peterson (2006): Chapter 3, Chapter 4'
 source_lines: [2261, 2290]
-status: draft
+status: stable
 created: 2026-07-05
 description: 彩票中奖者与截瘫患者研究 (Lottery Winners & Paraplegics)
 domains:

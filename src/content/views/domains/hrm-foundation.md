@@ -49,7 +49,7 @@ wiki_related:
   - "wiki/frameworks/quality-time-cost-flexibility.md"
 created: 2026-07-06
 updated: 2026-07-08
-status: draft
+status: stable
 ---
 
 # HRM 基础 (HR Management Foundation)

@@ -22,7 +22,7 @@ related_concepts:
 has_evidence: true
 related_evidence:
   - "[[wiki/evidence/cerasoli-2014-intrinsic-motivation.md]]"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

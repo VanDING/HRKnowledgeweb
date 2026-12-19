@@ -16,7 +16,7 @@ sources:
   - 'Armstrong (2021): Chapter 25'
   - Guest and Peccei (2001)
   - Boxall (2013)
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-08
 related_concepts:

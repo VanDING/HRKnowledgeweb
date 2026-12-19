@@ -17,7 +17,7 @@ keywords: "行政 行政复议 工伤认定 工伤保险责任"
 legal_provisions:
   - "《工伤保险条例》第15条"
 source_pdf: "[[raw/canonical/law/cases/指导案例191号：刘彩丽诉广东省英德市人民政府行政复议案.pdf]]"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

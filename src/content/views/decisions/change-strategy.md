@@ -29,7 +29,7 @@ wiki_related:
   - "wiki/templates/change-readiness-assessment.md"
 created: 2026-07-07
 updated: 2026-07-07
-status: draft
+status: stable
 ---
 
 # 变革策略选择

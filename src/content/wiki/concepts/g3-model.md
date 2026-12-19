@@ -14,7 +14,7 @@ domains:
 sources:
   - "Nyberg, Ulrich et al., The Age of HR, 2026, Ch60"
 source_lines: [9911, 10082]
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:

@@ -17,7 +17,7 @@ related_concepts:
   - "[[wiki/concepts/self-directed-learning.md]]"
 related_playbooks:
   - "[[wiki/playbooks/career-conversation.md]]"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

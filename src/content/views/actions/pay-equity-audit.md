@@ -34,7 +34,7 @@ wiki_related:
   - "wiki/metrics/eeo-complaint-rate.md"
 created: 2026-07-07
 updated: 2026-07-07
-status: draft
+status: stable
 ---
 
 # 薪酬公平审计

@@ -20,7 +20,7 @@ sources:
   - Ulrich et al., Victory Through Organization, Ch7
   - Porter, M.E. (1996). What Is Strategy? HBR Nov-Dec（竞争战略框架的启示）
   - Davenport, T.H. (2010). Competing on Analytics. HBR Press（HR 数据分析与战略定位）
-status: draft
+status: stable
 created: 2026-07-03
 updated: 2026-07-07
 related_concepts:

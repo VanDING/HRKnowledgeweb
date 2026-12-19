@@ -10,7 +10,7 @@ tags:
 sources:
   - "Nyberg, Ulrich et al., The Age of HR, 2026, Ch48"
   - "Dessler, HRM 16e, Ch11"
-status: draft
+status: stable
 created: 2026-07-03
 updated: 2026-07-03
 related_concepts:

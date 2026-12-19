@@ -14,7 +14,7 @@ related_concepts:
   - "[[wiki/concepts/performance-management.md]]"
 related_frameworks:
   - "[[wiki/frameworks/competency-model.md]]"
-status: draft
+status: stable
 created: 2026-07-08
 updated: 2026-07-08
 ---

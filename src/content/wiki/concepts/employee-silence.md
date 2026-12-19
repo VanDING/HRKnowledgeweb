@@ -16,7 +16,7 @@ sources:
   - Morrison, E. W. (2014). Employee Voice and Silence. Annual Review of Organizational Psychology and Organizational Behavior
   - "[[wiki/concepts/employee-voice.md]]"
   - "[[wiki/concepts/psychological-safety.md]]"
-status: draft
+status: stable
 created: 2026-07-18
 updated: 2026-07-18
 has_evidence: true

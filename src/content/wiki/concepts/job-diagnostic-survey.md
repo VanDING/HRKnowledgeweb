@@ -16,7 +16,7 @@ sources:
   - "Hackman, J. R. & Oldham, G. R. (1975). Development of the Job Diagnostic Survey. Journal of Applied Psychology, 60, 159-170."
   - "Morgeson, F. P. & Humphrey, S. E. (2006). The Work Design Questionnaire (WDQ): Developing and Validating a Comprehensive Measure for Assessing Job Design and the Nature of Work. Journal of Applied Psychology, 91(6), 1321-1339."
   - "Karasek, R. & Theorell, T. (1990). Healthy Work: Stress, Productivity, and the Reconstruction of Working Life. Basic Books, Ch2."
-status: draft
+status: stable
 created: 2026-07-04
 updated: 2026-07-05
 related_concepts:

@@ -20,7 +20,7 @@ source_lines:
   - "[[wiki/concepts/mindfulness-director.md]]"
   - "[[wiki/frameworks/scarf-model.md]]"
   - "[[wiki/frameworks/toward-away-states.md]]"
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:

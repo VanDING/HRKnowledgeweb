@@ -7,7 +7,7 @@ aliases:
   - 社会交换推理实验
 book_source: "Buss (Ed.), The Handbook of EP, 2e; Buss (2019), Ch9"
 source_lines: [88, 117]
-status: draft
+status: stable
 created: 2026-07-06
 description: "Cosmides & Tooby 欺骗检测实验"
 domains:

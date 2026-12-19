@@ -15,7 +15,7 @@ related_frameworks:
 related_concepts:
   - "[[wiki/concepts/people-analytics.md]]"
   - "[[wiki/concepts/turnover-analytics.md]]"
-status: draft
+status: stable
 created: 2026-07-08
 updated: 2026-07-08
 ---

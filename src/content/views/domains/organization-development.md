@@ -39,7 +39,7 @@ wiki_related:
   - "wiki/frameworks/world-cafe.md"
 created: 2026-07-06
 updated: 2026-07-06
-status: draft
+status: stable
 ---
 
 # 组织发展 (Organization Development)

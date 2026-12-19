@@ -12,7 +12,7 @@ domains:
 sources:
   - "Wakefield (2016): Ch42"
 source_lines: [33849, 34500]
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 prerequisites:

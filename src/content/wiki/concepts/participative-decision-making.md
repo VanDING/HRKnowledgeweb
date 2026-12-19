@@ -25,7 +25,7 @@ related_frameworks:
   - "[[wiki/frameworks/cognitive-bias-codex.md]]"
   - "[[wiki/frameworks/employee-engagement.md]]"
   - "[[wiki/frameworks/job-characteristics-model.md]]"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

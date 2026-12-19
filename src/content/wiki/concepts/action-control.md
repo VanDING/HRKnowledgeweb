@@ -19,7 +19,7 @@ sources:
   - "外部研究: Kuhl, J. (1994). A Theory of Action and State Orientations. In J. Kuhl & J. Beckmann (Eds.), Volition and Personality (pp. 9-46). Hogrefe."
   - "Organizational Behavior, 18th ed., Robbins & Judge, 2019, Chapter 5: Motivation Concepts"
   - "Work Motivation: History, Theory, Research, and Practice, 3rd ed., Latham, 2012, Chapter 8: Goal Setting and Self-Regulation"
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 related_concepts:

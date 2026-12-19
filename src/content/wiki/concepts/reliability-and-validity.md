@@ -17,7 +17,7 @@ sources:
   - Edwards, Edwards & Jang, Predictive HR Analytics 3e, Ch8
   - 'Noe et al. (2016): Chapter 5'
   - Spector, I-O Psychology 7e, Ch2
-status: draft
+status: stable
 created: 2026-07-03
 updated: 2026-07-05
 related_concepts:

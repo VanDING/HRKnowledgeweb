@@ -16,7 +16,7 @@ sources:
   - "Spencer & Spencer, Competence at Work, 1993, Ch2-Ch4"
   - "Noe, Employee Training & Development 9e, Ch3"
 has_failure_modes: true
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-09
 related_concepts:

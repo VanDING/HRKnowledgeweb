@@ -17,7 +17,7 @@ sources:
   - "Mayo, E. (1933). The Human Problems of an Industrial Civilization. Macmillan, Ch1-Ch4（Hawthorne 实验：非正式组织与社会人假设）"
   - "Tuckman, B.W. (1965). Developmental Sequence in Small Groups. Psychological Bulletin, 63(6)（群体发展阶段模型：形成-风暴-规范-执行）"
   - "Hackman, J.R. (2002). Leading Teams. HBS Press, Ch2（团队效能的条件模型）"
-status: draft
+status: stable
 created: 2026-07-04
 updated: 2026-07-07
 prerequisites:

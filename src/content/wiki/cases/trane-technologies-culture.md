@@ -8,7 +8,7 @@ aliases:
   - 特灵企业文化
 book_source: "Magner & Collings, The Age of HR, 2026, Ch38"
 source_lines: [137, 166]
-status: draft
+status: stable
 created: 2026-07-05
 description: "特灵科技文化转型 (Trane Technologies Culture Journey)"
 domains:

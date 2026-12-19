@@ -2,7 +2,7 @@
 type: index
 title: SOP 操作流程库
 description: HR 各业务域的可执行操作流程(Playbook),全部基于教材及法律引用构建
-status: draft
+status: stable
 ---
 
 # SOP 操作流程库

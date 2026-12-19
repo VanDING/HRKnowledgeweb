@@ -15,7 +15,7 @@ domains:
   - learning
 sources:
   - "来源待补充"
-status: draft
+status: stable
 related_concepts:
   - "[[wiki/concepts/differential-piece-rate.md]]"
   - "[[wiki/concepts/motivation-applications.md]]"

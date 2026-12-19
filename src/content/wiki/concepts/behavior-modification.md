@@ -13,7 +13,7 @@ domains:
 sources:
   - "Burger (2008): Chapter 13"
   - "Skinner, Science and Human Behavior (1953): Ch5-Ch6"
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:

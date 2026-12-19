@@ -21,7 +21,7 @@ sources:
 source_lines:
   - 11363
   - 11393
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 has_evidence: true

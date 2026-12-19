@@ -8,7 +8,7 @@ aliases:
   - Inverted Pyramid at Home Depot
 book_source: "Hourigan & Harney, The Age of HR, 2026, Ch27"
 source_lines: [284, 313]
-status: draft
+status: stable
 created: 2026-07-05
 description: "家得宝疫情应对文化 (The Home Depot's COVID-19 Culture Response)"
 domains:

@@ -1,5 +1,6 @@
 ---
 import {library} from "@lib/library";
+import {SITE_NAME} from "@lib/site.mjs";
 import Icon from "@components/Icon.astro";
 import Text from "@components/Text.astro";
 import BaseLayout from "@layouts/BaseLayout.astro";
@@ -15,7 +16,7 @@ const topEvidence = cards
   .sort((a, b) => Number(b.year || 0) - Number(a.year || 0)).slice(0, 5);
 ---
 
-<BaseLayout title="Human Resource Knowledge">
+<BaseLayout title={SITE_NAME}>
   <!-- ════════════ HERO ════════════ -->
   <section class="home-hero" style="position:relative;min-height:85dvh;display:flex;flex-direction:column;justify-content:center;padding:6rem 0 3rem;overflow:hidden;">
 
@@ -63,10 +64,10 @@ const topEvidence = cards
     </div>
 
     <!-- Main content -->
-    <div style="position:relative;z-index:10;max-width:var(--max-width-content);margin:0 auto;width:100%;padding:0 var(--spacing-page-pad);">
+    <div class="hero-content" style="position:relative;z-index:10;max-width:var(--max-width-content);margin:0 auto;width:100%;padding:0 var(--spacing-page-pad);">
 
       <!-- Title -->
-      <h1 class="hero-title" lang="en">HUMAN RESOURCE <span>KNOWLEDGE</span></h1>
+      <h1 class="hero-title" lang="en">HUMAN RESOURCES <span>KNOWLEDGE</span></h1>
 
       <!-- Byline -->
       <p style="margin-top:1.5rem;font-size:0.875rem;font-weight:400;color:var(--color-ink-subtle);letter-spacing:0.06em;text-transform:uppercase;">by VanDING</p>
@@ -197,7 +198,7 @@ const topEvidence = cards
   <!-- ════════════ FOOTER ════════════ -->
   <footer style="max-width:var(--max-width-content);margin:0 auto;padding:2rem var(--spacing-page-pad) 3rem;border-top:1px solid var(--color-ink-faint);">
     <div style="display:flex;justify-content:space-between;font-size:0.875rem;color:var(--color-ink-subtle);">
-      <span>Human Resource Knowledge Operating System</span>
+      <span>{SITE_NAME} Operating System</span>
       <span>LLM Wiki + OKF</span>
     </div>
   </footer>

@@ -14,7 +14,7 @@ related_concepts:
   - "[[wiki/concepts/hris-technology.md]]"
   - "[[wiki/concepts/people-analytics.md]]"
 has_misinterpretations: true
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

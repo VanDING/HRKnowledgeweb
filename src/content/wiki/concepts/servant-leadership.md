@@ -11,7 +11,7 @@ domains: ["leadership", "ethics-values"]
 sources:
   - "Northouse (2019): Chapter 10"
   - "Senge (1990): Chapter 15"
-status: draft
+status: stable
 created: 2026-07-04
 updated: 2026-07-05
 has_evidence: true

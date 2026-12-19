@@ -18,7 +18,7 @@ sources:
   - "Kotter, Leading Change (2012), Ch2"
   - "Kotter, Leading Change (2012), Ch3-Ch10"
   - "Schein, Organizational Culture and Leadership 5e, 2016, Ch10-Ch11"
-status: draft
+status: stable
 created: 2026-07-04
 updated: 2026-07-05
 related_concepts:

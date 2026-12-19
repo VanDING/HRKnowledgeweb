@@ -55,7 +55,7 @@ wiki_related:
   - "wiki/metrics/engagement-score.md"
 created: 2026-07-09
 updated: 2026-07-09
-status: draft
+status: stable
 ---
 
 # 动机与激励 (Motivation & Incentives)

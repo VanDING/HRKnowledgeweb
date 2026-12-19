@@ -21,7 +21,7 @@ sources:
   - "Ulrich et al., HR from the Outside In 1e, Ch5"
   - "Barney, J. B. (1991). Firm Resources and Sustained Competitive Advantage. Journal of Management, 17(1), 99-120."
   - "Prahalad, C. K. & Hamel, G. (1990). The Core Competence of the Corporation. Harvard Business Review, 68(3), 79-91."
-status: draft
+status: stable
 created: 2026-07-03
 updated: 2026-07-03
 related_concepts:

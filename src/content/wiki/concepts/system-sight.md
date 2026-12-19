@@ -19,7 +19,7 @@ tags:
 sources:
   - "Carter et al., The Change Champion's Field Guide 1e, Ch8"
 source_lines: [104, 133]
-status: draft
+status: stable
 created: 2026-07-03
 updated: 2026-07-03
 related_concepts:

@@ -13,7 +13,7 @@ sources:
   - "Noe et al., Strategic HRM 2ce, Ch7"
   - "Dessler, HRM 16e, Ch8"
 has_pitfalls: true
-status: draft
+status: stable
 created: 2026-07-03
 updated: 2026-07-08
 related_concepts:

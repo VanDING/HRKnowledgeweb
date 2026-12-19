@@ -21,7 +21,7 @@ sources:
   - Rock, Quiet Leadership, 2006, Ch1 & Ch6
   - 'Schwartz, J. M., & Begley, S., The Mind and the Brain: Neuroplasticity and the Power of Mental Force, 2002, Ch5-Ch7'
   - Doidge, N., The Brain That Changes Itself, 2007, Ch1-Ch4
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:

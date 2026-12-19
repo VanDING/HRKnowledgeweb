@@ -16,7 +16,7 @@ tags:
 sources:
   - "Herzberg, F., Mausner, B., & Snyderman, B.B. (1959). The Motivation to Work. Wiley, Ch1, Ch4-5, Appendix II."
 source_lines: [1100, 1300]
-status: draft
+status: stable
 created: 2026-07-04
 updated: 2026-07-05
 related_concepts:

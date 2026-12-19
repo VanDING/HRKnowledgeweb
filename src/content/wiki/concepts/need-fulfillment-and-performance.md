@@ -14,7 +14,7 @@ tags:
 sources:
   - "Porter & Lawler (1968): Chapter 6"
 source_lines: [3851, 4788]
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:

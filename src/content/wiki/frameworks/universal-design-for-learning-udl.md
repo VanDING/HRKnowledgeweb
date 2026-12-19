@@ -7,7 +7,7 @@ domains:
   - legal-ethics
 sources:
   - "learning-theories.com, Universal Design for Learning"
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 related_concepts:

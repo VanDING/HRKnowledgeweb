@@ -12,7 +12,7 @@ domains:
 sources:
   - "learning-theories.com, Scaffolding Instruction"
   - "Berk, Development Through the Lifespan 6e, Ch7"
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 related_concepts:

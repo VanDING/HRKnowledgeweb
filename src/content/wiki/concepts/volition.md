@@ -21,7 +21,7 @@ related_concepts:
   - "[[wiki/concepts/action-control.md]]"
   - "[[wiki/concepts/self-regulation.md]]"
 source_lines: [128, 240]
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

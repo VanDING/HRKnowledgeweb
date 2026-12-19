@@ -14,7 +14,7 @@ domains:
 sources:
   - "Rheinberg & Vollmeyer, Motivation 9e, Ch3"
 source_lines: [1370, 1560]
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 prerequisites:

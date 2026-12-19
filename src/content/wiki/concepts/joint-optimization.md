@@ -11,7 +11,7 @@ sources:
   - "Trist & Bamforth (1951); Sociotechnical Systems Theory"
 related_concepts:
   - "[[wiki/concepts/sociotechnical-systems.md]]"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

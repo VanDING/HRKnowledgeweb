@@ -13,7 +13,7 @@ domains:
 sources:
   - "Locke & Latham (2013): Chapter 10"
 source_lines: [2445, 2644]
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:

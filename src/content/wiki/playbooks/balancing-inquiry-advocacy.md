@@ -2,7 +2,7 @@
 type: playbook
 title: 平衡探询与宣扬 (Balancing Inquiry and Advocacy)
 book_source: "Senge, P.M. (1990), Chapter 9"
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 domains:

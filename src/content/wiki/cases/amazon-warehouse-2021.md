@@ -11,7 +11,7 @@ tags:
 sources:
   - "Dessler, HRM 16e, Ch1 & Ch5"
   - "Budd, Labor Relations 5e, Ch1"
-status: draft
+status: stable
 related_concepts:
   - "[[wiki/concepts/labor-relations.md]]"
   - "[[wiki/concepts/employee-relations.md]]"

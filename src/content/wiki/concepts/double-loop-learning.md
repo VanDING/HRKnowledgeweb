@@ -40,7 +40,7 @@ sources:
   - "[[wiki/frameworks/systems-archetypes-senge.md]]"
   - "[[wiki/cases/rusk-state-department.md]]"
   - "[[wiki/cases/royal-dutch-shell.md- wiki/playbooks/left-hand-right-hand-case-method.md]]"
-status: draft
+status: stable
 created: 2026-07-04
 updated: 2026-07-05
 related_concepts:

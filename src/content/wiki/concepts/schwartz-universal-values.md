@@ -23,7 +23,7 @@ source_lines:
   - "[[wiki/concepts/values.md]]"
   - "[[wiki/frameworks/hofstede-cultural-dimensions.md]]"
   - "[[wiki/concepts/motivation-theories.md]]"
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 ---

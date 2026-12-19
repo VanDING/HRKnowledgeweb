@@ -16,7 +16,7 @@ tags:
 sources:
   - "Kenrick, Maner & Li (2016): Ch39"
 source_lines: [27998, 28400]
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:

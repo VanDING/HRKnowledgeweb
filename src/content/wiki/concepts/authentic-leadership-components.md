@@ -13,7 +13,7 @@ tags:
 sources:
   - Northouse, Leadership 8e, Ch9
   - Walumbwa et al., Authentic Leadership Questionnaire, 2008
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 related_concepts:

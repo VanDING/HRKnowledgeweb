@@ -18,7 +18,7 @@ sources:
   - "Wikipedia, Total Worker Health"
   - "Seligman, Flourish (2011)"
   - "Bakker & Demerouti, JD-R Model (2007)"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 has_failure_modes: true

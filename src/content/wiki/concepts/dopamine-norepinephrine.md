@@ -24,7 +24,7 @@ source_lines:
   - "[[wiki/concepts/amygdala-emotional-hijack.md]]"
   - "[[wiki/frameworks/toward-away-states.md]]"
   - "[[wiki/frameworks/brain-stage-model.md]]"
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:

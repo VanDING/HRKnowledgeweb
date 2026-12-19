@@ -17,7 +17,7 @@ sources:
   - "Maslow, A. H., 'A Theory of Human Motivation', Psychological Review, 1943"
   - "Hackman, J. R., & Oldham, G. R., 'Motivation through the Design of Work: Test of a Theory', Organizational Behavior and Human Performance, 1976"
   - "Locke, E. A., 'The Nature and Causes of Job Satisfaction', in Dunnette (Ed.), Handbook of Industrial and Organizational Psychology, 1976"
-status: draft
+status: stable
 created: 2026-07-04
 updated: 2026-07-05
 related_concepts:

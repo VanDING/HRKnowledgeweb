@@ -13,7 +13,7 @@ sources:
   - Kelley (1967). Attribution theory in social psychology.
   - Weiner (1986). An Attributional Theory of Motivation and Emotion.
   - Baron & Branscombe, Social Psychology 13e, Ch3
-status: draft
+status: stable
 created: 2026-07-03
 updated: 2026-07-05
 related_concepts:

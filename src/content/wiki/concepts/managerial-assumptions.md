@@ -20,7 +20,7 @@ sources:
   - Taylor, F. W., The Principles of Scientific Management, 1911
   - Mayo, E., The Human Problems of an Industrial Civilization, 1933
   - Schein, E. H., Organizational Psychology, 1965
-status: draft
+status: stable
 created: 2026-07-04
 updated: 2026-07-05
 related_concepts:

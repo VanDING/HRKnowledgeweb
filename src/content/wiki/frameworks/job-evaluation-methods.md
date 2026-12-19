@@ -6,7 +6,7 @@ domains: ["compensation", "hrm-foundation"]
 sources:
   - "Milkovich, Newman & Gerhart (2014): Chapter 5"
 source_lines: [250, 279]
-status: draft
+status: stable
 created: 2026-07-04
 updated: 2026-07-05
 related_concepts:

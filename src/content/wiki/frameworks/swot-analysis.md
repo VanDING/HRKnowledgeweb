@@ -13,7 +13,7 @@ sources:
   - "Porter, M.E. (1980). Competitive Strategy, Ch1 — Industry Structure Analysis"
   - "Barney, J.B. & Hesterly, W.S. (2012). Strategic Management and Competitive Advantage, Ch2"
   - "Rowe et al. (1994). Strategic Management: a methodological approach"
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 related_concepts:

@@ -18,7 +18,7 @@ related_concepts:
   - "[[wiki/concepts/job-design.md]]"
   - "[[wiki/concepts/employee-wellbeing.md]]"
 source_lines: [32421, 32428]
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

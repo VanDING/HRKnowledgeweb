@@ -11,7 +11,7 @@ tags:
 sources:
   - "Dessler, HRM 16e, Ch8"
   - "Noe et al., Strategic HRM 2ce, Ch6"
-status: draft
+status: stable
 created: 2026-07-03
 updated: 2026-07-03
 related_concepts:

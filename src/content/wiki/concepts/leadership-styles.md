@@ -19,7 +19,7 @@ related_concepts:
   - "[[wiki/concepts/participative-management.md]]"
 related_frameworks:
   - "[[wiki/frameworks/likert-management-systems.md]]"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

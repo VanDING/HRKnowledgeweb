@@ -7,7 +7,7 @@ domains:
   - decision-making
 sources:
   - "Cambridge IfM, Analytical Hierarchy Process (AHP)"
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 related_concepts:

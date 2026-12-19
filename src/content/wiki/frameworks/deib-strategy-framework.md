@@ -26,7 +26,7 @@ related_frameworks:
   - "[[wiki/frameworks/inclusive-leadership.md]]"
   - "[[wiki/frameworks/diversity-equity-and-inclusion.md]]"
 has_failure_modes: true
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

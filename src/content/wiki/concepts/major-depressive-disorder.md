@@ -18,7 +18,7 @@ tags:
 sources:
   - "外部研究: American Psychiatric Association. (2022). Diagnostic and Statistical Manual of Mental Disorders (5th ed., text rev., DSM-5-TR). American Psychiatric Publishing."
   - "外部研究: Beck, A. T. (1967). Depression: Clinical, Experimental, and Theoretical Aspects. Harper & Row."
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 related_concepts:

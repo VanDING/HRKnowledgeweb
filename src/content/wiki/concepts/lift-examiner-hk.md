@@ -28,7 +28,7 @@ related_concepts:
   - "[[wiki/concepts/tower-working-platform-hk.md]]"
   - "[[wiki/concepts/factory-safety-personnel-hk.md]]"
   - "[[wiki/concepts/lift-offences-hk.md]]"
-status: draft
+status: stable
 created: 2026-08-05
 updated: 2026-08-05
 ---

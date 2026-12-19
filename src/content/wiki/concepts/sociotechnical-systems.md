@@ -18,7 +18,7 @@ related_concepts:
   - "[[wiki/concepts/self-managed-teams.md]]"
   - "[[wiki/concepts/open-system-theory.md]]"
 source_lines: [16048, 16080]
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

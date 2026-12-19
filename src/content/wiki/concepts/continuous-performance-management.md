@@ -19,7 +19,7 @@ sources:
   - "Doerr, Measure What Matters 1e, R3"
   - "The New Performance Management, Peter Cappelli & Anna Tavis, 2016, Harvard Business Review (June 2016)"
   - "Your Brain at Work, David Rock, 2009, Chapter 8: The SCARF Model"
-status: draft
+status: stable
 created: 2026-07-03
 updated: 2026-07-03
 related_concepts:

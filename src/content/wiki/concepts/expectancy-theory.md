@@ -15,7 +15,7 @@ sources:
   - "[[wiki/frameworks/goal-setting-theory.md]]"
   - 221
   - 250
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:

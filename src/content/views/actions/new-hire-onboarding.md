@@ -27,7 +27,7 @@ wiki_related:
   - "wiki/metrics/quality-of-hire.md"
 created: 2026-07-07
 updated: 2026-07-07
-status: draft
+status: stable
 ---
 
 # 新员工入职计划

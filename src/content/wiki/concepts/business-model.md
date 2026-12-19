@@ -17,7 +17,7 @@ related_concepts:
   - "[[wiki/concepts/competitive-advantage.md]]"
   - "[[wiki/frameworks/value-proposition.md]]"
   - "[[wiki/concepts/human-capital-theory.md]]"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

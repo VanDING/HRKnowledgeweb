@@ -12,7 +12,7 @@ tags:
 sources:
   - "Nonaka, I. & Takeuchi, H. (1995), Chapter 4"
 source_lines: [11385, 11414]
-status: draft
+status: stable
 related_concepts:
   - "[[wiki/concepts/tacit-explicit-knowledge-foundations.md]]"
   - "[[wiki/concepts/middle-up-down-management.md]]"

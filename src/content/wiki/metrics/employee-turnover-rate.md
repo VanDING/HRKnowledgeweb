@@ -23,7 +23,7 @@ sources:
   - "Cascio, Investing in People 2e, Ch3"
   - "Dessler, HRM 16e, Ch10"
   - "Armstrong, SHRM Handbook 8e, Ch41"
-status: draft
+status: stable
 created: 2026-07-03
 updated: 2026-07-08
 related_concepts:

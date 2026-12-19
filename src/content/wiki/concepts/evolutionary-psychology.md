@@ -20,7 +20,7 @@ source_lines:
   - "[[wiki/concepts/evolutionary-mismatch.md]]"
   - "[[wiki/frameworks/evolutionary-psychology.md]]"
   - "[[wiki/concepts/trait-approach-leadership.md]]"
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:

@@ -8,7 +8,7 @@ tags: ["personality"]
 sources:
   - "Robbins & Judge (2019): Chapter 4"
   - "Burger (2008): Chapter 7"
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:

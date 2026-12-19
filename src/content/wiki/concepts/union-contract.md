@@ -16,7 +16,7 @@ related_concepts:
 related_frameworks:
   - "[[wiki/frameworks/grievance-procedure.md]]"
 source_lines: [16206, 16244]
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-18
 ---

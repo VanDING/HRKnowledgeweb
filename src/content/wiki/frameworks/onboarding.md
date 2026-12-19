@@ -10,7 +10,7 @@ sources:
 related_frameworks:
   - "[[wiki/frameworks/onboarding.md]]"
   - "[[wiki/frameworks/employee-socialization.md]]"
-status: draft
+status: stable
 created: 2026-07-08
 updated: 2026-07-08
 ---

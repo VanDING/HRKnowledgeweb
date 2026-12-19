@@ -11,7 +11,7 @@ domains:
   - performance-management
 sources:
   - Milkovich, Newman & Gerhart, Compensation 11e, Ch8/Ch11
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 source_lines:

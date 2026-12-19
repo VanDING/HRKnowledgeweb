@@ -8,7 +8,7 @@ aliases:
 description: Northouse Skills Approach Case 3.2——一位军事工程师在调任行政管理岗位后面对基地关闭的复杂挑战
 sources:
   - Northouse, Leadership 8e, Ch3, Case 3.2
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 source_lines:

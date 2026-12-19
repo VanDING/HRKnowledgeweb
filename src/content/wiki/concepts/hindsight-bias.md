@@ -56,7 +56,7 @@ sources:
 
   - "[[wiki/concepts/presentism.md]]"
 
-status: draft
+status: stable
 
 created: 2026-07-05
 

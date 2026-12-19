@@ -2,7 +2,7 @@
 type: index
 title: 概念卡索引
 description: 全部 241 张概念卡（含 117 张香港法例卡）
-status: draft
+status: stable
 ---
 
 # 概念卡索引

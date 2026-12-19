@@ -11,7 +11,7 @@ related_frameworks:
   - "[[wiki/frameworks/employee-engagement.md]]"
   - "[[wiki/frameworks/diversity-equity-and-inclusion.md]]"
   - "[[wiki/frameworks/compensation-and-benefits.md]]"
-status: draft
+status: stable
 created: 2026-07-08
 updated: 2026-07-08
 ---

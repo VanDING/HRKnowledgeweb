@@ -22,7 +22,7 @@ sources:
   - [[wiki/concepts/groupthink.md]]
   - [[wiki/frameworks/ethics-decision-making-framework.md]]
   - [[wiki/frameworks/cognitive-bias-codex.md]]
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:

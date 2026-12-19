@@ -11,7 +11,7 @@ domains:
 sources:
   - "全国人大常委会:中华人民共和国公司法(2023修订)"
 source_lines: [1, 711]
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:

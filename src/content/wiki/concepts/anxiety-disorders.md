@@ -17,7 +17,7 @@ tags:
 sources:
   - "外部研究: American Psychiatric Association. (2022). Diagnostic and Statistical Manual of Mental Disorders (5th ed., text rev., DSM-5-TR). American Psychiatric Publishing."
   - "外部研究: Leary, M. R. (1983). Social Anxiousness: The Construct and Its Measurement. Journal of Personality Assessment, 47(1), 66-75."
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 related_concepts:

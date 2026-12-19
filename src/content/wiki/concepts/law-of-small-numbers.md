@@ -16,7 +16,7 @@ tags:
   - bias
 sources:
   - Tversky, A., & Kahneman, D. (1971). Belief in the law of small numbers. Psychological Bulletin, 76(2), 105-110.
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:

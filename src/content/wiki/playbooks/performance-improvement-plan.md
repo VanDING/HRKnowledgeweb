@@ -22,7 +22,7 @@ related_playbooks:
   - "[[wiki/playbooks/progressive-discipline.md]]"
 related_templates:
   - "[[wiki/playbooks/performance-improvement-plan.md]]"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

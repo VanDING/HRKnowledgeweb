@@ -17,7 +17,7 @@ tags:
 sources:
   - 'Robbins & Judge (2019): Chapter 9'
   - Spector, I-O Psychology 7e, Ch12
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-08
 related_concepts:

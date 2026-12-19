@@ -33,7 +33,7 @@ related_concepts:
   - "[[wiki/concepts/factory-women-employment-hk.md]]"
 related_playbooks:
   - "[[wiki/playbooks/discrimination-complaint-hk.md]]"
-status: draft
+status: stable
 created: 2026-08-05
 updated: 2026-08-05
 ---

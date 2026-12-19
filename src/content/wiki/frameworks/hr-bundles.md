@@ -15,7 +15,7 @@ sources:
   - "Armstrong (2021): Chapter 6"
   - "MacDuffie (1995)"
   - "Dyer and Reeves (1995)"
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 prerequisites:

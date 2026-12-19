@@ -23,7 +23,7 @@ related_concepts:
   - "[[wiki/concepts/cognitive-load-theory.md]]"
   - "[[wiki/frameworks/atkinson-shiffrin-model.md]]"
 source_lines: [8918, 9200]
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

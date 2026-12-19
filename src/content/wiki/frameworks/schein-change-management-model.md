@@ -21,7 +21,7 @@ sources:
 - Schein, E.H. with Schein, P. (2017). Organizational Culture and Leadership, 5th
   ed. Wiley, Ch16.
 - Lewin, K. (1947). Frontiers in group dynamics.
-status: draft
+status: stable
 created: 2026-07-04
 updated: 2026-07-05
 related_concepts:

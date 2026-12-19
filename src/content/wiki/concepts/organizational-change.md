@@ -19,7 +19,7 @@ sources:
 source_lines:
   - 1981
   - 2011
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:

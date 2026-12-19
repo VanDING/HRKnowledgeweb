@@ -28,7 +28,7 @@ source_lines:
   - "[[wiki/frameworks/erikson-psychosocial-stages.md]]"
   - "[[wiki/frameworks/developmental-psychology.md]]"
   # 案例待建
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:

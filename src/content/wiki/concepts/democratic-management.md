@@ -13,7 +13,7 @@ tags:
 sources:
   - "中纪委/中组部/全国总工会等:企业民主管理规定(2012)"
 source_lines: [15, 83]
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:

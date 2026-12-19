@@ -26,7 +26,7 @@ sources:
   - raw/canonical/law/trade-union-2021/trade-union.md
 related_concepts:
   - "[[wiki/concepts/trade-union-general.md]]"
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-08
 ---

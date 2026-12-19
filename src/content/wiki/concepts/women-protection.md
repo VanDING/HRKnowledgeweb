@@ -13,7 +13,7 @@ tags:
 sources:
   - "国务院:女职工劳动保护特别规定(2012)"
 source_lines: [5, 60]
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:

@@ -14,7 +14,7 @@ tags:
 sources:
   - "Puts et al., The Handbook of EP, 2e, Ch13"
 source_lines: [19950, 20881]
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:

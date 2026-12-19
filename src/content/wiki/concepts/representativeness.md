@@ -18,7 +18,7 @@ tags:
   - decision-making
 sources:
 - 'Tversky, A., & Kahneman, D. (1974). Judgment under uncertainty: Heuristics and biases. Science, 185(4157), 1124-1131.'
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:

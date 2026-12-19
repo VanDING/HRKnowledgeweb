@@ -14,7 +14,7 @@ tags:
 sources:
   - "人力资源和社会保障部:工伤认定办法(2010)"
 source_lines: [15, 109]
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:

@@ -48,7 +48,7 @@ wiki_related:
   - "wiki/frameworks/time-framework.md"
 created: 2026-07-06
 updated: 2026-07-06
-status: draft
+status: stable
 ---
 
 # 决策与问题解决 (Decision Making & Problem Solving)

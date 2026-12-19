@@ -20,7 +20,7 @@ related_concepts:
   - "[[wiki/concepts/validity.md]]"
   - "[[wiki/concepts/classical-measurement-theory.md]]"
 source_lines: [2244, 2370]
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

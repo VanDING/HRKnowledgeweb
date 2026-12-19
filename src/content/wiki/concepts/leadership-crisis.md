@@ -15,7 +15,7 @@ tags:
 sources:
   - "Bennis (2009): Chapter 1"
 source_lines: [1365, 2679]
-status: draft
+status: stable
 created: 2026-07-04
 updated: 2026-07-05
 related_concepts:

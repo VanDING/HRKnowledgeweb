@@ -18,7 +18,7 @@ related_concepts:
   - "[[wiki/concepts/presenteeism.md]]"
 related_playbooks:
   - "[[wiki/playbooks/wellbeing-program-design.md]]"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 has_pitfalls: true

@@ -14,7 +14,7 @@ tags:
 sources:
   - "Northouse, Leadership 8e, Ch2"
   - "McClelland, Human Motivation, 1987"
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 related_concepts:

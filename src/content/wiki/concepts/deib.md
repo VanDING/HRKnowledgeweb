@@ -21,7 +21,7 @@ sources:
   - "Robbins & Judge, Organizational Behavior 18e, Ch2"
   - "Dessler, Human Resource Management 16e, Ch2"
   - "Shore et al., Inclusive Leadership, 2011"
-status: draft
+status: stable
 created: 2026-07-08
 updated: 2026-07-08
 related_concepts:

@@ -12,7 +12,7 @@ sources:
   - Edwards, Predictive HR Analytics 3e, Ch1-3
   - Cascio & Boudreau, Investing in People 2e, Ch1-2
   - Dessler, HRM 16e, Ch3
-status: draft
+status: stable
 created: 2026-07-03
 updated: 2026-07-08
 has_pitfalls: true

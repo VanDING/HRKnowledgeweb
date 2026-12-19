@@ -11,7 +11,7 @@ tags: ["labor-union"]
 sources:
   - "Milkovich, Newman & Gerhart (2014): Chapter 15"
 source_lines: [546, 745]
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:

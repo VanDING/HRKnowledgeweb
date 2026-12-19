@@ -22,7 +22,7 @@ source_lines:
   - "[[wiki/concepts/field-concept-psychology.md]]"
   - "[[wiki/concepts/behavior-modification.md]]"
   - "[[wiki/frameworks/gestalt-psychology.md]]"
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:

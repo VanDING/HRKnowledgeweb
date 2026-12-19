@@ -14,7 +14,7 @@ sources:
 related_sources:
   - "raw/canonical/law/labor-law-2018/labor-law.md"
   - "raw/canonical/law/salary-payment-1994/salary-payment.md"
-status: draft
+status: stable
 created: 2026-07-03
 updated: 2026-07-03
 related_concepts:

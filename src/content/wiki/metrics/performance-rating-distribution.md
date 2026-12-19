@@ -17,7 +17,7 @@ tags:
 sources:
   - "Edwards, Predictive HR Analytics 3e, Ch7"
   - "Dessler, HRM 16e, Ch10"
-status: draft
+status: stable
 created: 2026-07-03
 updated: 2026-07-08
 related_concepts:

@@ -13,7 +13,7 @@ tags:
   - data-analysis
 sources:
   - "原创写作, AI人力资源转型模块 模块6：外部AI培训"
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 related_concepts:

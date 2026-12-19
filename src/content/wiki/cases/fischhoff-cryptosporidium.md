@@ -3,7 +3,7 @@ type: case
 title: 隐孢子虫病——消费者在供水污染紧急情况中的决策能力
 book_source: Fischhoff (2012), Chapter 17
 source_lines: [5633, 5675]
-status: draft
+status: stable
 description: 通过隐孢子虫污染供水系统的案例，揭示依靠消费者自主决策管理风险的公共政策的固有缺陷——当关键信息无法及时到达时，消费者即使具备决策能力也无法做出有效选择
 domains:
   - decision-making

@@ -39,7 +39,7 @@ wiki_related:
   - "wiki/frameworks/soft-systems-methodology.md"
 created: 2026-07-07
 updated: 2026-07-07
-status: draft
+status: stable
 ---
 
 # 变革管理 (Change Management)

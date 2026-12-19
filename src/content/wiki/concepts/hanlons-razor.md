@@ -26,7 +26,7 @@ sources:
   - [[wiki/concepts/conflict-resolution.md]]
   - [[wiki/concepts/organizational-trust.md]]
   - [[wiki/frameworks/attribution-theory.md]]
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:

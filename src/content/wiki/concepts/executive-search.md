@@ -13,7 +13,7 @@ related_concepts:
   - "[[wiki/concepts/recruiting.md]]"
   - "[[wiki/concepts/sourcing-strategy.md]]"
   - "[[wiki/concepts/talent-acquisition.md]]"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

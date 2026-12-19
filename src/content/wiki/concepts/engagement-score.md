@@ -13,7 +13,7 @@ sources:
   - "[[wiki/frameworks/employee-engagement.md]]"
   - "[[wiki/metrics/employee-turnover-rate.md]]"
   - "[[wiki/concepts/job-satisfaction.md]]"
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:

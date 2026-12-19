@@ -21,7 +21,7 @@ sources:
   - "[[wiki/concepts/strategic-hrm.md]]"
   - "[[wiki/concepts/compensation.md]]"
   - "[[wiki/frameworks/total-rewards.md]]"
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-09
 related_playbooks:

@@ -3,7 +3,7 @@ type: case
 title: 二氯甲烷——消费者在自愿自律政策下的产品使用决策能力
 book_source: Fischhoff (2012), Chapter 17
 source_lines: [5621, 5673]
-status: draft
+status: stable
 description: 通过二氯甲烷脱漆剂的消费者使用决策，评估"自愿自律"（voluntary self-regulation）标签政策下消费者是否具备做出安全使用决策的能力，以及标签设计的质量如何影响决策能力
 domains:
   - decision-making

@@ -16,7 +16,7 @@ sources:
   - "Van Tiem, D.M., Moseley, J.L. & Dessinger, J.C. (2012). Fundamentals of Performance Improvement 3e, Ch1-Ch2"
   - "learning-theories.com, Human Performance Technology"
 has_failure_modes: true
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-09
 related_concepts:

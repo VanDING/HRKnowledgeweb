@@ -10,7 +10,7 @@ domains:
   - hrm-foundation
 sources:
   - "Cambridge IfM, Check Sheets and Check Lists"
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 ---

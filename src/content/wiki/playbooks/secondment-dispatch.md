@@ -15,7 +15,7 @@ sources:
 related_sources:
   - "raw/canonical/law/dispatch-2014/dispatch.md"
   - "raw/canonical/law/contract-law-2012/contract-law.md"
-status: draft
+status: stable
 created: 2026-07-03
 updated: 2026-07-03
 related_concepts:

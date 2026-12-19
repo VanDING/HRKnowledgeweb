@@ -15,7 +15,7 @@ tags:
 sources:
   - "Robbins & Judge, Organizational Behavior 18e, Ch14"
   - "Center for Creative Leadership, SBI Feedback Model"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 has_pitfalls: true

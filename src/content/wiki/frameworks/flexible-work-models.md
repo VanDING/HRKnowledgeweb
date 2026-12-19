@@ -17,7 +17,7 @@ related_concepts:
   - "wiki/concepts/remote-work.md"
   - "wiki/concepts/work-life-balance.md"
   - "wiki/concepts/flexible-work.md"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 

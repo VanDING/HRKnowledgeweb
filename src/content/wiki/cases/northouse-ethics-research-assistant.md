@@ -8,7 +8,7 @@ aliases:
 description: Northouse Leadership Ethics Case 13.1——系主任在四位候选人中选择研究助理时面临的伦理困境
 sources:
   - Northouse, Leadership 8e, Ch13, Case 13.1
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 source_lines:

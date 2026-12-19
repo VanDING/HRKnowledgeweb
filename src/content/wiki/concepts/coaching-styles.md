@@ -13,7 +13,7 @@ tags:
   - coaching
 sources:
   - Northouse, Leadership 8e, Ch5
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 source_lines:

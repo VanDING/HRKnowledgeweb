@@ -23,7 +23,7 @@ sources:
   - "[[wiki/concepts/interpersonal-communication.md]]"
   - "[[wiki/concepts/emotions-moods.md]]"
   - "[[wiki/concepts/parental-investment-theory.md]]"
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-06
 ---

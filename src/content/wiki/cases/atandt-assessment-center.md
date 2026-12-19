@@ -10,7 +10,7 @@ related_concepts:
   - "[[wiki/concepts/assessment-centers.md]]"
   - "[[wiki/concepts/selection.md]]"
   - "[[wiki/concepts/psychological-testing-selection.md]]"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

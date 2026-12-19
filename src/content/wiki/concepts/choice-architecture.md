@@ -15,7 +15,7 @@ sources:
   - "Thinking, Fast and Slow, Kahneman, 2011, Part II (Heuristics and Biases) & Part IV (Choices and Frames)"
   - "Predictably Irrational, Dan Ariely, 2008, Chapters 1-9"
   - "What Works: Gender Equality by Design, Iris Bohnet, 2016, Chapters 1-5"
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:

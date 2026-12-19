@@ -26,7 +26,7 @@ sources:
   - "[[wiki/frameworks/expectancy-theory.md]]"
   - "[[wiki/concepts/goal-setting-theory-core.md]]"
   - "[[wiki/frameworks/kapp-gamification-three-layers.md]]"
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 has_evidence: true

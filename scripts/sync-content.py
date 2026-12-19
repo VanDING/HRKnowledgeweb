@@ -66,6 +66,20 @@ def normalized_content(path: Path) -> bytes:
     return content
 
 
+def published_markdown(content: bytes) -> bytes:
+    """Promote upstream drafts only in the top-level YAML publishing status."""
+    header = re.match(rb"(?:\xef\xbb\xbf)?---\n.*?(?=^---[ \t]*$)", content, re.M | re.S)
+    if not header:
+        return content
+    published = re.sub(
+        rb"""^(status[ \t]*:(?:[ \t]*\n)?[ \t]+)(["']?)draft\2(?=[ \t]*$|[ \t]+#)""",
+        rb"\1\2stable\2",
+        header.group(),
+        flags=re.M,
+    )
+    return published + content[header.end():]
+
+
 def sha256(content: bytes) -> str:
     return hashlib.sha256(content).hexdigest()
 
@@ -101,6 +115,8 @@ def collect_tree(
     target: Path,
     manifest_prefix: str,
     skip: set[Path] | None = None,
+    *,
+    publish: bool = False,
 ) -> dict[str, ManagedFile]:
     skip = skip or set()
     managed: dict[str, ManagedFile] = {}
@@ -117,6 +133,9 @@ def collect_tree(
             continue
 
         content = normalized_content(source_path)
+        # Always compare the actual Web bytes when checking a saved snapshot.
+        if publish and source_path.suffix.lower() == ".md":
+            content = published_markdown(content)
         key = f"{manifest_prefix}/{relative.as_posix()}"
         managed[key] = ManagedFile(
             key=key,
@@ -231,7 +250,7 @@ def main() -> int:
         if not source.is_dir():
             print(f"Content tree not found: {source}", file=sys.stderr)
             return 2
-        desired.update(collect_tree(source, target, prefix, skip))
+        desired.update(collect_tree(source, target, prefix, skip, publish=not args.check_snapshot))
 
     try:
         previous_manifest = load_manifest()

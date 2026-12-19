@@ -2,7 +2,7 @@
 type: case
 title: "福特5美元日薪 (1914)"
 book_source: "Budd, Labor Relations: Striking a Balance 5e, Ch2"
-status: draft
+status: stable
 created: 2026-07-07
 description: 1914年亨利·福特推出5美元日薪——将工资翻倍以解决高缺勤率和高流动率问题，效率工资理论的经典案例
 domains:

@@ -16,7 +16,7 @@ related_concepts:
   - "[[wiki/concepts/organizational-commitment.md]]"
 related_frameworks:
   - "[[wiki/frameworks/job-strain.md]]"
-status: draft
+status: stable
 created: 2026-07-08
 updated: 2026-07-08
 ---

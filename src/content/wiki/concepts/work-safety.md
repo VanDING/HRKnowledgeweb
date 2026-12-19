@@ -23,7 +23,7 @@ related_concepts:
 source_lines: [6, 295]
 related_frameworks:
   - "[[wiki/frameworks/china-labor-law-system.md]]"
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-18
 related_playbooks:

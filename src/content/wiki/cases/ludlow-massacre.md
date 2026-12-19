@@ -2,7 +2,7 @@
 type: case
 title: "Ludlow大屠杀 (1914)"
 book_source: "Budd, Labor Relations: Striking a Balance 5e, Ch3"
-status: draft
+status: stable
 created: 2026-07-07
 description: 1914年科罗拉多Ludlow煤矿大屠杀——科罗拉多国民警卫队袭击罢工矿工营地，导致包括妇女和儿童在内的20多人死亡，美国劳工史上最致命的劳资冲突之一
 domains:

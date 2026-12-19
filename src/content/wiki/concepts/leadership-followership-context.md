@@ -12,7 +12,7 @@ tags:
 sources:
   - 'Teboul & Damier (2023): Introduction'
   - 'Teboul & Damier (2023): Ch1'
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:

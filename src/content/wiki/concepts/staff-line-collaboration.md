@@ -21,7 +21,7 @@ sources:
   - "Ulrich, D. (1997). Human Resource Champions, Ch2（HR 四角色模型——战略伙伴与行政专家）"
   - "Drucker, P. (1954). The Practice of Management, Ch16（联邦分权与职能分权）"
   - "Mintzberg, H. (1979). The Structuring of Organizations, Ch3（职能结构与直线-职能配置）"
-status: draft
+status: stable
 created: 2026-07-04
 updated: 2026-07-07
 related_concepts:

@@ -13,7 +13,7 @@ tags:
 sources:
   - Ryan & Deci (2017). Self-Determination Theory. Guilford Press.
   - Ryan (Ed., 2023). Oxford Handbook of SDT.
-status: draft
+status: stable
 created: 2026-07-03
 updated: 2026-07-03
 related_concepts:

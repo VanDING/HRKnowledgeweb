@@ -42,6 +42,10 @@ it cannot disappear silently or fall out of manifest ownership.
 
 ## Web projections
 
+- The Web copy maps top-level YAML `status: draft` to `status: stable` for
+  wiki and view Markdown files before validation and hashing. The upstream
+  editing status, article body, missing statuses and blog visibility are
+  independent. Snapshot checks still verify the actual Web files.
 - Standard wiki card types continue to publish at their existing top-level
   routes such as `/concepts/` and `/playbooks/`.
 - `views/` publish below `/explore/`. Historical paths are resolved to

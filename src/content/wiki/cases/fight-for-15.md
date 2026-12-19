@@ -10,7 +10,7 @@ tags:
   - case-study
 sources:
   - 'Budd, J. Labor Relations: Striking a Balance, 5e'
-status: draft
+status: stable
 source_lines:
   - 887
   - 29155

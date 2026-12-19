@@ -26,7 +26,7 @@ related_playbooks:
 related_metrics:
   - "[[wiki/metrics/training-hours-per-employee.md]]"
   - "[[wiki/metrics/training-roi.md]]"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

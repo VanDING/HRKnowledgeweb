@@ -27,7 +27,7 @@ related_concepts:
   - "[[wiki/concepts/injury-notification-hk.md]]"
   - "[[wiki/concepts/lift-offences-hk.md]]"
   - "[[wiki/concepts/work-injury-compensation-hk.md]]"
-status: draft
+status: stable
 created: 2026-08-05
 updated: 2026-08-05
 ---

@@ -20,7 +20,7 @@ views_related:
   "views/domains/strategic-hrm.md": "文化是战略执行的软性基础设施"
   "views/domains/employee-relations.md": "文化转型的落脚点是日常员工关系"
   "views/topics/ai-transformation.md": "AI 在文化诊断中的应用"
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 ---

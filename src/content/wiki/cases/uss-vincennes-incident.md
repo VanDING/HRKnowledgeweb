@@ -11,7 +11,7 @@ related_concepts:
   - "[[wiki/concepts/group-decision-making.md]]"
   - "[[wiki/frameworks/team-effectiveness.md]]"
   - "[[wiki/concepts/groupthink.md]]"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

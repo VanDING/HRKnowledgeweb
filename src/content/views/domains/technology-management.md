@@ -57,7 +57,7 @@ wiki_related:
   - "wiki/playbooks/data-privacy-hr.md"
 created: 2026-07-08
 updated: 2026-07-08
-status: draft
+status: stable
 ---
 
 # 技术管理 (Technology Management)

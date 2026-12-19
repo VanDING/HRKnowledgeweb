@@ -19,7 +19,7 @@ sources:
   - "Kaplan & Norton, Strategy Maps, 2004, Ch7"
   - "Barney, J. B. (1991). Firm Resources and Sustained Competitive Advantage. Journal of Management, 17(1), 99-120."
   - "Edvinsson, L. & Sullivan, P. H. (1996). Developing a Model for Managing Intellectual Capital. European Management Journal, 14(4), 356-364."
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:

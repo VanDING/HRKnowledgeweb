@@ -52,7 +52,7 @@ wiki_related:
   - "wiki/frameworks/industry-structure-opportunities.md"
 created: 2026-07-06
 updated: 2026-07-08
-status: draft
+status: stable
 ---
 
 # 战略人力资源管理 (Strategic HRM)

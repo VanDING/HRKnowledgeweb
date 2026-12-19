@@ -10,7 +10,7 @@ tags:
 sources:
   - "Heine (2020): Ch7"
   - "Hong, Morris, Chiu & Benet-Martínez (2000)"
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:

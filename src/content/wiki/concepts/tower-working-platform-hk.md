@@ -28,7 +28,7 @@ related_concepts:
   - "[[wiki/concepts/factory-machinery-guarding-hk.md]]"
   - "[[wiki/concepts/lift-offences-hk.md]]"
   - "[[wiki/concepts/factory-ordinance-hk.md]]"
-status: draft
+status: stable
 created: 2026-08-05
 updated: 2026-08-05
 ---

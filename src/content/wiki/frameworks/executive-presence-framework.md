@@ -19,7 +19,7 @@ sources:
   - "Goleman, D. (1995). Emotional Intelligence, Ch2(情商与领导力)"
   - "Covey, S.R. (1989). The 7 Habits of Highly Effective People, Ch1-Ch2(高效能人士的七习惯)"
   - "Bennis, W. (2009). On Becoming a Leader 4e, Ch3(领导者的自我修炼)"
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-07
 prerequisites:

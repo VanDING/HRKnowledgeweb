@@ -3,7 +3,7 @@ type: case
 title: Best Buy 虚拟假日学习环境
 book_source: "Noe (2023), Chapter 2"
 source_lines: [3659, 3689]
-status: draft
+status: stable
 created: 2026-07-05
 description: "Best Buy 虚拟假日学习环境"
 domains:

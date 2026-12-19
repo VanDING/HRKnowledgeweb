@@ -19,7 +19,7 @@ sources:
   - "外部研究: Weiner, B. (1986). An Attributional Theory of Motivation and Emotion. Springer-Verlag."
   - "Organizational Behavior, 18th ed., Robbins & Judge, Chapter 4: Individual Differences"
   - "Work Motivation in Organizational Behavior, Pinder, 2nd ed., 2008, Chapter 6: Attribution Theory"
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 related_concepts:

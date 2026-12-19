@@ -20,7 +20,7 @@ related_frameworks:
   - "[[wiki/frameworks/quality-framework.md]]"
   - "[[wiki/frameworks/tqm-tools.md]]"
   - "[[wiki/frameworks/quality-function-deployment.md]]"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

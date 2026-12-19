@@ -9,7 +9,7 @@ aliases:
 description: Northouse Transformational Leadership Case 8.1——Harold Barelli 的变革愿景因自上而下的实施方式、缺乏沟通和对文化的忽视而失败
 sources:
   - Northouse, Leadership 8e, Ch8, Case 8.1
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 source_lines:

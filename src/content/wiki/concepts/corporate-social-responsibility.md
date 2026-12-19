@@ -16,7 +16,7 @@ sources:
   - "Porter, 1980/1998. Competitive Strategy. Free Press."
   - "Porter & Kramer, 2006. Strategy and Society: The Link Between Competitive Advantage and Corporate Social Responsibility. Harvard Business Review."
   - "Wikipedia, Corporate Social Responsibility"
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-08
 related_concepts:

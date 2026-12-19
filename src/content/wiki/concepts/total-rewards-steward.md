@@ -34,7 +34,7 @@ sources:
   - "[[wiki/frameworks/herzberg-motivation-hygiene-theory.md]]"
   - 1030
   - 9276
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-07
 related_concepts:

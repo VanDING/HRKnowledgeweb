@@ -8,7 +8,7 @@ aliases:
 description: Northouse Authentic Leadership Case 9.3——Betty Ford 意外成为第一夫人后展现的真实、坦诚和勇气
 sources:
   - Northouse, Leadership 8e, Ch9, Case 9.3
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 source_lines:

@@ -32,7 +32,7 @@ wiki_related:
   - "wiki/playbooks/selection-process.md"
 created: 2026-07-09
 updated: 2026-07-09
-status: draft
+status: stable
 ---
 
 # 招聘渠道策略选择

@@ -12,7 +12,7 @@ sources:
   - "Baron, Social Psychology 13e, Ch7"
 source_lines:
   - "Baron, Social Psychology 13e, Ch7: 12836-13650"
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 related_concepts:

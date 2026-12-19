@@ -23,7 +23,7 @@ sources:
   - Greenberg, Employee Theft as a Reaction to Underpayment Inequity, 1990
   - 9186
   - 9355
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 prerequisites:

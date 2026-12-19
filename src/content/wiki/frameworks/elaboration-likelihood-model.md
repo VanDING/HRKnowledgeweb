@@ -12,7 +12,7 @@ tags:
 sources:
   - "Baron & Branscombe, Social Psychology 13e, Ch5"
   - "Petty & Cacioppo (1986). Communication and Persuasion."
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:

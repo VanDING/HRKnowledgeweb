@@ -13,7 +13,7 @@ sources:
   - "Kapp, The Gamification of Learning and Instruction, 2012, Ch2-Ch3"
   - "Keller, Motivational Design for Learning and Performance, 2010, Ch4"
   - "Hunicke, LeBlanc & Zubek, MDA: A Formal Approach to Game Design and Game Research, 2004"
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 related_concepts:

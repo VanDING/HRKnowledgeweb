@@ -20,7 +20,7 @@ sources:
   - "Edwards, Edwards & Jang, Predictive HR Analytics 3e, Ch6"
   - "Edwards, Edwards & Jang, Predictive HR Analytics 3e, Ch10"
   - "Cascio & Boudreau, Investing in People 2e, Ch4"
-status: draft
+status: stable
 created: 2026-07-03
 updated: 2026-07-05
 related_concepts:

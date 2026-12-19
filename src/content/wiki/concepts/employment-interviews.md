@@ -18,7 +18,7 @@ related_concepts:
   - "[[wiki/concepts/reliability-and-validity.md]]"
   - "[[wiki/concepts/selection.md]]"
 source_lines: [5990, 6020]
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

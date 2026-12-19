@@ -14,7 +14,7 @@ tags:
 sources:
   - "国务院:禁止使用童工规定(2002)"
 source_lines: [18, 41]
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:

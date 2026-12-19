@@ -24,7 +24,7 @@ sources:
   - Morrison, E.W. & Milliken, F.J. (2000). Organizational Silence. AMR, 25(4)（组织沉默理论的奠基文献）
   - Detert, J.R. & Edmondson, A.C. (2011). Implicit voice theories. OS, 22(2)（沉默的默认规则理论）
   - Hirschman, A.O. (1970). Exit, Voice, and Loyalty. Harvard UP, Ch1-Ch4（发声-退出-忠诚理论框架）
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-07
 related_concepts:

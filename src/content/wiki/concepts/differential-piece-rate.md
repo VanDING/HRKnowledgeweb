@@ -18,7 +18,7 @@ sources:
   - "Milkovich, Newman & Gerhart, Compensation 11e"
   - "McGregor, The Human Side of Enterprise, 1960, Ch7"
   - "Armstrong, SHRM Handbook 8e, Ch24"
-status: draft
+status: stable
 created: 2026-07-04
 updated: 2026-07-09
 related_concepts:

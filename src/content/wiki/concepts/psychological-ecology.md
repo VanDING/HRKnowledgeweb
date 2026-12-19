@@ -16,7 +16,7 @@ sources:
   - Barker, R. G., Ecological Psychology, 1968, Ch1-Ch3
   - 2164
   - 2361
-status: draft
+status: stable
 created: 2026-07-04
 updated: 2026-07-05
 related_concepts:

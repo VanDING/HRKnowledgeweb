@@ -14,7 +14,7 @@ tags:
 sources:
   - "Aguinis, Performance Management 3e, Ch9"
 source_lines: [10300, 10400]
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:

@@ -14,7 +14,7 @@ tags:
 sources:
   - "Noe (2023): Chapter 7"
 source_lines: [14254, 15841]
-status: draft
+status: stable
 created: 2026-07-04
 updated: 2026-07-05
 related_concepts:

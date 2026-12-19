@@ -12,7 +12,7 @@ sources:
   - "Vygotsky, L. (1978). Mind in Society. Harvard UP, Ch4（最近发展区与协作学习理论基础）"
   - "Slavin, R.E. (1995). Cooperative Learning: Theory and Research. Allyn & Bacon, Ch1（合作学习的理论基础与实证）"
   - "learning-theories.com, Gallery Walk"
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 related_concepts:

@@ -19,7 +19,7 @@ related_frameworks:
 related_playbooks:
   - "[[wiki/playbooks/performance-review-meeting.md]]"
   - "[[wiki/playbooks/six-steps-give-feedback.md]]"
-status: draft
+status: stable
 created: 2026-07-08
 updated: 2026-07-08
 ---

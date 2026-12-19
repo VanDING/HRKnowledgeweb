@@ -13,7 +13,7 @@ has_misconceptions: true
 sources:
   - "Milkovich, Newman & Gerhart (2014): Chapter 4"
   - "Spector, I-O Psychology 7e, Ch3"
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-08
 related_concepts:

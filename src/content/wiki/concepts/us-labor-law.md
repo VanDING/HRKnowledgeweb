@@ -30,7 +30,7 @@ sources:
   - "[[wiki/concepts/four-schools-of-thought.md]]"
   - "[[wiki/cases/nlrb-v-jones-laughlin.md]]"
   - "[[wiki/cases/honda-restrictive-hiring.md]]"
-status: draft
+status: stable
 created: 2026-07-04
 updated: 2026-07-05
 related_concepts:

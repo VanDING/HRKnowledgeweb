@@ -16,7 +16,7 @@ related_frameworks:
   - "[[wiki/frameworks/pestel-analysis.md]]"
   - "[[wiki/frameworks/swot-analysis.md]]"
   - "[[wiki/frameworks/five-forces-framework.md]]"
-status: draft
+status: stable
 created: 2026-07-08
 updated: 2026-07-08
 ---

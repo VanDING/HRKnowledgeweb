@@ -2,7 +2,7 @@
 type: index
 title: Prompts — AI提示词库(Placeholder)
 description: AI的沟通模板——将HR专业沟通能力转化为AI可执行的指令集
-status: draft
+status: stable
 ---
 
 # Prompts — AI提示词库

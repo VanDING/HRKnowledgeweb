@@ -22,7 +22,7 @@ related_concepts:
   - "[[wiki/concepts/anxiety-disorders.md]]"
   - "[[wiki/concepts/communication-apprehension.md]]"
   - "[[wiki/concepts/self-efficacy.md]]"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

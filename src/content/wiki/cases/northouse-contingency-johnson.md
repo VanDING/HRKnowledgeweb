@@ -8,7 +8,7 @@ description: Northouse 早期版本中的权变理论案例——该案例在领
 sources:
   - "Northouse, Leadership 8e（权变理论章节在6/7版）"
   - "Northouse, Leadership 7e, Ch6（权变理论）"
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 related_concepts:

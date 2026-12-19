@@ -23,7 +23,7 @@ sources:
   - "Ulrich, Human Resource Champions, 1997, Ch2"
   - "Becker, Huselid & Ulrich, The HR Scorecard, 2001, Ch1-Ch3"
   - "Ulrich & Brockbank, The HR Value Proposition, 2005, Ch1"
-status: draft
+status: stable
 created: 2026-07-03
 updated: 2026-07-03
 related_concepts:

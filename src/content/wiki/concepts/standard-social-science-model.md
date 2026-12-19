@@ -16,7 +16,7 @@ tags:
 sources:
   - "外部研究: Tooby, J., & Cosmides, L. (1992). The Psychological Foundations of Culture. In J. H. Barkow, L. Cosmides, & J. Tooby (Eds.), The Adapted Mind: Evolutionary Psychology and the Generation of Culture (pp. 19-136). Oxford University Press."
   - "外部研究: Pinker, S. (2002). The Blank Slate: The Modern Denial of Human Nature. Viking."
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 related_concepts:

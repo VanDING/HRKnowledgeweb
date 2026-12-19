@@ -9,7 +9,7 @@ related_concepts:
   - "[[wiki/concepts/contract-administration.md]]"
   - "[[wiki/concepts/labor-relations.md]]"
   - "[[wiki/concepts/grievance.md]]"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

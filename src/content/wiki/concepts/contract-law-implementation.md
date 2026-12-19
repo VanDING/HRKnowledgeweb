@@ -14,7 +14,7 @@ tags:
 sources:
   - "国务院:中华人民共和国劳动合同法实施条例(2008)"
 source_lines: [5, 85]
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:

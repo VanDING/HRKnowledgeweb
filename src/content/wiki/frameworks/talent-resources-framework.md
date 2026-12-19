@@ -22,7 +22,7 @@ sources:
   - "Ulrich & Ulrich, The Why of Work, 2010, Ch3-Ch4"
   - "Becker, Huselid & Beatty, The Differentiated Workforce, 2009, Ch1-Ch2"
   - "Dessler, Human Resource Management 16e, 2020, Ch5 (Talent Management)"
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 prerequisites:

@@ -16,7 +16,7 @@ tags:
 sources:
   - "Barclay (2016): Ch33"
 source_lines: [17389, 17500]
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:

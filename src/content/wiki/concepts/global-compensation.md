@@ -11,7 +11,7 @@ domains:
 sources:
   - "Milkovich, Newman & Gerhart, Compensation 11e, Ch16"
 source_lines: [26634, 27583]
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 related_concepts:

@@ -11,7 +11,7 @@ related_concepts:
   - "[[wiki/concepts/acculturation.md]]"
   - "[[wiki/concepts/culture-shock.md]]"
   - "[[wiki/concepts/cross-cultural-management.md]]"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

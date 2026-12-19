@@ -16,7 +16,7 @@ tags:
 sources:
   - Noe, Strategic HRM 2ce, Ch9
   - Armstrong, SHRM Handbook 8e, Ch16
-status: draft
+status: stable
 created: 2026-07-08
 updated: 2026-07-08
 has_misinterpretations: true

@@ -10,7 +10,7 @@ sources:
 related_frameworks:
   - "[[wiki/frameworks/tyranny-of-structurelessness.md]]"
   - "[[wiki/frameworks/employee-voice-framework.md]]"
-status: draft
+status: stable
 created: 2026-07-08
 updated: 2026-07-08
 ---

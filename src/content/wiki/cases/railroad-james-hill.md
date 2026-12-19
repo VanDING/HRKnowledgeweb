@@ -2,7 +2,7 @@
 type: case
 title: "James J. Hill铁路帝国与19世纪铁路劳工关系"
 book_source: "Budd, Labor Relations: Striking a Balance 5e, Ch3"
-status: draft
+status: stable
 created: 2026-07-07
 description: "19世纪铁路大亨James J. Hill及其铁路帝国——铁路行业的崛起如何塑造了美国的劳资关系格局"
 domains:

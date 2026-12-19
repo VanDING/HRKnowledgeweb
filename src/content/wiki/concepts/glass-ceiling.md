@@ -11,7 +11,7 @@ domains:
 sources:
   - "Northouse, Leadership: Theory and Practice 8e, Ch15"
   - "Eagly & Carli, The Glass Ceiling Turned Labyrinth, 2007"
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 related_concepts:

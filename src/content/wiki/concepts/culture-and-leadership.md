@@ -13,7 +13,7 @@ tags: ["culture"]
 sources:
   - "Northouse (2019): Chapter 16"
 source_lines: [15604, 18908]
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:

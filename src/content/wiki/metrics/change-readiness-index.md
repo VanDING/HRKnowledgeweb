@@ -22,7 +22,7 @@ sources:
   - "Kotter, Leading Change, 1996"
   - "Armstrong, Armstrong's Handbook of SHRM 8e, Ch2"
   - "Carter et al., The Change Champion's Field Guide, 2013"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 related_concepts:

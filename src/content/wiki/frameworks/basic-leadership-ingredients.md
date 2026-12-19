@@ -20,7 +20,7 @@ leads_to:
   - "inventing-yourself"
   - "four-lessons-self-knowledge"
 source_lines: [2680, 3291]
-status: draft
+status: stable
 created: 2026-07-04
 updated: 2026-07-05
 related_concepts:

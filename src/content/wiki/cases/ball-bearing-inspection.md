@@ -8,7 +8,7 @@ aliases:
   - 个人系数实验
 book_source: "Taylor, F.W. (1911): Chapter II"
 source_lines: [1678, 1707]
-status: draft
+status: stable
 created: 2026-07-04
 description: "钢珠检验实验 (Bicycle Ball Inspection)"
 domains:

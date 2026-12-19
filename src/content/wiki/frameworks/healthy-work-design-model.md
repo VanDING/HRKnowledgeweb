@@ -21,7 +21,7 @@ related_frameworks:
   - "[[wiki/frameworks/job-demands-resources-model.md]]"
   - "[[wiki/frameworks/demand-control-model.md]]"
 has_failure_modes: true
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

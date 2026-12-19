@@ -12,7 +12,7 @@ domains:
 sources:
   - "全国人大常委会:中华人民共和国妇女权益保障法(2022修订)"
 source_lines: [6, 212]
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:

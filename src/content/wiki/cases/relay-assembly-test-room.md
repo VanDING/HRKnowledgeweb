@@ -7,7 +7,7 @@ aliases:
   - 霍桑实验第一阶段
 book_source: "Mayo, E. (1933). The Human Problems of an Industrial Civilization, Ch3."
 source_lines: [2047, 2076]
-status: draft
+status: stable
 created: 2026-07-05
 description: "霍桑继电器装配实验 (Relay Assembly Test Room)"
 domains:

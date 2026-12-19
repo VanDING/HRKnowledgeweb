@@ -24,7 +24,7 @@ related_concepts:
   - "[[wiki/concepts/active-listening.md]]"
 related_frameworks:
   - "[[wiki/frameworks/conflict-resolution-framework.md]]"
-status: draft
+status: stable
 created: 2026-07-08
 updated: 2026-07-08
 # Wikipedia Backfill: 2026-07-08

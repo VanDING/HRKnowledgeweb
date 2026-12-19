@@ -15,7 +15,7 @@ domains:
 sources:
   - '外部研究: Allen, T. D., Golden, T. D., & Shockley, K. M. (2015). How Effective Is Telecommuting? Assessing the Status of Our Scientific Findings. Psychological Science in the Public Interest, 16(2), 40-68.'
   - '外部研究: Gajendran, R. S., & Harrison, D. A. (2007). The Good, the Bad, and the Unknown About Telecommuting: Meta-Analysis of Psychological Mediators and Individual Consequences. Journal of Applied Psychology, 92(6), 1524-1541.'
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 related_concepts:

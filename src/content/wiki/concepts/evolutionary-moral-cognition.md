@@ -16,7 +16,7 @@ tags:
 sources:
   - "Kurzban & DeScioli (2016): Ch31"
 source_lines: [13633, 14200]
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:

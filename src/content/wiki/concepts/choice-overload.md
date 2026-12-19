@@ -15,7 +15,7 @@ tags:
 sources:
   - "Thaler, 2015. Misbehaving: The Making of Behavioral Economics. W.W. Norton."
   - "Iyengar & Lepper, 2000. When Choice is Demotivating. JPSP."
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:

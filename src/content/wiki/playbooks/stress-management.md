@@ -14,7 +14,7 @@ related_concepts:
 related_frameworks:
   - "[[wiki/frameworks/job-demands-resources-model.md]]"
   - "[[wiki/frameworks/job-strain.md]]"
-status: draft
+status: stable
 created: 2026-07-08
 updated: 2026-07-08
 ---

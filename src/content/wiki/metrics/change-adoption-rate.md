@@ -20,7 +20,7 @@ sources:
   - "Kotter, Leading Change, 1996"
   - "Armstrong, Armstrong's Handbook of SHRM 8e, Ch2"
   - "Dessler, HRM 16e, Ch3"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 related_concepts:

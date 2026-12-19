@@ -17,7 +17,7 @@ tags:
 sources:
   - 'Robbins & Judge (2019): Chapter 8'
   - 'Noe et al. (2016): Chapter 9'
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-09
 related_concepts:

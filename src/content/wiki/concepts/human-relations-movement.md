@@ -17,7 +17,7 @@ sources:
   - raw/canonical/classics/mayo-human-problems-1933/mayo-human-problems.md
   - 29
   - 150
-status: draft
+status: stable
 created: 2026-07-04
 updated: 2026-07-04
 related_concepts:

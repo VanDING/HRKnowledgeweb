@@ -32,7 +32,7 @@ related_metrics:
 related_templates:
   - "[[wiki/templates/succession-planning-template.md]]"
   - "[[wiki/templates/succession-metrics-dashboard.md]]"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

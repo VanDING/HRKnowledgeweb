@@ -18,7 +18,7 @@ tags:
 sources:
   - "外部研究: Elliot, A. J. (2006). The Hierarchical Model of Approach-Avoidance Motivation. Motivation and Emotion, 30(2), 111-116."
   - "外部研究: Lewin, K. (1935). A Dynamic Theory of Personality. McGraw-Hill."
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 related_concepts:

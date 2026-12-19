@@ -7,7 +7,7 @@ domains:
   - psychology-foundation
 sources:
   - "learning-theories.com, Atkinson-Shiffrin Model"
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 related_concepts:

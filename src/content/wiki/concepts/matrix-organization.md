@@ -16,7 +16,7 @@ related_concepts:
   - "[[wiki/concepts/functional-structure.md]]"
   - "[[wiki/concepts/divisional-structure.md]]"
   - "[[wiki/concepts/organizational-design.md]]"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

@@ -17,7 +17,7 @@ tags:
 sources:
   - "Cummings, T.G. & Worley, C.G. (2014). Organization Development & Change (9e). Cengage, Ch12"
   - "Northouse, P.G. (2019). Leadership: Theory and Practice (8e). Sage, Ch13"
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:

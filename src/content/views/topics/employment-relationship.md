@@ -85,7 +85,7 @@ wiki_related:
   - "wiki/metrics/eeo-complaint-rate.md"
 created: 2026-07-09
 updated: 2026-07-09
-status: draft
+status: stable
 ---
 
 # 雇佣关系 (Employment Relationship)

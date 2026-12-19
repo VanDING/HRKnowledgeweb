@@ -10,7 +10,7 @@ related_concepts:
   - "[[wiki/concepts/occupational-mental-health.md]]"
   - "[[wiki/concepts/employee-assistance-program.md]]"
   - "[[wiki/concepts/psychological-safety.md]]"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

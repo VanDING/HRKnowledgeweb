@@ -3,7 +3,7 @@ type: case
 title: 施乐 PARC 的组织性失败 (Xerox PARC)
 book_source: "Barney, J.B. & Hesterly, W.S. (2012), Strategic Management and Competitive Advantage (4e), Ch3"
 source_lines: [5156, 5185]
-status: draft
+status: stable
 created: 2026-07-05
 description: "施乐 PARC 的组织性失败 (Xerox PARC)"
 domains:

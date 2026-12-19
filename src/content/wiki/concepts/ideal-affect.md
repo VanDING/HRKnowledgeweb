@@ -16,7 +16,7 @@ tags:
 sources:
   - "Heine (2020): Ch10"
 source_lines: [15257, 16660]
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:

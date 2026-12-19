@@ -11,7 +11,7 @@ tags:
 sources:
   - "Heine (2020): Ch6"
 source_lines: [4299, 4498]
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:

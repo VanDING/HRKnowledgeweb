@@ -6,7 +6,7 @@ aliases:
   - 4-Inch Notebook Vision
 book_source: "Kotter, Leading Change (2012), Ch1"
 source_lines: [169, 198]
-status: draft
+status: stable
 created: 2026-07-05
 description: "Conrad / Communications Company — 4 英寸笔记本的愿景替代"
 domains:

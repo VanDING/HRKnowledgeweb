@@ -14,7 +14,7 @@ domains:
 sources:
   - "Arslan & Penke (2016): Ch45"
 source_lines: [39257, 40200]
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:

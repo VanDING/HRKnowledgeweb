@@ -14,7 +14,7 @@ tags:
 sources:
   - "Robbins & Judge, Organizational Behavior 18e, Ch13"
   - "Northouse, Leadership 8e"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 related_concepts:

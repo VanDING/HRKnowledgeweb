@@ -11,7 +11,7 @@ tags:
 sources:
   - "Aguinis, H. Performance Management, 4e"
   - "Cummings, T.G. & Worley, C.G. Organization Development & Change, 9e, Ch22"
-status: draft
+status: stable
 related_concepts:
   - "[[wiki/concepts/task-performance.md]]"
   - "[[wiki/concepts/contextual-performance.md]]"

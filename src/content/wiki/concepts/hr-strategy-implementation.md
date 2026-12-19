@@ -14,7 +14,7 @@ sources:
   - "Armstrong (2021): Chapter 11"
   - "Guest and Bos-Nehles (2013)"
   - "Purcell et al (2003)"
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:

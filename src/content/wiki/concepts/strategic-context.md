@@ -15,7 +15,7 @@ sources:
   - "Armstrong (2021): Chapter 3"
   - "Holbeche (2023)"
   - "Williams et al (2017)"
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:

@@ -23,7 +23,7 @@ related_concepts:
   - "[[wiki/concepts/psychological-testing.md]]"
   - "[[wiki/concepts/holland-career-typology.md]]"
 related_playbooks:
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

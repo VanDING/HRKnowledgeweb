@@ -11,7 +11,7 @@ related_frameworks:
   - "[[wiki/frameworks/high-performance-work-systems.md]]"
   - "[[wiki/frameworks/team-effectiveness-models.md]]"
   - "[[wiki/frameworks/lean-management.md]]"
-status: draft
+status: stable
 created: 2026-07-08
 updated: 2026-07-08
 ---

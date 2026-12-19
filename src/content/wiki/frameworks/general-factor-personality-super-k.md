@@ -17,7 +17,7 @@ tags:
 sources:
   - "Figueredo, Woodley of Menie & Jacobs (2016): Ch40"
 source_lines: [29740, 31000]
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 prerequisites:

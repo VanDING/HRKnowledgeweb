@@ -16,7 +16,7 @@ has_misconceptions: true
 sources:
   - "Thaler, 2015. Misbehaving: The Making of Behavioral Economics. W.W. Norton."
   - "Thaler & Sunstein, 2008. Nudge. Yale University Press."
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:

@@ -24,7 +24,7 @@ related_frameworks:
   - "[[wiki/frameworks/esia-framework.md]]"
   - "[[wiki/frameworks/ethics-decision-making-framework.md]]"
   - "[[wiki/frameworks/corporate-governance-model.md]]"
-status: draft
+status: stable
 created: 2026-07-08
 updated: 2026-07-08
 

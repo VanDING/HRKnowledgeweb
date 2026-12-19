@@ -17,7 +17,7 @@ sources:
   - Spector, I-O Psychology 7e, Ch14
   - Wikipedia, Organization Development
 has_misconceptions: true
-status: draft
+status: stable
 created: 2026-07-04
 updated: 2026-07-08
 related_concepts:

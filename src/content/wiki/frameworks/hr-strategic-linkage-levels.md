@@ -7,7 +7,7 @@ domains: ["hrm", "strategy"]
 sources:
   - "Noe et al. (2016): Chapter 2"
 source_lines: [2293, 2325]
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 prerequisites:

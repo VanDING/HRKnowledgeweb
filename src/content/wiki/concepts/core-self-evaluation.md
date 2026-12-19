@@ -15,7 +15,7 @@ sources:
   - "[[wiki/concepts/personality-and-values.md]]"
   - 340
   - 369
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:

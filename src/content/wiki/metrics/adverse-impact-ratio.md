@@ -22,7 +22,7 @@ tags:
 sources:
   - "Dessler, HRM 16e, Ch2"
   - "EEOC Uniform Guidelines"
-status: draft
+status: stable
 created: 2026-07-03
 updated: 2026-07-03
 related_concepts:

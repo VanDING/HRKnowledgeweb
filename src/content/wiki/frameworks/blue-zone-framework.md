@@ -21,7 +21,7 @@ sources:
   - "Collins, J. (2001). Good to Great, Ch1(第五级领导力与飞轮效应)"
   - "Peters, T. & Waterman, R. (1982). In Search of Excellence, Ch2-Ch3(卓越企业的共同特征)"
   - "Ulrich, D. et al. (2017). Victory Through Organization, Ch3(组织能力 11 项框架)"
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-07
 prerequisites:

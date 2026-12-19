@@ -77,7 +77,7 @@ wiki_related:
   - "wiki/metrics/human-capital-value-added.md"
 created: 2026-07-09
 updated: 2026-07-09
-status: draft
+status: stable
 ---
 
 # 战略与商业思维 (Strategy & Business Thinking)

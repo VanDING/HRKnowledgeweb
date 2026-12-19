@@ -29,7 +29,7 @@ related_frameworks:
   - "[[wiki/frameworks/legal-compliance-framework.md]]"
   - "[[wiki/frameworks/china-labor-law-system.md]]"
   - "[[wiki/playbooks/grievance-procedure.md]]"
-status: draft
+status: stable
 created: 2026-07-08
 updated: 2026-07-08
 ---

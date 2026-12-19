@@ -3,7 +3,7 @@ type: case
 title: 啤酒游戏 (The Beer Game)
 book_source: "Senge, P.M. (1990), Chapter 3"
 source_lines: [427, 456]
-status: draft
+status: stable
 created: 2026-07-05
 description: "啤酒游戏 (The Beer Game)"
 domains:

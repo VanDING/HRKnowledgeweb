@@ -20,7 +20,7 @@ tags:
 sources:
   - Spector, I-O Psychology 7e, Ch11
   - Rock, Your Brain at Work, 2009, Scene 7
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-08
 has_misconceptions: true

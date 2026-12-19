@@ -13,7 +13,7 @@ has_pitfalls: true
 sources:
   - "Edmondson, The Fearless Organization, 2018, Ch4-7"
 source_lines: [441, 640]
-status: draft
+status: stable
 created: 2026-07-03
 updated: 2026-07-03
 related_concepts:

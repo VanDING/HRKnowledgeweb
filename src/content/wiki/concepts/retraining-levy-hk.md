@@ -21,7 +21,7 @@ sources:
   - 香港法例第423章《僱員再培訓條例》附表3
   - raw/canonical/law/hk/cap-423-employees-retraining-ordinance/cap-423-employees-retraining-ordinance.md
 source_lines: [285, 312]
-status: draft
+status: stable
 created: 2026-08-05
 updated: 2026-08-05
 related_concepts:

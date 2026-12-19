@@ -17,7 +17,7 @@ tags:
 sources:
   - Noe et al., Strategic HRM 2ce, Ch3
 source_lines: [3402, 3431]
-status: draft
+status: stable
 created: 2026-07-03
 updated: 2026-07-03
 related_concepts:

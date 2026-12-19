@@ -14,7 +14,7 @@ tags:
 sources:
   - "国务院:保障农民工工资支付条例(2019)"
 source_lines: [6, 146]
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:

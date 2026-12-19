@@ -15,7 +15,7 @@ sources:
   - "Dessler, HRM 16e, Ch9"
   - "Noe, Employee Training 7e, Ch7"
   - "Doerr, Measure What Matters 1e, Ch15-Ch16"
-status: draft
+status: stable
 created: 2026-07-03
 updated: 2026-07-09
 related_concepts:

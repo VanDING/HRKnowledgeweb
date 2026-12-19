@@ -8,7 +8,7 @@ domains:
   - talent-acquisition
 sources:
   - "learning-theories.com, STAR Framework"
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 related_concepts: []

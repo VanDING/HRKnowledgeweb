@@ -18,7 +18,7 @@ tags:
 sources:
   - "Dessler, HRM 16e, Ch4"
   - "raw/general/tools/competence-profile.md"
-status: draft
+status: stable
 created: 2026-07-03
 updated: 2026-07-03
 related_concepts:

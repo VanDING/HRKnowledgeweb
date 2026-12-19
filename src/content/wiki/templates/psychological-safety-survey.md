@@ -12,7 +12,7 @@ tags:
 sources:
   - "Edmondson, The Fearless Organization, 2019"
 source_lines: [1147, 1166]
-status: draft
+status: stable
 created: 2026-07-03
 updated: 2026-07-03
 related_concepts:

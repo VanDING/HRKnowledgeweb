@@ -10,7 +10,7 @@ tags:
   - hr
 sources:
   - "Weiss, H.M. & Cropanzano, R. (1996). Affective Events Theory. Research in Organizational Behavior"
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:

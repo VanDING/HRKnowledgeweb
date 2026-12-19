@@ -17,7 +17,7 @@ sources:
   - McGregor, The Human Side of Enterprise, 1960, Ch15
   - 'Dessler, G., Human Resource Management, 16th edition, Pearson, Ch8: Training and Developing Employees'
   - 'Noe, R. A., Employee Training and Development, 7th edition, McGraw-Hill, Ch1: Introduction to Employee Training and Development'
-status: draft
+status: stable
 created: 2026-07-04
 updated: 2026-07-05
 related_concepts:

@@ -21,7 +21,7 @@ related_concepts:
   - "[[wiki/concepts/team-learning.md]]"
 related_frameworks:
   - "[[wiki/frameworks/five-disciplines-framework.md]]"
-status: draft
+status: stable
 created: 2026-07-08
 updated: 2026-07-08
 ---

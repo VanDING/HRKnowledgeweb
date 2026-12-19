@@ -17,7 +17,7 @@ related_frameworks:
   - "[[wiki/frameworks/ai-agent-matrix.md]]"
 related_concepts:
   - "[[wiki/concepts/ai-in-hr.md]]"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

@@ -11,7 +11,7 @@ domains: ["psychology", "health", "OB", "stress-management"]
 sources:
   - "Burger (2008): Chapter 8"
 source_lines: [8411, 8600]
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:

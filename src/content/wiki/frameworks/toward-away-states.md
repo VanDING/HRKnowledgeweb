@@ -17,7 +17,7 @@ sources:
   - "Rock, Quiet Leadership, 2006, Step 2"
   - "Lieberman, Social: Why Our Brains Are Wired to Connect, 2013, Ch1-Ch3"
   - "Elliot & Covington, Approach and Avoidance Motivation, 2001"
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 prerequisites:

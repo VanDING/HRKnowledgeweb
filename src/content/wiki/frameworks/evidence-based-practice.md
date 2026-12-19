@@ -18,7 +18,7 @@ related_concepts:
   - "[[wiki/concepts/hr-analytics.md]]"
 related_frameworks:
   - "[[wiki/frameworks/scientist-practitioner-model.md]]"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

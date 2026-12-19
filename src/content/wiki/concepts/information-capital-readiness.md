@@ -18,7 +18,7 @@ sources:
   - Kaplan & Norton, Strategy Maps, 2004, Ch9
   - 'Weill, P. & Broadbent, M. (1998). Leveraging the New Infrastructure: How Market Leaders Capitalize on Information Technology. Harvard Business School Press, Ch3.'
   - Carr, N. G. (2003). IT Doesn't Matter. Harvard Business Review, 81(5), 41-49.
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:

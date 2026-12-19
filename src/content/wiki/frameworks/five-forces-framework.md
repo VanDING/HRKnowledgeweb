@@ -14,7 +14,7 @@ tags:
 sources:
   - "Porter, Competitive Strategy (1980), Ch1"
   - "Cambridge IfM, Porter's 5 Forces"
-status: draft
+status: stable
 created: 2026-07-04
 updated: 2026-07-07
 related_concepts:

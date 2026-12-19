@@ -14,7 +14,7 @@ domains:
 sources:
   - "Porter & Lawler (1968): Appendix II"
 source_lines: [61, 90]
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 prerequisites:

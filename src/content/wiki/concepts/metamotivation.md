@@ -20,7 +20,7 @@ tags:
 sources:
   - Maslow (1970). Motivation and Personality, 2nd ed, Ch16
   - 'Maslow (1970): Appendix A'
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:

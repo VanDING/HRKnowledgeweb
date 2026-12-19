@@ -7,7 +7,7 @@ aliases:
   - 复合决策案例
 book_source: "Simon, Administrative Behavior (4th ed), 1947/1997, ChXI"
 source_lines: [2189, 2208]
-status: draft
+status: stable
 created: 2026-07-05
 description: "英国海军部战列舰设计——复合决策中的规划机制"
 domains:

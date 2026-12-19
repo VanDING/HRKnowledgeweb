@@ -17,7 +17,7 @@ related_concepts:
   - "[[wiki/concepts/justice-perceptions.md]]"
   - "[[wiki/concepts/employee-wellbeing.md]]"
 source_lines: [20291, 20315]
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

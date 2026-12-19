@@ -19,7 +19,7 @@ tags:
 sources:
   - "learning-theories.com, Information Sync Five Elements"
   - "外部研究: Coombs, W. T. (2015). Ongoing Crisis Communication: Planning, Managing, and Responding (4th ed.). Sage."
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 related_concepts:

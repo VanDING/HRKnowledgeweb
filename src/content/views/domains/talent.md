@@ -59,7 +59,7 @@ wiki_related:
   - "wiki/templates/succession-planning-template.md"
 created: 2026-07-09
 updated: 2026-07-09
-status: draft
+status: stable
 ---
 
 # 人才管理路径 (Talent Management Path)

@@ -44,7 +44,7 @@ wiki_related:
   - "wiki/templates/communication-plan-template.md"
 created: 2026-07-06
 updated: 2026-07-09
-status: draft
+status: stable
 ---
 
 # 沟通与协作 (Communication & Collaboration)

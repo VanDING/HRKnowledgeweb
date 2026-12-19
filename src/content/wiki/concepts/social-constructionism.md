@@ -17,7 +17,7 @@ tags:
 sources:
   - Burr, Social Constructionism 4e, Ch1-Ch2
   - Gergen, An Invitation to Social Construction 4e, Ch1
-status: draft
+status: stable
 created: 2026-07-03
 updated: 2026-07-06
 related_concepts:

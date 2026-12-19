@@ -11,7 +11,7 @@ domains:
 sources:
   - 'Dessler (2020): Chapter 1'
   - 'Noe et al. (2016): Chapter 1'
-status: draft
+status: stable
 created: 2026-07-03
 updated: 2026-07-05
 related_concepts:

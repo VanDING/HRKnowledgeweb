@@ -12,7 +12,7 @@ related_metrics:
   - "[[wiki/metrics/healthcare-cost-per-capita.md]]"
 related_frameworks:
   - "[[wiki/frameworks/total-rewards.md]]"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

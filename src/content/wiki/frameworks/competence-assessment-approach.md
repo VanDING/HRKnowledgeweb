@@ -7,7 +7,7 @@ domains: ["psychology", "policy", "risk-management", "HR"]
 sources:
   - "Fischhoff (2012): Chapter 17"
 source_lines: [5479, 5821]
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 prerequisites:

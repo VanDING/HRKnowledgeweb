@@ -19,7 +19,7 @@ source_lines:
   - 33717
   - 33746
 has_failure_modes: true
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-08
 prerequisites:

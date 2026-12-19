@@ -15,7 +15,7 @@ related_concepts:
   - "[[wiki/concepts/humanism.md]]"
   - "[[wiki/frameworks/self-determination-theory.md]]"
   - "[[wiki/frameworks/experiential-learning-cycle.md]]"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

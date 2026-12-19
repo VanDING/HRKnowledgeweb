@@ -13,7 +13,7 @@ sources:
   - "Merrill, M.D. (2002). First Principles of Instruction. ETR&D, 50(3)（首要教学原理与真实问题驱动）"
   - "Kolb, D.A. (1984). Experiential Learning, Ch2-Ch3（体验学习循环与真实情境学习）"
   - "learning-theories.com, GRASPS Model"
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 related_concepts:

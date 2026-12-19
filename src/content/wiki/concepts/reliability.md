@@ -21,7 +21,7 @@ related_concepts:
   - "[[wiki/concepts/classical-measurement-theory.md]]"
   - "[[wiki/concepts/employment-testing.md]]"
 source_lines: [2319, 2370]
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

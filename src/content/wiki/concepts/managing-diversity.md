@@ -13,7 +13,7 @@ sources:
   - "Edwards, Edwards & Jang, Predictive HR Analytics 3e, Ch4"
   - "Noe et al. (2016): Chapter 3"
   - "Robbins & Judge (2019): Chapter 2"
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:

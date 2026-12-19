@@ -13,7 +13,7 @@ domains:
 sources:
   - "Ericsson, Cambridge Handbook of Expertise and Expert Performance, 2006"
   - "Ericsson & Pool, Peak: Secrets from the New Science of Expertise, 2016"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 related_concepts:

@@ -11,7 +11,7 @@ domains:
   - leadership
 sources:
   - learning-theories.com, 360-Degree Feedback
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-08
 related_concepts:

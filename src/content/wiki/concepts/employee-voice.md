@@ -18,7 +18,7 @@ sources:
   - "Dessler, G. (2020). Human Resource Management (16e). Pearson, Chapter 14"
   - "Wikipedia, Employee voice"
 source_lines: [28029, 28033]
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-08
 has_evidence: true

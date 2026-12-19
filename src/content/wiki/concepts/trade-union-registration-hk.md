@@ -23,7 +23,7 @@ sources:
   - "香港法例第332章《職工會條例》第12條"
   - raw/canonical/law/hk/cap-332-trade-unions-ordinance/cap-332-trade-unions-ordinance.md
 source_lines: [163, 303]
-status: draft
+status: stable
 created: 2026-08-05
 updated: 2026-08-05
 related_concepts:

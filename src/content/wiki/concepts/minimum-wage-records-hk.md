@@ -24,7 +24,7 @@ sources:
 source_lines: [122, 154]
 related_playbooks:
   - "[[wiki/playbooks/minimum-wage-compliance-hk.md]]"
-status: draft
+status: stable
 created: 2026-08-05
 updated: 2026-08-05
 related_concepts:

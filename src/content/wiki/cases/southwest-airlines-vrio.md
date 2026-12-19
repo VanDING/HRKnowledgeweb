@@ -3,7 +3,7 @@ type: case
 title: 西南航空 VRIO 分析 (Southwest Airlines)
 book_source: "Barney, J.B. & Hesterly, W.S. (2012), Strategic Management and Competitive Advantage (4e), Ch3"
 source_lines: [5391, 5420]
-status: draft
+status: stable
 created: 2026-07-05
 description: "西南航空 VRIO 分析 (Southwest Airlines)"
 domains:

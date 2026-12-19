@@ -7,7 +7,7 @@ domains: ["leadership", "hrm-foundation"]
 sources:
   - "Northouse (2019): Chapter 1"
 source_lines: [802, 1426]
-status: draft
+status: stable
 created: 2026-07-04
 updated: 2026-07-05
 related_concepts:

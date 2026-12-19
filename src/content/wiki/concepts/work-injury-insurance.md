@@ -14,7 +14,7 @@ tags:
 sources:
   - "国务院:工伤保险条例(2010修订)"
 source_lines: [18, 189]
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:

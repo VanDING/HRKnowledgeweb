@@ -3,7 +3,7 @@ type: case
 title: 鸽子迷信行为实验 (Superstitious Pigeons)
 book_source: "Skinner, Science and Human Behavior (1953): Ch6"
 source_lines: [395, 424]
-status: draft
+status: stable
 created: 2026-07-06
 description: "鸽子迷信行为实验 (Superstitious Pigeons)"
 domains:

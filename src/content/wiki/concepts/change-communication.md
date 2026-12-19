@@ -17,7 +17,7 @@ tags:
 sources:
   - "Kotter, Leading Change (2012), Ch6"
 source_lines: [884, 1053]
-status: draft
+status: stable
 created: 2026-07-04
 updated: 2026-07-05
 related_concepts:

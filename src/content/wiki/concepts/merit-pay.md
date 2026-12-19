@@ -15,7 +15,7 @@ sources:
   - "Dessler, HRM 16e, Ch12"
   - "Milkovich, Compensation 11e, Ch9-Ch10"
   - "Armstrong, Armstrong's Handbook of SHRM 8e, Ch16"
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-09
 related_concepts:

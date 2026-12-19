@@ -12,7 +12,7 @@ domains:
 sources:
   - "Northouse, Leadership: Theory and Practice 8e, Ch14"
   - "Hofstede (1980, 2001), Culture's Consequences"
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 related_concepts:

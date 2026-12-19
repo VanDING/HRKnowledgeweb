@@ -16,7 +16,7 @@ sources:
   - "Burger (2008): Ch15, Ch16"
   - "Eysenck & Keane (2020). Cognitive Psychology (7e)."
   - "Anderson (2021). Cognitive Psychology and Its Implications (9e)."
-status: draft
+status: stable
 created: 2026-07-03
 updated: 2026-07-05
 related_concepts:

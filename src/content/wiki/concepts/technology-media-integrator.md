@@ -21,7 +21,7 @@ sources:
   - Ulrich et al., HR from the Outside In 1e, 2012, Ch8 (Technology Proponent chapter)
   - Ulrich et al., Victory Through Organization, 2017, Ch2 (Tables 2.7-2.12)
   - Ulrich et al., Victory Through Organization, 2017, Ch10 (Technology and Media Integrator section, Unilever case)
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:

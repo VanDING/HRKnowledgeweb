@@ -18,7 +18,7 @@ sources:
   - "Gallwey, W.T. (2000). The Inner Game of Work, Ch1(内在游戏理论:GROW 的前身核心概念)"
   - "Grant, A.M. (2001). Toward a Psychology of Coaching. Consulting Psychology Journal, 53(1)(教练心理学的实证研究基础)"
   - "learning-theories.com, GROW Model"
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 related_concepts:

@@ -8,7 +8,7 @@ aliases:
   - 壳牌文化变革
 book_source: "Argyris, C. (2010): Chapter 5 (co-author Ian Smith)"
 source_lines: [6171, 6200]
-status: draft
+status: stable
 created: 2026-07-05
 description: "壳牌文化变革案例——陷阱如何使系统性变革努力失效"
 domains:

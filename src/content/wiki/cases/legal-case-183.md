@@ -16,7 +16,7 @@ keywords: "民事 劳动合同 离职 年终奖"
 legal_provisions:
   - "《中华人民共和国劳动合同法》第40条"
 source_pdf: "[[raw/canonical/law/cases/指导案例183号：房玥诉中美联泰大都会人寿保险有限公司劳动合同纠纷案.pdf]]"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

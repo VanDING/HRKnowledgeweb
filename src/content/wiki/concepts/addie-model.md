@@ -11,7 +11,7 @@ domains:
 sources:
   - "Dessler, HRM 16e, Ch8"
   - "learning-theories.com, ADDIE Model"
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 related_concepts:

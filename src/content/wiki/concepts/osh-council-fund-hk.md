@@ -29,7 +29,7 @@ related_concepts:
   - "[[wiki/concepts/osh-council-levy-hk.md]]"
   - "[[wiki/concepts/ec-insurance-levy-hk.md]]"
   - "[[wiki/concepts/osh-council-promotion-hk.md]]"
-status: draft
+status: stable
 created: 2026-08-05
 updated: 2026-08-05
 ---

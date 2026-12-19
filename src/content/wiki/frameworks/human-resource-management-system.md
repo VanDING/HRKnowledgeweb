@@ -13,7 +13,7 @@ related_frameworks:
   - "[[wiki/frameworks/strategic-hr-planning.md]]"
 related_concepts:
   - "[[wiki/concepts/people-analytics.md]]"
-status: draft
+status: stable
 created: 2026-07-08
 updated: 2026-07-08
 ---

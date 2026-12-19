@@ -19,7 +19,7 @@ related_frameworks:
 related_concepts:
   - "[[wiki/frameworks/transformational-leadership.md]]"
   - "[[wiki/concepts/transactional-leadership.md]]"
-status: draft
+status: stable
 created: 2026-07-08
 updated: 2026-07-08
 ---

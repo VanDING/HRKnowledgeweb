@@ -15,7 +15,7 @@ related_concepts:
   - "[[wiki/concepts/meaningful-learning-theory.md]]"
   - "[[wiki/concepts/information-processing-theory.md]]"
   - "[[wiki/concepts/cognitive-load-theory.md]]"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

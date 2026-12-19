@@ -18,7 +18,7 @@ sources:
   - "外部研究: Berlyne, D. E. (1960). Conflict, Arousal, and Curiosity. McGraw-Hill."
   - "外部研究: Kahneman, D. (2011). Thinking, Fast and Slow. Farrar, Straus and Giroux."
   - "外部研究: Meyer, W. U., Reisenzein, R., & Schützwohl, A. (1997). Toward a Process Analysis of Emotions: The Case of Surprise. Motivation and Emotion, 21(1), 251-274."
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-09
 related_concepts:

@@ -63,7 +63,7 @@ sources:
 source_lines:
   - [2005, 2313]
   - [2631, 2861]
-status: draft
+status: stable
 
 created: 2026-07-05
 

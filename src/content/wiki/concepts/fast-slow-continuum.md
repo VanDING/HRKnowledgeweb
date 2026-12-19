@@ -17,7 +17,7 @@ tags:
 sources:
   - '外部研究: Kahneman, D. (2011). Thinking, Fast and Slow. Farrar, Straus and Giroux.'
   - '外部研究: Epstein, S. (1994). Integration of the Cognitive and the Psychodynamic Unconscious. American Psychologist, 49(8), 709-724.'
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 related_concepts:

@@ -13,7 +13,7 @@ sources:
   - 'Armstrong (2021): Chapter 9'
   - Mintzberg (1987)
   - Purcell (2001)
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:

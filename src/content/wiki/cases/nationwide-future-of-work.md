@@ -3,7 +3,7 @@ type: case
 title: Nationwide Future of Work 技能重塑计划
 book_source: "Noe (2023), Chapter 11"
 source_lines: [23202, 23232]
-status: draft
+status: stable
 created: 2026-07-05
 description: "Nationwide Future of Work 技能重塑计划"
 domains:

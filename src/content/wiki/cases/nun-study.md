@@ -7,7 +7,7 @@ aliases:
   - 修女研究(Danner)
 book_source: "Peterson (2006): Chapter 4, Chapter 9"
 source_lines: [12938, 12968]
-status: draft
+status: stable
 created: 2026-07-05
 description: "修女研究 (Nun Study)"
 domains:

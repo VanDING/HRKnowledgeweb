@@ -10,7 +10,7 @@ tags:
 sources:
   - Luthans, Youssef & Avolio (2007). Psychological Capital.
   - Luthans (2002). Positive organizational behavior.
-status: draft
+status: stable
 created: 2026-07-03
 updated: 2026-07-03
 related_concepts:

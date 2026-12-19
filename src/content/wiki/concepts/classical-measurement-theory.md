@@ -14,7 +14,7 @@ related_concepts:
   - "[[wiki/concepts/reliability.md]]"
   - "[[wiki/concepts/validity.md]]"
   - "[[wiki/concepts/psychometrics.md]]"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

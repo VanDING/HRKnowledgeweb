@@ -68,7 +68,7 @@ wiki_related:
   - "wiki/templates/change-readiness-assessment.md"
 created: 2026-07-06
 updated: 2026-07-09
-status: draft
+status: stable
 ---
 
 # 组织文化 (Organizational Culture)

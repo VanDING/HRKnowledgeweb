@@ -17,7 +17,7 @@ related_frameworks:
 related_concepts:
   - "[[wiki/concepts/competitive-advantage.md]]"
   - "[[wiki/concepts/porter-five-forces.md]]"
-status: draft
+status: stable
 created: 2026-07-08
 updated: 2026-07-08
 ---

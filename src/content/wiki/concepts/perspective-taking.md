@@ -17,7 +17,7 @@ related_concepts:
   - "[[wiki/concepts/empathy.md]]"
   - "[[wiki/concepts/social-cognition.md]]"
 source_lines: [15240, 15255]
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

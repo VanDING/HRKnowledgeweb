@@ -16,7 +16,7 @@ sources:
   - "Piaget, J. (1970). Science of Education and the Psychology of the Child. Viking, Ch2（认知发展理论与建构主义学习）"
   - "Vygotsky, L. (1978). Mind in Society. Harvard UP, Ch6（社会建构主义与最近发展区）"
   - "learning-theories.com, Inquiry-Based Learning"
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 related_concepts:

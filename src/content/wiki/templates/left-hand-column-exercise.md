@@ -2,7 +2,7 @@
 type: template
 title: 左手栏练习 (Left-Hand Column Exercise)
 book_source: "Senge, P.M. (1990), Chapter 9"
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 domains:

@@ -3,7 +3,7 @@ type: case
 title: General Motors 电动车转型与技能重塑
 book_source: "Noe (2023), Chapter 11"
 source_lines: [23048, 23078]
-status: draft
+status: stable
 created: 2026-07-05
 description: "General Motors 电动车转型与技能重塑"
 domains:

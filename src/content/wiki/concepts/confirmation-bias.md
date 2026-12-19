@@ -11,7 +11,7 @@ tags: ["cognitive-bias"]
 has_misconceptions: true
 sources:
   - "Nickerson, R. S. (1998). Confirmation bias: A ubiquitous phenomenon in many guises. Review of General Psychology, 2(2), 175-220."
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:

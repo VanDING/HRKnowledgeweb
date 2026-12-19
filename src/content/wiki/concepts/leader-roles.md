@@ -15,7 +15,7 @@ tags:
 sources:
   - "Senge, P.M. (1990): Chapter 15"
 source_lines: [3199, 3422]
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:

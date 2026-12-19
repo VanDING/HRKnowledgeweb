@@ -16,7 +16,7 @@ related_concepts:
   - "[[wiki/concepts/scaffolding.md]]"
   - "[[wiki/concepts/legitimate-peripheral-participation-lpp.md]]"
   - "[[wiki/concepts/high-fidelity-simulation.md]]"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

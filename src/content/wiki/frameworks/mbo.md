@@ -14,7 +14,7 @@ tags:
 sources:
   - "Dessler, HRM 16e, Ch9"
   - "Doerr, Measure What Matters 1e, Ch2"
-status: draft
+status: stable
 created: 2026-07-03
 updated: 2026-07-09
 related_concepts:

@@ -34,7 +34,7 @@ sources:
   # 案例待建
   - 14552
   - 14582
-status: draft
+status: stable
 created: 2026-07-04
 updated: 2026-07-08
 related_concepts:

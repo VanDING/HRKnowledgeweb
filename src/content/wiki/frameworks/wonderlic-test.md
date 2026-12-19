@@ -18,7 +18,7 @@ related_frameworks:
 related_playbooks:
   - "[[wiki/playbooks/selection-process.md]]"
   - "[[wiki/playbooks/test-validation-process.md]]"
-status: draft
+status: stable
 created: 2026-07-08
 updated: 2026-07-08
 ---

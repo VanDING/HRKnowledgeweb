@@ -11,7 +11,7 @@ tags: ["performance-appraisal"]
 sources:
   - "Milkovich, Newman & Gerhart (2014): Chapter 11"
 source_lines: [398, 597]
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:

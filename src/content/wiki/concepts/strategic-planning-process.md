@@ -11,7 +11,7 @@ domains:
 sources:
   - "Armstrong, Armstrong's Handbook of SHRM 8e, Ch21"
   - "Aguinis, Performance Management 3e, Ch3"
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-09
 related_concepts:

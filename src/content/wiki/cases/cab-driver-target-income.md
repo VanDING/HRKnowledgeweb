@@ -3,7 +3,7 @@ type: case
 title: "纽约出租车司机的目标收入策略"
 book_source: "Thaler, R. H. (2015). Misbehaving: The Making of Behavioral Economics. W. W. Norton, Ch20"
 source_lines: [6744, 6763]
-status: draft
+status: stable
 created: 2026-07-05
 description: "纽约出租车司机的目标收入策略"
 domains:

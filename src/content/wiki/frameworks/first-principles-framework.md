@@ -20,7 +20,7 @@ source_kb_url: https://github.com/deepkanwal/mentalmodelsbox-data
 confidence: confirmed
 mining_date: 2026-07-05
 validated_against: wikipedia
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:

@@ -19,7 +19,7 @@ sources:
 source_lines:
   - 1718
   - 1747
-status: draft
+status: stable
 created: 2026-07-03
 updated: 2026-07-03
 related_concepts:

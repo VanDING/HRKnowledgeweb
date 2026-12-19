@@ -42,7 +42,7 @@ wiki_related:
   - "wiki/metrics/hr-metrics-overview.md"
 created: 2026-07-07
 updated: 2026-07-07
-status: draft
+status: stable
 ---
 
 # HR 数据分析专项

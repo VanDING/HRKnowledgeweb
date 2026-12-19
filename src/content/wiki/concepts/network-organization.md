@@ -9,7 +9,7 @@ domains:
   - organization-development
 sources:
   - "Wikipedia, Network Organization"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

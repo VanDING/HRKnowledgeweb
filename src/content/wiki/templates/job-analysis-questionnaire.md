@@ -9,7 +9,7 @@ tags:
 sources:
   - "Dessler, HRM 16e, Ch4"
 source_lines: [6456, 6485]
-status: draft
+status: stable
 created: 2026-07-03
 updated: 2026-07-03
 related_concepts:

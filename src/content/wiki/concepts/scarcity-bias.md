@@ -19,7 +19,7 @@ tags:
 sources:
   - 'Cialdini, R. B. (1984). Influence: The Psychology of Persuasion.'
   - 'Mullainathan, S., & Shafir, E. (2013). Scarcity: Why Having Too Little Means So Much.'
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:

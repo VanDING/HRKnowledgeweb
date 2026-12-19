@@ -17,7 +17,7 @@ tags:
 sources:
   - "Taleb, N. N. (2007). The Black Swan"
   - "Mlodinow, L. (2008). The Drunkard's Walk"
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:

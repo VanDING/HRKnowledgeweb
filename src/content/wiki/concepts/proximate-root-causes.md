@@ -15,7 +15,7 @@ domains:
 sources:
   - "Rooney, J. J., & Heuvel, L. N. V. (2004). Root cause analysis for beginners. Quality Progress"
   - "Senge, P. M. (1990). The Fifth Discipline"
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:

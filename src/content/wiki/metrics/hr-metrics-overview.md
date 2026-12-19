@@ -12,7 +12,7 @@ sources:
   - "Armstrong, SHRM Handbook 8e, Ch41"
   - "Becker et al., The HR Scorecard, 2001"
   - "Nyberg, Ulrich et al., The Age of HR, 2026, Ch56"
-status: draft
+status: stable
 created: 2026-07-03
 updated: 2026-07-03
 related_concepts:

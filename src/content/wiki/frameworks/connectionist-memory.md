@@ -7,7 +7,7 @@ domains: ["training-development", "hr-analytics"]
 sources:
   - "Sternberg & Sternberg (2016): Ch5"
 source_lines: [10850, 10950]
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_frameworks:

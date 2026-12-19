@@ -7,7 +7,7 @@ domains:
   - performance-compensation
 sources:
   - "learning-theories.com, Behavioral Observation Scale (BOS)"
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 related_concepts:

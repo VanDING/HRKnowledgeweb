@@ -9,7 +9,7 @@ book_source: Mayo, E. (1933). The Human Problems of an Industrial Civilization, 
 source_lines:
   - 1230
   - 1495
-status: draft
+status: stable
 created: 2026-07-05
 description: 费城纺织厂细纱车间案例 (Philadelphia Textile Mill)
 domains:

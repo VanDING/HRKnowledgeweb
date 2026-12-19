@@ -18,7 +18,7 @@ sources:
   - 全国人民代表大会常务委员会. (2012). 中华人民共和国劳动合同法.
   - 全国人民代表大会常务委员会. (2018). 中华人民共和国社会保险法.
   - Dessler, G. (2020). Human Resource Management (16e). Pearson. Ch16.
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-08
 related_concepts:

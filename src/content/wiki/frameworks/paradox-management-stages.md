@@ -19,7 +19,7 @@ sources:
   - "Cummings, T.G. & Worley, C.G. (2014). Organization Development & Change (9e), Ch20 — Competing Values Approach"
   - "Smith & Lewis, Toward a Theory of Paradox: A Dynamic Equilibrium Model of Organizing, 2011"
   - "Quinn & Rohrbaugh, A Spatial Model of Effectiveness Criteria: Towards a Competing Values Approach, 1983"
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 related_concepts:

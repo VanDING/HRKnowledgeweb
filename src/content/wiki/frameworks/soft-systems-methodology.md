@@ -7,7 +7,7 @@ domains:
   - organization-development
 sources:
   - "Cambridge IfM, Soft Systems Methodology (SSM)"
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 related_concepts: []

@@ -14,7 +14,7 @@ sources:
   - "Nyberg, Ulrich et al., The Age of HR, 2026, Ch56"
   - "Becker et al., The HR Scorecard, 2001"
   - "Armstrong, SHRM Handbook 8e, Ch41"
-status: draft
+status: stable
 created: 2026-07-03
 updated: 2026-07-03
 related_concepts:

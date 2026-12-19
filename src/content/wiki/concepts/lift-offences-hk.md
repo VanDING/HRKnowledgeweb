@@ -29,7 +29,7 @@ related_concepts:
   - "[[wiki/concepts/lift-examiner-hk.md]]"
   - "[[wiki/concepts/lift-accident-reporting-hk.md]]"
   - "[[wiki/concepts/osh-offences-penalties-hk.md]]"
-status: draft
+status: stable
 created: 2026-08-05
 updated: 2026-08-05
 ---

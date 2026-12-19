@@ -20,7 +20,7 @@ related_frameworks:
   - "[[wiki/frameworks/backward-design.md]]"
   - "[[wiki/frameworks/5d-blended-learning-model.md]]"
   - "[[wiki/concepts/addie-model.md]]"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

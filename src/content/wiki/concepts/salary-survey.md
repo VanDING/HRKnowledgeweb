@@ -16,7 +16,7 @@ sources:
   - "Milkovich, G. T., & Newman, J. M., Compensation, 14th edition, Ch4-Ch5"
   - "Gerhart, B., & Rynes, S. L., Compensation: Theory, Evidence, and Strategic Implications, 2003, Ch5-Ch6"
   - "WorldatWork, Total Rewards Model, 2020"
-status: draft
+status: stable
 created: 2026-07-03
 updated: 2026-07-03
 related_concepts:

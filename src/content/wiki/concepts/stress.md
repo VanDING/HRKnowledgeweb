@@ -24,7 +24,7 @@ related_concepts:
 related_frameworks:
   - "[[wiki/frameworks/big-five-personality-model.md]]"
   - "[[wiki/frameworks/eysenck-pen-model.md]]"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

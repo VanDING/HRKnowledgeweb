@@ -16,7 +16,7 @@ related_concepts:
 related_frameworks:
   - "[[wiki/frameworks/workplace-violence.md]]"
   - "[[wiki/frameworks/psychosocial-safety-climate.md]]"
-status: draft
+status: stable
 created: 2026-07-08
 updated: 2026-07-08
 ---

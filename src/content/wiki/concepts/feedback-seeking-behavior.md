@@ -18,7 +18,7 @@ related_concepts:
   - "[[wiki/concepts/negativity-dominance.md]]"
   - "[[wiki/concepts/goal-setting-theory-2013.md]]"
   - "[[wiki/concepts/cross-cultural-goal-setting.md]]"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

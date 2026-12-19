@@ -2,7 +2,7 @@
 type: case
 title: "Triangle Shirtwaist工厂火灾 (1911)"
 book_source: "Budd, Labor Relations: Striking a Balance 5e, Ch2"
-status: draft
+status: stable
 created: 2026-07-07
 description: 1911年纽约Triangle Shirtwaist工厂火灾导致146名工人死亡——美国工业史上最致命的工厂火灾，推动了劳动法改革和安全标准立法
 domains:

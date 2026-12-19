@@ -8,7 +8,7 @@ aliases:
 description: Northouse Skills Approach Case 3.1——Dr. Adam Wood 在研究项目中因缺乏人际技能导致团队关系紧张
 sources:
   - Northouse, Leadership 8e, Ch3, Case 3.1
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 source_lines:

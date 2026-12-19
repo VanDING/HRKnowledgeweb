@@ -26,7 +26,7 @@ source_lines:
   - "[[wiki/concepts/team-effectiveness.md]]"
   - "[[wiki/concepts/organizational-trust.md]]"
   - "[[wiki/frameworks/kotter-eight-step-change.md]]"
-status: draft
+status: stable
 has_misconceptions: true
 created: 2026-07-04
 updated: 2026-07-05

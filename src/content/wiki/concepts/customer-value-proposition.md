@@ -14,7 +14,7 @@ sources:
   - Kaplan & Norton, Strategy Maps, 2004, Ch11
   - Competitive Strategy, Porter, 1980, Chapter 2
   - The Discipline of Market Leaders, Treacy & Wiersema, 1995, Chapters 2-4
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:

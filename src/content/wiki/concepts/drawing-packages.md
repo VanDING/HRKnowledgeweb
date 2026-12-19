@@ -9,7 +9,7 @@ domains:
   - hrm-foundation
 sources:
   - "Cambridge IfM, Drawing Packages"
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 related_frameworks:

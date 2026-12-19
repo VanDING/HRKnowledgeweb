@@ -9,7 +9,7 @@ domains: ["psychology", "developmental-psychology", "HR"]
 sources:
   - "Berk, Development Through the Lifespan 6e, Ch3"
 source_lines: [187, 216]
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:

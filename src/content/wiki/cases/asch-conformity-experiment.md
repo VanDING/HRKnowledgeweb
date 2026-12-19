@@ -4,7 +4,7 @@ title: "Asch 从众实验"
 book_source: "Baron & Branscombe, Social Psychology 13e, Ch8"
 aliases: ["Asch line experiment", "Asch paradigm"]
 source_lines: [245, 274]
-status: draft
+status: stable
 created: 2026-07-05
 description: "Asch 从众实验"
 domains:

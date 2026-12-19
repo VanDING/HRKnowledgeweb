@@ -19,7 +19,7 @@ sources:
   - "[[wiki/concepts/flow-experience.md]]"
   - "[[wiki/concepts/intrinsic-extrinsic-motivation.md]]"
   - "[[wiki/frameworks/risk-choice-model.md]]"
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:

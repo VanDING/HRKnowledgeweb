@@ -39,7 +39,7 @@ wiki_related:
   - "wiki/cases/patagonia-csr.md"
 created: 2026-07-09
 updated: 2026-07-09
-status: draft
+status: stable
 ---
 
 # 企业社会责任与可持续发展 (CSR & ESG)

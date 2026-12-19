@@ -8,7 +8,7 @@ tags: ["memory"]
 sources:
   - "Sternberg & Sternberg (2016): Ch5"
 source_lines: [9350, 9530]
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:

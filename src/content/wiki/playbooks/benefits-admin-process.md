@@ -13,7 +13,7 @@ sources:
   - Armstrong, SHRM Handbook 8e, Ch29
 related_sources:
   - "raw/canonical/law/social-insurance-2018/social-insurance.md"
-status: draft
+status: stable
 created: 2026-07-03
 updated: 2026-07-03
 related_concepts:

@@ -1,7 +1,7 @@
 ---
 type: concept
 title: Need-Press Model (Henry Murray)
-status: draft
+status: stable
 domains:
   - psychology-foundation
   - motivation

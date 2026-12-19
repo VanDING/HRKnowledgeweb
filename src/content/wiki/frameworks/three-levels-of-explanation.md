@@ -16,7 +16,7 @@ tags:
 sources:
   - "Senge, P.M. (1990): Chapter 3"
 source_lines: [425, 747]
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 prerequisites:

@@ -16,7 +16,7 @@ sources:
   - "Mager, R.F. & Pipe, P. (1997). Analyzing Performance Problems 3e, Ch1"
   - "learning-theories.com, Gilbert's Behavior Engineering Model"
 has_failure_modes: true
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-09
 related_concepts:

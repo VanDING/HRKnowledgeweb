@@ -20,7 +20,7 @@ related_frameworks:
   - "[[wiki/frameworks/training-roi-multi-level.md]]"
 related_playbooks:
 related_metrics:
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

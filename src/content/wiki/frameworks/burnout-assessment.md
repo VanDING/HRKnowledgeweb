@@ -10,7 +10,7 @@ sources:
 related_concepts:
   - "[[wiki/concepts/burnout.md]]"
   - "[[wiki/concepts/job-stress.md]]"
-status: draft
+status: stable
 created: 2026-07-08
 updated: 2026-07-08
 ---

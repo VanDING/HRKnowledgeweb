@@ -13,7 +13,7 @@ tags:
 sources:
   - "Peterson (2006): Chapter 3"
 source_lines: [2950, 2960]
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:

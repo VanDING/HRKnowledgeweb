@@ -14,7 +14,7 @@ related_concepts:
   - "[[wiki/concepts/sourcing-strategy.md]]"
 related_playbooks:
   - "[[wiki/playbooks/conduct-effective-interview.md]]"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

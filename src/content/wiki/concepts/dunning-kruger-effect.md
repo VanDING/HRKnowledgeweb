@@ -22,7 +22,7 @@ sources:
   - "[[wiki/concepts/training-needs-analysis.md]]"
   - "[[wiki/frameworks/cognitive-bias-codex.md]]"
   - "[[wiki/concepts/feedback-seeking-behavior.md]]"
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-09
 related_concepts:

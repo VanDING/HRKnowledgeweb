@@ -17,7 +17,7 @@ tags:
 sources:
   - '外部研究: Heckhausen, H., & Gollwitzer, P. M. (1987). Thought Contents and Cognitive Functioning in Motivational versus Volitional States of Mind. Motivation and Emotion, 11(2), 101-120.'
   - '外部研究: Gollwitzer, P. M. (1990). Action Phases and Mind-Sets. In E. T. Higgins & R. M. Sorrentino (Eds.), Handbook of Motivation and Cognition (Vol. 2, pp. 53-92). Guilford Press.'
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 related_concepts:

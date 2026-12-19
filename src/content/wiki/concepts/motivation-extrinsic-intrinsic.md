@@ -18,7 +18,7 @@ related_concepts:
 related_frameworks:
   - "[[wiki/frameworks/self-determination-theory.md]]"
   - "[[wiki/frameworks/expectancy-theory.md]]"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

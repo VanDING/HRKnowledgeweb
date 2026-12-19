@@ -18,7 +18,7 @@ tags:
 sources:
   - "Senge, P.M. (1990): Chapter 6, Chapter 7, Appendix 2"
 source_lines: [1123, 1430, 3768, 3932]
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 prerequisites:

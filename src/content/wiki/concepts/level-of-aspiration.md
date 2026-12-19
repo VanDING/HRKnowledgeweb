@@ -18,7 +18,7 @@ sources:
   - 'Bandura, A. (1997). Self-Efficacy: The Exercise of Control. Freeman, Ch1.'
   - 1156
   - 1185
-status: draft
+status: stable
 created: 2026-07-04
 updated: 2026-07-05
 related_concepts:

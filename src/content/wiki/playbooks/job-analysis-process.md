@@ -11,7 +11,7 @@ sources:
   - "Dessler, HRM 16e, Ch4"
   - "Armstrong, SHRM Handbook 8e, Ch4"
   - "Noe et al., Strategic HRM 2ce, Ch4"
-status: draft
+status: stable
 created: 2026-07-03
 updated: 2026-07-03
 related_concepts:

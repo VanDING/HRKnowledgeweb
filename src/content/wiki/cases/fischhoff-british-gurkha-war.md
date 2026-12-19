@@ -3,7 +3,7 @@ type: case
 title: 英国-Gurkha 战争——事后聪明偏差的经典实验验证
 book_source: Fischhoff (2012), Chapter 3
 source_lines: [1435, 1465]
-status: draft
+status: stable
 created: 2026-07-05
 description: 背景
 domains:

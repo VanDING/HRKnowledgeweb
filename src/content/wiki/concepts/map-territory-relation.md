@@ -17,7 +17,7 @@ tags:
 sources:
   - "Korzybski, A. (1933). Science and Sanity"
   - "Bateson, G. (1972). Steps to an Ecology of Mind"
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:

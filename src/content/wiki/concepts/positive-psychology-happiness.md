@@ -17,7 +17,7 @@ tags:
 sources:
   - 'Burger (2008): Chapter 16'
   - 'Peterson (2006): Chapter 1, Chapter 4'
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:

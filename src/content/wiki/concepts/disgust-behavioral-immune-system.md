@@ -17,7 +17,7 @@ sources:
   - "Buss, Evolutionary Psychology 6e, Ch3"
   - "Rozin & Todd, The Handbook of EP, 2e, Ch6"
   - "Schaller, The Handbook of EP, 2e, Ch7"
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:

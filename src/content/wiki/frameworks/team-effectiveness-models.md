@@ -20,7 +20,7 @@ related_concepts:
 related_frameworks:
   - "[[wiki/frameworks/team-effectiveness.md]]"
   - "[[wiki/frameworks/group-dynamics.md]]"
-status: draft
+status: stable
 created: 2026-07-08
 updated: 2026-07-08
 ---

@@ -3,7 +3,7 @@ type: case
 title: Scanlon Plan 实践案例
 book_source: "McGregor, The Human Side of Enterprise, 1960, Ch8"
 source_lines: [108, 137]
-status: draft
+status: stable
 created: 2026-07-05
 description: "Scanlon Plan 实践案例"
 domains:

@@ -13,7 +13,7 @@ domains:
 sources:
   - "Edwards, Predictive Analytics, 3e, Ch1–2"
   - "Cascio, Investing in People, 2e"
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 related_concepts:

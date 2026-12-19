@@ -12,7 +12,7 @@ related_concepts:
 related_frameworks:
   - "[[wiki/frameworks/work-design.md]]"
   - "[[wiki/frameworks/job-demands-resources.md]]"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

@@ -16,7 +16,7 @@ tags:
   - perception
 sources:
   - Kahneman, D. (2011). Thinking, Fast and Slow.
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:

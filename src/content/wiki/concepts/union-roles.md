@@ -27,7 +27,7 @@ related_concepts:
   - "[[wiki/concepts/union-organizing-process.md]]"
   - "[[wiki/concepts/union-democracy.md]]"
 source_lines: [907, 917]
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-18
 ---

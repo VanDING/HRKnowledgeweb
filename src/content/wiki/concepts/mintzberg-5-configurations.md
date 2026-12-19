@@ -10,7 +10,7 @@ domains:
   - strategy
 sources:
   - "Mintzberg (1979), The Structuring of Organizations"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

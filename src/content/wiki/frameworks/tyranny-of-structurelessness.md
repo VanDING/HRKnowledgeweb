@@ -9,7 +9,7 @@ sources:
   - "Wikipedia, The Tyranny of Structurelessness"
 related_frameworks:
   - "[[wiki/frameworks/group-dynamics.md]]"
-status: draft
+status: stable
 created: 2026-07-08
 updated: 2026-07-08
 ---

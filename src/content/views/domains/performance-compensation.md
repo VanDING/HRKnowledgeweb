@@ -42,7 +42,7 @@ wiki_related:
   - "wiki/concepts/profit-sharing.md"
 created: 2026-07-06
 updated: 2026-07-09
-status: draft
+status: stable
 ---
 
 # 绩效与薪酬联动 (Performance-Compensation Linkage)

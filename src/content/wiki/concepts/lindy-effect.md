@@ -15,7 +15,7 @@ tags:
   - strategy
 sources:
   - 'Taleb, N. N. (2012). Antifragile: Things That Gain from Disorder.'
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:

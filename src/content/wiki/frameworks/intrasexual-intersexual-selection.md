@@ -18,7 +18,7 @@ related_concepts:
   - "[[wiki/concepts/sexual-selection.md]]"
 related_cases:
   - "[[wiki/cases/peacock-plumage.md]]"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

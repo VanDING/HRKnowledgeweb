@@ -22,7 +22,7 @@ related_frameworks:
   - "[[wiki/frameworks/judgment-decision-making.md]]"
 related_cases:
   - "[[wiki/cases/fischhoff-carotid-endarterectomy.md]]"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

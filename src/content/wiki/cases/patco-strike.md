@@ -2,7 +2,7 @@
 type: case
 title: "PATCO罢工 (1981)"
 book_source: "Budd, Labor Relations: Striking a Balance 5e, Ch8"
-status: draft
+status: stable
 created: 2026-07-07
 description: 1981年美国专业空中交通管制员组织(PATCO)罢工——里根总统解雇11,000名罢工管制员，标志着美国劳工关系进入新时代
 domains:

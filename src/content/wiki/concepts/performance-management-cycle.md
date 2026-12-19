@@ -10,7 +10,7 @@ domains:
   - performance
 sources:
   - "Aguinis, Performance Management 3e, Ch2"
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 source_lines: [1800, 1870]

@@ -14,7 +14,7 @@ related_concepts:
   - "[[wiki/concepts/workload-management.md]]"
 related_frameworks:
   - "[[wiki/frameworks/job-demands-resources.md]]"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

@@ -17,7 +17,7 @@ tags:
 sources:
   - "Bandura (1986): Chapter 4"
 source_lines: [10163, 13025]
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:

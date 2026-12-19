@@ -24,7 +24,7 @@ sources:
   - Edmondson, The Fearless Organization, 2018, Appendix
   - Schein, E.H. with Schein, P. (2017). Organizational Culture and Leadership, 5th ed. Wiley, Ch16.
 has_misconceptions: true
-status: draft
+status: stable
 created: 2026-07-03
 updated: 2026-07-08
 related_concepts:

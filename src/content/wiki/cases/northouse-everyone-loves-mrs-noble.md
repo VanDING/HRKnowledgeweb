@@ -8,7 +8,7 @@ aliases:
 description: Northouse Servant Leadership Case 10.1——高中秘书 Sharon Noble 通过服务他人、倾听和支持展现服务型领导力
 sources:
   - Northouse, Leadership 8e, Ch10, Case 10.1
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 source_lines:

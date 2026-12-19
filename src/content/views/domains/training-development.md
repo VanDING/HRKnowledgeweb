@@ -53,7 +53,7 @@ wiki_related:
   - "wiki/frameworks/training-roi-multi-level.md"
 created: 2026-07-06
 updated: 2026-07-08
-status: draft
+status: stable
 ---
 
 # 培训与发展 (Training & Development)

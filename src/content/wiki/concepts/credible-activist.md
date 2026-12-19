@@ -20,7 +20,7 @@ sources:
   - Ulrich et al., Victory Through Organization, Ch6
   - The Speed of Trust, Stephen M.R. Covey, 2006
   - SHRM Competency Model, Society for Human Resource Management, 2016
-status: draft
+status: stable
 created: 2026-07-03
 updated: 2026-07-03
 related_concepts:

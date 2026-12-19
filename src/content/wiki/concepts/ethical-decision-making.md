@@ -21,7 +21,7 @@ related_concepts:
   - "[[wiki/concepts/decision-making-biases.md]]"
 related_frameworks:
   - "[[wiki/frameworks/ethics-decision-making-framework.md]]"
-status: draft
+status: stable
 created: 2026-07-08
 updated: 2026-07-08
 ---

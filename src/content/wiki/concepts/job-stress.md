@@ -20,7 +20,7 @@ sources:
   - "Spector, I-O Psychology 7e, Ch11"
   - "Wikipedia, Occupational Stress"
 source_lines: [12251, 12306]
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-08
 related_concepts:

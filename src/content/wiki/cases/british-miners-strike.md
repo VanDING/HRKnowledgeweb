@@ -11,7 +11,7 @@ related_cases:
   - "[[wiki/cases/patco-strike.md]]"
   - "[[wiki/cases/pullman-strike.md]]"
   - "[[wiki/cases/gm-sit-down-strike.md]]"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

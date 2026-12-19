@@ -19,7 +19,7 @@ related_concepts:
 related_playbooks:
   - "[[wiki/playbooks/hris-implementation.md]]"
 has_pitfalls: true
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

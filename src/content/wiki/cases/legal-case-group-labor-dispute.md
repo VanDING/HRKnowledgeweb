@@ -12,7 +12,7 @@ related_concepts:
 court: "最高人民法院"
 keywords: "民事 劳动合同 平衡保护 示范诉讼 诉前调解"
 source_pdf: "[[raw/canonical/law/cases/郭某等诉某科技公司等劳动合同纠纷案.pdf]]"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

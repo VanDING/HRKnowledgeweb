@@ -19,7 +19,7 @@ related_concepts:
   - "[[wiki/concepts/employee-induction.md]]"
 related_frameworks:
   - "[[wiki/frameworks/onboarding.md]]"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

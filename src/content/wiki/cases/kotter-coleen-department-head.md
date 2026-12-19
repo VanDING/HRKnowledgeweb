@@ -6,7 +6,7 @@ aliases:
   - Cultural Anchoring Misattribution
 book_source: "Kotter, Leading Change (2012), Ch1, Ch10"
 source_lines: [227, 256]
-status: draft
+status: stable
 created: 2026-07-05
 description: "Coleen / Department Head — 错误归因的文化锚定失败"
 domains:

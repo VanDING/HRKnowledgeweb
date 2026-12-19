@@ -3,7 +3,7 @@ type: case
 title: "沙滩啤酒实验"
 book_source: "Thaler, R. H. (2015). Misbehaving: The Making of Behavioral Economics. W. W. Norton, Ch7"
 source_lines: [2142, 2171]
-status: draft
+status: stable
 created: 2026-07-05
 description: "沙滩啤酒实验"
 domains:

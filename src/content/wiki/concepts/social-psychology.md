@@ -11,7 +11,7 @@ sources:
   - "Allport (1954); Baron & Branscombe (2012)"
 related_concepts:
   - "[[wiki/concepts/psychology.md]]"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

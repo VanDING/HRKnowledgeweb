@@ -24,7 +24,7 @@ related_concepts:
   - "[[wiki/concepts/healthy-work-environment.md]]"
   - "[[wiki/concepts/workplace-wellness-program.md]]"
   - "[[wiki/concepts/presenteeism.md]]"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 has_misconceptions: true

@@ -22,7 +22,7 @@ tags:
 sources:
   - "Spector, I-O Psychology 7e, Ch12"
 source_lines: [13900, 14030]
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 related_concepts:

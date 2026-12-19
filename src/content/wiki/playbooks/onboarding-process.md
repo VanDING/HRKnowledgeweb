@@ -13,7 +13,7 @@ sources:
   - "Noe et al., Strategic HRM 2ce, Ch6"
 related_sources:
   - "raw/canonical/law/contract-law-2012/contract-law.md"
-status: draft
+status: stable
 created: 2026-07-03
 updated: 2026-07-03
 related_concepts:

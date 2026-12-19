@@ -2,7 +2,7 @@
 type: index
 title: HR 知识库 — Wiki
 description: 241 概念 + 41 框架 + 58 SOP + 24 指标 + 20 模板
-status: draft
+status: stable
 ---
 
 # HR 知识库 Wiki

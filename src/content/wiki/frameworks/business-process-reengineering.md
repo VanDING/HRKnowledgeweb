@@ -15,7 +15,7 @@ sources:
 related_frameworks:
   - "[[wiki/frameworks/six-sigma.md]]"
   - "[[wiki/frameworks/lean-management.md]]"
-status: draft
+status: stable
 created: 2026-07-08
 updated: 2026-07-08
 ---

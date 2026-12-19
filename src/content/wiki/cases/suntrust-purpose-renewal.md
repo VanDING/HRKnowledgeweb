@@ -13,7 +13,7 @@ related_concepts:
   - "[[wiki/concepts/organizational-culture.md]]"
 related_frameworks:
   - "[[wiki/frameworks/blue-zone-framework.md]]"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

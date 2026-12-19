@@ -16,7 +16,7 @@ tags:
 sources:
   - "Vroom, Work and Motivation, 1964"
   - "Porter & Lawler, Managerial Attitudes and Performance, 1968"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 related_concepts:

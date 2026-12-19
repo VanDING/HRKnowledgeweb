@@ -28,7 +28,7 @@ related_concepts:
   - "[[wiki/concepts/employment-law.md]]"
   - "[[wiki/concepts/child-labor-prohibition.md]]"
   - "[[wiki/concepts/osh-general-duty-hk.md]]"
-status: draft
+status: stable
 created: 2026-08-05
 updated: 2026-08-05
 ---

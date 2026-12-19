@@ -12,7 +12,7 @@ tags:
 sources:
   - "Northouse (2019), Chapter 11, Case 11.2"
 source_lines: [324, 353]
-status: draft
+status: stable
 related_concepts:
   - "[[wiki/concepts/adaptive-leadership.md]]"
 ---

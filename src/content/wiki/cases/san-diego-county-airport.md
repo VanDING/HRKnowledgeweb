@@ -10,7 +10,7 @@ tags:
   - case-study
 sources:
   - Cummings, T.G. & Worley, C.G. Organization Development & Change, 9e, Ch2
-status: draft
+status: stable
 source_lines:
   - 2177
   - 3333

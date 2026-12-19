@@ -20,7 +20,7 @@ sources:
   - 'Locke & Latham (2013): Chapter 33'
   - 8511
   - 8515
-status: draft
+status: stable
 created: 2026-07-04
 updated: 2026-07-05
 related_concepts:

@@ -13,7 +13,7 @@ domains:
 sources:
   - "Cascio & Boudreau, Investing in People 2e, Ch4"
   - "Armstrong, Armstrong's Handbook of SHRM 8e, Ch17"
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 related_concepts:

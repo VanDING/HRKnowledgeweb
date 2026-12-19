@@ -15,7 +15,7 @@ sources:
 related_concepts:
   - "[[wiki/concepts/weird-societies.md]]"
 source_lines: [1777, 1782]
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

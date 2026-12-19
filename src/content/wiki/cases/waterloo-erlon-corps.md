@@ -7,7 +7,7 @@ aliases:
   - 拿破仑协调失败
 book_source: "Simon, Administrative Behavior (4th ed), 1947/1997, ChVII"
 source_lines: [2165, 2194]
-status: draft
+status: stable
 created: 2026-07-05
 description: "拿破仑滑铁卢战役——Erlon 军的协调失败"
 domains:

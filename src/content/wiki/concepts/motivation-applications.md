@@ -18,7 +18,7 @@ tags:
 sources:
   - 'Robbins & Judge (2019): Chapter 8'
   - Doerr, Measure What Matters 1e, Ch1
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:

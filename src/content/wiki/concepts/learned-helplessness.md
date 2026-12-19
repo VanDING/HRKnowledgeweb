@@ -20,7 +20,7 @@ sources:
   - "[[wiki/frameworks/attribution-theory.md]]"
   - "[[wiki/concepts/core-self-evaluation.md]]"
   - "[[wiki/concepts/achievement-motivation.md]]"
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:

@@ -15,7 +15,7 @@ sources:
   - Fredrickson, B.L. (2001). The role of positive emotions in positive psychology: The broaden-and-build theory of positiveemotions. American Psychologist, 56(3), 218–226.'
   - Fredrickson, B.L. (2004). The broaden-and-build theory of positive emotions. Philosophical Transactions of the Royal Society
     B, 359(1449), 1367–1377.
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:

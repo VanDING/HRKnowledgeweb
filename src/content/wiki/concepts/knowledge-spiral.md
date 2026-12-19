@@ -19,7 +19,7 @@ sources:
   - 'Nonaka, I. & Takeuchi, H. (1995): Chapter 8'
   - 'Davenport, T. H. & Prusak, L. (1998). Working Knowledge: How Organizations Manage What They Know. Harvard Business School Press, Ch1.'
   - 'Wenger, E. (1998). Communities of Practice: Learning, Meaning, and Identity. Cambridge University Press, Ch1.'
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:

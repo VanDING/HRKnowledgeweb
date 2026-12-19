@@ -16,7 +16,7 @@ sources:
   - '外部研究: Tetlock, P. E., & Gardner, D. (2015). Superforecasting: The Art and Science of Prediction. Crown.'
   - '外部研究: Taleb, N. N. (2007). The Black Swan: The Impact of the Highly Improbable. Random House.'
   - '外部研究: Lack, J. (2013). Puzzles and Mysteries: The Distinction That Matters. Strategy & Leadership, 41(3).'
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 related_concepts:

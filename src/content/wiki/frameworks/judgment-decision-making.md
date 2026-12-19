@@ -28,7 +28,7 @@ sources:
 
   - "Bazerman & Moore (2020). Judgment in Managerial Decision Making (8e)."
 
-status: draft
+status: stable
 
 created: 2026-07-03
 

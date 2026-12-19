@@ -17,7 +17,7 @@ related_concepts:
   - "[[wiki/concepts/situated-learning.md]]"
   - "[[wiki/concepts/apprenticeship.md]]"
   - "[[wiki/concepts/social-learning.md]]"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

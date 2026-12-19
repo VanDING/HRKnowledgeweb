@@ -10,7 +10,7 @@ tags:
 sources:
   - "Berk (2022). Development Through the Lifespan (7e)."
   - "Santrock (2021). Life-Span Development (15e)."
-status: draft
+status: stable
 created: 2026-07-03
 updated: 2026-07-03
 related_concepts:

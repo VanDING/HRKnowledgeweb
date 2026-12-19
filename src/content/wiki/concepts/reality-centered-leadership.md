@@ -18,7 +18,7 @@ sources:
   - "Argyris, C. (1957): Personality and Organization, Ch VIII"
   - "Fiedler, F. E., A Theory of Leadership Effectiveness, 1964"
   - "Hersey, P., & Blanchard, K. H., Management of Organizational Behavior, 1969"
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:

@@ -49,7 +49,7 @@ sources:
 source_lines:
   - [3961, 4181]
   - [5479, 5823]
-status: draft
+status: stable
 
 created: 2026-07-05
 

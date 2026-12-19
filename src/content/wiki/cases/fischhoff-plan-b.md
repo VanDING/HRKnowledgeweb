@@ -3,7 +3,7 @@ type: case
 title: B计划（Plan B）——青少年生殖健康决策能力与FDA监管争议
 book_source: Fischhoff (2012), Chapter 17
 source_lines: [5575, 5601]
-status: draft
+status: stable
 description: 通过FDA关于Plan B紧急避孕药非处方化的争议性决策，运用规范-描述-处方三步骤分析框架评估青少年的生殖健康决策能力，揭示政策制定中如何以"能力不足"为由否定自主权
 domains:
   - decision-making

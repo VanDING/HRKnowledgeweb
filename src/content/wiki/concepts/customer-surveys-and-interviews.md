@@ -11,7 +11,7 @@ domains:
   - hrm-foundation
 sources:
   - "Cambridge IfM, Customer Surveys and Interviews"
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 related_playbooks:

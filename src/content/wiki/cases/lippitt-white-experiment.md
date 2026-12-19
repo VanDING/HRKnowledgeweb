@@ -13,7 +13,7 @@ tags:
 sources:
   - "Lippitt, R. & White, R. K. (1939-1940). Leadership Style Experiment"
 source_lines: [10, 39]
-status: draft
+status: stable
 related_concepts:
   - "[[wiki/concepts/resistance-to-change.md]]"
   - "[[wiki/concepts/life-space.md]]"

@@ -40,7 +40,7 @@ wiki_related:
   - "wiki/concepts/sex-discrimination-hk.md"
 created: 2026-07-06
 updated: 2026-07-06
-status: draft
+status: stable
 ---
 
 # 法律与伦理 (Legal & Ethics)

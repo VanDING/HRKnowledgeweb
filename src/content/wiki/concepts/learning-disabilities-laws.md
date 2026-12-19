@@ -21,7 +21,7 @@ related_concepts:
   - "[[wiki/concepts/laws-of-systems-thinking.md]]"
 related_frameworks:
   - "[[wiki/frameworks/five-disciplines-framework.md]]"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

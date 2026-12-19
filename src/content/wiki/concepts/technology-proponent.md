@@ -19,7 +19,7 @@ sources:
   - Ulrich et al., Victory Through Organization, Ch10
   - Boudreau, J.W. & Ramstad, P.M. (2007). Beyond HR, Ch3-HC Bridge 框架与决策科学
   - Cascio, W.F. & Boudreau, J.W. (2016). Investing in People 3e, Ch1（人力资本投资分析）
-status: draft
+status: stable
 created: 2026-07-03
 updated: 2026-07-07
 related_concepts:

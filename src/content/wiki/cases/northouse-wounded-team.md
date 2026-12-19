@@ -8,7 +8,7 @@ aliases:
 description: Northouse Transformational Leadership 案例——Rachel Adams 创建的独立临床研究中心从初创到快速成长过程中面临的挑战，映射早期版本"A Wounded Team"案例
 sources:
   - Northouse, Leadership 8e, Ch8, Case 8.3
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 source_lines:

@@ -35,7 +35,7 @@ related_frameworks:
   - "[[wiki/frameworks/blocked-practice.md]]"
   - "[[wiki/frameworks/desirable-difficulties.md]]"
   - "[[wiki/frameworks/bloom-taxonomy.md]]"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

@@ -17,7 +17,7 @@ sources:
   - "[[wiki/frameworks/structural-model-idegosuperego.md]]"
   - 119
   - 148
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:

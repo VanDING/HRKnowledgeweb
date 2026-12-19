@@ -15,7 +15,7 @@ tags:
 sources:
   - "Apicella & Crittenden, The Handbook of EP, 2e, Ch23"
 source_lines: [29410, 30452]
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:

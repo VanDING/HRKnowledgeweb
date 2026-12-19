@@ -13,7 +13,7 @@ domains: ["psychology", "OB", "HR", "leadership", "culture"]
 sources:
   - "Berk, Development Through the Lifespan 6e, Ch16"
 source_lines: [37946, 37960]
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:

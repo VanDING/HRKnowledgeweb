@@ -22,7 +22,7 @@ sources:
   - "[[wiki/concepts/identity-formation.md]]"
   - "[[wiki/frameworks/cognitive-psychology.md]]"
   - "[[wiki/frameworks/developmental-psychology.md]]"
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-06
 related_concepts:

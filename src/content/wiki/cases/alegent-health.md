@@ -7,7 +7,7 @@ aliases:
 tags:
   - organization-development
 source_lines: [212, 241]
-status: draft
+status: stable
 created: 2026-07-05
 description: "Alegent Health 贯穿案例"
 domains:

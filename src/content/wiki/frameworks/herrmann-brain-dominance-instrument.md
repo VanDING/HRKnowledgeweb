@@ -11,7 +11,7 @@ related_frameworks:
   - "[[wiki/frameworks/big-five-personality-model.md]]"
 related_concepts:
   - "[[wiki/frameworks/cognitive-psychology.md]]"
-status: draft
+status: stable
 created: 2026-07-08
 updated: 2026-07-08
 ---

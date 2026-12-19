@@ -24,7 +24,7 @@ sources:
   - 香港法例第453章《小額薪酬索償仲裁處條例》附表
   - raw/canonical/law/hk/cap-453-minor-employment-claims-adjudication-ordinance/cap-453-minor-employment-claims-adjudication-ordinance.md
 source_lines: [150, 207]
-status: draft
+status: stable
 created: 2026-08-05
 updated: 2026-08-05
 related_concepts:

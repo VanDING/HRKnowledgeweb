@@ -19,7 +19,7 @@ sources:
   - "Boxall and Purcell (2003)"
   - "Appelbaum and Batt (1994)"
 has_failure_modes: true
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-08
 prerequisites:

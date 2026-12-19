@@ -11,7 +11,7 @@ sources:
   - "Spector, I-O Psychology 7e, Ch5"
 related_concepts:
   - "[[wiki/concepts/validity.md]]"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

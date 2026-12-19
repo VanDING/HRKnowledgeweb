@@ -21,7 +21,7 @@ sources:
   - "Treverton, G. (2007). Risks and Riddles. Smithsonian Magazine."
   - "Gladwell, M. (2007). Open Secrets. The New Yorker."
 has_failure_modes: true
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-09
 related_concepts:

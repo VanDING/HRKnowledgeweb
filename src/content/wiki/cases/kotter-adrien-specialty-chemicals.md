@@ -6,7 +6,7 @@ aliases:
   - Specialty Chemicals Complacency
 book_source: "Kotter, Leading Change (2012), Ch1"
 source_lines: [141, 170]
-status: draft
+status: stable
 created: 2026-07-05
 description: "Adrien / Specialty Chemicals Division — 自满的变革失败"
 domains:

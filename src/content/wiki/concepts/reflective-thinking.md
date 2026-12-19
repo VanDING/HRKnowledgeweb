@@ -17,7 +17,7 @@ related_concepts:
   - "[[wiki/concepts/metacognition.md]]"
   - "[[wiki/concepts/dual-process-theory.md]]"
 source_lines: [1420, 1490]
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

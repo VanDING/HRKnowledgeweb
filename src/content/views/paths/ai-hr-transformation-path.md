@@ -41,7 +41,7 @@ wiki_related:
   - "wiki/playbooks/hris-implementation.md"
 created: 2026-07-07
 updated: 2026-07-07
-status: draft
+status: stable
 ---
 
 # AI+HR 转型路径

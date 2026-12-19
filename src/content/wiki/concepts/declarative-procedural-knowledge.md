@@ -11,7 +11,7 @@ domains: ["training-development"]
 sources:
   - "Sternberg & Sternberg (2016): Ch8"
 source_lines: [16800, 17200]
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_frameworks:

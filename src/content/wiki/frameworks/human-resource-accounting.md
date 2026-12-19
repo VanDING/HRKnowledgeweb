@@ -12,7 +12,7 @@ related_frameworks:
   - "[[wiki/frameworks/hr-scorecard.md]]"
 related_concepts:
   - "[[wiki/concepts/people-analytics.md]]"
-status: draft
+status: stable
 created: 2026-07-08
 updated: 2026-07-08
 ---

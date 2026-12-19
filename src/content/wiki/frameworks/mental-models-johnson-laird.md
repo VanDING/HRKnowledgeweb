@@ -7,7 +7,7 @@ domains: ["training-development", "leadership-teams", "hr-analytics"]
 sources:
   - "Sternberg & Sternberg (2016): Ch7"
 source_lines: [15200, 15350]
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_frameworks:

@@ -29,7 +29,7 @@ wiki_related:
   - "wiki/metrics/labor-cost-per-fte.md"
 created: 2026-07-07
 updated: 2026-07-07
-status: draft
+status: stable
 ---
 
 # 薪酬结构选择

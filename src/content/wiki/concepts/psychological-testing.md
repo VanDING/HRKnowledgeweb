@@ -23,7 +23,7 @@ related_concepts:
   - "[[wiki/concepts/interviewing-candidates.md]]"
   - "[[wiki/concepts/selection.md]]"
 related_playbooks:
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

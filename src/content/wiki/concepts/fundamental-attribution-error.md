@@ -15,7 +15,7 @@ sources:
   - "Jones, E. E., & Harris, V. A. (1967). The attribution of attitudes. Journal of Experimental Social Psychology, 3(1), 1-24."
   - "Baron & Branscombe, Social Psychology 13e, Ch3"
   - "Heine (2020): Ch9"
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-09
 ---

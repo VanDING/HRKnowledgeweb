@@ -13,7 +13,7 @@ tags:
   - ethics
 sources:
   - "原创写作, AI人力资源转型模块 模块7：人机协作机制"
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 related_concepts:

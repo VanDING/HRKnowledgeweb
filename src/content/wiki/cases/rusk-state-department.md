@@ -9,7 +9,7 @@ aliases:
   - 国务院陷阱
 book_source: 'Argyris, C. (2010): Chapter 1, Chapter 3, Chapter 4, Conclusion'
 source_lines: [1751, 1950]
-status: draft
+status: stable
 created: 2026-07-05
 description: 迪安·腊斯克与美国国务院——组织陷阱的经典案例
 domains:

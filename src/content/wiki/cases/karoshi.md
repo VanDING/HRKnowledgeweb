@@ -18,7 +18,7 @@ tags:
 related_frameworks:
   - "[[wiki/frameworks/job-strain.md]]"
   - "[[wiki/frameworks/occupational-burnout.md]]"
-status: draft
+status: stable
 created: 2026-07-08
 updated: 2026-07-08
 ---

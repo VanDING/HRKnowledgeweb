@@ -11,7 +11,7 @@ domains: ["leadership", "organization-development"]
 sources:
   - "Northouse (2019): Chapter 12"
 source_lines: [10780, 12152]
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:

@@ -19,7 +19,7 @@ sources:
   - 'Robbins & Judge (2019): Chapter 5'
   - 'Thaler, R. H. (2015). Misbehaving: The Making of Behavioral Economics. W. W. Norton, Ch3, Ch18'
   - 'Teboul & Damier (2023): Ch10'
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-06
 has_evidence: true

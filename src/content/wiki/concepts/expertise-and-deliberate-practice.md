@@ -12,7 +12,7 @@ domains: ["training-development", "talent-lifecycle"]
 sources:
   - "Sternberg & Sternberg (2016): Ch11"
 source_lines: [21200, 22400]
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:

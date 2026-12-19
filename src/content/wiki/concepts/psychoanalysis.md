@@ -17,7 +17,7 @@ tags:
 sources:
   - "Burger, Personality 7e, Ch2"
 source_lines: [2275, 2365]
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 related_concepts:

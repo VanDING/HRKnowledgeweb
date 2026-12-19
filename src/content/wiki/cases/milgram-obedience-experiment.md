@@ -3,7 +3,7 @@ type: case
 title: "Milgram 电击服从实验"
 book_source: "Baron & Branscombe, Social Psychology 13e, Ch8"
 source_lines: [739, 768]
-status: draft
+status: stable
 created: 2026-07-05
 description: "Milgram 电击服从实验"
 domains:

@@ -7,7 +7,7 @@ domains:
   - legal-compliance
 sources:
   - "Wikipedia, At-will employment"
-status: draft
+status: stable
 created: 2026-07-08
 updated: 2026-07-08
 ---

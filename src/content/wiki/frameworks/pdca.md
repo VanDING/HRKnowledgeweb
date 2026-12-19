@@ -6,7 +6,7 @@ domains:
   - hrm-foundation
 sources:
   - "Cambridge IfM, Deming Cycle (PDCA)"
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 related_frameworks:

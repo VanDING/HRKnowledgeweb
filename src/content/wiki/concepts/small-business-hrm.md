@@ -14,7 +14,7 @@ sources:
   - Dessler, HRM 16e, Ch18
   - Carter et al., The Change Champion's Field Guide 1e, Ch21
   - Carter et al., The Change Champion's Field Guide 1e, Ch25
-status: draft
+status: stable
 created: 2026-07-03
 updated: 2026-07-03
 related_concepts:

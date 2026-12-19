@@ -24,7 +24,7 @@ related_concepts:
   - "[[wiki/concepts/personality-assessment.md]]"
   - "[[wiki/concepts/structured-interview.md]]"
 source_lines: [5196, 5600]
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

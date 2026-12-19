@@ -25,7 +25,7 @@ sources:
   - "[[wiki/concepts/narrow-framing.md]]"
   - "[[wiki/concepts/transaction-utility.md]]"
   - "[[wiki/frameworks/cognitive-bias-codex.md]]"
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:

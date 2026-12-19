@@ -12,7 +12,7 @@ sources:
   - "Katz & Kahn (1966); Scott (2003)"
 related_concepts:
   - "[[wiki/concepts/sociotechnical-systems.md]]"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

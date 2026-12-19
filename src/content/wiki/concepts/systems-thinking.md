@@ -19,7 +19,7 @@ sources:
   - "Wikipedia, Systems thinking"
   - "Senge, 1990/2006. The Fifth Discipline (Rev. ed.). Currency/Doubleday, Ch1, Ch4."
 source_lines: [241, 245]
-status: draft
+status: stable
 created: 2026-07-08
 updated: 2026-07-08
 related_concepts:

@@ -23,7 +23,7 @@ related_metrics:
   - "[[wiki/metrics/adverse-impact-ratio.md]]"
   - "[[wiki/metrics/selection-ratio.md]]"
 has_pitfalls: true
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

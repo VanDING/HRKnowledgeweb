@@ -84,7 +84,7 @@ wiki_related:
   - "wiki/cases/scanlon-plan-implementations.md"
 created: 2026-07-09
 updated: 2026-07-09
-status: draft
+status: stable
 ---
 
 # 薪酬与福利管理 (Compensation & Benefits)

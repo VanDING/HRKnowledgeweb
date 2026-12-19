@@ -17,7 +17,7 @@ sources:
   - 'Locke & Latham (2013): Chapter 31'
   - 1216
   - 1224
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:

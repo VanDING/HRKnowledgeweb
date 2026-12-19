@@ -12,7 +12,7 @@ related_frameworks:
   - "[[wiki/frameworks/contingency-leadership.md]]"
   - "[[wiki/frameworks/path-goal-leadership.md]]"
   - "[[wiki/frameworks/situational-leadership.md]]"
-status: draft
+status: stable
 created: 2026-07-08
 updated: 2026-07-08
 ---

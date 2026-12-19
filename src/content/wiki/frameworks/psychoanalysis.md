@@ -15,7 +15,7 @@ sources:
   - "Burger (2008): Chapter 3, 4"
   - "Freud (1917). Introductory Lectures on Psychoanalysis."
   - "Freud (1923). The Ego and the Id."
-status: draft
+status: stable
 created: 2026-07-03
 updated: 2026-07-03
 related_concepts:

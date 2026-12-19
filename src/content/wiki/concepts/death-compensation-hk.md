@@ -22,7 +22,7 @@ sources:
 source_lines: [335, 392]
 related_playbooks:
   - "[[wiki/playbooks/work-injury-claim-hk.md]]"
-status: draft
+status: stable
 created: 2026-08-05
 updated: 2026-08-05
 related_concepts:

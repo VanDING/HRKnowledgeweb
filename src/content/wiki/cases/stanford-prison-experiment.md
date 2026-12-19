@@ -4,7 +4,7 @@ title: "Stanford 监狱实验"
 book_source: "Baron & Branscombe, Social Psychology 13e, Ch8"
 aliases: ["Stanford prison study", "Zimbardo prison experiment"]
 source_lines: [15625, 15654]
-status: draft
+status: stable
 created: 2026-07-05
 description: "Stanford 监狱实验"
 domains:

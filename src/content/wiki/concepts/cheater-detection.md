@@ -18,7 +18,7 @@ tags:
 sources:
   - "Cosmides & Tooby (2016): Ch25"
   - "Buss, Evolutionary Psychology 6e, Ch9"
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:

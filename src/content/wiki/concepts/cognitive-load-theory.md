@@ -27,7 +27,7 @@ related_frameworks:
   - "'[[wiki/frameworks/gagne-nine-events.md]]'"
   - "'[[wiki/frameworks/cognitive-theory-of-multimedia-learning.md]]'"
   - "'[[wiki/frameworks/levels-of-processing.md]]'"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

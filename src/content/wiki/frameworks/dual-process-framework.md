@@ -18,7 +18,7 @@ related_concepts:
   - "[[wiki/concepts/cognitive-bias.md]]"
   - "[[wiki/concepts/heuristics.md]]"
   - "[[wiki/frameworks/bounded-rationality.md]]"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

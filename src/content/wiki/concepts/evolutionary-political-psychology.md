@@ -15,7 +15,7 @@ tags:
 sources:
   - "Petersen (2016): Ch47"
 source_lines: [42580, 43200]
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:

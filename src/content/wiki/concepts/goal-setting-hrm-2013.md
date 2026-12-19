@@ -17,7 +17,7 @@ tags:
 sources:
   - "Locke & Latham (2013): Chapter 21"
 source_lines: [9931, 10130]
-status: draft
+status: stable
 created: 2026-07-04
 updated: 2026-07-05
 related_concepts:

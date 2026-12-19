@@ -17,7 +17,7 @@ sources:
   - "French & Bell, Organization Development, 6th ed., Ch4"
   - "Schein, Process Consultation Revisited, Ch4"
   - "Wikipedia, Action Research"
-status: draft
+status: stable
 created: 2026-07-04
 updated: 2026-07-08
 related_concepts:

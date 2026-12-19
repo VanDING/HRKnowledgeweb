@@ -21,7 +21,7 @@ source_kb: Abilityai/cornelius — Brain/Books
 confidence: confirmed
 mining_date: 2026-07-05
 validated_against: Kahneman 2011
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 ---

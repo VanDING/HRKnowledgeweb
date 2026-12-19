@@ -13,7 +13,7 @@ tags:
 sources:
   - "全国人大常委会:中华人民共和国就业促进法(2015修正)"
 source_lines: [6, 171]
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:

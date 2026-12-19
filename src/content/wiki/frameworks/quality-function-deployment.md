@@ -6,7 +6,7 @@ domains:
   - hrm-foundation
 sources:
   - "Cambridge IfM, Quality Function Deployment (QFD)"
-status: draft
+status: stable
 created: 2026-07-07
 updated: 2026-07-07
 related_concepts:

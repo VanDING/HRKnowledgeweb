@@ -18,7 +18,7 @@ sources:
   - "Dessler, HRM 16e, Ch3"
   - "Armstrong, Armstrong's Handbook of SHRM 8e, Ch40"
   - "Porter, Competitive Advantage, 1985 (共享价值框架)"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 related_concepts:

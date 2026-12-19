@@ -20,7 +20,7 @@ sources:
   - "Ulrich, D. & Brockbank, W. (2005). The HR Value Proposition. HBS Press"
 source_lines: [7, 36]
 has_misconceptions: true
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-08
 related_concepts:

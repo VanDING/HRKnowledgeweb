@@ -17,7 +17,7 @@ views_related:
   "views/domains/employee-relations.md": "人才保留——敬业度与关系"
   "views/domains/strategic-hrm.md": "人才战略的上层架构"
   "views/topics/ai-transformation.md": "AI 在人才生命周期各环节的应用"
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 ---

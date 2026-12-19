@@ -22,7 +22,7 @@ source_lines:
   - "[[wiki/concepts/scaffolding.md]]"
   - "[[wiki/concepts/self-regulation.md]]"
   - "[[wiki/frameworks/developmental-psychology.md]]"
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:

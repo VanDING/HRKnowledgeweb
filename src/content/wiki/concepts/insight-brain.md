@@ -18,7 +18,7 @@ sources:
   - Rock, Quiet Leadership, 2006, Step 4
   - 'Amabile, T. M. (1996). Creativity in Context: Update to the Social Psychology of Creativity. Westview Press, Ch4.'
   - Jung-Beeman, M. et al. (2004). Neural Activity When People Solve Verbal Problems with Insight. PLoS Biology, 2(4), e97.
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:

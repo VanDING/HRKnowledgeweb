@@ -5,6 +5,7 @@ import LangToggle from "@components/LangToggle.astro";
 import Icon from "@components/Icon.astro";
 import Text from "@components/Text.astro";
 import { t } from "@lib/i18n";
+import { SITE_NAME } from "@lib/site.mjs";
 export interface Props {
   title: string; titleEn?:string; description?:string; mermaid?:boolean; schema?:string;
 }
@@ -16,7 +17,7 @@ const active = (url:string) => p.startsWith(url) || (url==="/domains/" && p.star
   || (url==="/paths/" && p.startsWith("/explore/paths/")) || (url==="/topics/" && p.startsWith("/explore/topics/"))
   || (url==="/types/" && /^\/(concepts|frameworks|cases|templates|metrics|playbooks|evidence|references|explore\/(actions|decisions))\//.test(p));
 const fullTitle = p==="/" ? "人力资源知识库 · VanDING" : title+" · HR 知识库";
-const englishTitle = p==="/" ? "Human Resource Knowledge · VanDING" : (titleEn || title)+" · HR Knowledge";
+const englishTitle = p==="/" ? SITE_NAME+" · VanDING" : (titleEn || title)+" · HR Knowledge";
 ---
 <!doctype html>
 <html lang="zh-CN" data-lang="zh">
@@ -31,7 +32,7 @@ const englishTitle = p==="/" ? "Human Resource Knowledge · VanDING" : (titleEn 
     <meta property="og:description" content={description}/>
     <meta property="og:type" content={schema ? "article":"website"}/>
     {!notFound && <meta property="og:url" content={canonical}/>}
-    <meta property="og:site_name" content="Human Resource Knowledge"/>
+    <meta property="og:site_name" content={SITE_NAME}/>
     <meta property="og:locale" content="zh_CN"/>
     <meta property="og:image" content={new URL("/vitruvian-man.svg",Astro.site)}/>
     {notFound ? <meta name="robots" content="noindex"/> : <link rel="canonical" href={canonical}/>}
@@ -76,7 +77,7 @@ const englishTitle = p==="/" ? "Human Resource Knowledge · VanDING" : (titleEn 
     <nav aria-label="Main navigation" class="sticky top-0 z-[var(--z-nav)] nav-bar" data-label-zh="主导航" data-label-en="Main navigation">
       <a href="/" class="nav-logo" aria-label="首页" data-label-zh="首页" data-label-en="Home">
         <span class="nav-logo-dot"></span>
-        <span class="nav-logo-text">Human Resource Knowledge</span><span class="nav-short">HRK</span>
+        <span class="nav-logo-text">{SITE_NAME}</span><span class="nav-short">HRK</span>
       </a>
       <div class="nav-links">
         <div id="primary" class="nav-pages">

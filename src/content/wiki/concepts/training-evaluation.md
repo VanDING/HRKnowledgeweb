@@ -24,7 +24,7 @@ related_evidence:
   - "[[wiki/evidence/harvard-2025-leadership-development.md]]"  
   - "[[wiki/evidence/mckinsey-2026-hr-monitor.md]]"  
   - "[[wiki/evidence/arthur-2003-training-effectiveness.md]]"
-status: draft
+status: stable
 created: 2026-07-04
 updated: 2026-07-08
 related_concepts:

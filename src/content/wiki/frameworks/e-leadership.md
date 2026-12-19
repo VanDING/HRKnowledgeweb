@@ -14,7 +14,7 @@ sources:
 related_frameworks:
   - "[[wiki/frameworks/full-range-leadership-model.md]]"
   - "[[wiki/frameworks/virtual-management.md]]"
-status: draft
+status: stable
 created: 2026-07-08
 updated: 2026-07-08
 ---

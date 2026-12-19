@@ -22,7 +22,7 @@ tags:
 sources:
   - "Edmondson, The Fearless Organization, 2018, Ch7"
 source_lines: [5683, 6200]
-status: draft
+status: stable
 created: 2026-07-03
 updated: 2026-07-05
 related_concepts:

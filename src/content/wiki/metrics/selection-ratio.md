@@ -17,7 +17,7 @@ tags:
 sources:
   - "Dessler, HRM 16e, Ch6"
   - "Cascio, Investing in People 2e, Ch8"
-status: draft
+status: stable
 created: 2026-07-03
 updated: 2026-07-03
 related_concepts:

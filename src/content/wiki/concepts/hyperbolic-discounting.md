@@ -20,7 +20,7 @@ sources:
   - 'Ainslie, G. (1975). Specious reward: A behavioral theory of impulsiveness and impulse control.'
   - Laibson, D. (1997). Golden eggs and hyperbolic discounting. Quarterly Journal of Economics, 112(2), 443-478.
   - 'Thaler, R. H. (2015). Misbehaving: The Making of Behavioral Economics. W. W. Norton, Ch11-Ch12'
-status: draft
+status: stable
 created: 2026-07-05
 updated: 2026-07-05
 related_concepts:

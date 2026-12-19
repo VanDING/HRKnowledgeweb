@@ -37,7 +37,7 @@ wiki_related:
   - "wiki/playbooks/performance-review-meeting.md"
 created: 2026-07-09
 updated: 2026-07-09
-status: draft
+status: stable
 ---
 
 # 员工敬业度干预策略选择

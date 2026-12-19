@@ -19,7 +19,7 @@ source_lines:
   - "[[wiki/concepts/depression-cognitive-style.md]]"
   - "[[wiki/concepts/social-anxiety.md]]"
   - "[[wiki/frameworks/cultural-psychology.md]]"
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:

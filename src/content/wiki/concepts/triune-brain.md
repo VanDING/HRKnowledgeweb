@@ -16,7 +16,7 @@ tags:
 sources:
   - "Teboul & Damier (2023): Ch3"
 source_lines: [1109, 1501]
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:

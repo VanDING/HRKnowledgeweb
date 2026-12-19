@@ -8,7 +8,7 @@ aliases:
   - Operator 1 and Operator 5
 book_source: "Mayo, E. (1933). The Human Problems of an Industrial Civilization, Ch3, Ch5."
 source_lines: [298, 327]
-status: draft
+status: stable
 created: 2026-07-05
 description: "云母分裂实验与个案 (Mica Splitting Test Room)"
 domains:

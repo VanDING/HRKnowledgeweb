@@ -10,7 +10,7 @@ book_source: "Bandura (1986), Social Foundations of Thought and Action, Ch3"
 related_concepts:
   - "[[wiki/concepts/enactive-learning.md]]"
   - "[[wiki/frameworks/observational-learning.md]]"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---

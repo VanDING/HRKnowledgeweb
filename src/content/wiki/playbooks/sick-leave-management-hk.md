@@ -36,7 +36,7 @@ related_concepts:
   - "[[wiki/concepts/annual-leave-hk.md]]"
   - "[[wiki/concepts/maternity-protection-hk.md]]"
   - "[[wiki/concepts/paternity-leave-hk.md]]"
-status: draft
+status: stable
 created: 2026-08-05
 updated: 2026-08-05
 related_playbooks:

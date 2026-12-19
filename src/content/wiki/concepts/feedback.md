@@ -15,7 +15,7 @@ sources:
   - "Hackman & Oldham, 1980. Work Redesign. Addison-Wesley."
 source_lines: [115, 144]
 has_misconceptions: true
-status: draft
+status: stable
 created: 2026-07-06
 updated: 2026-07-06
 related_concepts:

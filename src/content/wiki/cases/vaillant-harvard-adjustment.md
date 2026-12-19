@@ -15,7 +15,7 @@ related_concepts:
   - "[[wiki/concepts/explanatory-style.md]]"
 related_frameworks:
   - "[[wiki/frameworks/erikson-psychosocial-stages.md]]"
-status: draft
+status: stable
 created: 2026-07-09
 updated: 2026-07-09
 ---
